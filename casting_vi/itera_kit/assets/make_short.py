@@ -42,6 +42,8 @@ PRESET = {
  "hungpham_story": ("elevenlabs", "M1eOJnaNVAbMVhDoXfRb", "eleven_v3", "vi", {"stability": 0.0, "similarity_boost": 0.85, "speed": 0.88}),
  # Hung Pham, slower and darker for horror (use with "voiceFx": "eerie" in Scenic specs).
  "hungpham_horror": ("elevenlabs", "M1eOJnaNVAbMVhDoXfRb", "eleven_v3", "vi", {"stability": 0.0, "similarity_boost": 0.85, "speed": 0.82}),
+ # CapCut "Sài Nữ" (Southern female, trending on TikTok). No audio tags on CapCut: write plain text.
+ "capcut_sainu": ("capcut", "7491607853086544400", "capcut", "vi", {"speed": 1.0, "pitch": 0}),
  "annhien": ("elevenlabs", "8PEPqUGgvwN1Fk9KR8jV", "eleven_v3", "vi", {"stability": 0.5, "speed": 1.0}),
  "tram": ("elevenlabs", "6Xq32rHt6oAu98TBDKfr", "eleven_v3", "vi", {"stability": 0.5, "speed": 1.0}),
  "camhong": ("elevenlabs", "x4KAhuXs2G8TfK9Zr7Q4", "eleven_v3", "vi", {"stability": 0.5, "speed": 1.0}),
