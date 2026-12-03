@@ -57,6 +57,9 @@ ins = sum([["-i", f"{work}/l{k}.wav"] for k in range(len(starts))], [])
 flt = "".join(f"[{k + 1}:a]adelay={int(s * 1000)}|{int(s * 1000)}[a{k}];" for k, s in enumerate(starts))
 n = len(starts)
 flt += "".join(f"[a{k}]" for k in range(n)) + f"amix=inputs={n}:normalize=0,apad,atrim=0:{vd}[v0];"
+keep = spec.get("keepOriginal")  # optional gain (0-1) to keep the clip's own sound (room tone) under the voice
+if keep:
+    flt = flt[:flt.rindex("[v0];")] + "[vmain];" + f"[0:a]volume={keep},atrim=0:{vd}[orig];[vmain][orig]amix=inputs=2:normalize=0[v0];"
 mus = spec.get("music")  # optional {"file","gain"}: soft bed, ducked under the voice (sidechain), faded in/out
 if mus:
     ins += ["-stream_loop", "-1", "-i", mus["file"]]; mi = n + 1

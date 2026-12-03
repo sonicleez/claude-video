@@ -1,0 +1,24 @@
+{
+ "id": "hip-abduction-tam-su",
+ "preset": "an_human",
+ "video": "/tmp/claude-0/dl4/v.bin",
+ "keepOriginal": 0.35,
+ "music": {
+  "file": "public/fx/sweet.wav",
+  "gain": 0.18
+ },
+ "lines": [
+  [
+   0.4,
+   "[softly] Ngày tập mông á... bài đầu tiên của mình luôn là Hip Abduction."
+  ],
+  [
+   5.0,
+   "Với mình thì... làm bài này trước, lúc vô Squat với Reverse Lunge, đùi trước bớt bị dồn lực hơn hẳn luôn."
+  ],
+  [
+   12.8,
+   "[laughs] Còn bạn, hay mở màn bằng bài gì? Comment cho mình học hỏi với nha."
+  ]
+ ]
+}
