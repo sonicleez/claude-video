@@ -1,0 +1,21 @@
+{
+ "id": "itera-ngan",
+ "narrator": "an_human",
+ "music": "fx/sweet.wav",
+ "steps": [
+  {"media": "home.png", "kind": "image", "label": "BƯỚC 1", "caption": "Vào itera102.space, bấm Bắt đầu miễn phí và đăng nhập",
+   "say": "[excited] Muốn có giọng kể chuyện kiểu người xưa mà không cần thu âm hả? Làm vầy nè. Bước một: vào ITERA một không hai chấm space, bấm Bắt đầu miễn phí, rồi đăng nhập.", "box": [38, 842, 460, 100], "zoom": 1.7},
+  {"media": "menu.png", "kind": "image", "label": "BƯỚC 2", "caption": "Mở menu, chọn Chuyển văn bản thành giọng nói",
+   "say": "Bước hai: mở menu, chọn Chuyển văn bản thành giọng nói.", "box": [30, 545, 540, 80], "zoom": 1.7},
+  {"media": "text.png", "kind": "image", "label": "BƯỚC 3", "caption": "Dán kịch bản của bạn vào ô soạn thảo",
+   "say": "Bước ba: dán kịch bản của bạn vô đây.", "box": [20, 360, 880, 340], "zoom": 1.35},
+  {"media": "voices.png", "kind": "image", "label": "BƯỚC 4", "caption": "Thư viện giọng → Cộng đồng → Ngạn Người Xưa → Sử dụng",
+   "say": "Bước bốn: vô thư viện giọng, chọn tab Cộng đồng, tìm Ngạn Người Xưa, rồi bấm Sử dụng.", "box": [30, 700, 865, 475], "zoom": 1.3},
+  {"media": "text.png", "kind": "image", "label": "BƯỚC 5", "caption": "Bấm Tạo giọng nói",
+   "say": "Bước năm: bấm Tạo giọng nói, đợi chút xíu là xong.", "box": [300, 1775, 605, 82], "zoom": 1.7},
+  {"media": "history.png", "kind": "image", "label": "BƯỚC 6", "caption": "Vào Lịch sử: nghe thử, ưng thì bấm tải về",
+   "say": "Bước sáu: vô Lịch sử, bấm nghe thử. Ưng rồi thì bấm nút tải về nha.", "box": [770, 805, 90, 85], "zoom": 1.8},
+  {"media": "history.mp4", "kind": "video", "label": "NGHE THỬ", "caption": "Kết quả: giọng Ngạn Người Xưa đọc kịch bản"}
+ ],
+ "outro": {"caption": "File tự xoá sau 24 giờ, nhớ tải về sớm nha!", "say": "Nhớ tải về trong vòng hai mươi bốn giờ nha, vì file sẽ tự xoá đó."}
+}
