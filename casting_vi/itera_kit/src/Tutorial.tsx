@@ -13,7 +13,7 @@ export type Step = {media: string; kind: 'image' | 'video'; label: string; capti
 export type TutorialProps = {id: string; steps: Step[]; outro: {caption: string; voiceDur: number}; music?: string};
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const SW = 923, SH = 2000;
-const CARD = {x: 165, y: 470, w: 750};
+const CARD = {x: 215, y: 455, w: 650}; // phone card fits inside the 1920 frame (650 * 2000 / 923 = 1408 tall)
 const CH = CARD.w * SH / SW;
 export const stepDur = (s: Step) => (s.kind === 'video' ? (s.voiceDur ? 0.4 + s.voiceDur + 0.4 : 0) + (s.playDur ?? 0) + 0.6 : Math.max(3.2, 0.5 + s.voiceDur + 0.8));
 export const tutorialTimeline = (p: TutorialProps) => {
@@ -40,7 +40,9 @@ const StepView: React.FC<{s: Step; i: number; n: number; id: string; frames: num
   const z = s.box ? 1 + ((s.zoom ?? 1.6) - 1) * interpolate(t, [0.5, 1.4], [0, 1], {...clamp, easing: (x) => 1 - Math.pow(1 - x, 3)}) : 1;
   const k = CARD.w / SW;
   const cx = s.box ? (s.box[0] + s.box[2] / 2) * k : CARD.w / 2, cy = s.box ? (s.box[1] + s.box[3] / 2) * k : CH / 2;
-  const tx = (CARD.w / 2 - cx) * (z - 1), ty = (CH / 2 - cy) * (z - 1);
+  const g = (z - 1) / Math.max(1e-6, (s.zoom ?? 1.6) - 1);
+  const lim = (v: number, half: number) => Math.max(-half * (z - 1), Math.min(half * (z - 1), v));
+  const tx = lim((CARD.w / 2 - cx) * z * g, CARD.w / 2), ty = lim((CH / 2 - cy) * z * g, CH / 2);
   const boxOn = s.box ? interpolate(t, [1.3, 1.6], [0, 1], clamp) : 0;
   const tap = s.box ? t - 1.7 : -1;
   const media = s.kind === 'video'
