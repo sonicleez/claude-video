@@ -10,7 +10,7 @@ import {FPS, T, sec} from './brand';
 
 export type Step = {media: string; kind: 'image' | 'video'; label: string; caption: string; box?: [number, number, number, number];
   zoom?: number; voiceDur: number; voice?: string; playDur?: number};
-export type TutorialProps = {id: string; steps: Step[]; outro: {caption: string; voiceDur: number}; music?: string};
+export type TutorialProps = {id: string; steps: Step[]; outro: {caption: string; voiceDur: number; brand?: boolean}; music?: string; logo?: boolean};
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const SW = 923, SH = 2000;
 const CARD = {x: 215, y: 455, w: 650}; // phone card fits inside the 1920 frame (650 * 2000 / 923 = 1408 tall)
@@ -53,7 +53,6 @@ const StepView: React.FC<{s: Step; i: number; n: number; id: string; frames: num
     <AbsoluteFill style={{opacity: out}}>
       <div style={{position: 'absolute', left: 64, top: 175, display: 'flex', alignItems: 'center', gap: 18, opacity: inP, transform: `translateY(${(1 - inP) * 20}px)`}}>
         <div style={{padding: '10px 26px', borderRadius: 30, background: T.red, fontFamily: T.sans, fontWeight: 800, fontSize: 38, color: '#fff', letterSpacing: 2}}>{s.label}</div>
-        {n > 1 && <div style={{fontFamily: T.mono, fontSize: 28, color: 'rgba(255,255,255,0.6)'}}>{i + 1} / {n}</div>}
       </div>
       <div style={{position: 'absolute', left: 64, right: 64, top: 268, fontFamily: T.sans, fontWeight: 700, fontSize: 56, lineHeight: 1.2, color: '#fff',
         opacity: interpolate(t, [0.15, 0.6], [0, 1], clamp)}}>{s.caption}</div>
@@ -74,16 +73,16 @@ const StepView: React.FC<{s: Step; i: number; n: number; id: string; frames: num
   );
 };
 
-const Outro: React.FC<{caption: string}> = ({caption}) => {
+const Outro: React.FC<{caption: string; brand?: boolean}> = ({caption, brand = true}) => {
   const f = useCurrentFrame(); const p = spring({frame: f, fps: FPS, config: {damping: 14, stiffness: 140}});
   return (
     <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', padding: '0 80px', textAlign: 'center'}}>
       <div style={{fontFamily: T.sans, fontWeight: 700, fontSize: 60, color: '#fff', lineHeight: 1.25, opacity: p, transform: `translateY(${(1 - p) * 20}px)`}}>{caption}</div>
-      <div style={{marginTop: 70, display: 'flex', alignItems: 'center', gap: 22, opacity: interpolate(f, [12, 30], [0, 1], clamp)}}>
+      {brand && <><div style={{marginTop: 70, display: 'flex', alignItems: 'center', gap: 22, opacity: interpolate(f, [12, 30], [0, 1], clamp)}}>
         <div style={{width: 30, height: 30, borderRadius: 15, background: T.red, boxShadow: `0 0 30px ${T.red}`}} />
         <span style={{fontFamily: T.sans, fontWeight: 800, fontSize: 130, color: '#fff', letterSpacing: 14}}>ITERA</span>
       </div>
-      <div style={{marginTop: 20, fontFamily: T.mono, fontSize: 36, color: 'rgba(255,255,255,0.8)', letterSpacing: 3, opacity: interpolate(f, [20, 40], [0, 1], clamp)}}>itera102.space</div>
+      <div style={{marginTop: 20, fontFamily: T.mono, fontSize: 36, color: 'rgba(255,255,255,0.8)', letterSpacing: 3, opacity: interpolate(f, [20, 40], [0, 1], clamp)}}>itera102.space</div></>}
     </AbsoluteFill>
   );
 };
@@ -98,8 +97,8 @@ export const Tutorial: React.FC<TutorialProps> = (p) => {
       {p.steps.map((s, i) => (
         <Sequence key={i} from={sec(starts[i])} durationInFrames={sec(stepDur(s))}><StepView s={s} i={i} n={p.steps.length} id={p.id} frames={sec(stepDur(s))} /></Sequence>
       ))}
-      <Sequence from={sec(outro)}><Outro caption={p.outro.caption} /></Sequence>
-      <Logo />
+      <Sequence from={sec(outro)}><Outro caption={p.outro.caption} brand={p.outro.brand} /></Sequence>
+      {p.logo !== false && <Logo />}
       {p.music && <Audio src={staticFile(p.music)} volume={(fr) => { const x = fr / FPS; const fade = interpolate(x, [0, 1, total - 1.5, total], [0, 1, 1, 0], clamp);
         const v = voiceWin.some(([a, b]) => x >= a - 0.2 && x < b + 0.3); const pl = playWin.some(([a, b]) => x >= a && x < b);
         return fade * (pl ? 0.05 : v ? 0.14 : 0.3); }} />}

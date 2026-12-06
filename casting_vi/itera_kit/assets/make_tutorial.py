@@ -30,7 +30,7 @@ for k, s in enumerate(spec["steps"]):
     st = {kk: s[kk] for kk in ("media", "kind", "label", "caption", "box", "zoom") if kk in s}; st["voiceDur"] = D.get(str(k), 0)
     if s["kind"] == "video": st["playDur"] = round(dur(f"{pub}/{s['media']}"), 3)
     steps.append(st)
-props = {"id": sid, "steps": steps, "outro": {"caption": spec["outro"]["caption"], "voiceDur": D["o"]}, **({"music": spec["music"]} if spec.get("music") else {})}
+props = {"id": sid, "steps": steps, "outro": {"caption": spec["outro"]["caption"], "voiceDur": D["o"], **({"brand": spec["outro"]["brand"]} if "brand" in spec["outro"] else {})}, **({"logo": spec["logo"]} if "logo" in spec else {}), **({"music": spec["music"]} if spec.get("music") else {})}
 json.dump(props, open(f"out/{sid}.props.json", "w", encoding="utf-8"), ensure_ascii=False)
 subprocess.run(["npx", "remotion", "render", "Tutorial", f"out/{sid}.raw.mp4", f"--props=out/{sid}.props.json", "--crf=18", "--audio-bitrate=192k", "--log=error", "--concurrency=2"], check=True)
 ff("-i", f"out/{sid}.raw.mp4", "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", f"out/{sid}.mp4"); os.remove(f"out/{sid}.raw.mp4")

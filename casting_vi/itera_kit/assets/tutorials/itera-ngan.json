@@ -4,6 +4,12 @@
  "music": "fx/sweet.wav",
  "steps": [
   {
+   "media": "history.mp4",
+   "kind": "video",
+   "label": "NGHE THỬ",
+   "caption": "Giọng kể chuyện người xưa này… không cần thu âm!"
+  },
+  {
    "media": "home.png",
    "kind": "image",
    "label": "BƯỚC 1",
@@ -86,16 +92,12 @@
     85
    ],
    "zoom": 1.8
-  },
-  {
-   "media": "history.mp4",
-   "kind": "video",
-   "label": "NGHE THỬ",
-   "caption": "Kết quả: giọng Ngạn Người Xưa đọc kịch bản"
   }
  ],
  "outro": {
-  "caption": "File tự xoá sau 24 giờ, nhớ tải về sớm nha!",
-  "say": "Nhớ tải về trong vòng hai mươi bốn giờ nha, vì file sẽ tự xoá đó."
- }
+  "caption": "Chúc các bạn thành công!",
+  "say": "[cheerfully] Chúc các bạn thành công nha!",
+  "brand": false
+ },
+ "logo": false
 }
