@@ -15,7 +15,7 @@
    "kind": "image",
    "label": "BẮT ĐẦU",
    "caption": "Mở dự án, bấm Âm thanh",
-   "say": "[excited] Mới tập Cáp Cắt mà chưa biết lấy âm thanh ở đâu hả? Coi nè! Đầu tiên, mở dự án, bấm Âm thanh.",
+   "say": "[excited] Mới tập Cáp Cất mà chưa biết lấy âm thanh ở đâu hả? Coi nè! Đầu tiên, mở dự án, bấm Âm thanh.",
    "box": [
     140,
     1805,
@@ -29,7 +29,7 @@
    "kind": "image",
    "label": "CÁCH 1",
    "caption": "Thư viện nhạc: gõ tìm hoặc chọn chủ đề",
-   "say": "Cách một: dùng nhạc có sẵn của Cáp Cắt. Gõ tên bài vô ô tìm kiếm, hoặc chọn chủ đề như Vlog, Du lịch.",
+   "say": "Cách một: dùng nhạc có sẵn của Cáp Cất. Gõ tên bài vô ô tìm kiếm, hoặc chọn chủ đề như Vlog, Du lịch.",
    "box": [
     33,
     240,
