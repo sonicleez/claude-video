@@ -1,0 +1,20 @@
+{
+ "id": "capcut-file-itera",
+ "narrator": "an_human",
+ "music": "fx/playful.wav",
+ "logo": false,
+ "steps": [
+  {"media": "result.mp4", "kind": "video", "label": "GIỌNG TỪ ITERA", "caption": "Tải giọng đọc về rồi, đưa vào video chỉ 4 bước!"},
+  {"media": "editor.png", "kind": "image", "label": "BƯỚC 1", "caption": "Mở dự án, bấm Âm thanh",
+   "say": "[excited] Hôm trước tải giọng đọc từ ITERA về rồi, giờ đưa vô video sao ta? Dễ lắm nè! Bước một: mở dự án trong Cáp Cất, bấm Âm thanh.", "box": [140, 1805, 110, 95], "zoom": 1.6},
+  {"media": "audio.png", "kind": "image", "label": "BƯỚC 2", "caption": "Bấm biểu tượng thư mục → Chọn từ thiết bị",
+   "say": "Bước hai: bấm biểu tượng thư mục, rồi Chọn từ thiết bị.", "box": [97, 945, 730, 85], "zoom": 1.5},
+  {"media": "files.png", "kind": "image", "label": "BƯỚC 3", "caption": "Tìm file ở Gần đây (tên file = tên task trên ITERA), bấm Mở",
+   "say": "Bước ba: file tải từ ITERA nằm ở mục Gần đây, tên file chính là tên task bạn đặt hôm trước. Không thấy thì gõ tên vô ô tìm kiếm. Chọn file, rồi bấm Mở.", "box": [25, 425, 280, 380], "zoom": 1.5},
+  {"media": "added.png", "kind": "image", "label": "BƯỚC 4", "caption": "Bấm dấu + để thêm vào video",
+   "say": "Bước bốn: bấm dấu cộng là giọng đọc nằm ngay trong video.", "box": [826, 1103, 66, 62], "zoom": 1.8},
+  {"media": "editor.png", "kind": "image", "label": "MẸO", "caption": "Kéo giọng khớp cảnh, hạ nhỏ nhạc nền",
+   "say": "Mẹo nhỏ: kéo giọng cho khớp với từng cảnh, rồi hạ nhạc nền nhỏ lại cho nghe rõ lời. [laughs] Vậy là xong!", "box": [462, 1570, 461, 66], "zoom": 1.5}
+ ],
+ "outro": {"caption": "Chúc các bạn thành công!", "say": "[cheerfully] Chúc các bạn thành công nha!", "brand": false}
+}
