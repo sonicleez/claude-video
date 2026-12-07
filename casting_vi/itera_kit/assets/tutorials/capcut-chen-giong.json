@@ -1,0 +1,20 @@
+{
+ "id": "capcut-chen-giong",
+ "narrator": "an_human",
+ "music": "fx/playful.wav",
+ "logo": false,
+ "steps": [
+  {"media": "result.mp4", "kind": "video", "label": "KẾT QUẢ", "caption": "Video có giọng kể chuyện… mà không cần tự thu âm!"},
+  {"media": "editor.png", "kind": "image", "label": "BƯỚC 1", "caption": "Mở dự án trong CapCut, bấm Âm thanh",
+   "say": "[excited] Muốn chèn giọng đọc vô video như vầy hả? Dễ ợt nè! Bước một: mở dự án trong Cáp Cắt, bấm Âm thanh.", "box": [140, 1805, 110, 95], "zoom": 1.6},
+  {"media": "audio.png", "kind": "image", "label": "BƯỚC 2", "caption": "Chọn mục thư mục → Chọn từ thiết bị",
+   "say": "Bước hai: chọn biểu tượng thư mục, rồi bấm Chọn từ thiết bị.", "box": [97, 945, 730, 85], "zoom": 1.5},
+  {"media": "files.png", "kind": "image", "label": "BƯỚC 3", "caption": "Chọn file giọng đã tải về, bấm Mở",
+   "say": "Bước ba: chọn file giọng đọc mà bạn đã tải về, rồi bấm Mở.", "box": [25, 425, 280, 380], "zoom": 1.5},
+  {"media": "added.png", "kind": "image", "label": "BƯỚC 4", "caption": "Bấm dấu + để thêm giọng vào video",
+   "say": "Bước bốn: bấm dấu cộng để thêm giọng vô video.", "box": [826, 1103, 66, 62], "zoom": 1.8},
+  {"media": "editor.png", "kind": "image", "label": "BƯỚC 5", "caption": "Kéo giọng khớp với cảnh, hạ nhỏ nhạc nền",
+   "say": "Bước năm: kéo giọng cho khớp với từng cảnh, rồi hạ nhạc nền nhỏ lại cho nghe rõ lời. [laughs] Xong rồi đó!", "box": [462, 1570, 461, 66], "zoom": 1.5}
+ ],
+ "outro": {"caption": "Chúc các bạn thành công!", "say": "[cheerfully] Chúc các bạn thành công nha!", "brand": false}
+}
