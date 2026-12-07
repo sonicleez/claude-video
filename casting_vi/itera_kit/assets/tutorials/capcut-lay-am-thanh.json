@@ -1,0 +1,117 @@
+{
+ "id": "capcut-lay-am-thanh",
+ "narrator": "an_human",
+ "music": "fx/playful.wav",
+ "logo": false,
+ "steps": [
+  {
+   "media": "result.mp4",
+   "kind": "video",
+   "label": "MỚI TẬP CAPCUT?",
+   "caption": "3 cách lấy âm thanh cho video, ai cũng làm được!"
+  },
+  {
+   "media": "editor.png",
+   "kind": "image",
+   "label": "BẮT ĐẦU",
+   "caption": "Mở dự án, bấm Âm thanh",
+   "say": "[excited] Mới tập Cáp Cắt mà chưa biết lấy âm thanh ở đâu hả? Coi nè! Đầu tiên, mở dự án, bấm Âm thanh.",
+   "box": [
+    140,
+    1805,
+    110,
+    95
+   ],
+   "zoom": 1.6
+  },
+  {
+   "media": "audio.png",
+   "kind": "image",
+   "label": "CÁCH 1",
+   "caption": "Thư viện nhạc: gõ tìm hoặc chọn chủ đề",
+   "say": "Cách một: dùng nhạc có sẵn của Cáp Cắt. Gõ tên bài vô ô tìm kiếm, hoặc chọn chủ đề như Vlog, Du lịch.",
+   "box": [
+    33,
+    240,
+    858,
+    250
+   ],
+   "zoom": 1.3
+  },
+  {
+   "media": "audio.png",
+   "kind": "image",
+   "label": "CÁCH 1",
+   "caption": "Ngọn lửa: nhạc hot · TikTok: nhạc bạn đã lưu",
+   "say": "Bấm ngọn lửa để xem nhạc đang hot, còn biểu tượng TikTok là nhạc bạn đã lưu bên TikTok.",
+   "box": [
+    100,
+    515,
+    720,
+    80
+   ],
+   "zoom": 1.4
+  },
+  {
+   "media": "audio.png",
+   "kind": "image",
+   "label": "CÁCH 2",
+   "caption": "File trong máy: thư mục → Chọn từ thiết bị",
+   "say": "Cách hai: lấy file âm thanh có sẵn trong điện thoại. Bấm biểu tượng thư mục, rồi Chọn từ thiết bị.",
+   "box": [
+    97,
+    945,
+    730,
+    85
+   ],
+   "zoom": 1.5
+  },
+  {
+   "media": "files.png",
+   "kind": "image",
+   "label": "CÁCH 2",
+   "caption": "Chọn file âm thanh, bấm Mở",
+   "say": "Chọn file bạn muốn, rồi bấm Mở.",
+   "box": [
+    25,
+    425,
+    280,
+    380
+   ],
+   "zoom": 1.5
+  },
+  {
+   "media": "added.png",
+   "kind": "image",
+   "label": "CÁCH 2",
+   "caption": "Bấm dấu + là âm thanh vào video",
+   "say": "Bấm dấu cộng là âm thanh nằm ngay trong video luôn.",
+   "box": [
+    826,
+    1103,
+    66,
+    62
+   ],
+   "zoom": 1.8
+  },
+  {
+   "media": "audio.png",
+   "kind": "image",
+   "label": "CÁCH 3",
+   "caption": "Lấy tiếng từ video khác: Trích xuất → Đã trích xuất",
+   "say": "Cách ba: muốn lấy tiếng từ video khác thì bấm Trích xuất, rồi chọn video đó. Âm thanh tách ra sẽ nằm ở mục Đã trích xuất này. [laughs] Dễ ẹc!",
+   "box": [
+    35,
+    735,
+    262,
+    165
+   ],
+   "zoom": 1.6
+  }
+ ],
+ "outro": {
+  "caption": "Chúc các bạn thành công!",
+  "say": "[cheerfully] Chúc các bạn thành công nha!",
+  "brand": false
+ }
+}
