@@ -1,5 +1,8 @@
 # Strategy log (newest first)
 
+## 2026-12-10 15:20 VN — daily run 29 (still blocked)
+- Refresh_token still invalid_grant. 21st day without new videos.
+
 ## 2026-12-09 15:20 VN — daily run 28 (still blocked)
 - Refresh_token still invalid_grant. 20th day without new videos.
 
