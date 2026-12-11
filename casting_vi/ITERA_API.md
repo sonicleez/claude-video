@@ -189,3 +189,26 @@ STT: xem `casting_vi/itera_kit/assets/stt.py`. Script đó gửi multipart thu�
 - [ ] Lưu `id` của mọi job, không gửi lại job chậm.
 - [ ] Cho STT nghe lại từng câu TTS và báo người dùng những chỗ nghe khác chữ gốc.
 - [ ] Video dùng giọng AI thì ghi rõ "Voice by ITERA" hoặc "giọng đọc AI". Không giới thiệu giọng AI như giọng người thật.
+
+---
+
+## 8. Lệnh khoá 1 giọng cho 4 cảm xúc
+
+Script: `casting_vi/itera_kit/assets/itera_cam_xuc.py`. Giọng được khoá ở đầu file (`VOICE_ID`): MiniMax "Articulate Assistant", Speech 2.8 Turbo. Cảm xúc chỉ thay đổi 3 thông số.
+
+```bash
+python3 casting_vi/itera_kit/assets/itera_cam_xuc.py --list
+python3 casting_vi/itera_kit/assets/itera_cam_xuc.py vui    "Yeah! Hôm nay được nghỉ rồi!"      vui.mp3
+python3 casting_vi/itera_kit/assets/itera_cam_xuc.py buon   "Con đi rồi... nhà vắng quá..."      buon.mp3
+python3 casting_vi/itera_kit/assets/itera_cam_xuc.py so     "Cái... cái gì vậy?!"                so.mp3
+python3 casting_vi/itera_kit/assets/itera_cam_xuc.py kinhdi "Đêm nay... đừng quay đầu lại..."   kinhdi.mp3
+```
+
+| Cảm xúc | Tốc độ | Cao độ | Âm lượng | Mẹo viết câu |
+|---|---|---|---|---|
+| `vui`: vui vẻ, hào hứng | 1.2 | +2 | 3.0 | Có "!" và từ cảm thán |
+| `buon`: buồn, trầm lặng | 0.8 | −3 | 1.5 | Có "..." để giọng ngập ngừng |
+| `so`: kinh ngạc, sợ hãi | 1.3 | +4 | 3.5 | Câu ngắn, lặp từ, có "?!" |
+| `kinhdi`: kinh dị, ma mị | 0.75 | −6 | 1.2 | Ngắt giữa câu bằng "..." |
+
+Muốn đổi giọng cho cả 4 cảm xúc thì chỉ sửa `VOICE_ID` (cùng `PROVIDER` và `MODEL_ID` nếu cần). Đã chạy thử thật: ITERA trả `metadata.voice_settings` đúng như bảng trên, mỗi câu ngắn tốn khoảng 12 credit.
