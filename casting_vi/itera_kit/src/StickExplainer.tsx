@@ -12,22 +12,22 @@ export type ExScene = {start: number; voiceStart: number; voiceDur: number};
 export type ExProps = {scenes: ExScene[]; endStart: number; total: number};
 export const exDuration = (p: ExProps) => Math.ceil(p.total * FPS);
 
-const C = {
+export const C = {
   bg0: '#08112b', bg1: '#132253', city: '#0b1736', win: '#ffd76a', ink: '#e8eeff', dim: '#7d8bb8',
   lan: '#3fe08f', hung: '#4aa9ff', gold: '#ffd34d', red: '#ff5d6c', ground: '#2b3c78',
 };
-const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const GROUND = 1600;
-const ease = Easing.bezier(0.22, 1, 0.36, 1);
-const prog = (t: number, a: number, d: number) => interpolate(t, [a, a + d], [0, 1], {...clamp, easing: ease});
-const pop = (t: number, a: number) => (t < a ? 0 : spring({frame: (t - a) * FPS, fps: FPS, config: {damping: 11, stiffness: 160}}));
+export const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const GROUND = 1600;
+export const ease = Easing.bezier(0.22, 1, 0.36, 1);
+export const prog = (t: number, a: number, d: number) => interpolate(t, [a, a + d], [0, 1], {...clamp, easing: ease});
+export const pop = (t: number, a: number) => (t < a ? 0 : spring({frame: (t - a) * FPS, fps: FPS, config: {damping: 11, stiffness: 160}}));
 
 // ---------- money model (6%/yr, monthly compounding) ----------
 const r = 0.06 / 12;
 const fv = (p: number, n: number) => (n <= 0 ? 0 : (p * ((1 + r) ** n - 1)) / r);
-const lanAt = (age: number) => fv(3e6, (age - 25) * 12);
-const hungAt = (age: number) => fv(6e6, (age - 35) * 12);
-const money = (v: number) => (v >= 1e9 ? `${(v / 1e9).toFixed(2).replace('.', ',')} tỷ` : `${Math.round(v / 1e6)} triệu`);
+export const lanAt = (age: number) => fv(3e6, (age - 25) * 12);
+export const hungAt = (age: number) => fv(6e6, (age - 35) * 12);
+export const money = (v: number) => (v >= 1e9 ? `${(v / 1e9).toFixed(2).replace('.', ',')} tỷ` : `${Math.round(v / 1e6)} triệu`);
 
 // ---------- background ----------
 const rand = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x);};
@@ -145,7 +145,7 @@ const SHEETS: Record<string, {w: number; h: number; cols: number; n: number}> = 
   'coin-drop': {w: 160, h: 88, cols: 8, n: 91}, confetti: {w: 200, h: 140, cols: 9, n: 103},
   'coin-collect': {w: 176, h: 116, cols: 8, n: 75}, 'coin-spin': {w: 56, h: 56, cols: 7, n: 48},
 };
-const Sprite: React.FC<{name: string; t: number; at: number; x: number; y: number; scale?: number; loop?: boolean}> = ({name, t, at, x, y, scale = 4, loop}) => {
+export const Sprite: React.FC<{name: string; t: number; at: number; x: number; y: number; scale?: number; loop?: boolean}> = ({name, t, at, x, y, scale = 4, loop}) => {
   const s = SHEETS[name]; if (t < at) return null;
   let fr = Math.floor((t - at) * 30); if (loop) fr %= s.n; if (fr >= s.n) return null;
   const cx = (fr % s.cols) * s.w, cy = Math.floor(fr / s.cols) * s.h;
@@ -157,7 +157,7 @@ const Sprite: React.FC<{name: string; t: number; at: number; x: number; y: numbe
 };
 
 // ---------- text pieces ----------
-const Txt: React.FC<{t: number; at: number; x?: number; y: number; size: number; color?: string; children: React.ReactNode; weight?: number; mono?: boolean}> = ({t, at, x = W / 2, y, size, color = C.ink, children, weight = 800, mono}) => {
+export const Txt: React.FC<{t: number; at: number; x?: number; y: number; size: number; color?: string; children: React.ReactNode; weight?: number; mono?: boolean}> = ({t, at, x = W / 2, y, size, color = C.ink, children, weight = 800, mono}) => {
   const p = pop(t, at); if (p <= 0) return null;
   return (
     <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${0.6 + 0.4 * p})`, opacity: Math.min(1, p * 1.6),
@@ -165,7 +165,7 @@ const Txt: React.FC<{t: number; at: number; x?: number; y: number; size: number;
       textShadow: '0 6px 24px rgba(0,0,0,.45)'}}>{children}</div>
   );
 };
-const Pill: React.FC<{t: number; at: number; x: number; y: number; color: string; text: string; size?: number; dark?: boolean}> = ({t, at, x, y, color, text, size = 46, dark}) => {
+export const Pill: React.FC<{t: number; at: number; x: number; y: number; color: string; text: string; size?: number; dark?: boolean}> = ({t, at, x, y, color, text, size = 46, dark}) => {
   const p = pop(t, at); if (p <= 0) return null;
   return (
     <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) scale(${p})`, background: color, color: dark ? '#071027' : '#fff',
@@ -173,7 +173,7 @@ const Pill: React.FC<{t: number; at: number; x: number; y: number; color: string
       boxShadow: `0 0 40px ${color}66`}}>{text}</div>
   );
 };
-const Counter: React.FC<{t: number; at: number; dur?: number; to: number; x: number; y: number; color: string; size: number}> = ({t, at, dur = 1.4, to, x, y, color, size}) => {
+export const Counter: React.FC<{t: number; at: number; dur?: number; to: number; x: number; y: number; color: string; size: number}> = ({t, at, dur = 1.4, to, x, y, color, size}) => {
   if (t < at) return null;
   const v = to * prog(t, at, dur);
   return <Txt t={t} at={at} x={x} y={y} size={size} color={color}>{money(v)}</Txt>;
@@ -202,7 +202,7 @@ const Piggy: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => {
   );
 };
 
-const Timeline: React.FC<{t: number; at: number; y: number; showHung: boolean; hungAt: number}> = ({t, at, y, showHung, hungAt}) => {
+export const Timeline: React.FC<{t: number; at: number; y: number; showHung: boolean; hungAt: number}> = ({t, at, y, showHung, hungAt}) => {
   if (t < at) return null;
   const x0 = 140, x1 = 940, ax = (a: number) => x0 + ((a - 25) / 30) * (x1 - x0);
   const pl = prog(t, at, 2.2), ph = prog(t, hungAt, 1.8);
@@ -219,7 +219,7 @@ const Timeline: React.FC<{t: number; at: number; y: number; showHung: boolean; h
   );
 };
 
-const Chart: React.FC<{t: number; from: number; to: number; at: number; dur: number}> = ({t, from, to, at, dur}) => {
+export const Chart: React.FC<{t: number; from: number; to: number; at: number; dur: number}> = ({t, from, to, at, dur}) => {
   const x0 = 150, x1 = 950, y0 = 1250, y1 = 560, vmax = 3.2e9;
   const ax = (a: number) => x0 + ((a - 25) / 30) * (x1 - x0), ay = (v: number) => y0 - (v / vmax) * (y0 - y1);
   const upto = from + (to - from) * prog(t, at, dur);
@@ -241,7 +241,7 @@ const Chart: React.FC<{t: number; from: number; to: number; at: number; dur: num
   );
 };
 
-const Footer: React.FC = () => (
+export const Footer: React.FC = () => (
   <div style={{position: 'absolute', left: 0, right: 0, bottom: 70, textAlign: 'center', fontFamily: T.sans, fontWeight: 600, fontSize: 28, color: C.dim, opacity: 0.85}}>
     Số liệu minh hoạ · lãi giả định 6%/năm · chưa tính lạm phát<br />Giọng kể AI · ITERA
   </div>
