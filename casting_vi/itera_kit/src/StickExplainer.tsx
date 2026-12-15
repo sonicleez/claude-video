@@ -54,31 +54,88 @@ const NightCity: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-// ---------- stick figure ----------
+// ---------- pixel characters (grammar of the pixelfx stock HERO: 1px dark outline, flat colours) ----------
 type Pose = {armL?: number; armR?: number; walk?: number; lean?: number};
+const HUNG_ROWS = [
+  "......kkkkk.....",
+  "....kkhhhhhk....",
+  "...khhhhhhhhk...",
+  "...khhhhhhhhhk..",
+  "...khhssssshhk..",
+  "...khsessesshk..",
+  "...khsessesshk..",
+  "....ksssmsssk...",
+  ".....kkSSSkk....",
+  "....kttttttk....",
+  "...kttTttTttk...",
+  "...ksttTTttsk...",
+  "...kstttttttk...",
+  "....kbbbbbbk....",
+  "....kppkkppk....",
+  "....kppk.kppk...",
+  "....kppk.kppk...",
+  "....koook.kook..",
+  "....kkkkk.kkkk..",
+];
+const LAN_ROWS = [
+  ".....kkkkkk.....",
+  "....khhhhhhk....",
+  "...khhhhhhhhk...",
+  "...khhhhhhhhhk..",
+  "...khhssssshhk..",
+  "...khsessesshk..",
+  "...khsessesshk..",
+  "...khhsssmsshhk.",
+  "...khhkSSSkhhk..",
+  "...kkttttttkk...",
+  "...kttTttTttk...",
+  "...ksttTTttsk...",
+  "...kstttttttk...",
+  "...kttttttttk...",
+  "....kssk.kssk...",
+  "....kssk.kssk...",
+  "....kssk.kssk...",
+  "....koook.kook..",
+  "....kkkkk.kkkk..",
+];
+const WALK_LEGS = (skin: boolean) => {const c = skin ? 's' : 'p'; return [
+  `....k${c}${c}kk${c}${c}k....`, `...k${c}${c}k..k${c}${c}k...`, `..k${c}${c}k....k${c}${c}k..`, "..kook....kook..", "..kkkk....kkkk..",
+];};
+const PAL: Record<string, Record<string, string>> = {
+  lan: {k: '#17121f', h: '#3a2418', s: '#f3c49d', S: '#c98b6c', e: '#17121f', m: '#c25a5a', t: '#3fe08f', T: '#23a866', b: '#8a5a32', p: '#38334a', o: '#d24f6b'},
+  hung: {k: '#17121f', h: '#1d1a26', s: '#eab58d', S: '#bf8466', e: '#17121f', m: '#a3564a', t: '#4aa9ff', T: '#2f74c6', b: '#5b3b22', p: '#38334a', o: '#6a4030'},
+};
+const variant = (who: 'lan' | 'hung', frame: number, arms: 'down' | 'up' | 'point') => {
+  let rows = (who === 'lan' ? LAN_ROWS : HUNG_ROWS).map((r) => r.split(''));
+  if (frame % 2 === 1) {const w = WALK_LEGS(who === 'lan'); for (let i = 0; i < 5; i++) rows[14 + i] = w[i].split('');}
+  const set = (y: number, x: number, c: string) => {if (rows[y] && x >= 0 && x < 16) rows[y][x] = c;};
+  if (arms !== 'down') {
+    for (const y of [11, 12]) {set(y, 4, 't'); set(y, 11, 't');}
+    if (arms === 'up') {
+      for (const [x, d] of [[2, -1], [13, 1]] as const) {
+        for (let y = 4; y <= 10; y++) {set(y, x, 't'); set(y, x + d, 'k'); set(y, x - d, 'k');}
+        set(2, x, 'k'); set(3, x, 's'); set(3, x + d, 'k'); set(3, x - d, 'k');
+      }
+    } else {
+      for (let x = 12; x <= 15; x++) {set(9, x, 'k'); set(10, x, x === 15 ? 's' : 't'); set(11, x, 'k');}
+    }
+  }
+  return rows;
+};
 const Stick: React.FC<{x: number; y?: number; h?: number; color: string; pose?: Pose; t: number; opacity?: number}> = ({x, y = GROUND, h = 380, color, pose = {} as Pose, t, opacity = 1}) => {
-  const sw = 8 * Math.sqrt(h / 380);
-  const bob = Math.sin(t * 2.4 + x) * h * 0.006;
-  const hr = h * 0.115, hip = {x, y: y - h * 0.44 + bob}, neck = {x: x + (pose.lean ?? 0) * h * 0.05, y: y - h + hr * 2.1 + bob};
-  const head = {x: neck.x, y: neck.y - hr * 1.05};
-  const sh = {x: neck.x + (hip.x - neck.x) * 0.15, y: neck.y + h * 0.06};
-  const wk = pose.walk ?? 0;
-  const limb = (o: {x: number; y: number}, ang: number, len: number, bend: number) => {
-    const j = {x: o.x + Math.sin(ang) * len * 0.5 + bend, y: o.y + Math.cos(ang) * len * 0.5};
-    const e = {x: o.x + Math.sin(ang) * len, y: o.y + Math.cos(ang) * len};
-    return `M${o.x},${o.y} Q${j.x},${j.y} ${e.x},${e.y}`;
-  };
-  const sw1 = Math.sin(wk) * 0.45;
-  const aL = pose.armL ?? 0.35 + sw1 * 0.6, aR = pose.armR ?? -0.35 - sw1 * 0.6;
-  const leg = (s: number) => {const a = s * 0.18 + (s > 0 ? sw1 : -sw1); const len = y - hip.y; return limb(hip, a, len / Math.cos(a), s * h * 0.02);};
+  const who = color === C.lan ? 'lan' : 'hung';
+  const px = Math.max(6, Math.round(h / 22));
+  const walking = (pose.walk ?? 0) !== 0;
+  const frame = walking ? Math.floor(t * 8) : 0;
+  const up = (pose.armL ?? 0) > 1.5 || (pose.armR ?? 0) < -2;
+  const point = !up && (pose.armR ?? 0) < -1;
+  const rows = variant(who, frame, up ? 'up' : point ? 'point' : 'down');
+  const bob = walking ? (frame % 2) * px : (Math.floor(t * 2 + x) % 2) * Math.round(px / 2);
+  const left = Math.round(x - 8 * px), top = Math.round(y - 19 * px - bob);
+  const pal = PAL[who];
   return (
-    <svg width={W} height={H} style={{position: 'absolute', left: 0, top: 0, opacity}}>
-      <g fill="none" stroke={C.ink} strokeWidth={sw} strokeLinecap="round" strokeLinejoin="round">
-        <path d={`M${neck.x},${neck.y} Q${(neck.x + hip.x) / 2 + h * 0.02},${(neck.y + hip.y) / 2} ${hip.x},${hip.y}`} />
-        <path d={leg(1)} /><path d={leg(-1)} />
-        <path d={limb(sh, aL, h * 0.36, h * 0.03)} /><path d={limb(sh, aR, h * 0.36, -h * 0.03)} />
-      </g>
-      <circle cx={head.x} cy={head.y} r={hr} fill={color} stroke={C.ink} strokeWidth={sw * 0.8} />
+    <svg width={16 * px} height={19 * px} style={{position: 'absolute', left, top, opacity, shapeRendering: 'crispEdges', filter: 'drop-shadow(0 8px 0 rgba(0,0,0,.25))'}}>
+      {rows.flatMap((r, j) => r.map((c, i) => (c === '.' ? null : <rect key={`${i}-${j}`} x={i * px} y={j * px} width={px} height={px} fill={pal[c]} />)))}
     </svg>
   );
 };
@@ -123,17 +180,27 @@ const Counter: React.FC<{t: number; at: number; dur?: number; to: number; x: num
 };
 
 // ---------- props ----------
-const Piggy: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => (
-  <svg width={W} height={H} style={{position: 'absolute', left: 0, top: 0}}>
-    <g transform={`translate(${x},${y}) scale(${s})`} stroke={C.ink} strokeWidth={6} strokeLinecap="round">
-      <ellipse cx={0} cy={-80} rx={110} ry={80} fill="#ff8fb3" />
-      <circle cx={95} cy={-95} r={30} fill="#ff8fb3" />
-      <rect x={-30} y={-168} width={60} height={12} rx={6} fill="#071027" />
-      <path d="M-60,-8 L-60,10 M40,-8 L40,10" />
-      <circle cx={60} cy={-110} r={6} fill="#071027" stroke="none" />
-    </g>
-  </svg>
-);
+const PIG = [
+  "....kkkkkkkk....",
+  "...kPPPkkPPPk.kk",
+  "..kPPPPPPPPPPkPk",
+  ".kPPPPPPPPPPPPPk",
+  "kPPPPPPPPPPPeRPk",
+  "kPPPPPPPPPPPPRRk",
+  "kPPPPPPPPPPPPPkk",
+  ".kPPPPPPPPPPPPk.",
+  "..kPPkkkkkkPPk..",
+  "..kPPk....kPPk..",
+  "..kkkk....kkkk..",
+];
+const Piggy: React.FC<{x: number; y: number; s?: number}> = ({x, y, s = 1}) => {
+  const px = Math.round(14 * s), pal: Record<string, string> = {k: '#17121f', P: '#ff8fb3', e: '#17121f', R: '#e0567f'};
+  return (
+    <svg width={16 * px} height={11 * px} style={{position: 'absolute', left: x - 8 * px, top: y - 11 * px, shapeRendering: 'crispEdges'}}>
+      {PIG.flatMap((r, j) => [...r].map((c, i) => (c === '.' ? null : <rect key={`${i}-${j}`} x={i * px} y={j * px} width={px} height={px} fill={pal[c]} />)))}
+    </svg>
+  );
+};
 
 const Timeline: React.FC<{t: number; at: number; y: number; showHung: boolean; hungAt: number}> = ({t, at, y, showHung, hungAt}) => {
   if (t < at) return null;
