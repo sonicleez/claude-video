@@ -6,6 +6,7 @@ import {Reel, reelDuration} from './Reel';
 import {Scenic, scenicDuration} from './Scenic';
 import {Story, storyDuration, EndIllustration} from './Story';
 import {Tutorial, tutorialDuration} from './Tutorial';
+import {StickExplainer, exDuration} from './StickExplainer';
 // Day01 = hand-built kit layout. Short = data-driven template for daily videos (props from assets/make_short.py).
 const SAMPLE: ShortProps = {id: 'sample', tag: 'MẪU', index: '00', hook: ['ITERA'], segs: [], endKit: false};
 export const RemotionRoot = () => (
@@ -23,6 +24,9 @@ export const RemotionRoot = () => (
       defaultProps={{id: 'sample', title: '', titleDur: 1, lines: [], endDur: 1} as any}
       calculateMetadata={({props}) => ({durationInFrames: storyDuration(props as any)})} />
     <Composition id="StoryEndCard" component={((pr: any) => <EndIllustration t={4} lead={pr.lead} />) as any} durationInFrames={1} fps={FPS} width={W} height={H} defaultProps={{lead: 'Giọng đọc bạn vừa nghe'} as any} />
+    <Composition id="StickExplainer" component={StickExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={{scenes: [{start: 0, voiceStart: 0, voiceDur: 1}], endStart: 9, total: 10} as any}
+      calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="Tutorial" component={Tutorial as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={{id: 'sample', steps: [], outro: {caption: '', voiceDur: 1}} as any}
       calculateMetadata={({props}) => ({durationInFrames: tutorialDuration(props as any)})} />
