@@ -1,0 +1,68 @@
+---
+name: pixel-explainer
+version: "0.1.0"
+description: Make a 9:16 Vietnamese money/finance explainer as a pixel-art world — rigged pixel characters (walk, cheer, shrug, slump, point, think, wave, relax, blink, moods), a painted setting per scene, crisp numbers and charts, ITERA AI narration, an original lo-fi bed and scene cuts snapped to music beats with librosa. Use when asked for a pixel / stick-figure explainer video ("video giải thích", "người que", "nhân vật pixel"), especially comparisons like saving early vs late.
+argument-hint: "<topic or spec.json>"
+allowed-tools: Bash, Read, Write, Edit, AskUserQuestion
+user-invocable: true
+---
+
+# /pixel-explainer
+
+Turns a short narration (one line per scene) into a finished vertical explainer:
+**ITERA TTS → STT check → trimmed clips → music + librosa beats → beat-snapped timeline → ducked mix → Remotion render → MP4.**
+
+Reference build: `examples/tiet-kiem-som-vs-muon.json` ("Tiết kiệm sớm vs muộn", 75 s, voice Minh Sơn on ElevenLabs v4).
+
+## Resolve `SKILL_DIR` first
+
+`SKILL_DIR` = the absolute directory of this SKILL.md (the path your harness showed when you Read it).
+Everything below is relative to it: `SKILL_DIR/scripts/…`, `SKILL_DIR/remotion/…`, `SKILL_DIR/vendor/…`.
+
+## One-time setup
+
+```bash
+pip install -r "$SKILL_DIR/requirements.txt"          # librosa, numpy
+npm install --prefix "$SKILL_DIR/remotion"             # Remotion 4 (pinned)
+git submodule update --init --depth 1 "$SKILL_DIR/vendor"   # optional: full reference repos (see below)
+```
+Needs `ffmpeg`/`ffprobe` and an ITERA key in the environment as `API_Itera` (or `ITERA_API_KEY`). Never write the key into files.
+If Chrome is preinstalled, export `REMOTION_BROWSER_EXECUTABLE=/path/to/chrome-headless-shell`.
+
+## Workflow
+
+1. **Script.** One narration line per scene (the template has 9 scenes + an end card). Write your own words and
+   compute every number yourself; label figures as illustrations ("Số liệu minh hoạ…", shown in the footer).
+   Never copy another channel's script, and never state laws, decrees or rates you cannot verify.
+2. **Voice.** Pick with the user. Good finance voices tested on ITERA: Minh Sơn `ObhtJZSfI8Ps4i8lwyVx`
+   (explainer, northern male), Ryan Ho `TL42ohM8ZRzX24Ys6qbV`, Thanh Ngọc `Na15FlRRkMEDtEW4nVVP`, Đức
+   `XBDAUT8ybuJTTCoOLSUj` — ElevenLabs `eleven_v4`, `{"stability":0.3,"similarity_boost":0.8,"speed":1.0}`.
+   MiniMax works too: `provider:"minimax"`, `model_id:"speech-2.8-hd"`, `language_code:"Vietnamese"`.
+   List more with `GET /v1/shared-voices?language=vi&search=…` and `GET /v1/minimax/system-voices`.
+3. **Spec.** Copy `examples/tiet-kiem-som-vs-muon.json`, change `id`, `voice`, `lines`.
+4. **Adapt the scenes** (new topic only): in `remotion/src/PixelExplainer.tsx`, `paint()` sets each scene's
+   setting and what the characters do, `Overlay` holds the scene's text, counters and chart. Settings available:
+   `street, room, cafe, bank, vault, billboard, beach, sunrise, night`; character states:
+   `idle, walk, cheer, shrug, sad, point, coin, think, wave, relax`; faces `smile, o, sad, flat`; `old: true` greys the hair.
+   Numbers come from `lanAt/hungAt/money` in `StickExplainer.tsx` — change the model there.
+5. **Build.** `python3 "$SKILL_DIR/scripts/make_explainer.py" spec.json` → `explainer-out/<id>/<id>.mp4`.
+   Read every printed STT line; if a word comes back wrong, re-word that line, delete its `v<k>.mp3`, rerun.
+   (Southern/northern accents make STT swap tui/tôi, Lan/Làn, chồng/trồng — listen before re-generating.)
+6. **Check** stills before shipping: `npx remotion still src/index.ts PixelExplainer out/f.png --props=<work>/props.json --frame=N --scale=0.3`
+   (run inside `remotion/`). Look for text over faces and low-contrast text on light settings.
+
+`StickExplainer` is the same story with line-drawn stick figures on a night city (set `"template":"StickExplainer"`).
+
+## What is bundled, and from where
+
+| Path | What | License |
+|---|---|---|
+| `remotion/src/*` | templates, rig, settings (written for this skill) | repo license |
+| `remotion/public/fonts/` | Be Vietnam Pro | SIL OFL 1.1 (`OFL-BeVietnamPro.txt`) |
+| `remotion/public/fx/pixel/*.png` | coin-drop, coin-spin, coin-collect, confetti sheets exported from pixelfx (`node tools/sheets.mjs`) | MIT (`LICENSE-pixelfx-MIT.txt`) |
+| `vendor/pixelfx` | submodule → github.com/patch-gg/pixelfx — 244 pixel effects; export more sheets with `node tools/sheets.mjs <category/name>` and add them to `SHEETS` in `StickExplainer.tsx` | MIT |
+| `vendor/lemo-opuscar` | submodule → github.com/lemomo-ai/lemo-opuscar — 99 film styles; the stick figures follow `styles/stick-explainer/STYLE.md` | mixed, includes CC-BY-NC parts: read its `LICENSES/` before commercial use |
+| `vendor/video-shotcraft` | submodule → github.com/sonicleez/video-shotcraft — shot cards (counters, bars, text pops) and SFX/beat-sync guides | Apache-2.0 |
+| librosa (pip) | beat tracking | ISC |
+
+The submodules are pinned references, not copies; update with `git submodule update --remote vendor/<name>`.

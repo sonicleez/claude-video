@@ -153,9 +153,10 @@ function piggy(r: R, x: number, y: number) {
   rows.forEach((row, j) => [...row].forEach((c, i) => {if (c !== '.') r.px(x - 8 + i, y - 11 + j, pal[c]);}));
 }
 function stars(r: R, t: number, n = 60, ymax = 200) {for (let i = 0; i < n; i++) {const tw = Math.sin(t * 2 + i) > 0.3; r.px(Math.floor(rnd(i) * LW), Math.floor(rnd(i + 50) * ymax), tw ? '#e8f0ff' : '#7f8fc0');}}
-function skyline(r: R, base: number, col: string, lit: string, seed: number, hmin = 30, hmax = 90, litP = 0.35) {
-  let x = -4, i = 0;
-  while (x < LW) {const w = 14 + Math.floor(rnd(seed + i) * 16), h = hmin + Math.floor(rnd(seed + i + 9) * (hmax - hmin));
+function skyline(r: R, base: number, col: string, lit: string, seed: number, hmin = 30, hmax = 90, litP = 0.35, xa = 0, xb = LW) {
+  const r0 = r; r = {rect: (x: number, y: number, w: number, h: number, c: string) => {const x0 = Math.max(x, xa), x1 = Math.min(x + w, xb); if (x1 > x0) r0.rect(x0, y, x1 - x0, h, c);}} as any;
+  let x = xa - 4, i = 0;
+  while (x < xb) {const w = 14 + Math.floor(rnd(seed + i) * 16), h = hmin + Math.floor(rnd(seed + i + 9) * (hmax - hmin));
     r.rect(x, base - h, w, h, col);
     for (let yy = base - h + 4; yy < base - 4; yy += 6) for (let xx = x + 3; xx < x + w - 3; xx += 5) if (rnd(seed * 3 + xx * 7 + yy) < litP) r.rect(xx, yy, 2, 3, lit);
     x += w + 1; i++;}
@@ -173,8 +174,8 @@ function street(r: R, t: number) {r.band(0, 230, '#1b1745', '#6b3a6e'); r.band(2
   for (const lx of [24, 192]) {r.rect(lx, 250, 2, 80, '#2a2540'); r.rect(lx - 4, 246, 10, 4, '#2a2540'); r.disc(lx + 1, 252, 6, '#ffd76a', 0.25); r.rect(lx - 2, 250, 6, 2, '#fff3c4');}}
 function room(r: R, t: number) {r.rect(0, 0, LW, LH, '#3b3a6b'); r.band(0, 200, '#2c2b55', '#3b3a6b');
   for (let x = 0; x < LW; x += 12) r.rect(x, 0, 1, 270, '#35346280');
-  r.rect(120, 150, 80, 70, INK); r.band(152, 218, '#0f1a44', '#26326e', 122, 198); stars(r, t, 12, 0);
-  skyline(r, 218, '#1a2350', '#ffd76a', 21, 14, 40, 0.4); for (let y = 0; y < LH; y++) {if (y >= 218) break;} r.rect(120, 150, 80, 2, '#8a6a4a'); r.rect(120, 184, 80, 2, '#8a6a4a'); r.rect(159, 150, 2, 70, '#8a6a4a');
+  r.rect(120, 150, 80, 70, INK); r.band(152, 218, '#0f1a44', '#26326e', 122, 198);
+  skyline(r, 218, '#1a2350', '#ffd76a', 21, 14, 40, 0.4, 122, 198); for (let y = 0; y < LH; y++) {if (y >= 218) break;} r.rect(120, 150, 80, 2, '#8a6a4a'); r.rect(120, 184, 80, 2, '#8a6a4a'); r.rect(159, 150, 2, 70, '#8a6a4a');
   r.rect(0, 270, LW, LH - 270, '#6a4a34'); for (let y = 270; y < LH; y += 7) r.rect(0, y, LW, 1, '#5a3d2a');
   r.rect(0, 266, LW, 4, '#2a2540');
   r.rect(22, 150, 34, 40, '#f4efe2'); r.rect(22, 150, 34, 9, '#ff5d6c'); // calendar

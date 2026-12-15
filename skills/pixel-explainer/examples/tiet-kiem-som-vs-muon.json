@@ -1,0 +1,28 @@
+{
+ "id": "tiet-kiem-som-vs-muon",
+ "template": "PixelExplainer",
+ "voice": {
+  "name": "Minh Sơn (ElevenLabs shared voice)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.8,
+   "speed": 1.0
+  }
+ },
+ "lines": [
+  "Hai người cùng để dành tiền cho tuổi già. Một người bỏ ra ít tiền hơn… mà cuối cùng lại giàu hơn. Vì sao vậy?",
+  "Đây là Lan. Hai mươi lăm tuổi, Lan bắt đầu bỏ ống mỗi tháng ba triệu, đều đặn tới năm năm mươi lăm tuổi.",
+  "Còn đây là Hùng. Hùng nghĩ: còn trẻ, cứ xài trước đã. Ba mươi lăm tuổi Hùng mới bắt đầu… nhưng gửi gấp đôi, sáu triệu mỗi tháng.",
+  "Giả sử cả hai cùng gửi một chỗ, lãi sáu phần trăm mỗi năm, lãi nhập gốc hằng tháng.",
+  "Tiền gốc bỏ ra: Lan góp một tỷ không trăm tám mươi triệu. Hùng góp một tỷ bốn trăm bốn mươi triệu… nhiều hơn Lan ba trăm sáu mươi triệu.",
+  "Năm ba mươi lăm tuổi, lúc Hùng mới bắt đầu, sổ của Lan đã có gần năm trăm triệu… và số tiền đó bắt đầu tự đẻ ra tiền.",
+  "Năm mươi lăm tuổi. Hùng có khoảng hai tỷ bảy trăm bảy mươi triệu. Còn Lan… hơn ba tỷ!",
+  "Lan góp ít hơn, mà vẫn nhiều hơn Hùng gần hai trăm bốn mươi triệu. Bí mật không nằm ở số tiền… mà ở thời gian. Mười năm đi trước, là mười năm lãi chồng lên lãi.",
+  "Nên nếu bạn đang chờ lương cao hơn mới bắt đầu tiết kiệm… thì đừng chờ nữa. Bắt đầu từ hôm nay, dù chỉ là một khoản nhỏ."
+ ],
+ "notes": "Số liệu minh hoạ: lãi giả định 6%/năm, nhập gốc hằng tháng. Lan 3tr/tháng 25->55 = 3,01 tỷ (góp 1,08 tỷ); Hùng 6tr/tháng 35->55 = 2,77 tỷ (góp 1,44 tỷ)."
+}

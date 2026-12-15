@@ -1,0 +1,13 @@
+import {Composition} from 'remotion';
+import {FPS, W, H} from './brand';
+import {StickExplainer, exDuration} from './StickExplainer';
+import {PixelExplainer} from './PixelExplainer';
+const SAMPLE = {scenes: [{start: 0, voiceStart: 0, voiceDur: 1}], endStart: 9, total: 10};
+export const RemotionRoot = () => (
+  <>
+    <Composition id="PixelExplainer" component={PixelExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+    <Composition id="StickExplainer" component={StickExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+  </>
+);
