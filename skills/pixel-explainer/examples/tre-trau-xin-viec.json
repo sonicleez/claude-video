@@ -1,0 +1,83 @@
+{
+ "id": "tre-trau-xin-viec",
+ "title": "Khi nhóc trẻ trâu bá khí đi xin việc 💀",
+ "meterLabel": "TỈ LỆ ĐẬU",
+ "meter0": 50,
+ "cast": {
+  "kid": {
+   "name": "NHÓC BẢO",
+   "voice_id": "loY1uopAz31XyhAEhNSa",
+   "model_id": "eleven_v3",
+   "settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.85,
+    "speed": 1.06
+   }
+  },
+  "hr": {
+   "name": "CHỊ TUYỂN DỤNG",
+   "voice_id": "CQAD6iKxS73fEAGjSwt5",
+   "settings": {
+    "stability": 0.2,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.04
+   }
+  }
+ },
+ "pos": {
+  "kid": 70,
+  "hr": 184
+ },
+ "behindDesk": [
+  "hr"
+ ],
+ "lines": [
+  {
+   "who": "kid",
+   "say": "[smugly] Chào chị! Em là Bảo, mười lăm tuổi, cao thủ top một server.",
+   "meter": 40
+  },
+  {
+   "who": "hr",
+   "say": "[politely] Ờ… em có kinh nghiệm làm việc gì chưa?"
+  },
+  {
+   "who": "kid",
+   "say": "[confidently] Kinh nghiệm hả? Em gánh team năm mươi trận liên tiếp, chưa thua lần nào!",
+   "meter": 22,
+   "fx": {
+    "on": "hr",
+    "name": "confused"
+   }
+  },
+  {
+   "who": "hr",
+   "say": "[politely] Thế… em muốn mức lương bao nhiêu?"
+  },
+  {
+   "who": "kid",
+   "say": "[smugly] Một trăm triệu một tháng. Ít hơn là em nghỉ chơi liền!",
+   "meter": 3,
+   "fx": {
+    "on": "hr",
+    "name": "rage"
+   }
+  },
+  {
+   "who": "hr",
+   "say": "[sternly] Công ty chị đang tuyển… người lau nhà thôi em.",
+   "fx": {
+    "on": "kid",
+    "name": "stunned"
+   }
+  },
+  {
+   "who": "kid",
+   "say": "[nervously] Dạ… lau nhà cũng được ạ. Mẹ em hứa… làm xong cho tiền mua skin.",
+   "meter": 35
+  }
+ ],
+ "endTop": "Bá khí đến mấy… cũng phải bắt đầu",
+ "endBig": "TỪ CÂY LAU NHÀ 🧹"
+}

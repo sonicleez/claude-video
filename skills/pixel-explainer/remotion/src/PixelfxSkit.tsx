@@ -25,6 +25,8 @@ export const ROLES: Record<string, {rows: string[]; pal: Record<string, string>;
     pal: {k: '#17121f', h: '#1c1b24', s: '#f3c49d', S: '#ffffff', e: '#17121f', t: '#2b2d3a', T: '#2b2d3a', b: '#0e0d12', p: '#2b2d3a', o: '#0e0d12', G: '#2a3350', w: '#9fd8ff'}},
   hr: {rows: variant({0: '...rkkkkkr..', 7: '.khsssssshk.', 8: '.khhkSSSkhhk'}), mouth: '#d6406a',
     pal: {k: '#17121f', h: '#6b3524', s: '#f3c49d', S: '#d99c78', e: '#17121f', t: '#ff8fb1', T: '#ffffff', b: '#3a3346', p: '#3a3346', o: '#5a2a3a', r: '#ff4d7a'}},
+  kid: {rows: variant({0: '...kkkkkk...', 1: '..kcccccck..', 2: '.kccccccccck', 3: 'kcckhhhhhhhk'}).filter((_, i) => i !== 15), mouth: '#7a2f2a',
+    pal: {k: '#17121f', h: '#ff8a2a', c: '#e0303f', s: '#f3c49d', S: '#d99c78', e: '#17121f', t: '#7b5cff', T: '#ffffff', b: '#5b4ccf', p: '#3a5a9a', o: '#ffffff'}},
   hero: {rows: HERO, mouth: '#7a2f2a',
     pal: {k: '#17121f', h: '#7a4128', s: '#f3c49d', S: '#c98b6c', e: '#17121f', t: '#5f6f94', T: '#46536f', b: '#8a5a32', p: '#38334a', o: '#6a4030'}},
 };
@@ -178,7 +180,7 @@ function buildSprite(role: string) {
 const shadeHex = (c: string, k: number) => {const [r, g, b] = hexRGB(c); const f = (v: number) => Math.max(0, Math.min(255, Math.round(v * k + (k > 1 ? 18 : 0)))).toString(16).padStart(2, '0'); return `#${f(r)}${f(g)}${f(b)}`;};
 
 function drawRole(r: Ras, role: string, x: number, y: number, talk: boolean, t: number, shadow: boolean, mood: string) {
-  const S = buildSprite(role), ox = Math.round(x) - 24, oy = Math.round(y) - 76;
+  const S = buildSprite(role), ox = Math.round(x) - 24, oy = Math.round(y) - S.length;
   if (shadow) r.ell(Math.round(x), Math.round(y) + 1, 20, 4, '#000000', 0.25);
   S.forEach((row, j) => row.forEach((c, i) => {if (c) r.px(ox + i, oy + j, c);}));
   const P = (dx: number, dy: number, w: number, h: number, c: string, a = 1) => r.rect(ox + dx, oy + dy, w, h, c, a);
@@ -198,19 +200,21 @@ function drawRole(r: Ras, role: string, x: number, y: number, talk: boolean, t: 
       P(ex, 20, 6, 7, '#f3c49d');
       if (blink) {P(ex, 24, 6, 1, INK);} else {P(ex, 20, 6, 1, INK); P(ex, 21, 6, 6, '#ffffff'); P(ex + 1, 22, 4, 5, mood === 'stunned' ? '#7a4a2c' : '#3b2a1e'); P(ex + 2, 23, 2, 3, INK); P(ex + 1, 22, 2, 2, '#ffffff');}
       if (role === 'hr') P(ex + (ex < 24 ? -1 : 5), 19, 2, 1, INK);
+      if (role === 'kid' && !blink && mood !== 'stunned') P(ex, 21, 6, 2, '#f3c49d');
       P(ex, 17, 6, 1, shadeHex(ROLES[role].pal.h, 0.7));
     }
-    P(12, 27, 4, 2, '#ff8fa8', 0.7); P(32, 27, 4, 2, '#ff8fa8', 0.7);
+    if (role === 'kid') {P(13, 27, 1, 1, '#c97a4a'); P(15, 28, 1, 1, '#c97a4a'); P(32, 27, 1, 1, '#c97a4a'); P(34, 28, 1, 1, '#c97a4a');}
+    else {P(12, 27, 4, 2, '#ff8fa8', 0.7); P(32, 27, 4, 2, '#ff8fa8', 0.7);}
     if (role === 'hr') {P(18, 34, 12, 2, '#ffffff'); P(18, 36, 3, 2, '#ffffff'); P(27, 36, 3, 2, '#ffffff'); for (let k = 0; k < 5; k++) P(19 + k * 2, 38 + (k === 2 ? 1 : 0), 1, 1, '#e8c060');}
   }
   // mouth
   const open = talk && Math.floor(t * 9) % 2 === 0, mc = ROLES[role].mouth;
   if (open) {P(21, 29, 6, 4, INK); P(22, 30, 4, 2, mc); P(22, 31, 4, 1, '#ff8fa8');}
-  else if (role === 'boss') {P(21, 30, 5, 1, INK); P(26, 29, 1, 1, INK);}
+  else if (role === 'boss' || (role === 'kid' && mood !== 'stunned')) {P(21, 30, 5, 1, INK); P(26, 29, 1, 1, INK);}
   else if (mood === 'stunned' || mood === 'confused') {P(22, 29, 4, 3, INK); P(23, 30, 2, 1, mc);}
   else {P(21, 29, 1, 1, INK); P(22, 30, 4, 1, INK); P(26, 29, 1, 1, INK);}
   // shoe shine
-  P(10, 70, 3, 1, '#ffffff', 0.5); P(34, 70, 3, 1, '#ffffff', 0.5);
+  P(10, S.length - 6, 3, 1, '#ffffff', 0.5); P(34, S.length - 6, 3, 1, '#ffffff', 0.5);
 }
 
 const World: React.FC<{t: number; p: FxSkitProps; ready: boolean}> = ({t, p, ready}) => {
@@ -304,7 +308,7 @@ export const PixelfxSkit: React.FC<FxSkitProps> = (p) => {
       {end && (<AbsoluteFill style={{background: `rgba(23,18,31,${Math.min(0.72, et * 1.2)})`}}>
         <div style={{position: 'absolute', left: 60, right: 60, top: 860, textAlign: 'center', fontFamily: T.sans, fontWeight: 800}}>
           <div style={{fontSize: 62, color: '#ffffff', transform: `scale(${pop(et, 0.2)})`}}>{p.endTop}</div>
-          <div style={{fontSize: 110, color: '#ffd34d', marginTop: 30, WebkitTextStroke: '4px #17121f', transform: `scale(${pop(et, 0.9)})`}}>{p.endBig}</div>
+          <div style={{fontSize: Math.min(110, Math.floor(1400 / Math.max(1, [...p.endBig].length))), whiteSpace: 'nowrap', color: '#ffd34d', marginTop: 30, WebkitTextStroke: '4px #17121f', transform: `scale(${pop(et, 0.9)})`}}>{p.endBig}</div>
         </div>
       </AbsoluteFill>)}
       <div style={{position: 'absolute', right: 36, top: 36, fontFamily: T.sans, fontWeight: 600, fontSize: 26, color: 'rgba(42,36,64,.55)'}}>Giọng AI · ITERA · nhân vật & hiệu ứng: pixelfx</div>
