@@ -9,7 +9,7 @@ import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 import {FPS, W, H} from './brand';
 import {ExProps, C, clamp, prog, Txt, Pill, Counter, Chart, Footer, Sprite, Timeline, lanAt, hungAt} from './StickExplainer';
 
-const LW = 216, LH = 384, K = 5, FLOOR = 330;
+export const LW = 216, LH = 384, K = 5, FLOOR = 330;
 
 // ---------------- raster ----------------
 const cache = new Map<string, number>();
@@ -19,7 +19,7 @@ const rgb = (hex: string) => {
   cache.set(hex, v); return v;
 };
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
-class R {
+export class R {
   d = new Uint32Array(LW * LH);
   px(x: number, y: number, c: string, a = 1) {
     x = Math.round(x); y = Math.round(y); if (x < 0 || y < 0 || x >= LW || y >= LH) return;
@@ -39,17 +39,19 @@ class R {
     for (let i = 0; i <= n; i++) this.px(x0 + ((x1 - x0) * i) / n, y0 + ((y1 - y0) * i) / n, c);
   }
 }
-const rnd = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x);};
+export const rnd = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x);};
 
 // ---------------- character rig ----------------
-type St = 'idle' | 'walk' | 'cheer' | 'shrug' | 'sad' | 'point' | 'coin' | 'think' | 'wave' | 'relax';
-type Face = 'smile' | 'o' | 'sad' | 'flat';
-type Who = 'lan' | 'hung';
+export type St = 'idle' | 'walk' | 'cheer' | 'shrug' | 'sad' | 'point' | 'coin' | 'think' | 'wave' | 'relax';
+export type Face = 'smile' | 'o' | 'sad' | 'flat';
+export type Who = 'lan' | 'hung' | 'dad';
 const PALS = {
   lan: {shirt: '#3fe08f', shade: '#22a866', low: '#2f7d5b', shoe: '#ff6b8a', hair: '#4a2a1c', hl: '#7a4630'},
   hung: {shirt: '#4aa9ff', shade: '#2f74c6', low: '#2c2f4a', shoe: '#e9eefc', hair: '#1d1a26', hl: '#3d3858'},
+  dad: {shirt: '#a0643a', shade: '#7a4728', low: '#3a3346', shoe: '#2a2236', hair: '#9a97a8', hl: '#d8d5e2'},
 };
-const SKIN = '#f3c49d', SKIN2 = '#d99c78', INK = '#17121f';
+const SKIN = '#f3c49d', SKIN2 = '#d99c78';
+export const INK = '#17121f';
 class Buf {
   w = 44; h = 76; c: (string | null)[] = new Array(44 * 76).fill(null);
   px(x: number, y: number, col: string) {x = Math.round(x); y = Math.round(y); if (x >= 0 && y >= 0 && x < this.w && y < this.h) this.c[y * this.w + x] = col;}
@@ -63,8 +65,8 @@ class Buf {
     return [x1, y1];
   }
 }
-type CharOpt = {who: Who; x: number; y?: number; t: number; st: St; face?: Face; old?: boolean; flip?: boolean; hold?: 'bags' | 'tea' | null; dim?: number};
-function drawChar(r: R, o: CharOpt) {
+export type CharOpt = {who: Who; x: number; y?: number; t: number; st: St; face?: Face; old?: boolean; flip?: boolean; hold?: 'bags' | 'tea' | null; dim?: number};
+export function drawChar(r: R, o: CharOpt) {
   const P = PALS[o.who], b = new Buf(), cx = 22, fy = 72, t = o.t;
   let jump = 0, bob = 0, headDy = 0, slump = 0;
   let hipL = -0.08, kneeL = 0, hipR = 0.08, kneeR = 0;
@@ -117,7 +119,8 @@ function drawChar(r: R, o: CharOpt) {
   b.disc(cx, hy - 1, 9, hair, (x, y) => y < -2 || (Math.abs(x) >= 8 && y < 2));
   if (o.who === 'hung') {b.px(cx - 4, hy - 11, hair); b.px(cx - 3, hy - 11, hair); b.px(cx + 1, hy - 12, hair); b.px(cx + 2, hy - 11, hair); b.px(cx + 5, hy - 10, hair);
     b.rect(cx - 7, hy - 3, 9, 1, hair);}
-  else {b.rect(cx - 7, hy - 3, 6, 2, hair); b.rect(cx + 2, hy - 3, 5, 1, hair); b.rect(cx + 4, hy - 7, 3, 3, '#ff6b8a');}
+  else if (o.who === 'lan') {b.rect(cx - 7, hy - 3, 6, 2, hair); b.rect(cx + 2, hy - 3, 5, 1, hair); b.rect(cx + 4, hy - 7, 3, 3, '#ff6b8a');}
+  else {b.rect(cx - 8, hy - 3, 5, 1, hair); b.rect(cx - 2, hy - 9, 1, 3, '#7d7a8c');}
   b.rect(cx - 4, hy - 8, 3, 1, hl); b.px(cx - 5, hy - 7, hl);
   // face
   const blink = (t + (o.who === 'lan' ? 0 : 1.3)) % 3.4 < 0.13;
@@ -127,7 +130,8 @@ function drawChar(r: R, o: CharOpt) {
   if (f === 'o') {b.rect(cx - 1, my, 2, 3, '#7a2333');}
   if (f === 'sad') {b.px(cx - 2, my + 1, INK); b.rect(cx - 1, my, 3, 1, INK); b.px(cx + 2, my + 1, INK);}
   if (f === 'flat') b.rect(cx - 1, my + 1, 3, 1, INK);
-  if (o.who === 'lan' || f === 'smile') {b.px(cx - 6, hy + 4, '#ff8fa8'); b.px(cx + 5, hy + 4, '#ff8fa8');}
+  if (o.who === 'dad') {b.rect(cx - 3, hy + 4, 7, 1, '#6b6878'); b.px(cx - 3, hy + 5, '#6b6878'); b.px(cx + 3, hy + 5, '#6b6878'); b.rect(cx - 5, hy - 1, 4, 1, INK); b.rect(cx + 1, hy - 1, 4, 1, INK);}
+  if (o.who === 'lan' || (f === 'smile' && o.who !== 'dad')) {b.px(cx - 6, hy + 4, '#ff8fa8'); b.px(cx + 5, hy + 4, '#ff8fa8');}
   // outline + blit
   const out = b.c.slice();
   for (let y = 0; y < b.h; y++) for (let x = 0; x < b.w; x++) {
