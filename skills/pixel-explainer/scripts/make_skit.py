@@ -41,7 +41,7 @@ for k, ln in enumerate(spec["lines"]):
 end_at = round(lines[-1]["start"] + lines[-1]["dur"] + 1.6, 3); total = round(end_at + 3.6, 3)
 roles = list(spec["cast"].keys())
 props = {"title": spec["title"], "meterLabel": spec.get("meterLabel", "TỈ LỆ"), "meter0": spec.get("meter0", 70),
-         "names": {r: spec["cast"][r]["name"] for r in roles}, "pos": spec.get("pos") or {roles[0]: 48, roles[1]: 124},
+         "names": {r: spec["cast"][r]["name"] for r in roles}, "pos": spec.get("pos") or {roles[0]: 70, roles[1]: 184},
          "behindDesk": spec.get("behindDesk", roles[1:2]), "lines": lines, "endAt": end_at, "total": total,
          "endTop": spec.get("endTop", ""), "endBig": spec.get("endBig", "")}
 json.dump(props, open(f"{work}/props.json", "w"), ensure_ascii=False, indent=1)
@@ -63,7 +63,7 @@ if "--skip-render" in sys.argv: print("props + mix ready:", work); sys.exit(0)
 rem = os.path.join(SKILL, "remotion")
 if not os.path.isdir(os.path.join(rem, "node_modules")): subprocess.run(["npm", "install", "--no-audit", "--no-fund"], cwd=rem, check=True)
 silent = f"{work}/silent.mp4"
-subprocess.run(["npx", "remotion", "render", "src/index.ts", "PixelfxSkit", silent, f"--props={work}/props.json", "--log=error"], cwd=rem, check=True)
+subprocess.run(["npx", "remotion", "render", "src/index.ts", "PixelfxSkit", silent, f"--props={work}/props.json", "--crf=12", "--x264-preset=slow", "--log=error"], cwd=rem, check=True)
 out = f"{work}/{sid}.mp4"
 sh("ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", f"{work}/mix.m4a", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out)
 print("DONE", out, f"{dur(out):.1f}s")

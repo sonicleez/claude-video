@@ -72,7 +72,8 @@ The submodules are pinned references, not copies; update with `git submodule upd
 A short skit in the "Khi X đi …" format: a title card, a meter that moves after each line, captions with the
 speaker's name, and pixelfx emotions over the characters. The cast is pixelfx's stock HERO (src/core/actor.js)
 recoloured per role (`ROLES` in `remotion/src/PixelfxSkit.tsx`: `boss` suit + sunglasses, `hr` long hair, `hero`
-stock), drawn at 2x so pixelfx's status sheets fit them; all of it shares one 135 x 240 raster (x8).
+stock), upscaled 4x with EPX, outline thinned to 2px and given eyes, mouths, tie and collar detail; pixelfx sheets
+are drawn at 2x to match. One 270 x 480 raster (x4) holds the office set; renders use --crf 12. `pos` is in raster x.
 
 ```bash
 python3 "${SKILL_DIR}/scripts/make_skit.py" "${SKILL_DIR}/examples/tong-tai-phong-van.json"

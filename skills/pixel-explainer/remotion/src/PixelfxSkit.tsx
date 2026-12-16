@@ -9,7 +9,7 @@ import React, {useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {AbsoluteFill, continueRender, delayRender, interpolate, spring, staticFile, useCurrentFrame} from 'remotion';
 import {FPS, W, H, T} from './brand';
 
-const RW = 135, RH = 240, K = 8, FLOOR = 192, DESK_Y = 160;
+const RW = 270, RH = 480, K = 4, FLOOR = 396, DESK_Y = 318, FXS = 2;
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pop = (t: number, a: number) => (t < a ? 0 : spring({frame: (t - a) * FPS, fps: FPS, config: {damping: 11, stiffness: 160}}));
 
@@ -22,7 +22,7 @@ const HERO = [
 const variant = (rows: Record<number, string>) => HERO.map((r, i) => rows[i] ?? r);
 export const ROLES: Record<string, {rows: string[]; pal: Record<string, string>; mouth: string}> = {
   boss: {rows: variant({5: '.khkwGkwGkhk', 6: '.khskkskkshk'}), mouth: '#7a2f2a',
-    pal: {k: '#17121f', h: '#1c1b24', s: '#f3c49d', S: '#ffffff', e: '#17121f', t: '#2b2d3a', T: '#d6283b', b: '#0e0d12', p: '#2b2d3a', o: '#0e0d12', G: '#2a3350', w: '#9fd8ff'}},
+    pal: {k: '#17121f', h: '#1c1b24', s: '#f3c49d', S: '#ffffff', e: '#17121f', t: '#2b2d3a', T: '#2b2d3a', b: '#0e0d12', p: '#2b2d3a', o: '#0e0d12', G: '#2a3350', w: '#9fd8ff'}},
   hr: {rows: variant({0: '...rkkkkkr..', 7: '.khsssssshk.', 8: '.khhkSSSkhhk'}), mouth: '#d6406a',
     pal: {k: '#17121f', h: '#6b3524', s: '#f3c49d', S: '#d99c78', e: '#17121f', t: '#ff8fb1', T: '#ffffff', b: '#3a3346', p: '#3a3346', o: '#5a2a3a', r: '#ff4d7a'}},
   hero: {rows: HERO, mouth: '#7a2f2a',
@@ -63,47 +63,154 @@ export const fxSkitDuration = (p: FxSkitProps) => Math.ceil(p.total * FPS);
 
 // ---------------- raster ----------------
 const hexRGB = (c: string) => [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)];
+const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+const rnd = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x);};
 class Ras {
   img = new ImageData(RW, RH);
-  px(x: number, y: number, c: string) {x = Math.round(x); y = Math.round(y); if (x < 0 || y < 0 || x >= RW || y >= RH) return;
-    const [r, g, b] = hexRGB(c), i = (y * RW + x) * 4; this.img.data[i] = r; this.img.data[i + 1] = g; this.img.data[i + 2] = b; this.img.data[i + 3] = 255;}
-  rect(x: number, y: number, w: number, h: number, c: string) {for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) this.px(x + i, y + j, c);}
-  disc(cx: number, cy: number, r: number, c: string) {for (let y = -r; y <= r; y++) for (let x = -r; x <= r; x++) if (x * x + y * y <= r * r + r * 0.6) this.px(cx + x, cy + y, c);}
+  px(x: number, y: number, c: string, a = 1) {x = Math.round(x); y = Math.round(y); if (x < 0 || y < 0 || x >= RW || y >= RH) return;
+    const [r, g, b] = hexRGB(c), i = (y * RW + x) * 4, d = this.img.data;
+    d[i] = d[i] * (1 - a) + r * a; d[i + 1] = d[i + 1] * (1 - a) + g * a; d[i + 2] = d[i + 2] * (1 - a) + b * a; d[i + 3] = 255;}
+  rect(x: number, y: number, w: number, h: number, c: string, a = 1) {for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) this.px(x + i, y + j, c, a);}
+  disc(cx: number, cy: number, r: number, c: string, a = 1) {for (let y = -r; y <= r; y++) for (let x = -r; x <= r; x++) if (x * x + y * y <= r * r + r * 0.6) this.px(cx + x, cy + y, c, a);}
+  ell(cx: number, cy: number, rx: number, ry: number, c: string, a = 1) {for (let y = -ry; y <= ry; y++) for (let x = -rx; x <= rx; x++) if ((x * x) / (rx * rx) + (y * y) / (ry * ry) <= 1) this.px(cx + x, cy + y, c, a);}
+  band(x0: number, y0: number, w: number, h: number, cA: string, cB: string) {
+    for (let y = 0; y < h; y++) {const f = (y / Math.max(1, h - 1)) * 16; for (let x = 0; x < w; x++) this.px(x0 + x, y0 + y, f > BAYER[((y0 + y) & 3) * 4 + ((x0 + x) & 3)] ? cB : cA);}
+  }
+  line(x0: number, y0: number, x1: number, y1: number, c: string, a = 1) {const n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0), 1); for (let i = 0; i <= n; i++) this.px(x0 + ((x1 - x0) * i) / n, y0 + ((y1 - y0) * i) / n, c, a);}
+  shade(x: number, y: number, w: number, h: number, k: number) {for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {const X = x + i, Y = y + j; if (X < 0 || Y < 0 || X >= RW || Y >= RH) continue; const q = (Y * RW + X) * 4; for (let c = 0; c < 3; c++) this.img.data[q + c] *= k;}}
 }
+const INK = '#17121f';
 function office(r: Ras, t: number) {
-  r.rect(0, 0, RW, RH, '#dfe6f1');
-  for (let x = 0; x < RW; x += 8) r.rect(x, 0, 1, 156, '#d3dcea');
-  // window with city
-  r.rect(6, 60, 48, 52, '#17121f'); r.rect(8, 62, 44, 48, '#9fd0ff');
-  for (let i = 0; i < 6; i++) {const h = 12 + ((i * 37) % 24), x = 8 + i * 7.4; r.rect(x, 110 - h, 6, h, i % 2 ? '#6f8fc0' : '#5a78a8'); for (let y = 110 - h + 3; y < 108; y += 4) r.px(x + 3, y, '#ffe9a0');}
-  r.rect(29, 62, 2, 48, '#17121f'); r.rect(8, 85, 44, 2, '#17121f');
-  // poster (text is an overlay)
-  r.rect(78, 62, 50, 28, '#17121f'); r.rect(80, 64, 46, 24, '#ffd34d');
-  // clock
-  r.disc(103, 104, 7, '#17121f'); r.disc(103, 104, 5, '#ffffff'); r.px(103, 101, '#17121f'); r.px(103, 102, '#17121f');
-  r.px(103 + Math.round(Math.sin(t) * 3), 104 - Math.round(Math.cos(t) * 3), '#d6283b');
-  // skirting + floor
-  r.rect(0, 155, RW, 4, '#9aa6bb'); r.rect(0, 159, RW, RH - 159, '#c7a77c');
-  for (let y = 159; y < RH; y += 6) r.rect(0, y, RW, 1, '#b4936a');
+  // wall: soft vertical gradient + subtle panel stripes
+  r.band(0, 0, RW, 312, '#eef2f8', '#d8e0ec');
+  for (let x = 0; x < RW; x += 18) r.rect(x, 100, 1, 200, '#cfd8e6');
+  r.rect(0, 268, RW, 40, '#c9d3e3'); r.rect(0, 268, RW, 2, '#b5c1d4'); for (let x = 6; x < RW; x += 30) r.rect(x, 274, 24, 28, '#d3dcea'); // wainscot panels
+  // window: sky gradient, sun, clouds, skyline, frame and sill
+  r.rect(14, 118, 102, 112, INK); r.band(17, 121, 96, 106, '#7cc4ff', '#cfe9ff');
+  r.disc(92, 140, 9, '#fff4c4', 0.8); r.disc(92, 140, 14, '#fff4c4', 0.25);
+  for (const [cx, cy] of [[40, 136], [70, 150]] as const) {const dx = (t * 2) % 120; for (const [ox, rr] of [[0, 6], [7, 8], [15, 5]]) r.disc(((cx + ox + dx - 17) % 96) + 17, cy, rr, '#ffffff', 0.85);}
+  for (let i = 0; i < 9; i++) {const h = 30 + ((i * 53) % 46), w = 9 + (i % 3) * 2, x = 17 + i * 10.6;
+    r.rect(x, 227 - h, w, h, i % 2 ? '#7d97c4' : '#6681b2'); r.rect(x, 227 - h, 1, h, '#9bb2d8');
+    for (let y = 227 - h + 4; y < 223; y += 6) for (let xx = x + 2; xx < x + w - 2; xx += 3) if (rnd(i * 31 + y + xx) > 0.45) r.rect(xx, y, 2, 2, '#ffe9a0');}
+  r.rect(63, 121, 4, 106, INK); r.rect(17, 172, 96, 4, INK); r.rect(10, 228, 110, 6, '#b5c1d4'); r.rect(10, 234, 110, 2, '#94a2b8');
+  // sunlight patch on the floor + dust in the beam
+  for (let y = 316; y < 420; y++) {const k = (y - 316) / 104, x0 = 30 + k * 70, x1 = 128 + k * 90; r.rect(x0, y, x1 - x0, 1, '#fff3c8', 0.16);}
+  for (let i = 0; i < 14; i++) {const ph = t * 0.25 + rnd(i) * 7; const x = 40 + rnd(i + 9) * 120 + Math.sin(ph * 3) * 6, y = 240 + ((rnd(i + 3) * 140 + t * 6) % 150); r.px(x, y, '#ffffff', 0.55);}
+  // poster (text is an overlay) with pins
+  r.rect(150, 116, 106, 62, INK); r.band(153, 119, 100, 56, '#ffdf6e', '#ffc93d'); r.disc(156, 122, 2, '#ff4d5e'); r.disc(250, 122, 2, '#ff4d5e');
+  // shelf with books, trophy and clock
+  r.rect(150, 214, 80, 4, '#8a5a32'); r.rect(150, 218, 80, 2, '#5b3b22');
+  const books = ['#ff6b6b', '#4aa9ff', '#3fae5f', '#ffd34d', '#9b6bff', '#ff8fb1'];
+  books.forEach((c, i) => {const h = 16 + (i % 3) * 3; r.rect(154 + i * 6, 214 - h, 5, h, c); r.rect(154 + i * 6, 214 - h + 3, 5, 1, '#ffffff', 0.5);});
+  r.rect(196, 204, 8, 10, '#e8b93a'); r.rect(194, 198, 12, 7, '#ffd34d'); r.rect(198, 212, 4, 2, '#a87a20');
+  r.disc(232, 194, 15, INK); r.disc(232, 194, 13, '#ffffff'); r.disc(232, 194, 13, '#e6ecf5', 0.4);
+  for (let k = 0; k < 12; k++) {const a = (k / 12) * Math.PI * 2; r.px(232 + Math.sin(a) * 11, 194 - Math.cos(a) * 11, INK);}
+  r.line(232, 194, 232 + Math.sin(t * 0.1) * 6, 194 - Math.cos(t * 0.1) * 6, INK); r.line(232, 194, 232 + Math.sin(t) * 9, 194 - Math.cos(t) * 9, '#d6283b'); r.px(232, 194, INK);
+  // baseboard + wooden floor with staggered planks
+  r.rect(0, 306, RW, 8, '#9aa6bb'); r.rect(0, 306, RW, 1, '#b8c3d6');
+  for (let y = 314, row = 0; y < RH; y += 12, row++) {
+    r.rect(0, y, RW, 12, row % 2 ? '#c9a77a' : '#c19f72'); r.rect(0, y, RW, 1, '#a9875c');
+    for (let x = (row * 37) % 60; x < RW; x += 60) r.rect(x, y, 1, 12, '#a9875c');
+    for (let k = 0; k < 6; k++) r.rect(((row * 71 + k * 47) % RW), y + 4 + (k % 3) * 2, 6, 1, '#b8956a');
+  }
+  r.shade(0, 314, RW, 4, 0.85); r.shade(0, 318, RW, 4, 0.93);
+  // rug
+  r.ell(150, 408, 118, 30, '#2a4a7a'); r.ell(150, 408, 110, 26, '#3b6aa8'); r.ell(150, 408, 96, 20, '#4f80c0');
+  for (let k = -3; k <= 3; k++) r.rect(150 + k * 24 - 3, 406, 6, 4, '#ffd34d', 0.7);
   // plant
-  r.rect(121, 176, 10, 14, '#c4653a'); for (let i = 0; i < 7; i++) r.disc(122 + (i % 3) * 4, 166 - Math.floor(i / 2) * 4, 3, i % 2 ? '#3fae5f' : '#2f8a4c');
+  r.rect(236, 356, 24, 6, '#a84f2c'); r.rect(238, 362, 20, 28, '#c4653a'); r.rect(238, 362, 4, 28, '#d97b4c'); r.rect(236, 388, 24, 3, '#8a3f22');
+  const leaf = (x: number, y: number, s: number, c: string) => r.ell(x, y, s, Math.ceil(s / 2.2), c);
+  for (let i = 0; i < 12; i++) {const a = -0.4 + (i / 11) * 3.9, sw = Math.sin(t * 1.5 + i) * 1.2; leaf(248 + Math.cos(a) * 14 + sw, 340 - Math.abs(Math.sin(a)) * 18 - i * 0.6, 7, i % 2 ? '#3fae5f' : '#2f8a4c');}
+  for (let i = 0; i < 6; i++) r.px(244 + i * 2, 332 - i * 3, '#7fe08f');
 }
-function desk(r: Ras) {
-  const y = DESK_Y - 4;
-  r.rect(62, y, 60, 6, '#17121f'); r.rect(63, y + 1, 58, 4, '#8a5a32'); r.rect(64, y + 5, 56, 28, '#6a4126'); r.rect(64, y + 5, 56, 2, '#17121f');
-  r.rect(68, y + 10, 48, 20, '#7a4a2c'); r.rect(91, y + 10, 1, 20, '#5a3a22');
-  r.rect(100, y - 10, 15, 10, '#17121f'); r.rect(101, y - 9, 13, 8, '#7fd3ff'); r.rect(104, y, 7, 1, '#17121f'); // laptop
-  r.rect(70, y - 3, 11, 3, '#ffffff'); r.rect(71, y - 4, 9, 1, '#e6e6e6'); // papers
+function desk(r: Ras, t: number) {
+  const y = DESK_Y - 8;
+  r.rect(120, y, 128, 10, INK); r.rect(121, y + 1, 126, 7, '#a06c3e'); r.rect(121, y + 1, 126, 2, '#c08a55');
+  r.rect(124, y + 10, 120, 70, '#6a4126'); r.rect(124, y + 10, 120, 3, INK);
+  for (const dx of [130, 186]) {r.rect(dx, y + 18, 52, 26, '#7a4a2c'); r.rect(dx, y + 18, 52, 1, '#93603a'); r.rect(dx + 20, y + 29, 12, 3, '#e8c060');
+    r.rect(dx, y + 48, 52, 26, '#7a4a2c'); r.rect(dx, y + 48, 52, 1, '#93603a'); r.rect(dx + 20, y + 59, 12, 3, '#e8c060');}
+  for (let k = 0; k < 8; k++) r.rect(128 + ((k * 53) % 110), y + 15 + ((k * 17) % 60), 10, 1, '#5d3820');
+  r.shade(124, y + 12, 8, 68, 0.8);
+  // laptop with glow, mug with steam, papers, name plate
+  r.rect(194, y - 26, 34, 24, INK); r.band(196, y - 24, 30, 20, '#7fd3ff', '#4a9fe0'); r.rect(198, y - 20, 18, 2, '#ffffff', 0.7); r.rect(198, y - 15, 12, 2, '#ffffff', 0.5);
+  r.rect(188, y - 2, 46, 3, '#c7cbe0'); r.rect(188, y + 1, 46, 1, '#8a90a8'); r.disc(211, y - 14, 22, '#bfe8ff', 0.08);
+  r.rect(140, y - 14, 12, 13, '#ffffff'); r.rect(140, y - 14, 12, 3, '#d6283b'); r.rect(152, y - 11, 3, 6, '#ffffff'); r.rect(140, y - 1, 12, 1, '#c7cbe0');
+  for (let k = 0; k < 3; k++) {const ph = (t * 0.8 + k / 3) % 1; r.px(144 + k * 2 + Math.sin(ph * 9 + k) * 2, y - 18 - ph * 16, '#ffffff', 0.6 * (1 - ph));}
+  r.rect(160, y - 5, 22, 4, '#ffffff'); r.rect(161, y - 7, 20, 2, '#eef0f6'); r.rect(162, y - 9, 18, 2, '#ffffff');
+  r.rect(124, y + 80, 6, 6, INK); r.rect(238, y + 80, 6, 6, INK);
 }
-function drawRole(r: Ras, role: string, x: number, y: number, talk: boolean, t: number) {
-  const R = ROLES[role], ox = Math.round(x) - 12, oy = Math.round(y) - 38;
-  R.rows.forEach((row, j) => [...row].forEach((ch, i) => {if (ch !== '.') r.rect(ox + i * 2, oy + j * 2, 2, 2, R.pal[ch] ?? '#ff00ff');}));
-  // 2x detail: eye glints, mouth
-  if (role !== 'boss') {r.px(ox + 8, oy + 10, '#ffffff'); r.px(ox + 14, oy + 10, '#ffffff');}
-  const open = talk && Math.floor(t * 9) % 2 === 0;
-  r.rect(ox + 11, oy + 15, 3, open ? 2 : 1, R.mouth);
-  // shadow
-  for (let i = -9; i <= 9; i++) {const xx = Math.round(x) + i, yy = Math.round(y) + 1; if (xx >= 0 && xx < RW) {const k = (yy * RW + xx) * 4; for (let c = 0; c < 3; c++) r.img.data[k + c] *= 0.7;}}
+
+// ---------------- hero at 4x with real detail ----------------
+type Grid = string[][];
+const epx = (g: Grid): Grid => {
+  const h = g.length, w = g[0].length, o: Grid = Array.from({length: h * 2}, () => new Array(w * 2).fill('.'));
+  const at = (x: number, y: number) => (x < 0 || y < 0 || x >= w || y >= h ? '.' : g[y][x]);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const P = g[y][x], A = at(x, y - 1), B = at(x + 1, y), C = at(x - 1, y), D = at(x, y + 1);
+    o[2 * y][2 * x] = C === A && C !== D && A !== B ? A : P; o[2 * y][2 * x + 1] = A === B && A !== C && B !== D ? B : P;
+    o[2 * y + 1][2 * x] = D === C && D !== B && C !== A ? C : P; o[2 * y + 1][2 * x + 1] = B === D && B !== A && D !== C ? D : P;
+  }
+  return o;
+};
+const SPRITES: Record<string, string[][]> = {};
+function buildSprite(role: string) {
+  if (SPRITES[role]) return SPRITES[role];
+  const R = ROLES[role];
+  let g: Grid = epx(epx(R.rows.map((r) => [...r])));
+  const h = g.length, w = g[0].length;
+  const fill = (x: number, y: number) => x >= 0 && y >= 0 && x < w && y < h && g[y][x] !== '.' && g[y][x] !== 'k';
+  // thin the 4px outline to 2px
+  g = g.map((row, y) => row.map((c, x) => {
+    if (c !== 'k') return c;
+    for (let d = 1; d <= 2; d++) for (let j = -d; j <= d; j++) for (let i = -d; i <= d; i++) if (fill(x + i, y + j)) return 'k';
+    return '.';
+  }));
+  const col = g.map((row, y) => row.map((c, x) => {
+    if (c === '.') return '';
+    let v = c === 'k' ? INK : R.pal[c] ?? '#ff00ff';
+    if ((c === 't' || c === 'p') && x >= 30) v = shadeHex(v, 0.78);             // body side shade
+    if (c === 'h' && y >= 4 && y <= 9 && x >= 12 && x <= 24 && (x + y) % 3 !== 0) v = shadeHex(v, 1.6);  // hair shine
+    if (c === 's' && x >= 33) v = shadeHex(v, 0.9);
+    return v;
+  }));
+  SPRITES[role] = col; return col;
+}
+const shadeHex = (c: string, k: number) => {const [r, g, b] = hexRGB(c); const f = (v: number) => Math.max(0, Math.min(255, Math.round(v * k + (k > 1 ? 18 : 0)))).toString(16).padStart(2, '0'); return `#${f(r)}${f(g)}${f(b)}`;};
+
+function drawRole(r: Ras, role: string, x: number, y: number, talk: boolean, t: number, shadow: boolean, mood: string) {
+  const S = buildSprite(role), ox = Math.round(x) - 24, oy = Math.round(y) - 76;
+  if (shadow) r.ell(Math.round(x), Math.round(y) + 1, 20, 4, '#000000', 0.25);
+  S.forEach((row, j) => row.forEach((c, i) => {if (c) r.px(ox + i, oy + j, c);}));
+  const P = (dx: number, dy: number, w: number, h: number, c: string, a = 1) => r.rect(ox + dx, oy + dy, w, h, c, a);
+  const blink = (t + (role === 'hr' ? 1.1 : 0)) % 3.6 < 0.12;
+  if (role === 'boss') {
+    // suit: shirt V, tie, lapels, pocket square
+    for (let k = 0; k < 12; k++) P(20 + Math.floor(k / 3), 33 + k, 8 - 2 * Math.floor(k / 3), 1, '#ffffff');
+    P(22, 33, 4, 3, '#b81d2e'); P(23, 36, 2, 10, '#d6283b'); P(22, 44, 4, 3, '#d6283b'); P(23, 37, 1, 8, '#ff5a68');
+    P(18, 34, 1, 12, '#121219'); P(29, 34, 1, 12, '#121219'); P(31, 39, 4, 2, '#ffffff'); P(24, 48, 1, 1, '#e8c060');
+    // sunglasses with glint
+    P(14, 20, 8, 6, INK); P(26, 20, 8, 6, INK); P(15, 21, 6, 4, '#25304e'); P(27, 21, 6, 4, '#25304e'); P(22, 21, 4, 1, INK);
+    const g = (t * 0.6) % 3; if (g < 0.5) {const gx = Math.floor(g * 12); P(15 + gx, 21, 1, 2, '#bfe8ff'); P(27 + gx, 21, 1, 2, '#bfe8ff');} else {P(16, 21, 2, 1, '#7fb0e0'); P(28, 21, 2, 1, '#7fb0e0');}
+    P(14, 18, 8, 1, '#0c0b12'); P(26, 18, 8, 1, '#0c0b12');
+  } else {
+    // eyes: sclera, pupil, highlight, lashes
+    for (const ex of [15, 27]) {
+      P(ex, 20, 6, 7, '#f3c49d');
+      if (blink) {P(ex, 24, 6, 1, INK);} else {P(ex, 20, 6, 1, INK); P(ex, 21, 6, 6, '#ffffff'); P(ex + 1, 22, 4, 5, mood === 'stunned' ? '#7a4a2c' : '#3b2a1e'); P(ex + 2, 23, 2, 3, INK); P(ex + 1, 22, 2, 2, '#ffffff');}
+      if (role === 'hr') P(ex + (ex < 24 ? -1 : 5), 19, 2, 1, INK);
+      P(ex, 17, 6, 1, shadeHex(ROLES[role].pal.h, 0.7));
+    }
+    P(12, 27, 4, 2, '#ff8fa8', 0.7); P(32, 27, 4, 2, '#ff8fa8', 0.7);
+    if (role === 'hr') {P(18, 34, 12, 2, '#ffffff'); P(18, 36, 3, 2, '#ffffff'); P(27, 36, 3, 2, '#ffffff'); for (let k = 0; k < 5; k++) P(19 + k * 2, 38 + (k === 2 ? 1 : 0), 1, 1, '#e8c060');}
+  }
+  // mouth
+  const open = talk && Math.floor(t * 9) % 2 === 0, mc = ROLES[role].mouth;
+  if (open) {P(21, 29, 6, 4, INK); P(22, 30, 4, 2, mc); P(22, 31, 4, 1, '#ff8fa8');}
+  else if (role === 'boss') {P(21, 30, 5, 1, INK); P(26, 29, 1, 1, INK);}
+  else if (mood === 'stunned' || mood === 'confused') {P(22, 29, 4, 3, INK); P(23, 30, 2, 1, mc);}
+  else {P(21, 29, 1, 1, INK); P(22, 30, 4, 1, INK); P(26, 29, 1, 1, INK);}
+  // shoe shine
+  P(10, 70, 3, 1, '#ffffff', 0.5); P(34, 70, 3, 1, '#ffffff', 0.5);
 }
 
 const World: React.FC<{t: number; p: FxSkitProps; ready: boolean}> = ({t, p, ready}) => {
@@ -111,37 +218,39 @@ const World: React.FC<{t: number; p: FxSkitProps; ready: boolean}> = ({t, p, rea
   useLayoutEffect(() => {
     const cv = ref.current; if (!cv || !ready) return; const ctx = cv.getContext('2d')!; ctx.imageSmoothingEnabled = false;
     const r = new Ras(); office(r, t);
-    const cur = (() => {let c = -1; p.lines.forEach((l, i) => {if (t >= l.start) c = i;}); return c;})();
     const speaking = (who: string) => p.lines.some((l) => l.who === who && t >= l.start && t < l.start + l.dur);
+    const behind = (who: string) => !!p.behindDesk?.includes(who);
+    const baseY = (who: string) => (behind(who) ? DESK_Y + 14 : FLOOR);
+    const moodOf = (who: string) => {let m = ''; for (const l of p.lines) if (l.fx && l.fx.on === who && t >= l.start + l.dur * 0.5) m = l.fx.name; return m;};
     const yOf = (who: string) => {
-      let y = p.behindDesk?.includes(who) ? DESK_Y + 6 : FLOOR;
+      let y = baseY(who);
       for (const l of p.lines) if (l.fx && l.fx.on === who && (l.fx.name === 'pow' || l.fx.name === 'charmed')) {
-        const a = l.start + (l.fx.name === 'pow' ? 0.4 : l.dur * 0.5); if (t > a && t < a + 0.5) y -= Math.round(Math.sin(((t - a) / 0.5) * Math.PI) * 10);
+        const a = l.start + (l.fx.name === 'pow' ? 0.4 : l.dur * 0.5); if (t > a && t < a + 0.5) y -= Math.round(Math.sin(((t - a) / 0.5) * Math.PI) * 18);
       }
-      if (speaking(who)) y -= Math.floor(t * 6) % 2;
+      if (speaking(who)) y -= Math.floor(t * 6) % 2 * 2; else y -= Math.sin(t * 2.4 + who.length) > 0.6 ? 1 : 0;
       return y;
     };
     const order = Object.keys(p.pos);
-    for (const who of order) if (p.behindDesk?.includes(who)) drawRole(r, who, p.pos[who], yOf(who), speaking(who), t);
-    desk(r);
-    for (const who of order) if (!p.behindDesk?.includes(who)) drawRole(r, who, p.pos[who], yOf(who), speaking(who), t);
+    for (const who of order) if (behind(who)) drawRole(r, who, p.pos[who], yOf(who), speaking(who), t, false, moodOf(who));
+    desk(r, t);
+    for (const who of order) if (!behind(who)) drawRole(r, who, p.pos[who], yOf(who), speaking(who), t, true, moodOf(who));
     ctx.putImageData(r.img, 0, 0);
-    // pixelfx effects, same pixel grid
+    // pixelfx effects drawn at 2x, matching the 4x hero (the sheets are made for the 2x hero)
     const blit = (name: string, at: number, x: number, y: number) => {
       const s = SHEETS[name], im = IMGS[s.file]; if (!im) return;
       let f = Math.floor((t - at) * 30); if (f < 0) return; if (s.loop) f %= s.n; else if (f >= s.n) return;
-      ctx.drawImage(im, (f % s.cols) * s.fw, Math.floor(f / s.cols) * s.fh, s.fw, s.fh, Math.round(x) - s.px, Math.round(y) - s.py, s.fw, s.fh);
+      const k = name === 'pow' ? 1.5 : FXS;
+      ctx.drawImage(im, (f % s.cols) * s.fw, Math.floor(f / s.cols) * s.fh, s.fw, s.fh, Math.round(x - s.px * k), Math.round(y - s.py * k), s.fw * k, s.fh * k);
     };
     p.lines.forEach((l, i) => {
       if (!l.fx) return;
-      const fy = p.behindDesk?.includes(l.fx.on) ? DESK_Y + 6 : FLOOR, fx = p.pos[l.fx.on];
-      if (l.fx.name === 'pow') {blit('pow', l.start + 0.3, RW / 2, 112); blit('coins', l.start + 0.6, 92, DESK_Y - 4); return;}
+      const fy = baseY(l.fx.on), fx = p.pos[l.fx.on];
+      if (l.fx.name === 'pow') {blit('pow', l.start + 0.3, RW / 2, 236); blit('coins', l.start + 0.6, 176, DESK_Y - 8); return;}
       const a = l.start + l.dur * 0.5, nx = p.lines.slice(i + 1).find((q) => q.fx);
       const b = nx ? (nx.fx!.on === l.fx.on && nx.fx!.name === l.fx.name ? -1 : nx.start + (nx.fx!.name === 'pow' ? 0.3 : nx.dur * 0.5)) : p.endAt + 1.5;
       if (b < 0) {if (t >= a && t < (nx!.start + nx!.dur * 0.5)) blit(l.fx.name, a, fx, fy); return;}
       if (t >= a && t < b) blit(l.fx.name, a, fx, fy);
     });
-    void cur;
   }, [t, p, ready]);
   return <canvas ref={ref} width={RW} height={RH} style={{position: 'absolute', left: 0, top: 0, width: W, height: H, imageRendering: 'pixelated'}} />;
 };
@@ -187,8 +296,10 @@ export const PixelfxSkit: React.FC<FxSkitProps> = (p) => {
       <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 420, background: '#f3f5fa', borderBottom: '6px solid #2a2440'}} />
       <div style={{position: 'absolute', left: 70, right: 70, top: 100, padding: '24px 26px', borderRadius: 34, background: '#ffffff', border: '6px solid #2a2440',
         boxShadow: '0 10px 0 #2a2440', fontFamily: T.sans, fontWeight: 800, fontSize: 46, lineHeight: 1.15, textAlign: 'center', color: '#2a2440', transform: `scale(${pop(t, 0.1)})`}}>{p.title}</div>
-      <div style={{position: 'absolute', left: 80 * K, top: 64 * K, width: 46 * K, height: 24 * K, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: T.sans, fontWeight: 800, fontSize: 50, lineHeight: 1.05, color: '#2a2440', textAlign: 'center'}}>WE'RE<br/>HIRING</div>
+      <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 60%, rgba(0,0,0,0) 55%, rgba(20,16,40,.28) 100%)'}} />
+      <div style={{position: 'absolute', left: 153 * K, top: 119 * K, width: 100 * K, height: 56 * K, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: T.sans, fontWeight: 800, fontSize: 72, lineHeight: 1.0, color: '#2a2440', textAlign: 'center', letterSpacing: 2}}>WE'RE<br/>HIRING</div>
       <Meter p={p} t={t} />
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: 'linear-gradient(180deg, rgba(23,18,31,0) 0%, rgba(23,18,31,.55) 45%, rgba(23,18,31,.7) 100%)'}} />
       {!end && <Caption p={p} t={t} />}
       {end && (<AbsoluteFill style={{background: `rgba(23,18,31,${Math.min(0.72, et * 1.2)})`}}>
         <div style={{position: 'absolute', left: 60, right: 60, top: 860, textAlign: 'center', fontFamily: T.sans, fontWeight: 800}}>
