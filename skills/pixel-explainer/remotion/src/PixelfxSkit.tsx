@@ -27,6 +27,8 @@ export const ROLES: Record<string, {rows: string[]; pal: Record<string, string>;
     pal: {k: '#17121f', h: '#6b3524', s: '#f3c49d', S: '#d99c78', e: '#17121f', t: '#ff8fb1', T: '#ffffff', b: '#3a3346', p: '#3a3346', o: '#5a2a3a', r: '#ff4d7a'}},
   kid: {rows: variant({0: '...kkkkkk...', 1: '..kcccccck..', 2: '.kccccccccck', 3: 'kcckhhhhhhhk'}).filter((_, i) => i !== 15), mouth: '#7a2f2a',
     pal: {k: '#17121f', h: '#ff8a2a', c: '#e0303f', s: '#f3c49d', S: '#d99c78', e: '#17121f', t: '#7b5cff', T: '#ffffff', b: '#5b4ccf', p: '#3a5a9a', o: '#ffffff'}},
+  heir: {rows: variant({3: '.kGGGkkGGGhk'}), mouth: '#7a2f2a',
+    pal: {k: '#17121f', h: '#15131c', s: '#f3c49d', S: '#d99c78', e: '#17121f', t: '#f4f1ea', T: '#f4f1ea', b: '#c9a24a', p: '#d9d2c2', o: '#7a4a2c', G: '#2a2440'}},
   hero: {rows: HERO, mouth: '#7a2f2a',
     pal: {k: '#17121f', h: '#7a4128', s: '#f3c49d', S: '#c98b6c', e: '#17121f', t: '#5f6f94', T: '#46536f', b: '#8a5a32', p: '#38334a', o: '#6a4030'}},
 };
@@ -59,7 +61,7 @@ const useSheets = () => {
 export type SkitLine = {who: string; text: string; start: number; dur: number; meter?: number; fx?: {on: string; name: string}};
 export type FxSkitProps = {
   title: string; meterLabel: string; meter0: number; names: Record<string, string>; pos: Record<string, number>;
-  behindDesk?: string[]; lines: SkitLine[]; endAt: number; total: number; endTop: string; endBig: string;
+  behindDesk?: string[]; set?: string; lines: SkitLine[]; endAt: number; total: number; endTop: string; endBig: string;
 };
 export const fxSkitDuration = (p: FxSkitProps) => Math.ceil(p.total * FPS);
 
@@ -124,6 +126,44 @@ function office(r: Ras, t: number) {
   const leaf = (x: number, y: number, s: number, c: string) => r.ell(x, y, s, Math.ceil(s / 2.2), c);
   for (let i = 0; i < 12; i++) {const a = -0.4 + (i / 11) * 3.9, sw = Math.sin(t * 1.5 + i) * 1.2; leaf(248 + Math.cos(a) * 14 + sw, 340 - Math.abs(Math.sin(a)) * 18 - i * 0.6, 7, i % 2 ? '#3fae5f' : '#2f8a4c');}
   for (let i = 0; i < 6; i++) r.px(244 + i * 2, 332 - i * 3, '#7fe08f');
+}
+function startup(r: Ras, t: number) {
+  // exposed brick wall with mortar, warm gradient light
+  r.rect(0, 0, RW, 312, '#a6513a');
+  for (let y = 0, row = 0; y < 312; y += 8, row++) {r.rect(0, y, RW, 1, '#7d3b2b'); for (let x = (row % 2) * 9; x < RW; x += 18) {r.rect(x, y, 1, 8, '#7d3b2b'); if (rnd(x * 7 + y) > 0.7) r.rect(x + 2, y + 2, 13, 5, '#b8604a'); if (rnd(x + y * 3) > 0.85) r.rect(x + 3, y + 3, 10, 3, '#8f4532');}}
+  for (let y = 0; y < 312; y++) r.rect(0, y, RW, 1, '#ffcf8a', 0.06 + 0.1 * (1 - y / 312));
+  // neon sign board (text is an overlay) with glow
+  r.rect(36, 122, 198, 60, '#1b1530'); r.rect(38, 124, 194, 56, '#241c3d');
+  const flick = Math.sin(t * 13) > -0.92 ? 1 : 0.4; r.rect(30, 116, 210, 72, '#ff4fd8', 0.07 * flick);
+  // pendant lamps
+  for (const lx of [70, 200]) {r.rect(lx, 100, 1, 96, '#1b1530'); r.rect(lx - 9, 196, 19, 8, '#2a2440'); r.rect(lx - 7, 204, 15, 2, '#ffe9a0'); r.disc(lx, 214, 16, '#fff1c0', 0.12); r.disc(lx, 222, 30, '#fff1c0', 0.05);}
+  // whiteboard with sticky notes
+  r.rect(150, 212, 92, 58, '#c7cbe0'); r.rect(152, 214, 88, 54, '#ffffff');
+  const notes = ['#ffd34d', '#7fe0a8', '#ff8fb1', '#7fd3ff', '#ffd34d', '#ff8fb1'];
+  notes.forEach((c, i) => {const x = 158 + (i % 3) * 26, y = 220 + Math.floor(i / 3) * 22; r.rect(x, y, 18, 16, c); r.rect(x + 3, y + 5, 11, 1, '#2a2440', 0.4); r.rect(x + 3, y + 9, 8, 1, '#2a2440', 0.4);});
+  r.line(170, 262, 230, 250, '#4aa9ff');
+  // polished concrete floor with reflections
+  r.rect(0, 306, RW, 8, '#3a3346'); r.band(0, 314, RW, 166, '#8d8f99', '#6f717c');
+  for (let k = 0; k < 40; k++) r.rect(rnd(k) * RW, 316 + rnd(k + 9) * 160, 2, 1, '#9fa1ab');
+  for (const lx of [70, 200]) r.ell(lx, 340, 22, 5, '#fff1c0', 0.12);
+  // bean bag + monstera + coffee machine
+  r.ell(36, 392, 30, 16, '#ff7a4d'); r.ell(36, 386, 26, 12, '#ff9a6b'); r.rect(24, 380, 14, 2, '#ffd0b0');
+  r.rect(244, 352, 22, 38, '#e8e3d8'); r.rect(244, 352, 22, 3, '#c9c3b4');
+  for (let i = 0; i < 9; i++) {const a = -0.3 + (i / 8) * 3.8, sw = Math.sin(t * 1.4 + i) * 1.4; r.ell(255 + Math.cos(a) * 15 + sw, 330 - Math.abs(Math.sin(a)) * 20, 9, 5, i % 2 ? '#2f9b5a' : '#3fbf6f'); r.px(255 + Math.cos(a) * 15 + sw, 330 - Math.abs(Math.sin(a)) * 20, '#1f6b3c');}
+  r.rect(8, 236, 26, 34, '#2a2440'); r.rect(11, 240, 20, 12, '#3b3358'); r.rect(17, 256, 8, 6, '#ffffff'); r.rect(6, 270, 30, 3, '#1b1530');
+  for (let k = 0; k < 3; k++) {const ph = (t * 0.7 + k / 3) % 1; r.px(20 + k * 2 + Math.sin(ph * 8) * 2, 252 - ph * 18, '#ffffff', 0.5 * (1 - ph));}
+}
+function deskModern(r: Ras, t: number) {
+  const y = DESK_Y - 8;
+  r.rect(118, y, 132, 8, '#17121f'); r.rect(119, y + 1, 130, 5, '#f4f4f7'); r.rect(119, y + 1, 130, 1, '#ffffff');
+  r.rect(124, y + 8, 4, 74, '#2a2440'); r.rect(240, y + 8, 4, 74, '#2a2440'); r.rect(128, y + 8, 112, 30, '#e3e5ee'); r.rect(128, y + 36, 112, 2, '#c7cbe0');
+  r.rect(150, y + 18, 70, 3, '#ff4fd8', 0.5);
+  // dual monitors, plant pot, mug
+  {const mx = 212; r.rect(mx, y - 34, 36, 24, '#17121f'); r.band(mx + 2, y - 32, 32, 20, '#5b4ccf', '#ff4fd8'); r.rect(mx + 5, y - 28, 14, 2, '#ffffff', 0.6); r.rect(mx + 16, y - 10, 4, 4, '#2a2440');}
+  r.rect(210, y - 6, 40, 2, '#2a2440'); r.disc(230, y - 22, 30, '#ff4fd8', 0.05);
+  r.rect(130, y - 12, 10, 12, '#2a2440'); r.rect(140, y - 9, 3, 5, '#2a2440'); r.rect(131, y - 11, 8, 2, '#6b4a3a');
+  for (let k = 0; k < 3; k++) {const ph = (t * 0.8 + k / 3) % 1; r.px(133 + k * 2 + Math.sin(ph * 9 + k) * 2, y - 16 - ph * 14, '#ffffff', 0.6 * (1 - ph));}
+  r.rect(150, y - 10, 10, 10, '#e8e3d8'); r.disc(155, y - 14, 5, '#3fbf6f'); r.disc(151, y - 17, 3, '#2f9b5a');
 }
 function desk(r: Ras, t: number) {
   const y = DESK_Y - 8;
@@ -195,6 +235,13 @@ function drawRole(r: Ras, role: string, x: number, y: number, talk: boolean, t: 
     const g = (t * 0.6) % 3; if (g < 0.5) {const gx = Math.floor(g * 12); P(15 + gx, 21, 1, 2, '#bfe8ff'); P(27 + gx, 21, 1, 2, '#bfe8ff');} else {P(16, 21, 2, 1, '#7fb0e0'); P(28, 21, 2, 1, '#7fb0e0');}
     P(14, 18, 8, 1, '#0c0b12'); P(26, 18, 8, 1, '#0c0b12');
   } else {
+    if (role === 'heir') {
+      for (let k = 0; k < 12; k++) P(20 + Math.floor(k / 3), 33 + k, 8 - 2 * Math.floor(k / 3), 1, '#ff8fb1');
+      P(18, 34, 1, 13, '#c9c3b4'); P(29, 34, 1, 13, '#c9c3b4'); P(32, 40, 4, 1, '#c9c3b4');
+      for (let k = 0; k < 7; k++) P(19 + k * 1.5, 34 + Math.round(Math.sin((k / 6) * Math.PI) * 4), 1, 1, '#ffd34d');
+      P(22, 38, 3, 3, '#ffd34d'); P(5, 47, 4, 2, '#ffd34d'); P(6, 47, 2, 1, '#ffffff');
+      P(14, 12, 8, 1, '#7fb0e0'); P(27, 12, 8, 1, '#7fb0e0');
+    }
     // eyes: sclera, pupil, highlight, lashes
     for (const ex of [15, 27]) {
       P(ex, 20, 6, 7, '#f3c49d');
@@ -221,7 +268,7 @@ const World: React.FC<{t: number; p: FxSkitProps; ready: boolean}> = ({t, p, rea
   const ref = useRef<HTMLCanvasElement>(null);
   useLayoutEffect(() => {
     const cv = ref.current; if (!cv || !ready) return; const ctx = cv.getContext('2d')!; ctx.imageSmoothingEnabled = false;
-    const r = new Ras(); office(r, t);
+    const r = new Ras(); (p.set === 'startup' ? startup : office)(r, t);
     const speaking = (who: string) => p.lines.some((l) => l.who === who && t >= l.start && t < l.start + l.dur);
     const behind = (who: string) => !!p.behindDesk?.includes(who);
     const baseY = (who: string) => (behind(who) ? DESK_Y + 14 : FLOOR);
@@ -236,7 +283,7 @@ const World: React.FC<{t: number; p: FxSkitProps; ready: boolean}> = ({t, p, rea
     };
     const order = Object.keys(p.pos);
     for (const who of order) if (behind(who)) drawRole(r, who, p.pos[who], yOf(who), speaking(who), t, false, moodOf(who));
-    desk(r, t);
+    (p.set === 'startup' ? deskModern : desk)(r, t);
     for (const who of order) if (!behind(who)) drawRole(r, who, p.pos[who], yOf(who), speaking(who), t, true, moodOf(who));
     ctx.putImageData(r.img, 0, 0);
     // pixelfx effects drawn at 2x, matching the 4x hero (the sheets are made for the 2x hero)
@@ -299,9 +346,10 @@ export const PixelfxSkit: React.FC<FxSkitProps> = (p) => {
       <World t={t} p={p} ready={ready} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 420, background: '#f3f5fa', borderBottom: '6px solid #2a2440'}} />
       <div style={{position: 'absolute', left: 70, right: 70, top: 100, padding: '24px 26px', borderRadius: 34, background: '#ffffff', border: '6px solid #2a2440',
-        boxShadow: '0 10px 0 #2a2440', fontFamily: T.sans, fontWeight: 800, fontSize: 46, lineHeight: 1.15, textAlign: 'center', color: '#2a2440', transform: `scale(${pop(t, 0.1)})`}}>{p.title}</div>
+        boxShadow: '0 10px 0 #2a2440', fontFamily: T.sans, fontWeight: 800, fontSize: Math.min(46, Math.floor(1750 / Math.max(1, [...p.title].length))), lineHeight: 1.15, textAlign: 'center', color: '#2a2440', transform: `scale(${pop(t, 0.1)})`}}>{p.title}</div>
       <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 60%, rgba(0,0,0,0) 55%, rgba(20,16,40,.28) 100%)'}} />
-      <div style={{position: 'absolute', left: 153 * K, top: 119 * K, width: 100 * K, height: 56 * K, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: T.sans, fontWeight: 800, fontSize: 72, lineHeight: 1.0, color: '#2a2440', textAlign: 'center', letterSpacing: 2}}>WE'RE<br/>HIRING</div>
+      {p.set === 'startup' ? <div style={{position: 'absolute', left: 38 * K, top: 124 * K, width: 194 * K, height: 56 * K, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: T.sans, fontWeight: 800, fontSize: 96, letterSpacing: 6, color: '#ffe6fb', textShadow: '0 0 10px #ff4fd8, 0 0 28px #ff4fd8, 0 0 54px #ff4fd8', opacity: Math.sin(t * 13) > -0.92 ? 1 : 0.55}}>THINK BIG</div> : (
+        <div style={{position: 'absolute', left: 153 * K, top: 119 * K, width: 100 * K, height: 56 * K, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: T.sans, fontWeight: 800, fontSize: 72, lineHeight: 1.0, color: '#2a2440', textAlign: 'center', letterSpacing: 2}}>WE'RE<br/>HIRING</div>)}
       <Meter p={p} t={t} />
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: 'linear-gradient(180deg, rgba(23,18,31,0) 0%, rgba(23,18,31,.55) 45%, rgba(23,18,31,.7) 100%)'}} />
       {!end && <Caption p={p} t={t} />}

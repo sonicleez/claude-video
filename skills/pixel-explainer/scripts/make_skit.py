@@ -43,7 +43,7 @@ roles = list(spec["cast"].keys())
 props = {"title": spec["title"], "meterLabel": spec.get("meterLabel", "TỈ LỆ"), "meter0": spec.get("meter0", 70),
          "names": {r: spec["cast"][r]["name"] for r in roles}, "pos": spec.get("pos") or {roles[0]: 70, roles[1]: 184},
          "behindDesk": spec.get("behindDesk", roles[1:2]), "lines": lines, "endAt": end_at, "total": total,
-         "endTop": spec.get("endTop", ""), "endBig": spec.get("endBig", "")}
+         "set": spec.get("set", "office"), "endTop": spec.get("endTop", ""), "endBig": spec.get("endBig", "")}
 json.dump(props, open(f"{work}/props.json", "w"), ensure_ascii=False, indent=1)
 
 music = spec.get("music")

@@ -1,0 +1,97 @@
+{
+ "id": "thieu-gia-xin-viec",
+ "title": "Khi con trai cưng, đại thiếu gia đi xin việc 💀",
+ "meterLabel": "TỈ LỆ ĐẬU",
+ "meter0": 60,
+ "set": "startup",
+ "cast": {
+  "heir": {
+   "name": "THIẾU GIA KHANG",
+   "voice_id": "mgBpvrNosWzExdPuRbXP",
+   "settings": {
+    "stability": 0.2,
+    "similarity_boost": 0.8,
+    "style": 0.55,
+    "speed": 1.04
+   }
+  },
+  "hr": {
+   "name": "CHỊ TUYỂN DỤNG",
+   "voice_id": "8PEPqUGgvwN1Fk9KR8jV",
+   "model_id": "eleven_v3",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "speed": 1.02
+   }
+  }
+ },
+ "pos": {
+  "heir": 70,
+  "hr": 184
+ },
+ "behindDesk": [
+  "hr"
+ ],
+ "lines": [
+  {
+   "who": "heir",
+   "say": "[smugly] Chào chị. Em là Khang, con trai cưng của tập đoàn bất động sản.",
+   "meter": 75
+  },
+  {
+   "who": "hr",
+   "say": "[politely] Dạ… em có biết dùng Excel không?"
+  },
+  {
+   "who": "heir",
+   "say": "[confidently] Excel hả? Ở nhà có thư ký làm hết, em chỉ ký tên thôi.",
+   "meter": 45,
+   "fx": {
+    "on": "hr",
+    "name": "confused"
+   }
+  },
+  {
+   "who": "hr",
+   "say": "[politely] Thế… em đi làm bằng gì?"
+  },
+  {
+   "who": "heir",
+   "say": "[smugly] Siêu xe ạ. Mà bãi xe ở đây hơi nhỏ… chị cho em đậu ngay ngoài sảnh nha.",
+   "meter": 15,
+   "fx": {
+    "on": "hr",
+    "name": "rage"
+   }
+  },
+  {
+   "who": "hr",
+   "say": "[sternly] Lương thử việc bên chị… năm triệu một tháng nha em.",
+   "fx": {
+    "on": "heir",
+    "name": "stunned"
+   }
+  },
+  {
+   "who": "heir",
+   "say": "[shocked] Năm triệu?! Bằng tiền ăn sáng… của con mèo nhà em!",
+   "meter": 2
+  },
+  {
+   "who": "heir",
+   "say": "[nervously] Ủa… ba nhắn tin… khoá thẻ của con rồi hả?",
+   "fx": {
+    "on": "heir",
+    "name": "confused"
+   }
+  },
+  {
+   "who": "heir",
+   "say": "[sheepishly] Dạ… chị ơi, năm triệu cũng được ạ.",
+   "meter": 40
+  }
+ ],
+ "endTop": "Thiếu gia đến mấy… khi ba khoá thẻ",
+ "endBig": "CŨNG PHẢI ĐI LÀM 😅"
+}
