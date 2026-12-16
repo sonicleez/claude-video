@@ -41,11 +41,11 @@
   },
   {
    "who": "hr",
-   "say": "[politely] Dạ… em có biết dùng Excel không?"
+   "say": "[politely] Thế… em biết làm gì?"
   },
   {
    "who": "heir",
-   "say": "[confidently] Excel hả? Ở nhà có thư ký làm hết, em chỉ ký tên thôi.",
+   "say": "[confidently] Làm gì hả? Ở nhà có thư ký làm hết, em chỉ ký tên thôi.",
    "meter": 45,
    "fx": {
     "on": "hr",
