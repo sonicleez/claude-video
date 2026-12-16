@@ -19,20 +19,29 @@ const rgb = (hex: string) => {
   cache.set(hex, v); return v;
 };
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+export const SS = 2, RWW = LW * SS, RHH = LH * SS;   // raster is 2x the logical grid: finer circles, dither and outlines
 export class R {
-  d = new Uint32Array(LW * LH);
-  px(x: number, y: number, c: string, a = 1) {
-    x = Math.round(x); y = Math.round(y); if (x < 0 || y < 0 || x >= LW || y >= LH) return;
-    const i = y * LW + x;
+  d = new Uint32Array(RWW * RHH);
+  set(X: number, Y: number, c: string, a = 1) {
+    if (X < 0 || Y < 0 || X >= RWW || Y >= RHH) return;
+    const i = Y * RWW + X;
     if (a >= 1) {this.d[i] = rgb(c); return;}
     const s = rgb(c), b = this.d[i];
     const mix = (sh: number) => Math.round(((s >> sh) & 255) * a + ((b >> sh) & 255) * (1 - a)) << sh;
     this.d[i] = ((0xff << 24) | mix(16) | mix(8) | mix(0)) >>> 0;
   }
-  rect(x: number, y: number, w: number, h: number, c: string, a = 1) {for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) this.px(x + i, y + j, c, a);}
-  disc(cx: number, cy: number, r: number, c: string, a = 1) {for (let y = -r; y <= r; y++) for (let x = -r; x <= r; x++) if (x * x + y * y <= r * r + r * 0.6) this.px(cx + x, cy + y, c, a);}
+  px(x: number, y: number, c: string, a = 1) {x = Math.round(x) * SS; y = Math.round(y) * SS; for (let j = 0; j < SS; j++) for (let i = 0; i < SS; i++) this.set(x + i, y + j, c, a);}
+  rect(x: number, y: number, w: number, h: number, c: string, a = 1) {
+    const X0 = Math.round(x * SS), Y0 = Math.round(y * SS), X1 = Math.round((x + w) * SS), Y1 = Math.round((y + h) * SS);
+    for (let Y = Y0; Y < Y1; Y++) for (let X = X0; X < X1; X++) this.set(X, Y, c, a);
+  }
+  disc(cx: number, cy: number, r: number, c: string, a = 1) {
+    const R2 = r * SS + 0.5, CX = Math.round(cx * SS) + 1, CY = Math.round(cy * SS) + 1;
+    for (let Y = -Math.ceil(R2); Y <= R2; Y++) for (let X = -Math.ceil(R2); X <= R2; X++) if (X * X + Y * Y <= R2 * R2) this.set(CX + X, CY + Y, c, a);
+  }
   band(y0: number, y1: number, cA: string, cB: string, x0 = 0, x1 = LW) {
-    for (let y = y0; y < y1; y++) {const f = ((y - y0) / Math.max(1, y1 - y0)) * 16; for (let x = x0; x < x1; x++) this.px(x, y, f > BAYER[(y & 3) * 4 + (x & 3)] ? cB : cA);}
+    const Y0 = y0 * SS, Y1 = y1 * SS;
+    for (let Y = Y0; Y < Y1; Y++) {const f = ((Y - Y0) / Math.max(1, Y1 - Y0)) * 16; for (let X = x0 * SS; X < x1 * SS; X++) this.set(X, Y, f > BAYER[(Y & 3) * 4 + (X & 3)] ? cB : cA);}
   }
   line(x0: number, y0: number, x1: number, y1: number, c: string) {
     const n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0), 1);
@@ -143,10 +152,23 @@ export function drawChar(r: R, o: CharOpt) {
   // shadow
   const sw = Math.max(5, 11 - jump);
   for (let i = -sw; i <= sw; i++) r.px(Math.round(o.x) + i, (o.y ?? FLOOR) + 1, '#000000', 0.35);
-  const a = o.dim ?? 1;
-  for (let y = 0; y < b.h; y++) for (let x = 0; x < b.w; x++) {
-    const c = out[y * b.w + x]; if (!c) continue;
-    r.px(ox + (o.flip ? b.w - 1 - x : x), oy + y, c, a);
+  const a = o.dim ?? 1, W2 = b.w * 2, H2 = b.h * 2;
+  const at = (x: number, y: number) => (x < 0 || y < 0 || x >= b.w || y >= b.h ? null : b.c[y * b.w + x]);
+  const up: (string | null)[] = new Array(W2 * H2).fill(null);
+  for (let y = 0; y < b.h; y++) for (let x = 0; x < b.w; x++) {           // EPX / Scale2x: rounder curves
+    const P = at(x, y), A = at(x, y - 1), B = at(x + 1, y), Cc = at(x - 1, y), D = at(x, y + 1);
+    up[2 * y * W2 + 2 * x] = Cc === A && Cc !== D && A !== B ? A : P;
+    up[2 * y * W2 + 2 * x + 1] = A === B && A !== Cc && B !== D ? B : P;
+    up[(2 * y + 1) * W2 + 2 * x] = D === Cc && D !== B && Cc !== A ? Cc : P;
+    up[(2 * y + 1) * W2 + 2 * x + 1] = B === D && B !== A && D !== Cc ? D : P;
+  }
+  const filled = (x: number, y: number) => x >= 0 && y >= 0 && x < W2 && y < H2 && !!up[y * W2 + x];
+  const X0 = Math.round(ox) * 2, Y0 = Math.round(oy) * 2;
+  for (let y = -2; y < H2 + 2; y++) for (let x = -2; x < W2 + 2; x++) {
+    let c = filled(x, y) ? up[y * W2 + x] : null;
+    if (!c) {let edge = false; for (let j = -1; j <= 1 && !edge; j++) for (let i = -1; i <= 1; i++) if ((i || j) && filled(x + i, y + j) && (Math.abs(i) + Math.abs(j) === 1 || filled(x + i, y) === false)) {edge = true; break;} if (edge) c = INK;}
+    if (!c) continue;
+    r.set(X0 + (o.flip ? W2 - 1 - x : x), Y0 + y, c, a);
   }
 }
 
@@ -264,9 +286,9 @@ const World: React.FC<{k: number; t: number; inEnd: boolean; et: number}> = ({k,
   useLayoutEffect(() => {
     const cv = ref.current; if (!cv) return; const ctx = cv.getContext('2d')!;
     const r = new R(); paint(r, k, t, inEnd, et);
-    const img = new ImageData(new Uint8ClampedArray(r.d.buffer), LW, LH); ctx.putImageData(img, 0, 0);
+    const img = new ImageData(new Uint8ClampedArray(r.d.buffer), RWW, RHH); ctx.putImageData(img, 0, 0);
   }, [k, t, inEnd, et]);
-  return <canvas ref={ref} width={LW} height={LH} style={{position: 'absolute', left: 0, top: 0, width: W, height: H, imageRendering: 'pixelated'}} />;
+  return <canvas ref={ref} width={RWW} height={RHH} style={{position: 'absolute', left: 0, top: 0, width: W, height: H, imageRendering: 'pixelated'}} />;
 };
 
 // ---------------- crisp overlays ----------------

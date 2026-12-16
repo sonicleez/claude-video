@@ -91,3 +91,7 @@ not another creator's lines.
 `dad` third character from PixelExplainer): "chơi hụi hay gửi tiết kiệm", nine scenes. Run it with
 `make_explainer.py examples/choi-hui-hay-gui-tiet-kiem.json` (spec `"template": "HuiExplainer"`). The spec's
 `notes` hold the arithmetic behind every number on screen; keep numbers illustrative and labelled as such.
+
+Rendering detail: PixelExplainer's raster `R` is 2x the 216 x 384 logical grid (`SS = 2`, shown x2.5): shapes keep
+their 5 px blocks, while circles, dithered gradients and the characters (EPX-smoothed, re-outlined at 1 raster px)
+come out finer. `make_explainer.py` renders with `--crf 12 --x264-preset slow`.

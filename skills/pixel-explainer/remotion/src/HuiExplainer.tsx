@@ -7,7 +7,7 @@ import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 import {FPS, W, H, T} from './brand';
 import {ExProps, C, clamp, prog, Txt, Pill, Sprite} from './StickExplainer';
-import {R, drawChar, LW, LH, FLOOR, INK, rnd, street, room, cafe, bank, vault, billboard, sunrise, night, piggy, coinStack} from './PixelExplainer';
+import {R, RWW, RHH, drawChar, LW, LH, FLOOR, INK, rnd, street, room, cafe, bank, vault, billboard, sunrise, night, piggy, coinStack} from './PixelExplainer';
 
 const K = 5, L = (v: number) => v * K;
 const fmt = (v: number) => (v >= 1e6 ? `${(v / 1e6).toFixed(1).replace('.', ',').replace(',0', '')} triệu` : `${Math.round(v / 1e3)} nghìn`);
@@ -63,9 +63,9 @@ const World: React.FC<{k: number; t: number; inEnd: boolean; et: number}> = ({k,
   useLayoutEffect(() => {
     const cv = ref.current; if (!cv) return; const ctx = cv.getContext('2d')!;
     const r = new R(); paint(r, k, t, inEnd, et);
-    ctx.putImageData(new ImageData(new Uint8ClampedArray(r.d.buffer), LW, LH), 0, 0);
+    ctx.putImageData(new ImageData(new Uint8ClampedArray(r.d.buffer), RWW, RHH), 0, 0);
   }, [k, t, inEnd, et]);
-  return <canvas ref={ref} width={LW} height={LH} style={{position: 'absolute', left: 0, top: 0, width: W, height: H, imageRendering: 'pixelated'}} />;
+  return <canvas ref={ref} width={RWW} height={RHH} style={{position: 'absolute', left: 0, top: 0, width: W, height: H, imageRendering: 'pixelated'}} />;
 };
 
 const Bars: React.FC<{t: number; at: number}> = ({t, at}) => {
@@ -164,6 +164,7 @@ export const HuiExplainer: React.FC<ExProps> = (p) => {
         <Txt t={et} at={0.8} y={820} size={110} color={C.red}>RỦI RO LỚN</Txt>
         <Txt t={et} at={1.6} y={950} size={44} color="#c7cbe0">Hiểu rõ trước khi chơi hụi</Txt>
       </AbsoluteFill>)}
+      <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse at 50% 45%, rgba(255,240,210,.06) 0%, rgba(0,0,0,0) 45%, rgba(5,8,24,.35) 100%)', pointerEvents: 'none'}} />
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 200, background: 'linear-gradient(180deg, rgba(5,10,28,0) 0%, rgba(5,10,28,.7) 50%)'}} />
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 60, textAlign: 'center', fontFamily: T.sans, fontWeight: 600, fontSize: 27, color: '#c7cbe0'}}>
         Số liệu minh hoạ · lãi tiết kiệm giả định 6%/năm · phí chủ hụi giả định<br />Giọng kể AI · ITERA
