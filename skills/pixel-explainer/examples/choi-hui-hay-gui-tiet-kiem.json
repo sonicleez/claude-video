@@ -1,0 +1,18 @@
+{
+ "id": "choi-hui-hay-gui-tiet-kiem",
+ "template": "HuiExplainer",
+ "voice": {"name": "Minh Sơn (vui vẻ)", "voice_id": "ObhtJZSfI8Ps4i8lwyVx", "provider": "elevenlabs", "model_id": "eleven_v4", "language_code": "vi",
+  "voice_settings": {"stability": 0.12, "similarity_boost": 0.8, "style": 0.6, "speed": 1.06}},
+ "lines": [
+  "[cheerfully] Gửi tiết kiệm chỉ được sáu phần trăm một năm… còn chơi hụi, nghe đồn lời tới hai mươi phần trăm! [curious] Vậy chơi hụi có lời hơn thật không?",
+  "[cheerfully] Lan thì gửi tiết kiệm. Còn Hùng vào một dây hụi mười người, mỗi phần ba triệu, mỗi tháng một người hốt.",
+  "[playfully] Hùng không cần tiền gấp, nên nuôi hụi sống, chờ hốt chót. Mỗi kỳ được trừ tiền thăm ba trăm nghìn, nên chỉ đóng hai triệu bảy.",
+  "[excited] Đến kỳ cuối, Hùng hốt về hai mươi bảy triệu, trong khi mới đóng hai mươi bốn triệu ba. Lời hai triệu bảy!",
+  "[cheerfully] Nhưng khoan… chủ hụi thường lấy phí. Giả sử một triệu rưỡi. Tiền lời của Hùng chỉ còn một triệu hai.",
+  "[cheerfully] Lan gửi đúng hai triệu bảy mỗi tháng vào ngân hàng, lãi sáu phần trăm, được khoảng sáu trăm nghìn. Vậy là Hùng chỉ hơn Lan… chừng sáu trăm nghìn, cho mười tháng hồi hộp.",
+  "[curious] Mà tiền lời của Hùng từ đâu ra? Từ người cần tiền gấp, bỏ thăm sáu trăm nghìn để hốt kỳ đầu, nhận hai mươi triệu, rồi phải đóng đủ hai mươi bảy triệu.",
+  "[serious] Còn nếu vỡ hụi ở kỳ thứ bảy, Hùng mất trắng mười sáu triệu đã đóng. Muốn gỡ lại, phải chơi trót lọt hai mươi bảy dây liền… hơn hai mươi năm.",
+  "[warmly] Nên trước khi chơi hụi, hãy tự hỏi: lời thêm vài trăm nghìn… [excited] có đáng để đánh cược cả số vốn không?"
+ ],
+ "notes": "Số liệu minh hoạ do tự tính: dây 10 người, 3 tr/phần, tiền thăm bình quân 300k, Hùng hốt chót: đóng 9 x 2,7 tr = 24,3 tr, hốt 9 x 3 tr = 27 tr, phí chủ hụi giả định 1,5 tr -> lời 1,2 tr. Lan gửi 2,7 tr/tháng x 9 tháng, lãi 6%/năm, tính đến kỳ 10: 2,7 tr x 0,5% x 45 = 607.500 đ. Người hốt kỳ 1 bỏ thăm 600k: nhận 9 x 2,4 tr - 1,5 tr = 20,1 tr, đóng lại 9 x 3 tr = 27 tr. Vỡ hụi kỳ 7: mất 6 x 2,7 = 16,2 tr; gỡ bằng phần hơn ~592.500 đ mỗi dây -> ~27 dây x 10 tháng ~ 22,8 năm."
+}

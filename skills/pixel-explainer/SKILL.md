@@ -84,3 +84,10 @@ pendant lamps, whiteboard, white desk). Spec fields: `cast` (role → name, ITER
 meter after the line, fx `{on, name}` with name confused | stunned | charmed | rage | pow), `pos`, `behindDesk`,
 `title`, `meterLabel`, `meter0`, `endTop`, `endBig`, `music`. Write an original script: borrow a format,
 not another creator's lines.
+
+## Topic template: HuiExplainer
+
+`remotion/src/HuiExplainer.tsx` is a second explainer built on the same pixel world (exported settings, rig and
+`dad` third character from PixelExplainer): "chơi hụi hay gửi tiết kiệm", nine scenes. Run it with
+`make_explainer.py examples/choi-hui-hay-gui-tiet-kiem.json` (spec `"template": "HuiExplainer"`). The spec's
+`notes` hold the arithmetic behind every number on screen; keep numbers illustrative and labelled as such.

@@ -144,6 +144,7 @@ const Stick: React.FC<{x: number; y?: number; h?: number; color: string; pose?: 
 const SHEETS: Record<string, {w: number; h: number; cols: number; n: number}> = {
   'coin-drop': {w: 160, h: 88, cols: 8, n: 91}, confetti: {w: 200, h: 140, cols: 9, n: 103},
   'coin-collect': {w: 176, h: 116, cols: 8, n: 75}, 'coin-spin': {w: 56, h: 56, cols: 7, n: 48},
+  poof: {w: 112, h: 92, cols: 7, n: 49}, 'cartoon-pow': {w: 184, h: 144, cols: 6, n: 33},
 };
 export const Sprite: React.FC<{name: string; t: number; at: number; x: number; y: number; scale?: number; loop?: boolean}> = ({name, t, at, x, y, scale = 4, loop}) => {
   const s = SHEETS[name]; if (t < at) return null;

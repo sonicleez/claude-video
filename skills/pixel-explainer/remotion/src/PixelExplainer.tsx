@@ -9,7 +9,7 @@ import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 import {FPS, W, H} from './brand';
 import {ExProps, C, clamp, prog, Txt, Pill, Counter, Chart, Footer, Sprite, Timeline, lanAt, hungAt} from './StickExplainer';
 
-const LW = 216, LH = 384, K = 5, FLOOR = 330;
+export const LW = 216, LH = 384, K = 5, FLOOR = 330;
 
 // ---------------- raster ----------------
 const cache = new Map<string, number>();
@@ -19,7 +19,7 @@ const rgb = (hex: string) => {
   cache.set(hex, v); return v;
 };
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
-class R {
+export class R {
   d = new Uint32Array(LW * LH);
   px(x: number, y: number, c: string, a = 1) {
     x = Math.round(x); y = Math.round(y); if (x < 0 || y < 0 || x >= LW || y >= LH) return;
@@ -39,17 +39,19 @@ class R {
     for (let i = 0; i <= n; i++) this.px(x0 + ((x1 - x0) * i) / n, y0 + ((y1 - y0) * i) / n, c);
   }
 }
-const rnd = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x);};
+export const rnd = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x);};
 
 // ---------------- character rig ----------------
-type St = 'idle' | 'walk' | 'cheer' | 'shrug' | 'sad' | 'point' | 'coin' | 'think' | 'wave' | 'relax';
-type Face = 'smile' | 'o' | 'sad' | 'flat';
-type Who = 'lan' | 'hung';
+export type St = 'idle' | 'walk' | 'cheer' | 'shrug' | 'sad' | 'point' | 'coin' | 'think' | 'wave' | 'relax';
+export type Face = 'smile' | 'o' | 'sad' | 'flat';
+export type Who = 'lan' | 'hung' | 'dad';
 const PALS = {
   lan: {shirt: '#3fe08f', shade: '#22a866', low: '#2f7d5b', shoe: '#ff6b8a', hair: '#4a2a1c', hl: '#7a4630'},
   hung: {shirt: '#4aa9ff', shade: '#2f74c6', low: '#2c2f4a', shoe: '#e9eefc', hair: '#1d1a26', hl: '#3d3858'},
+  dad: {shirt: '#a0643a', shade: '#7a4728', low: '#3a3346', shoe: '#2a2236', hair: '#9a97a8', hl: '#d8d5e2'},
 };
-const SKIN = '#f3c49d', SKIN2 = '#d99c78', INK = '#17121f';
+const SKIN = '#f3c49d', SKIN2 = '#d99c78';
+export const INK = '#17121f';
 class Buf {
   w = 44; h = 76; c: (string | null)[] = new Array(44 * 76).fill(null);
   px(x: number, y: number, col: string) {x = Math.round(x); y = Math.round(y); if (x >= 0 && y >= 0 && x < this.w && y < this.h) this.c[y * this.w + x] = col;}
@@ -63,8 +65,8 @@ class Buf {
     return [x1, y1];
   }
 }
-type CharOpt = {who: Who; x: number; y?: number; t: number; st: St; face?: Face; old?: boolean; flip?: boolean; hold?: 'bags' | 'tea' | null; dim?: number};
-function drawChar(r: R, o: CharOpt) {
+export type CharOpt = {who: Who; x: number; y?: number; t: number; st: St; face?: Face; old?: boolean; flip?: boolean; hold?: 'bags' | 'tea' | null; dim?: number};
+export function drawChar(r: R, o: CharOpt) {
   const P = PALS[o.who], b = new Buf(), cx = 22, fy = 72, t = o.t;
   let jump = 0, bob = 0, headDy = 0, slump = 0;
   let hipL = -0.08, kneeL = 0, hipR = 0.08, kneeR = 0;
@@ -117,7 +119,8 @@ function drawChar(r: R, o: CharOpt) {
   b.disc(cx, hy - 1, 9, hair, (x, y) => y < -2 || (Math.abs(x) >= 8 && y < 2));
   if (o.who === 'hung') {b.px(cx - 4, hy - 11, hair); b.px(cx - 3, hy - 11, hair); b.px(cx + 1, hy - 12, hair); b.px(cx + 2, hy - 11, hair); b.px(cx + 5, hy - 10, hair);
     b.rect(cx - 7, hy - 3, 9, 1, hair);}
-  else {b.rect(cx - 7, hy - 3, 6, 2, hair); b.rect(cx + 2, hy - 3, 5, 1, hair); b.rect(cx + 4, hy - 7, 3, 3, '#ff6b8a');}
+  else if (o.who === 'lan') {b.rect(cx - 7, hy - 3, 6, 2, hair); b.rect(cx + 2, hy - 3, 5, 1, hair); b.rect(cx + 4, hy - 7, 3, 3, '#ff6b8a');}
+  else {b.rect(cx - 8, hy - 3, 5, 1, hair); b.rect(cx - 2, hy - 9, 1, 3, '#7d7a8c');}
   b.rect(cx - 4, hy - 8, 3, 1, hl); b.px(cx - 5, hy - 7, hl);
   // face
   const blink = (t + (o.who === 'lan' ? 0 : 1.3)) % 3.4 < 0.13;
@@ -127,7 +130,8 @@ function drawChar(r: R, o: CharOpt) {
   if (f === 'o') {b.rect(cx - 1, my, 2, 3, '#7a2333');}
   if (f === 'sad') {b.px(cx - 2, my + 1, INK); b.rect(cx - 1, my, 3, 1, INK); b.px(cx + 2, my + 1, INK);}
   if (f === 'flat') b.rect(cx - 1, my + 1, 3, 1, INK);
-  if (o.who === 'lan' || f === 'smile') {b.px(cx - 6, hy + 4, '#ff8fa8'); b.px(cx + 5, hy + 4, '#ff8fa8');}
+  if (o.who === 'dad') {b.rect(cx - 3, hy + 4, 7, 1, '#6b6878'); b.px(cx - 3, hy + 5, '#6b6878'); b.px(cx + 3, hy + 5, '#6b6878'); b.rect(cx - 5, hy - 1, 4, 1, INK); b.rect(cx + 1, hy - 1, 4, 1, INK);}
+  if (o.who === 'lan' || (f === 'smile' && o.who !== 'dad')) {b.px(cx - 6, hy + 4, '#ff8fa8'); b.px(cx + 5, hy + 4, '#ff8fa8');}
   // outline + blit
   const out = b.c.slice();
   for (let y = 0; y < b.h; y++) for (let x = 0; x < b.w; x++) {
@@ -147,13 +151,13 @@ function drawChar(r: R, o: CharOpt) {
 }
 
 // ---------------- props ----------------
-function piggy(r: R, x: number, y: number) {
+export function piggy(r: R, x: number, y: number) {
   const rows = ['....kkkkkkkk....', '...kPPPkkPPPk.kk', '..kPPPPPPPPPPkPk', '.kPPPPPPPPPPPPPk', 'kPPPPPPPPPPPeRPk', 'kPPPPPPPPPPPPRRk', 'kPPWPPPPPPPPPPkk', '.kPPPPPPPPPPPPk.', '..kPPkkkkkkPPk..', '..kPPk....kPPk..', '..kkkk....kkkk..'];
   const pal: Record<string, string> = {k: INK, P: '#ff8fb3', e: INK, R: '#e0567f', W: '#ffd1e0'};
   rows.forEach((row, j) => [...row].forEach((c, i) => {if (c !== '.') r.px(x - 8 + i, y - 11 + j, pal[c]);}));
 }
-function stars(r: R, t: number, n = 60, ymax = 200) {for (let i = 0; i < n; i++) {const tw = Math.sin(t * 2 + i) > 0.3; r.px(Math.floor(rnd(i) * LW), Math.floor(rnd(i + 50) * ymax), tw ? '#e8f0ff' : '#7f8fc0');}}
-function skyline(r: R, base: number, col: string, lit: string, seed: number, hmin = 30, hmax = 90, litP = 0.35, xa = 0, xb = LW) {
+export function stars(r: R, t: number, n = 60, ymax = 200) {for (let i = 0; i < n; i++) {const tw = Math.sin(t * 2 + i) > 0.3; r.px(Math.floor(rnd(i) * LW), Math.floor(rnd(i + 50) * ymax), tw ? '#e8f0ff' : '#7f8fc0');}}
+export function skyline(r: R, base: number, col: string, lit: string, seed: number, hmin = 30, hmax = 90, litP = 0.35, xa = 0, xb = LW) {
   const r0 = r; r = {rect: (x: number, y: number, w: number, h: number, c: string) => {const x0 = Math.max(x, xa), x1 = Math.min(x + w, xb); if (x1 > x0) r0.rect(x0, y, x1 - x0, h, c);}} as any;
   let x = xa - 4, i = 0;
   while (x < xb) {const w = 14 + Math.floor(rnd(seed + i) * 16), h = hmin + Math.floor(rnd(seed + i + 9) * (hmax - hmin));
@@ -161,18 +165,18 @@ function skyline(r: R, base: number, col: string, lit: string, seed: number, hmi
     for (let yy = base - h + 4; yy < base - 4; yy += 6) for (let xx = x + 3; xx < x + w - 3; xx += 5) if (rnd(seed * 3 + xx * 7 + yy) < litP) r.rect(xx, yy, 2, 3, lit);
     x += w + 1; i++;}
 }
-function floorTiles(r: R, y: number, a: string, b2: string) {r.rect(0, y, LW, LH - y, a); for (let yy = y; yy < LH; yy += 6) for (let xx = (yy / 6) % 2 ? 0 : 12; xx < LW; xx += 24) r.rect(xx, yy, 12, 6, b2);}
-function coinStack(r: R, x: number, base: number, h: number) {
+export function floorTiles(r: R, y: number, a: string, b2: string) {r.rect(0, y, LW, LH - y, a); for (let yy = y; yy < LH; yy += 6) for (let xx = (yy / 6) % 2 ? 0 : 12; xx < LW; xx += 24) r.rect(xx, yy, 12, 6, b2);}
+export function coinStack(r: R, x: number, base: number, h: number) {
   for (let j = 0; j < h; j += 3) {const y = base - j; r.rect(x - 9, y - 2, 18, 3, '#e6a82e'); r.rect(x - 9, y - 2, 18, 1, '#ffe08a'); r.px(x - 10, y - 1, INK); r.px(x + 9, y - 1, INK);}
   if (h > 0) {r.rect(x - 9, base - h - 3, 18, 2, '#fff0b0');}
 }
 
 // ---------------- settings, one per scene ----------------
-function street(r: R, t: number) {r.band(0, 230, '#1b1745', '#6b3a6e'); r.band(230, 300, '#6b3a6e', '#e07a5f'); stars(r, t, 40, 150);
+export function street(r: R, t: number) {r.band(0, 230, '#1b1745', '#6b3a6e'); r.band(230, 300, '#6b3a6e', '#e07a5f'); stars(r, t, 40, 150);
   r.disc(188, 22, 9, '#ffe9b0'); skyline(r, 300, '#2a1f4d', '#ffcf6a', 3, 40, 140, 0.4); skyline(r, 312, '#1d1638', '#ffd76a', 9, 20, 70, 0.25);
   floorTiles(r, 312, '#3a3550', '#433d5c'); r.rect(0, FLOOR + 2, LW, 2, '#5a5478');
   for (const lx of [24, 192]) {r.rect(lx, 250, 2, 80, '#2a2540'); r.rect(lx - 4, 246, 10, 4, '#2a2540'); r.disc(lx + 1, 252, 6, '#ffd76a', 0.25); r.rect(lx - 2, 250, 6, 2, '#fff3c4');}}
-function room(r: R, t: number) {r.rect(0, 0, LW, LH, '#3b3a6b'); r.band(0, 200, '#2c2b55', '#3b3a6b');
+export function room(r: R, t: number) {r.rect(0, 0, LW, LH, '#3b3a6b'); r.band(0, 200, '#2c2b55', '#3b3a6b');
   for (let x = 0; x < LW; x += 12) r.rect(x, 0, 1, 270, '#35346280');
   r.rect(120, 150, 80, 70, INK); r.band(152, 218, '#0f1a44', '#26326e', 122, 198);
   skyline(r, 218, '#1a2350', '#ffd76a', 21, 14, 40, 0.4, 122, 198); for (let y = 0; y < LH; y++) {if (y >= 218) break;} r.rect(120, 150, 80, 2, '#8a6a4a'); r.rect(120, 184, 80, 2, '#8a6a4a'); r.rect(159, 150, 2, 70, '#8a6a4a');
@@ -183,40 +187,40 @@ function room(r: R, t: number) {r.rect(0, 0, LW, LH, '#3b3a6b'); r.band(0, 200, 
   r.rect(150, 246, 28, 16, '#2f3650'); r.rect(152, 248, 24, 12, '#6fd3ff'); r.rect(146, 261, 36, 2, '#c7cbe0');
   r.rect(188, 240, 3, 22, '#2a2540'); r.rect(183, 236, 12, 5, '#ffd34d'); r.disc(189, 250, 12, '#ffd76a', 0.08);
   r.rect(60, 300, 26, 30, '#8a5a32'); r.rect(58, 296, 30, 5, '#a8724a');}
-function cafe(r: R, t: number) {r.rect(0, 0, LW, LH, '#2a1d3a'); r.band(0, 160, '#1e1530', '#2a1d3a');
+export function cafe(r: R, t: number) {r.rect(0, 0, LW, LH, '#2a1d3a'); r.band(0, 160, '#1e1530', '#2a1d3a');
   r.rect(16, 40, 184, 70, INK); r.rect(18, 42, 180, 66, '#3a2a55');
   const glow = Math.sin(t * 5) > -0.6 ? 1 : 0.5; r.rect(30, 52, 156, 3, '#ff5dd8', glow); r.rect(30, 95, 156, 3, '#5df0ff', glow);
   r.rect(0, 250, LW, 80, '#5a3d2a'); r.rect(0, 246, LW, 6, '#a8724a'); r.rect(0, 252, LW, 2, '#7a5236');
   for (let i = 0; i < 5; i++) {r.rect(20 + i * 40, 200, 14, 46, '#2f3650'); r.rect(22 + i * 40, 206, 10, 8, ['#ff5d6c', '#ffd34d', '#5df0ff', '#3fe08f', '#ff8fb3'][i]);}
   for (const [x, c] of [[30, '#ff5d6c'], [52, '#ffd34d'], [176, '#5df0ff']] as const) {r.rect(x, 310, 14, 20, c); r.rect(x + 3, 305, 8, 6, INK); r.rect(x + 4, 306, 6, 4, c);}
   floorTiles(r, FLOOR + 1, '#3b2a2a', '#4a3434');}
-function bank(r: R, t: number) {r.rect(0, 0, LW, LH, '#e9e2cf'); r.band(0, 120, '#d6ccb0', '#e9e2cf');
+export function bank(r: R, t: number) {r.rect(0, 0, LW, LH, '#e9e2cf'); r.band(0, 120, '#d6ccb0', '#e9e2cf');
   r.rect(0, 116, LW, 8, '#b79b62'); for (const x of [10, 60, 140, 190]) {r.rect(x, 124, 16, 160, '#f7f2e4'); r.rect(x + 12, 124, 4, 160, '#d9cfb3'); r.rect(x - 3, 120, 22, 6, '#c9b37a'); r.rect(x - 3, 280, 22, 6, '#c9b37a');}
   r.disc(108, 200, 36, '#9aa3b5'); r.disc(108, 200, 30, '#c3cad8'); r.disc(108, 200, 8, '#6c7488');
   for (let i = 0; i < 6; i++) {const a = (i / 6) * Math.PI * 2 + t * 0.6; r.line(108, 200, 108 + Math.cos(a) * 26, 200 + Math.sin(a) * 26, '#6c7488');}
   r.rect(0, 286, LW, 44, '#7a5a3a'); r.rect(0, 284, LW, 4, '#b79b62');
   floorTiles(r, FLOOR + 1, '#b8ad92', '#c9bea2');}
-function vault(r: R, t: number) {r.rect(0, 0, LW, LH, '#2b2f45'); for (let y = 0; y < 300; y += 10) for (let x = (y / 10) % 2 ? 0 : 10; x < LW; x += 20) r.rect(x, y, 19, 9, '#32374f');
+export function vault(r: R, t: number) {r.rect(0, 0, LW, LH, '#2b2f45'); for (let y = 0; y < 300; y += 10) for (let x = (y / 10) % 2 ? 0 : 10; x < LW; x += 20) r.rect(x, y, 19, 9, '#32374f');
   r.band(0, 80, '#1d2033', '#2b2f45'); floorTiles(r, FLOOR + 1, '#23263a', '#292d44');
   for (let i = 0; i < 4; i++) {const x = 14 + i * 56; r.rect(x, 300, 22, 30, '#3a3f5a'); r.rect(x + 2, 296, 18, 5, '#e6a82e');}}
-function billboard(r: R, t: number) {r.band(0, 300, '#070d26', '#1a2556'); stars(r, t, 70, 90);
+export function billboard(r: R, t: number) {r.band(0, 300, '#070d26', '#1a2556'); stars(r, t, 70, 90);
   skyline(r, FLOOR, '#121a3e', '#ffd76a', 31, 60, 230, 0.28);
   r.rect(14, 92, 188, 178, INK); r.rect(16, 94, 184, 174, '#2d3a6e'); r.rect(20, 98, 176, 166, '#0b1230');
   for (let y = 98; y < 264; y += 3) r.rect(20, y, 176, 1, '#0e1638');
   r.rect(60, 270, 6, 60, '#2a2f4a'); r.rect(150, 270, 6, 60, '#2a2f4a');
   floorTiles(r, FLOOR + 1, '#1a2040', '#20284c');}
-function beach(r: R, t: number) {r.band(0, 120, '#3a2a6e', '#ff7a6b'); r.band(120, 230, '#ff7a6b', '#ffcf7a');
+export function beach(r: R, t: number) {r.band(0, 120, '#3a2a6e', '#ff7a6b'); r.band(120, 230, '#ff7a6b', '#ffcf7a');
   r.disc(108, 230, 26, '#fff0b0'); r.rect(0, 230, LW, 60, '#2a6fa0'); r.band(230, 290, '#3b7fc0', '#1f4f80');
   for (let i = 0; i < 14; i++) {const y = 236 + i * 4, w = 30 - i; r.rect(108 - w / 2 + Math.sin(t * 2 + i) * 3, y, w, 1, '#fff0b0');}
   r.band(290, LH, '#f2d39a', '#e2b874');
   r.rect(176, 200, 5, 100, '#7a5236'); for (let i = 0; i < 5; i++) {const a = -2.4 + i * 0.6 + Math.sin(t) * 0.05; r.line(178, 200, 178 + Math.cos(a) * 26, 200 + Math.sin(a) * 14 + 8, '#2f8f4a');}
   r.rect(30, 318, 34, 3, '#ff5d6c'); r.line(30, 318, 22, 330, '#7a5236'); r.line(64, 318, 70, 330, '#7a5236');}
-function sunrise(r: R, t: number) {r.band(0, 160, '#7fc8ff', '#ffd6a6'); r.band(160, 280, '#ffd6a6', '#ffb27a'); r.disc(60, 250, 22, '#fff4c4');
+export function sunrise(r: R, t: number) {r.band(0, 160, '#7fc8ff', '#ffd6a6'); r.band(160, 280, '#ffd6a6', '#ffb27a'); r.disc(60, 250, 22, '#fff4c4');
   skyline(r, 300, '#7d6a9a', '#ffe6a0', 41, 40, 120, 0.05); skyline(r, 312, '#5d4f7a', '#ffe6a0', 47, 20, 70, 0.03);
   floorTiles(r, 312, '#9a8fb0', '#a79cbd'); r.rect(0, FLOOR + 2, LW, 2, '#7d7298');
   r.rect(130, 312, 56, 4, '#8a5a32'); r.rect(134, 316, 3, 14, '#5b3b22'); r.rect(180, 316, 3, 14, '#5b3b22');
   r.rect(30, 240, 6, 90, '#6a4a34'); r.disc(33, 228, 20, '#3fa060'); r.disc(24, 238, 12, '#4fb872'); r.disc(44, 236, 12, '#2f8f4a');}
-function night(r: R, t: number) {r.band(0, LH, '#050a1c', '#121c44'); stars(r, t, 110, 384); r.disc(160, 80, 12, '#fff4d0'); r.disc(165, 76, 10, '#121c44');}
+export function night(r: R, t: number) {r.band(0, LH, '#050a1c', '#121c44'); stars(r, t, 110, 384); r.disc(160, 80, 12, '#fff4d0'); r.disc(165, 76, 10, '#121c44');}
 
 // ---------------- world per scene ----------------
 function paint(r: R, k: number, t: number, inEnd: boolean, et: number) {
