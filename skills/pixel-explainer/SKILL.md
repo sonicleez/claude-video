@@ -66,3 +66,19 @@ If Chrome is preinstalled, export `REMOTION_BROWSER_EXECUTABLE=/path/to/chrome-h
 | librosa (pip) | beat tracking | ISC |
 
 The submodules are pinned references, not copies; update with `git submodule update --remote vendor/<name>`.
+
+## Dialogue skit (PixelfxSkit)
+
+A short skit in the "Khi X đi …" format: a title card, a meter that moves after each line, captions with the
+speaker's name, and pixelfx emotions over the characters. The cast is pixelfx's stock HERO (src/core/actor.js)
+recoloured per role (`ROLES` in `remotion/src/PixelfxSkit.tsx`: `boss` suit + sunglasses, `hr` long hair, `hero`
+stock), drawn at 2x so pixelfx's status sheets fit them; all of it shares one 135 x 240 raster (x8).
+
+```bash
+python3 "${SKILL_DIR}/scripts/make_skit.py" "${SKILL_DIR}/examples/tong-tai-phong-van.json"
+```
+
+Spec fields: `cast` (role → name, ITERA voice_id, settings), `lines` (who, say with optional [audio tags],
+meter after the line, fx `{on, name}` with name confused | stunned | charmed | rage | pow), `pos`, `behindDesk`,
+`title`, `meterLabel`, `meter0`, `endTop`, `endBig`, `music`. Write an original script: borrow a format,
+not another creator's lines.

@@ -1,0 +1,100 @@
+{
+ "id": "tong-tai-phong-van",
+ "title": "Khi Tổng tài đi phỏng vấn xin việc 💀",
+ "meterLabel": "TỈ LỆ ĐẬU",
+ "meter0": 70,
+ "cast": {
+  "boss": {
+   "name": "TỔNG TÀI",
+   "voice_id": "XBDAUT8ybuJTTCoOLSUj",
+   "settings": {
+    "stability": 0.25,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "hr": {
+   "name": "CHỊ TUYỂN DỤNG",
+   "voice_id": "CQAD6iKxS73fEAGjSwt5",
+   "settings": {
+    "stability": 0.2,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.04
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "boss",
+   "say": "[confidently] Chào cô. Tôi là người quyết đoán, giàu có… và rất đẹp trai.",
+   "meter": 88
+  },
+  {
+   "who": "hr",
+   "say": "[politely] Dạ… điểm yếu của anh là gì ạ?"
+  },
+  {
+   "who": "boss",
+   "say": "[calmly] Tôi hơi… thích mua đứt công ty, khi không vừa ý.",
+   "meter": 50,
+   "fx": {
+    "on": "hr",
+    "name": "confused"
+   }
+  },
+  {
+   "who": "boss",
+   "say": "[calmly] Với lại tôi chỉ đi làm… khi có trực thăng đưa đón.",
+   "meter": 22,
+   "fx": {
+    "on": "hr",
+    "name": "confused"
+   }
+  },
+  {
+   "who": "boss",
+   "say": "[confidently] À, và lương tôi không dưới… một tỷ một ngày.",
+   "meter": 3,
+   "fx": {
+    "on": "hr",
+    "name": "stunned"
+   }
+  },
+  {
+   "who": "hr",
+   "say": "[nervously] Dạ… công ty em không đủ khả năng trả đâu ạ.",
+   "fx": {
+    "on": "hr",
+    "name": "stunned"
+   }
+  },
+  {
+   "who": "boss",
+   "say": "[smugly] Không sao. Tôi vừa mua lại công ty này rồi.",
+   "meter": 100,
+   "fx": {
+    "on": "boss",
+    "name": "pow"
+   }
+  },
+  {
+   "who": "boss",
+   "say": "[confidently] Từ mai… cô lên làm giám đốc.",
+   "fx": {
+    "on": "hr",
+    "name": "charmed"
+   }
+  }
+ ],
+ "endTop": "Đừng bao giờ từ chối…",
+ "endBig": "TỔNG TÀI 😎",
+ "pos": {
+  "boss": 34,
+  "hr": 94
+ },
+ "behindDesk": [
+  "hr"
+ ]
+}

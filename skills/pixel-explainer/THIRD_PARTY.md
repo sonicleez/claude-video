@@ -7,3 +7,7 @@
   - `vendor/video-shotcraft` — Apache-2.0
   - `vendor/lemo-opuscar` — mixed licenses incl. CC-BY-NC-4.0 parts; check its `LICENSES/` and `REUSE.toml` before commercial use.
 - **librosa** (installed via pip) — ISC.
+
+- `remotion/src/PixelfxSkit.tsx` embeds the stock HERO sprite rows from pixelfx `src/core/actor.js` (MIT), with
+  recoloured variants; `remotion/public/fx/pixel/{confused,stunned,charmed,rage,cartoon-pow,poof,coin-drop}.png` are
+  sprite sheets exported from pixelfx with `node tools/sheets.mjs` (MIT, see LICENSE-pixelfx-MIT.txt).

@@ -2,6 +2,7 @@ import {Composition} from 'remotion';
 import {FPS, W, H} from './brand';
 import {StickExplainer, exDuration} from './StickExplainer';
 import {PixelExplainer} from './PixelExplainer';
+import {PixelfxSkit, fxSkitDuration} from './PixelfxSkit';
 const SAMPLE = {scenes: [{start: 0, voiceStart: 0, voiceDur: 1}], endStart: 9, total: 10};
 export const RemotionRoot = () => (
   <>
@@ -9,5 +10,7 @@ export const RemotionRoot = () => (
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="StickExplainer" component={StickExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+    <Composition id="PixelfxSkit" component={PixelfxSkit as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={{} as any} calculateMetadata={({props}) => ({durationInFrames: fxSkitDuration(props as any)})} />
   </>
 );
