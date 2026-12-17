@@ -66,11 +66,12 @@ function garage(r: R, t: number) {r.rect(0, 0, LW, LH, '#2a2d3f'); r.band(0, 120
   r.rect(98, 126, 20, 6, '#c7cbe0'); r.disc(108, 134, 24, '#ffe9a0', 0.12); r.rect(100, 132, 16, 2, '#fff3c4');
   r.rect(0, 320, LW, LH - 320, '#3a3d4c'); for (let i = 0; i < 6; i++) r.disc(30 + rnd(i) * 160, 345 + rnd(i + 9) * 30, 4 + rnd(i + 3) * 5, '#33364a');
   r.rect(4, 250, 14, 70, '#4a4f6a'); for (let i = 0; i < 4; i++) r.rect(6, 258 + i * 15, 10, 4, ['#ff5d6c', '#ffd34d', '#4aa9ff', '#3fe08f'][i]);}
-function gasStation(r: R, t: number) {streetNight(r, t);
-  r.rect(4, 150, 120, 8, INK); r.rect(5, 151, 118, 6, '#ffd34d'); r.rect(5, 157, 118, 2, '#d99a12'); r.rect(14, 158, 5, 150, '#c7cbe0'); r.rect(110, 158, 5, 150, '#c7cbe0');
-  r.disc(64, 162, 40, '#fff3b0', 0.08);
-  const x = 64, y = 308; r.rect(x - 11, y - 52, 22, 52, INK); r.rect(x - 10, y - 51, 20, 50, '#ff5d6c'); r.rect(x - 7, y - 47, 14, 11, '#0b1230');
-  r.rect(x - 6, y - 45, 12, 2, '#5df0ff', Math.sin(t * 4) > 0 ? 1 : 0.5); r.rect(x - 6, y - 41, 8, 2, '#5df0ff'); r.rect(x - 7, y - 30, 14, 3, '#ffffff'); r.rect(x + 10, y - 40, 4, 2, INK); r.rect(x + 13, y - 40, 2, 22, INK);}
+function gasStation(r: R, t: number, mirror = false) {streetNight(r, t);
+  const rr = mirror ? ({rect: (x: number, y: number, w: number, h: number, c: string, a?: number) => r.rect(LW - x - w, y, w, h, c, a), disc: (x: number, y: number, d: number, c: string, a?: number) => r.disc(LW - x, y, d, c, a)} as any as R) : r;
+  rr.rect(4, 150, 120, 8, INK); rr.rect(5, 151, 118, 6, '#ffd34d'); rr.rect(5, 157, 118, 2, '#d99a12'); rr.rect(14, 158, 5, 150, '#c7cbe0'); rr.rect(110, 158, 5, 150, '#c7cbe0');
+  rr.disc(64, 162, 40, '#fff3b0', 0.08);
+  const x = 64, y = 308; rr.rect(x - 11, y - 52, 22, 52, INK); rr.rect(x - 10, y - 51, 20, 50, '#ff5d6c'); rr.rect(x - 7, y - 47, 14, 11, '#0b1230');
+  rr.rect(x - 6, y - 45, 12, 2, '#5df0ff', Math.sin(t * 4) > 0 ? 1 : 0.5); rr.rect(x - 6, y - 41, 8, 2, '#5df0ff'); rr.rect(x - 7, y - 30, 14, 3, '#ffffff'); rr.rect(x + 10, y - 40, 4, 2, INK); rr.rect(x + 13, y - 40, 2, 22, INK);}
 function iceberg(r: R, t: number) {r.band(0, 200, '#0b1a44', '#1e3f7a'); stars(r, t, 40, 120);
   const bob = Math.sin(t * 1.5) * 1.5;
   for (let j = 0; j < 40; j++) {const w = 8 + j * 1.6; r.rect(108 - w / 2 + (j % 3), 160 + j + bob, w, 1, j < 4 ? '#ffffff' : '#dff4ff');}
@@ -80,25 +81,25 @@ function iceberg(r: R, t: number) {r.band(0, 200, '#0b1a44', '#1e3f7a'); stars(r
 
 function paint(r: R, k: number, t: number, inEnd: boolean, et: number) {
   if (inEnd) {night(r, et); return;}
-  const H_ = (o: Partial<Parameters<typeof drawChar>[1]>) => drawChar(r, {who: 'hung', x: 40, y: SIDE, t, st: 'idle', face: 'smile', sc: CS, ...o} as any);
-  const L_ = (o: Partial<Parameters<typeof drawChar>[1]>) => drawChar(r, {who: 'lan', x: 176, y: SIDE, t, st: 'idle', face: 'smile', sc: CS, flip: true, ...o} as any);
+  const H_ = (o: Partial<Parameters<typeof drawChar>[1]>) => drawChar(r, {who: 'hung', x: 176, y: SIDE, t, st: 'idle', face: 'smile', sc: CS, flip: true, ...o} as any);
+  const L_ = (o: Partial<Parameters<typeof drawChar>[1]>) => drawChar(r, {who: 'lan', x: 40, y: SIDE, t, st: 'idle', face: 'smile', sc: CS, ...o} as any);
   switch (k) {
     case 0: {streetNight(r, t, 0); H_({st: t > 4 ? 'point' : 'idle'}); L_({st: t > 2.4 ? 'wave' : 'idle'});
-      car(r, 58, LANE, RED, {t});
-      const tx = interpolate(t, [0, 2], [300, 160], clamp); car(r, tx, LANE, TAXI, {t, taxi: true, flip: true, roll: t < 2 ? tx : 0, lights: true}); break;}
-    case 1: {streetNight(r, t); H_({st: t > 3.5 && t < 6 ? 'cheer' : 'idle'}); L_({st: t > 6 ? 'coin' : 'idle'}); piggy(r, 150, SIDE - 2);
-      car(r, 64, LANE, RED, {t}); break;}
-    case 2: {gasStation(r, t); H_({x: 100, st: t > 5 ? 'shrug' : 'idle', flip: true, face: t > 5 ? 'o' : 'smile'}); L_({x: 186, st: t > 2 ? 'wave' : 'idle'});
-      car(r, 62, LANE, RED, {t}); car(r, interpolate(t, [0, 3], [320, 170], clamp), LANE + 4, TAXI, {t, taxi: true, flip: true, roll: t * 10, lights: true});
+      car(r, 158, LANE, RED, {t, flip: true});
+      const tx = interpolate(t, [0, 2], [-90, 56], clamp); car(r, tx, LANE, TAXI, {t, taxi: true, roll: t < 2 ? tx : 0, lights: true}); break;}
+    case 1: {streetNight(r, t); H_({st: t > 3.5 && t < 6 ? 'cheer' : 'idle'}); L_({st: t > 6 ? 'coin' : 'idle'}); piggy(r, 66, SIDE - 2);
+      car(r, 152, LANE, RED, {t, flip: true}); break;}
+    case 2: {gasStation(r, t, true); H_({x: 116, st: t > 5 ? 'shrug' : 'idle', flip: false, face: t > 5 ? 'o' : 'smile'}); L_({x: 30, st: t > 2 ? 'wave' : 'idle'});
+      car(r, 154, LANE, RED, {t, flip: true}); car(r, interpolate(t, [0, 3], [-110, 46], clamp), LANE + 4, TAXI, {t, taxi: true, roll: t * 10, lights: true});
       if (t > 6) {const p = prog(t, 6, 0.4); r.rect(0, 0, LW, LH, '#0b1a44', 0.85 * p); if (p > 0.6) iceberg(r, t);} break;}
     case 3: {garage(r, t); car(r, 100, 344, RED, {t, sc: 1.6}); H_({x: 184, y: 330, st: t > 6 ? 'shrug' : 'think', flip: true, face: t > 6 ? 'o' : 'flat'}); break;}
     case 4: {showroom(r, t); car(r, 120, 366, RED, {t, sc: 1.6}); H_({x: 34, y: 330, st: t < 2 ? 'cheer' : t > 5.5 ? 'sad' : 'idle', face: t > 5.5 ? 'sad' : t > 2 ? 'o' : 'smile'}); break;}
     case 5: {bank(r, t); piggy(r, 160, 328); L_({x: 132, y: 330, st: t > 1 && t < 5 ? 'coin' : t >= 5 ? 'cheer' : 'idle', flip: false}); break;}
     case 6: {vault(r, t);
       coinStack(r, 60, 300, Math.round(64 * prog(t, 0.4, 0.9))); coinStack(r, 108, 300, Math.round(60 * prog(t, 1.2, 0.9))); coinStack(r, 156, 300, Math.round(45 * prog(t, 2.0, 0.9)));
-      H_({x: 26, y: 340, st: t > 4.5 ? 'sad' : 'idle', face: t > 4.5 ? 'sad' : 'o'}); L_({x: 194, y: 340, st: t > 6 ? 'cheer' : 'idle'}); break;}
-    case 7: {billboard(r, t); H_({x: 30, y: 344, st: t > 4 ? 'sad' : 'idle', face: t > 4 ? 'sad' : 'smile'}); L_({x: 188, y: 344, st: t > 4 ? 'cheer' : 'idle'}); break;}
-    case 8: {streetDay(r, t); H_({x: 44, st: t < 3 ? 'think' : 'point'}); L_({x: 178, st: t > 4 ? 'wave' : 'idle'});
+      H_({x: 194, y: 340, st: t > 4.5 ? 'sad' : 'idle', face: t > 4.5 ? 'sad' : 'o'}); L_({x: 22, y: 340, st: t > 6 ? 'cheer' : 'idle'}); break;}
+    case 7: {billboard(r, t); H_({x: 152, y: 352, st: t > 4 ? 'sad' : 'idle', face: t > 4 ? 'sad' : 'smile'}); L_({x: 64, y: 352, st: t > 4 ? 'cheer' : 'idle'}); break;}
+    case 8: {streetDay(r, t); H_({x: 172, st: t < 3 ? 'think' : 'point'}); L_({x: 44, st: t > 4 ? 'wave' : 'idle'});
       car(r, interpolate(t, [0, 9], [-40, 250], clamp), LANE, RED, {t, roll: t * 10}); break;}
     case 9: {streetNight(r, t, 90); car(r, interpolate(t, [0, 10], [50, 150], clamp), LANE, RED, {t, roll: t * 14, lights: true});
       if (t > 7) for (let i = 0; i < 70; i++) {const x = (rnd(i) * LW + t * 40) % LW, y = (rnd(i + 7) * LH + t * 260) % LH; r.rect(x, y, 0.6, 5, '#9fc3ff', 0.6);}
@@ -108,7 +109,7 @@ function paint(r: R, k: number, t: number, inEnd: boolean, et: number) {
     case 11: {streetDay(r, t); L_({x: 40, st: t > 5 ? 'wave' : 'point', flip: false});
       car(r, interpolate(t, [0, 2.4], [320, 160], clamp), LANE, TAXI, {t, taxi: true, flip: true, roll: t * 8});
       if (t > 4) car(r, interpolate(t, [4, 6], [-60, 60], clamp), LANE - 2, TEAL, {t, roll: t * 8}); break;}
-    case 12: {sunrise(r, t); car(r, 160, 360, RED, {t}); H_({x: 60, y: 330, st: t > 6 ? 'wave' : 'think'}); L_({x: 110, y: 330, st: t > 6 ? 'wave' : 'idle', flip: false}); break;}
+    case 12: {sunrise(r, t); car(r, 160, 360, RED, {t}); H_({x: 112, y: 330, st: t > 6 ? 'wave' : 'think', flip: false}); L_({x: 56, y: 330, st: t > 6 ? 'wave' : 'idle'}); break;}
   }
 }
 const World: React.FC<{k: number; t: number; inEnd: boolean; et: number}> = ({k, t, inEnd, et}) => {
@@ -195,8 +196,8 @@ const Overlay: React.FC<{k: number; t: number}> = ({k, t}) => {
       <Txt t={t} at={2.0} x={L(156)} y={L(300 - 45 - 16)} size={38} color="#ffb0b8">lãi 169</Txt>
       <Num t={t} at={2.6} to={634e6} y={360} size={130} color={C.red} sign="= " />
       <Txt t={t} at={3.4} y={460} size={44} color="#ffffff">cho 36.000 km trong 5 năm</Txt>
-      <Pill t={t} at={4.6} x={300} y={600} color={RED.body} text="Xe: ≈17.600 đ/km" size={44} />
-      <Pill t={t} at={5.2} x={790} y={600} color={TAXI.body} dark text="Taxi: 15.000 đ/km" size={44} />
+      <Pill t={t} at={4.6} x={790} y={600} color={RED.body} text="Xe: ≈17.600 đ/km" size={44} />
+      <Pill t={t} at={5.2} x={290} y={600} color={TAXI.body} dark text="Taxi: 15.000 đ/km" size={44} />
       <Txt t={t} at={6.4} y={720} size={56} color={C.lan}>Đi taxi rẻ hơn ≈94 triệu</Txt>
     </>);
     case 7: return (<>
