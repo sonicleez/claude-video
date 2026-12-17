@@ -53,10 +53,12 @@ export const rnd = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758
 // ---------------- character rig ----------------
 export type St = 'idle' | 'walk' | 'cheer' | 'shrug' | 'sad' | 'point' | 'coin' | 'think' | 'wave' | 'relax';
 export type Face = 'smile' | 'o' | 'sad' | 'flat';
-export type Who = 'lan' | 'hung' | 'dad';
+export type Who = 'lan' | 'hung' | 'dad' | 'boy' | 'girl';
 const PALS = {
   lan: {shirt: '#3fe08f', shade: '#22a866', low: '#2f7d5b', shoe: '#ff6b8a', hair: '#4a2a1c', hl: '#7a4630'},
   hung: {shirt: '#4aa9ff', shade: '#2f74c6', low: '#2c2f4a', shoe: '#e9eefc', hair: '#1d1a26', hl: '#3d3858'},
+  boy: {shirt: '#f4f6ff', shade: '#c3c9e2', low: '#2c3a6e', shoe: '#2a2236', hair: '#1d1a26', hl: '#3d3858'},
+  girl: {shirt: '#f4f6ff', shade: '#c3c9e2', low: '#2c3a6e', shoe: '#ff6b8a', hair: '#3a2216', hl: '#6a4030'},
   dad: {shirt: '#a0643a', shade: '#7a4728', low: '#3a3346', shoe: '#2a2236', hair: '#9a97a8', hl: '#d8d5e2'},
 };
 const SKIN = '#f3c49d', SKIN2 = '#d99c78';
@@ -77,6 +79,7 @@ class Buf {
 export type CharOpt = {who: Who; x: number; y?: number; t: number; st: St; face?: Face; old?: boolean; flip?: boolean; hold?: 'bags' | 'tea' | null; dim?: number; sc?: number};
 export function drawChar(r: R, o: CharOpt) {
   const P = PALS[o.who], b = new Buf(), cx = 22, fy = 72, t = o.t;
+  const G = o.who === 'lan' || o.who === 'girl', B = o.who === 'hung' || o.who === 'boy', KID = o.who === 'boy' || o.who === 'girl';
   let jump = 0, bob = 0, headDy = 0, slump = 0;
   let hipL = -0.08, kneeL = 0, hipR = 0.08, kneeR = 0;
   let shL = -0.18, elL = -0.05, shR = 0.18, elR = 0.05;
@@ -98,18 +101,19 @@ export function drawChar(r: R, o: CharOpt) {
   const hipY = fy - 20 + slump, shY = hipY - 15 + slump + (o.st === 'idle' ? breathe : 0), hy = shY - 9 + headDy;
   const hair = o.old ? '#b9b6c6' : P.hair, hl = o.old ? '#e4e1ec' : P.hl;
   // back hair
-  if (o.who === 'lan') b.rect(cx - 9, hy - 2, 18, shY - hy + 6, hair);
+  if (G) b.rect(cx - 9, hy - 2, 18, shY - hy + 6, hair);
   // legs
   const leg = (sx: number, hipA: number, kneeA: number) => {
-    const [kx, ky] = b.limb(cx + sx, hipY, hipA, 10, 4, o.who === 'lan' ? SKIN : P.low);
-    const [fx, fy2] = b.limb(kx, ky, hipA + kneeA, 9, 4, o.who === 'lan' ? SKIN : P.low);
+    const [kx, ky] = b.limb(cx + sx, hipY, hipA, 10, 4, G ? SKIN : P.low);
+    const [fx, fy2] = b.limb(kx, ky, hipA + kneeA, 9, 4, G ? SKIN : P.low);
     b.rect(Math.round(fx) - 2 + (sx > 0 ? 1 : 0), Math.round(fy2) - 1, 5, 3, P.shoe);
   };
   leg(-3, hipL, kneeL); leg(3, hipR, kneeR);
   // torso
   b.rect(cx - 6, shY, 12, hipY - shY + 1, P.shirt); b.rect(cx + 3, shY + 1, 3, hipY - shY, P.shade);
   b.rect(cx - 2, shY, 4, 2, SKIN);
-  if (o.who === 'lan') {for (let j = 0; j < 7; j++) b.rect(cx - 6 - Math.floor(j / 2), hipY - 1 + j, 12 + 2 * Math.floor(j / 2), 1, j > 4 ? P.shade : P.low);}
+  if (KID) {b.rect(cx - 4, shY, 8, 2, '#ff3b4a'); b.rect(cx - 1, shY + 2, 2, 4, '#ff3b4a');}
+  if (G) {for (let j = 0; j < 7; j++) b.rect(cx - 6 - Math.floor(j / 2), hipY - 1 + j, 12 + 2 * Math.floor(j / 2), 1, j > 4 ? P.shade : P.low);}
   else {b.rect(cx - 6, hipY - 1, 12, 2, '#5b3b22'); b.px(cx, hipY - 1, '#e8c060');}
   // arms
   const arm = (sx: number, sa: number, ea: number, back = false) => {
@@ -126,13 +130,13 @@ export function drawChar(r: R, o: CharOpt) {
   b.disc(cx, hy, 8, SKIN); b.rect(cx + 4, hy + 2, 3, 4, SKIN2);
   // hair front
   b.disc(cx, hy - 1, 9, hair, (x, y) => y < -2 || (Math.abs(x) >= 8 && y < 2));
-  if (o.who === 'hung') {b.px(cx - 4, hy - 11, hair); b.px(cx - 3, hy - 11, hair); b.px(cx + 1, hy - 12, hair); b.px(cx + 2, hy - 11, hair); b.px(cx + 5, hy - 10, hair);
+  if (B) {b.px(cx - 4, hy - 11, hair); b.px(cx - 3, hy - 11, hair); b.px(cx + 1, hy - 12, hair); b.px(cx + 2, hy - 11, hair); b.px(cx + 5, hy - 10, hair);
     b.rect(cx - 7, hy - 3, 9, 1, hair);}
-  else if (o.who === 'lan') {b.rect(cx - 7, hy - 3, 6, 2, hair); b.rect(cx + 2, hy - 3, 5, 1, hair); b.rect(cx + 4, hy - 7, 3, 3, '#ff6b8a');}
+  else if (G) {b.rect(cx - 7, hy - 3, 6, 2, hair); b.rect(cx + 2, hy - 3, 5, 1, hair); b.rect(cx + 4, hy - 7, 3, 3, '#ff6b8a');}
   else {b.rect(cx - 8, hy - 3, 5, 1, hair); b.rect(cx - 2, hy - 9, 1, 3, '#7d7a8c');}
   b.rect(cx - 4, hy - 8, 3, 1, hl); b.px(cx - 5, hy - 7, hl);
   // face
-  const blink = (t + (o.who === 'lan' ? 0 : 1.3)) % 3.4 < 0.13;
+  const blink = (t + (G ? 0 : 1.3)) % 3.4 < 0.13;
   for (const ex of [cx - 4, cx + 2]) {if (blink) b.rect(ex, hy + 2, 2, 1, INK); else {b.rect(ex, hy, 2, 3, INK); b.px(ex, hy, '#ffffff');}}
   const f = o.face ?? 'smile', my = hy + 5;
   if (f === 'smile') {b.px(cx - 2, my, INK); b.rect(cx - 1, my + 1, 3, 1, INK); b.px(cx + 2, my, INK);}
@@ -140,7 +144,7 @@ export function drawChar(r: R, o: CharOpt) {
   if (f === 'sad') {b.px(cx - 2, my + 1, INK); b.rect(cx - 1, my, 3, 1, INK); b.px(cx + 2, my + 1, INK);}
   if (f === 'flat') b.rect(cx - 1, my + 1, 3, 1, INK);
   if (o.who === 'dad') {b.rect(cx - 3, hy + 4, 7, 1, '#6b6878'); b.px(cx - 3, hy + 5, '#6b6878'); b.px(cx + 3, hy + 5, '#6b6878'); b.rect(cx - 5, hy - 1, 4, 1, INK); b.rect(cx + 1, hy - 1, 4, 1, INK);}
-  if (o.who === 'lan' || (f === 'smile' && o.who !== 'dad')) {b.px(cx - 6, hy + 4, '#ff8fa8'); b.px(cx + 5, hy + 4, '#ff8fa8');}
+  if (G || (f === 'smile' && o.who !== 'dad')) {b.px(cx - 6, hy + 4, '#ff8fa8'); b.px(cx + 5, hy + 4, '#ff8fa8');}
   const sc = o.sc ?? 1, gy = o.y ?? FLOOR;
   const sw = Math.max(5, 11 - jump) * sc;          // shadow
   r.rect(o.x - sw, gy + 1, sw * 2, 1, '#000000', 0.35);

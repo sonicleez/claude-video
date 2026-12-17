@@ -103,3 +103,7 @@ Raster detail (update): PixelExplainer's raster is now 540x960 (SS = 2.5), shown
 (character scale). Characters are outlined, EPX-upscaled twice (4x) and resampled, so sc 1.5 gives bigger, smooth people.
 OtoTaxiExplainer now has 13 scenes (hook, setup, fuel illusion/iceberg, 3 cost layers, cost per km, 400 km, break-even,
 1.500 km, car-loan trap, taxi + rental combo, 3 checks); car() takes `sc`.
+
+SchoolExplainer: "Trường công hay trường tư 10 triệu/tháng: 12 năm ai lợi hơn?" (13 scenes, public/private school sets,
+school bus, classroom, 12-year bar chart, income-share meters). Characters gained school kids: who 'boy' | 'girl'
+(white uniform, red scarf; use sc 1.0 next to parents at 1.5). Spec: examples/truong-cong-hay-tu.json.

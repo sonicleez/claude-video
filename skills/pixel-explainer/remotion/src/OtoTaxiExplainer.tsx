@@ -24,7 +24,7 @@ const Num: React.FC<{t: number; at: number; to: number; x?: number; y: number; s
 
 const TAXI = {body: '#ffc928', shade: '#d99a12'}, RED = {body: '#ff4f5e', shade: '#c22f45'}, TEAL = {body: '#3fd0c0', shade: '#249c90'};
 // side-view pixel car in local units (64 x 34), anchored at its centre-bottom (x, y), scaled by sc
-function car(r: R, x: number, y: number, col: {body: string; shade: string}, o: {t: number; flip?: boolean; taxi?: boolean; roll?: number; lights?: boolean; sc?: number}) {
+export function car(r: R, x: number, y: number, col: {body: string; shade: string}, o: {t: number; flip?: boolean; taxi?: boolean; roll?: number; lights?: boolean; sc?: number}) {
   const sc = o.sc ?? 1.4, f = !!o.flip;
   const R_ = (u: number, v: number, w: number, h: number, c: string, a = 1) => r.rect(f ? x - (u + w - 32) * sc : x + (u - 32) * sc, y + v * sc, w * sc, h * sc, c, a);
   const D = (u: number, v: number, rad: number, c: string) => r.disc(f ? x - (u - 32) * sc : x + (u - 32) * sc, y + v * sc, rad * sc, c);
@@ -43,12 +43,12 @@ function car(r: R, x: number, y: number, col: {body: string; shade: string}, o: 
   for (const wx of [14, 50]) {D(wx, -5, 6, INK); D(wx, -5, 5, '#2f3346'); D(wx, -5, 2.5, '#c7cbe0');
     const a = -(o.roll ?? 0) * 0.5; D(wx + Math.cos(a) * 3.5, -5 + Math.sin(a) * 3.5, 1, '#8a90a8');}
 }
-function streetNight(r: R, t: number, speed = 0) {r.band(0, 290, '#070d26', '#22265a'); stars(r, t, 60, 130);
+export function streetNight(r: R, t: number, speed = 0) {r.band(0, 290, '#070d26', '#22265a'); stars(r, t, 60, 130);
   skyline(r, 280, '#151b44', '#ffd76a', 5, 50, 170, 0.3); skyline(r, 292, '#0f1433', '#ff9de2', 13, 20, 80, 0.18);
   r.rect(0, 290, LW, 20, '#3a3550'); for (let x = 0; x < LW; x += 18) r.rect(x, 290, 1, 20, '#4a4466'); r.rect(0, 308, LW, 3, '#5a5478');
   r.band(311, LH, '#2a2940', '#17172a'); const off = (t * speed) % 32; for (let x = -32; x < LW + 32; x += 32) r.rect(x - off, 362, 16, 2, '#ffd76a');
   for (const lx of [10, 206]) {r.rect(lx, 200, 2, 108, '#2a2540'); r.rect(lx - 6, 196, 14, 4, '#2a2540'); r.disc(lx + 1, 210, 14, '#ffd76a', 0.1); r.rect(lx - 3, 200, 8, 2, '#fff3c4');}}
-function streetDay(r: R, t: number) {r.band(0, 200, '#7fc8ff', '#ffe0b8'); r.disc(170, 60, 16, '#fff4c4');
+export function streetDay(r: R, t: number) {r.band(0, 200, '#7fc8ff', '#ffe0b8'); r.disc(170, 60, 16, '#fff4c4');
   for (let i = 0; i < 3; i++) {const cx = ((i * 80 + t * 6) % 260) - 30; r.disc(cx, 40 + i * 22, 8, '#ffffff'); r.disc(cx + 9, 38 + i * 22, 10, '#ffffff'); r.disc(cx + 19, 41 + i * 22, 7, '#ffffff');}
   skyline(r, 280, '#9fb3d9', '#ffffff', 41, 50, 160, 0.05); skyline(r, 292, '#7d8fbf', '#ffffff', 47, 20, 80, 0.03);
   r.rect(0, 290, LW, 20, '#c9c3d8'); for (let x = 0; x < LW; x += 18) r.rect(x, 290, 1, 20, '#b3adc6'); r.rect(0, 308, LW, 3, '#9a93b0');

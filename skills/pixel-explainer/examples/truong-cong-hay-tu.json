@@ -1,0 +1,35 @@
+{
+ "id": "truong-cong-hay-tu",
+ "template": "SchoolExplainer",
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  "[cheerfully] Trường công gần như không tốn học phí, còn trường tư mười triệu mỗi tháng, mười hai năm là một tỷ bốn trăm bốn mươi triệu? [curious] Nghe hợp lý… nhưng khi tính đủ hoá đơn thật, cả hai con số đều sai!",
+  "[cheerfully] Lan và Hùng cùng có con vào lớp một. Lan chọn trường công gần nhà. Hùng chọn trường tư mười triệu mỗi tháng, lớp ít người, học tiếng Anh từ sớm.",
+  "[playfully] Mở hoá đơn trường công của Lan: học phí bằng không, nhưng vẫn có tiền ăn bán trú chín triệu, đồng phục, sách vở, quỹ lớp ba triệu, và trung tâm tiếng Anh mười lăm triệu. Năm lớp một đã tốn hai mươi bảy triệu.",
+  "[cheerfully] Lên cấp hai thì học thêm, lên cấp ba thì ôn thi. Cộng trượt giá bốn phần trăm mỗi năm, mười hai năm trường công tốn khoảng năm trăm mười bốn triệu. Không hề miễn phí!",
+  "[curious] Còn trường tư của Hùng: năm đầu một trăm hai mươi triệu. Nhưng có hai chiếc thang máy ngầm. Một là lên cấp thì phí nhảy bậc. Hai là học phí tăng khoảng sáu phần trăm mỗi năm.",
+  "[excited] Đến lớp mười hai, mỗi năm đã gần hai trăm chín mươi triệu, khoảng hai mươi bốn triệu một tháng. Tổng mười hai năm: hai tỷ hai trăm bảy mươi triệu… chứ không phải một tỷ bốn!",
+  "[cheerfully] Phần chênh lệch là một tỷ bảy trăm sáu mươi triệu. Nếu mỗi tháng Lan gửi đều phần tiền này, lãi sáu phần trăm, đến khi con mười tám tuổi, sổ tiết kiệm có khoảng hai tỷ bốn trăm triệu. Đủ một suất du học, hay vốn mua căn nhà đầu đời.",
+  "[warmly] Nhưng đừng vội kết luận. Trường tư có lớp ít người, cô kèm sát hơn, con nói tiếng Anh mỗi ngày, và ít phải chạy đi học thêm buổi tối.",
+  "[serious] Còn trường công thì có cái bẫy riêng: sợ con thua bạn, bố mẹ đăng ký đủ thứ, tiếng Anh cao cấp, kỹ năng, gia sư. Tổng mười hai năm đội lên hơn tám trăm triệu, chưa kể hàng nghìn giờ đưa đón.",
+  "[serious] Cái bẫy lớn nhất là chiếc ví gia đình. Thu nhập ba mươi lăm triệu, tăng năm phần trăm mỗi năm. Năm lớp một, trường tư đã chiếm hai mươi chín phần trăm thu nhập. Đến lớp mười hai, gần bốn mươi phần trăm.",
+  "[cheerfully] Có một cách ở giữa: chín cộng ba. Chín năm cấp một và cấp hai học trường công tốt, đầu tư tiếng Anh. Ba năm cấp ba mới chuyển sang trường tư. Tổng mười hai năm chỉ khoảng một tỷ một trăm bốn mươi triệu.",
+  "[warmly] Quy tắc an toàn: tổng tiền học của các con không nên vượt hai mươi phần trăm thu nhập gia đình. Nếu vẫn dư để tích luỹ, trường tư rất đáng. Còn nếu phải gồng, trường công kèm tiếng Anh tốt sẽ nhẹ nhàng hơn nhiều.",
+  "[warmly] Điều con cần nhất không chỉ là ngôi trường đắt tiền, mà là bố mẹ đủ bình an tài chính để đồng hành suốt mười hai năm. [curious] Còn bạn, chọn trường công, trường tư, hay chín cộng ba? Bình luận cho mình biết nhé!"
+ ],
+ "notes": "Số liệu minh hoạ do tự tính (giả định, giá hôm nay). Trường công/năm: cấp 1 27 tr (bán trú 9 + đồng phục, sách, quỹ lớp 3 + tiếng Anh ngoài 15), cấp 2 35 tr, cấp 3 42 tr; trượt giá 4%/năm -> 12 năm 513,7 tr. Trường tư: năm đầu 120 tr (10 tr/tháng gồm ăn và phí khác), lên cấp 2 +12%, lên cấp 3 +12%, học phí tăng 6%/năm -> lớp 12: 285,7 tr/năm (23,8 tr/tháng), tổng 2.272,9 tr; ước tính nhẩm 10 tr x 12 tháng x 12 năm = 1.440 tr. Chênh lệch 1.759 tr; gửi phần chênh mỗi tháng lãi 6%/năm (nhập lãi tháng) -> 2.422,7 tr lúc con 18 tuổi; chia 1,04^12 -> ~1.513 tr sức mua hôm nay. Trường công 'full option' 40/55/70 tr theo cấp, trượt giá 4% -> 811,8 tr; quỹ chênh còn 2.024 tr. Thu nhập 35 tr/tháng tăng 5%/năm: trường tư chiếm 28,6% năm lớp 1, 39,8% năm lớp 12. Chiến lược 9+3: 9 năm công + 3 năm tư (lớp 10-12) = 1.136,7 tr.",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/truong/build",
+ "scale": 2
+}
