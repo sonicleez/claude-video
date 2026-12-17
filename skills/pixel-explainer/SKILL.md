@@ -95,3 +95,6 @@ not another creator's lines.
 Rendering detail: PixelExplainer's raster `R` is 2x the 216 x 384 logical grid (`SS = 2`, shown x2.5): shapes keep
 their 5 px blocks, while circles, dithered gradients and the characters (EPX-smoothed, re-outlined at 1 raster px)
 come out finer. `make_explainer.py` renders with `--crf 12 --x264-preset slow`.
+
+OtoTaxiExplainer: "500 triệu: mua ô tô hay đi taxi 5 năm?" in the same pixel world, with a side-view pixel car (`car()`, taxi variant),
+showroom, garage, night road and gas-pump settings. Spec: examples/oto-hay-taxi.json (notes hold the arithmetic).

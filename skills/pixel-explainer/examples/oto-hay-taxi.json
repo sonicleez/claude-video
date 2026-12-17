@@ -1,0 +1,19 @@
+{
+ "id": "oto-hay-taxi",
+ "template": "OtoTaxiExplainer",
+ "voice": {"name": "Minh Sơn (vui vẻ)", "voice_id": "ObhtJZSfI8Ps4i8lwyVx", "provider": "elevenlabs", "model_id": "eleven_v4", "language_code": "vi",
+  "voice_settings": {"stability": 0.12, "similarity_boost": 0.8, "style": 0.6, "speed": 1.06}},
+ "lines": [
+  "[cheerfully] Cầm năm trăm triệu trong tay: mua một chiếc ô tô… hay cứ đi taxi suốt năm năm? [curious] Cái nào lợi hơn?",
+  "[cheerfully] Hùng chọn mua xe năm trăm triệu. Nhưng xe mất giá nhanh lắm. Giả sử năm năm sau bán lại chỉ còn khoảng hai trăm bảy lăm triệu. Mất hai trăm hai lăm triệu!",
+  "[playfully] Chưa hết đâu. Mỗi năm còn bảo hiểm, đăng kiểm, phí đường, tiền gửi xe, bảo dưỡng… cộng lại chừng ba mươi tư triệu. Năm năm là một trăm bảy mươi triệu, chưa tính xăng.",
+  "[cheerfully] Còn Lan thì không mua xe. Lan gửi năm trăm triệu vào ngân hàng, lãi sáu phần trăm một năm. Năm năm sau, tiền lãi khoảng một trăm sáu mươi chín triệu.",
+  "[curious] Vậy là trước khi lăn bánh cây số nào, chiếc xe của Hùng đã tốn khoảng năm trăm sáu mươi tư triệu, tính cả tiền lãi bỏ lỡ.",
+  "[cheerfully] Nhưng mỗi cây số thì khác nhau: xe nhà chỉ tốn khoảng một nghìn bảy trăm đồng tiền xăng, còn taxi khoảng mười lăm nghìn một cây số.",
+  "[excited] Nếu mỗi tháng chỉ đi năm trăm cây số, Lan đi taxi hết bốn trăm năm mươi triệu, còn Hùng tốn hơn sáu trăm triệu. Taxi lợi hơn!",
+  "[excited] Nhưng nếu chạy một nghìn năm trăm cây số mỗi tháng, taxi đội lên một tỷ ba trăm năm mươi triệu. Lúc này mua xe lại lợi hơn nhiều!",
+  "[warmly] Điểm hoà vốn là khoảng bảy trăm cây số mỗi tháng, tầm hai mươi ba cây số mỗi ngày. [cheerfully] Vậy nên hãy đếm số cây số mình đi… rồi mới quyết định nhé!"
+ ],
+ "notes": "Số liệu minh hoạ do tự tính, giả định: giá xe lăn bánh 500 tr; bán lại sau 5 năm ~55% = 275 tr -> mất giá 225 tr. Chi phí cố định/năm: bảo hiểm + đăng kiểm + phí đường bộ 9 tr, gửi xe 1,5 tr/tháng = 18 tr, bảo dưỡng 7 tr -> 34 tr/năm -> 170 tr/5 năm. Lãi bỏ lỡ: 500 tr x (1,06^5 - 1) = 169 tr. Tổng cố định xe = 225 + 170 + 169 = 564 tr. Xăng 7 L/100 km x 25.000 đ = 1.750 đ/km; taxi giả định 15.000 đ/km. 500 km/tháng x 60 tháng = 30.000 km: xe 564 + 52,5 = 616,5 tr; taxi 450 tr. 1.500 km/tháng = 90.000 km: xe 564 + 157,5 = 721,5 tr; taxi 1.350 tr. Hoà vốn: 564 tr / (15.000 - 1.750) = 42.566 km / 60 = ~709 km/tháng ~ 23,6 km/ngày. Chưa tính lạm phát, chi phí sửa chữa lớn, phạt nguội; lãi Lan tính trên cả 500 tr (thực tế tiền taxi rút dần nên lãi thấp hơn chút).",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/oto/build"
+}
