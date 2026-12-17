@@ -19,7 +19,7 @@ const rgb = (hex: string) => {
   cache.set(hex, v); return v;
 };
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
-export const SS = 2.5, RWW = LW * SS, RHH = LH * SS;   // raster 540x960: shown at exactly 2x on 1080x1920, finer circles, dither and outlines
+export const SS = 5, RWW = LW * SS, RHH = LH * SS;   // raster 1080x1920: one raster px per output px, finest circles, dither and outlines
 export class R {
   d = new Uint32Array(RWW * RHH);
   set(X: number, Y: number, c: string, a = 1) {
@@ -144,13 +144,7 @@ export function drawChar(r: R, o: CharOpt) {
   const sc = o.sc ?? 1, gy = o.y ?? FLOOR;
   const sw = Math.max(5, 11 - jump) * sc;          // shadow
   r.rect(o.x - sw, gy + 1, sw * 2, 1, '#000000', 0.35);
-  // outline the logical buffer, then EPX twice (4x) for round curves, then resample to the raster size
-  const out = b.c.slice();
-  for (let y = 0; y < b.h; y++) for (let x = 0; x < b.w; x++) {
-    if (b.c[y * b.w + x]) continue;
-    const n = (dx: number, dy: number) => {const X = x + dx, Y = y + dy; return X >= 0 && Y >= 0 && X < b.w && Y < b.h && b.c[Y * b.w + X];};
-    if (n(1, 0) || n(-1, 0) || n(0, 1) || n(0, -1)) out[y * b.w + x] = INK;
-  }
+  // EPX three times (8x) for round curves, resample to the raster size, then draw a thin outline
   const epx = (src: (string | null)[], w: number, h: number) => {
     const at = (x: number, y: number) => (x < 0 || y < 0 || x >= w || y >= h ? null : src[y * w + x]);
     const W2 = w * 2, up: (string | null)[] = new Array(W2 * h * 2).fill(null);
@@ -163,11 +157,20 @@ export function drawChar(r: R, o: CharOpt) {
     }
     return up;
   };
-  const W4 = b.w * 4, H4 = b.h * 4, up4 = epx(epx(out, b.w, b.h), b.w * 2, b.h * 2);
+  const W4 = b.w * 8, H4 = b.h * 8, up4 = epx(epx(epx(b.c, b.w, b.h), b.w * 2, b.h * 2), b.w * 4, b.h * 4);   // 8x, fill only
   const k = SS * sc, TW = Math.round(b.w * k), TH = Math.round(b.h * k), ratio = W4 / TW;
   const X0 = Math.round(o.x * SS - cx * k), Y0 = Math.round(gy * SS - (fy + jump + bob) * k), a = o.dim ?? 1;
+  const img: (string | null)[] = new Array(TW * TH).fill(null);
   for (let y = 0; y < TH; y++) {const sy = Math.min(H4 - 1, Math.floor((y + 0.5) * ratio));
-    for (let x = 0; x < TW; x++) {const c = up4[sy * W4 + Math.min(W4 - 1, Math.floor((x + 0.5) * ratio))]; if (c) r.set(X0 + (o.flip ? TW - 1 - x : x), Y0 + y, c, a);}}
+    for (let x = 0; x < TW; x++) img[y * TW + x] = up4[sy * W4 + Math.min(W4 - 1, Math.floor((x + 0.5) * ratio))];}
+  const OL = Math.max(2, Math.round(k * 0.45));                // thin, even outline drawn at output resolution
+  for (let y = -OL; y < TH + OL; y++) for (let x = -OL; x < TW + OL; x++) {
+    let c = x >= 0 && y >= 0 && x < TW && y < TH ? img[y * TW + x] : null;
+    if (!c) {let hit = false;
+      for (let j = -OL; j <= OL && !hit; j++) {const yy = y + j; if (yy < 0 || yy >= TH) continue;
+        for (let i = -OL; i <= OL; i++) {const xx = x + i; if (xx >= 0 && xx < TW && i * i + j * j <= OL * OL + 1 && img[yy * TW + xx]) {hit = true; break;}}}
+      if (hit) c = INK;}
+    if (c) r.set(X0 + (o.flip ? TW - 1 - x : x), Y0 + y, c, a);}
 }
 
 // ---------------- props ----------------

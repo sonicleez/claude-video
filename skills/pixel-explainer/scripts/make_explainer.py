@@ -66,7 +66,7 @@ if "--skip-render" in sys.argv: print("props + mix ready:", work); sys.exit(0)
 rem = os.path.join(SKILL, "remotion")
 if not os.path.isdir(os.path.join(rem, "node_modules")): sh("npm", "install", "--prefix", rem, "--no-audit", "--no-fund")
 silent = f"{work}/silent.mp4"
-subprocess.run(["npx", "remotion", "render", "src/index.ts", spec.get("template", "PixelExplainer"), silent, f"--props={work}/props.json", "--crf=12", "--x264-preset=slow", "--log=error"], cwd=rem, check=True)
+subprocess.run(["npx", "remotion", "render", "src/index.ts", spec.get("template", "PixelExplainer"), silent, f"--props={work}/props.json", "--crf=12", "--x264-preset=slow", "--log=error"] + ([f"--scale={spec['scale']}"] if spec.get("scale") else []), cwd=rem, check=True)
 out = f"{work}/{sid}.mp4"
 sh("ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", f"{work}/mix.m4a", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out)
 print("DONE", out, f"{dur(out):.1f}s")

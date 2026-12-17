@@ -30,5 +30,6 @@
   "[warmly] Trước khi mua xe, hãy kiểm tra ba điều: số cây số ba tháng gần nhất, tiền nuôi xe và trả góp không quá hai mươi phần trăm thu nhập, và quỹ dự phòng ít nhất sáu tháng. [curious] Còn bạn, chọn sau vô lăng hay ghế sau taxi? Bình luận cho mình biết nhé!"
  ],
  "notes": "Số liệu minh hoạ do tự tính (giả định). Xe lăn bánh 500 tr; đi 600 km/tháng = 36.000 km/5 năm. Lớp 1 nuôi xe/tháng: gửi xe 1,5 tr; bảo hiểm + phí đường + đăng kiểm 0,8 tr; bảo dưỡng + rửa xe + cầu đường 0,65 tr; xăng 600 km x 7 L/100 km x 25.000 = 1,05 tr -> 4,0 tr/tháng -> 240 tr. Lớp 2 mất giá: bán lại 55% = 275 tr -> 225 tr. Lớp 3 lãi bỏ lỡ: 500 x (1,06^5 - 1) = 169 tr. Tổng 634 tr / 36.000 km = ~17.600 đ/km; taxi giả định 15.000 đ/km -> 540 tr (rẻ hơn ~94 tr). Phần cố định (không tính xăng) = 2,95 tr x 60 + 225 + 169 = 571 tr. 400 km/tháng: 571 + 24.000 x 1.750 = 613 tr -> ~25.500 đ/km; taxi 360 tr (rẻ hơn 253 tr). Hoà vốn: 571 tr / (15.000 - 1.750) = 43.094 km -> ~718 km/tháng (~24 km/ngày); có chỗ đậu miễn phí: (571 - 90)/13.250 = 36.302 km -> ~605 km/tháng. 1.500 km/tháng: 571 + 90.000 x 1.750 = 728,5 tr -> ~8.100 đ/km; taxi 1,35 tỷ (xe lợi hơn ~621 tr). Vay 250 tr/60 tháng, 9,5%/năm, trả đều: ~5,25 tr/tháng, tổng lãi ~65 tr; + 4 tr nuôi xe = ~9,25 tr/tháng. Chưa tính lạm phát, sửa chữa lớn, phạt nguội; lãi của Lan tính trên cả 500 tr.",
- "work": "/tmp/claude-0/s/671570575431/scratchpad/oto/build"
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/oto/build",
+ "scale": 2
 }
