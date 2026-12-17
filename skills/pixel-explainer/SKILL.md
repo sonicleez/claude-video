@@ -98,3 +98,8 @@ come out finer. `make_explainer.py` renders with `--crf 12 --x264-preset slow`.
 
 OtoTaxiExplainer: "500 triệu: mua ô tô hay đi taxi 5 năm?" in the same pixel world, with a side-view pixel car (`car()`, taxi variant),
 showroom, garage, night road and gas-pump settings. Spec: examples/oto-hay-taxi.json (notes hold the arithmetic).
+
+Raster detail (update): PixelExplainer's raster is now 540x960 (SS = 2.5), shown at exactly 2x, and drawChar takes `sc`
+(character scale). Characters are outlined, EPX-upscaled twice (4x) and resampled, so sc 1.5 gives bigger, smooth people.
+OtoTaxiExplainer now has 13 scenes (hook, setup, fuel illusion/iceberg, 3 cost layers, cost per km, 400 km, break-even,
+1.500 km, car-loan trap, taxi + rental combo, 3 checks); car() takes `sc`.

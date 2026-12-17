@@ -1,19 +1,34 @@
 {
  "id": "oto-hay-taxi",
  "template": "OtoTaxiExplainer",
- "voice": {"name": "Minh Sơn (vui vẻ)", "voice_id": "ObhtJZSfI8Ps4i8lwyVx", "provider": "elevenlabs", "model_id": "eleven_v4", "language_code": "vi",
-  "voice_settings": {"stability": 0.12, "similarity_boost": 0.8, "style": 0.6, "speed": 1.06}},
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
  "lines": [
-  "[cheerfully] Cầm năm trăm triệu trong tay: mua một chiếc ô tô… hay cứ đi taxi suốt năm năm? [curious] Cái nào lợi hơn?",
-  "[cheerfully] Hùng chọn mua xe năm trăm triệu. Nhưng xe mất giá nhanh lắm. Giả sử năm năm sau bán lại chỉ còn khoảng hai trăm bảy lăm triệu. Mất hai trăm hai lăm triệu!",
-  "[playfully] Chưa hết đâu. Mỗi năm còn bảo hiểm, đăng kiểm, phí đường, tiền gửi xe, bảo dưỡng… cộng lại chừng ba mươi tư triệu. Năm năm là một trăm bảy mươi triệu, chưa tính xăng.",
-  "[cheerfully] Còn Lan thì không mua xe. Lan gửi năm trăm triệu vào ngân hàng, lãi sáu phần trăm một năm. Năm năm sau, tiền lãi khoảng một trăm sáu mươi chín triệu.",
-  "[curious] Vậy là trước khi lăn bánh cây số nào, chiếc xe của Hùng đã tốn khoảng năm trăm sáu mươi tư triệu, tính cả tiền lãi bỏ lỡ.",
-  "[cheerfully] Nhưng mỗi cây số thì khác nhau: xe nhà chỉ tốn khoảng một nghìn bảy trăm đồng tiền xăng, còn taxi khoảng mười lăm nghìn một cây số.",
-  "[excited] Nếu mỗi tháng chỉ đi năm trăm cây số, Lan đi taxi hết bốn trăm năm mươi triệu, còn Hùng tốn hơn sáu trăm triệu. Taxi lợi hơn!",
-  "[excited] Nhưng nếu chạy một nghìn năm trăm cây số mỗi tháng, taxi đội lên một tỷ ba trăm năm mươi triệu. Lúc này mua xe lại lợi hơn nhiều!",
-  "[warmly] Điểm hoà vốn là khoảng bảy trăm cây số mỗi tháng, tầm hai mươi ba cây số mỗi ngày. [cheerfully] Vậy nên hãy đếm số cây số mình đi… rồi mới quyết định nhé!"
+  "[cheerfully] Có năm trăm triệu: mua ô tô… hay gửi ngân hàng rồi đi taxi? Nhiều người nghĩ xe nhà chỉ tốn ít tiền xăng. [curious] Nhưng nếu mỗi ngày chỉ chạy hai mươi cây số, mỗi cây số xe nhà có thể còn đắt hơn cả taxi!",
+  "[cheerfully] Thử đặt Hùng và Lan cùng vạch xuất phát: cùng có năm trăm triệu, cùng đi sáu trăm cây số mỗi tháng. Hùng mua một chiếc xe mới. Lan gửi tiết kiệm lãi sáu phần trăm, cần đi đâu thì gọi taxi, giả định mười lăm nghìn một cây số.",
+  "[playfully] Nhìn qua thì Lan tốn chín triệu tiền taxi mỗi tháng, còn Hùng chỉ đổ khoảng một triệu tiền xăng. Tưởng Hùng thắng chắc… [curious] nhưng xăng chỉ là phần nổi của tảng băng.",
+  "[cheerfully] Lớp thứ nhất: tiền nuôi xe. Gửi xe một triệu rưỡi, bảo hiểm, phí đường và đăng kiểm tám trăm nghìn, bảo dưỡng, rửa xe, cầu đường thêm sáu trăm rưỡi, cộng tiền xăng. Mỗi tháng khoảng bốn triệu, năm năm là hai trăm bốn mươi triệu.",
+  "[serious] Lớp thứ hai: xe mất giá. Giả sử năm năm sau bán lại còn năm mươi lăm phần trăm, tức hai trăm bảy lăm triệu. Hùng mất hai trăm hai lăm triệu, dù xe chỉ nằm im trong hầm.",
+  "[cheerfully] Lớp thứ ba: tiền lãi bỏ lỡ. Nếu để năm trăm triệu trong ngân hàng, lãi sáu phần trăm, năm năm sau sinh ra khoảng một trăm sáu mươi chín triệu.",
+  "[excited] Cộng cả ba lớp: sáu trăm ba mươi tư triệu cho ba mươi sáu nghìn cây số. Mỗi cây số xe nhà tốn khoảng mười bảy nghìn rưỡi… đắt hơn taxi!",
+  "[curious] Nếu chỉ đi bốn trăm cây số mỗi tháng, chở nhà đi chơi cuối tuần, mỗi cây số xe nhà đội lên khoảng hai mươi lăm nghìn. Đi taxi rẻ hơn tới hơn hai trăm năm mươi triệu.",
+  "[cheerfully] Điểm hoà vốn nằm ở khoảng bảy trăm hai mươi cây số mỗi tháng, tầm hai mươi bốn cây số mỗi ngày. Nếu nhà có sẵn chỗ đậu miễn phí, mốc này lùi về khoảng sáu trăm cây số.",
+  "[excited] Còn nếu chạy một nghìn năm trăm cây số mỗi tháng, mỗi cây số xe nhà chỉ còn khoảng tám nghìn. Taxi đội lên một tỷ ba trăm năm mươi triệu. Lúc này mua xe lợi hơn hơn sáu trăm triệu! Chưa kể những đêm mưa, hay lúc con ốm cần đi viện gấp.",
+  "[serious] Nhưng cái bẫy lớn nhất là vay để mua xe. Có hai trăm rưỡi, vay thêm hai trăm rưỡi trong năm năm, lãi chín phẩy năm phần trăm: mỗi tháng trả ngân hàng hơn năm triệu, cộng bốn triệu nuôi xe, là hơn chín triệu mỗi tháng.",
+  "[cheerfully] Nếu đi dưới bảy trăm cây số, có một cách khôn hơn: đi taxi trong phố, còn dịp lễ Tết thì thuê xe tự lái. Vẫn giữ được tiền, mà cả nhà vẫn có xe về quê.",
+  "[warmly] Trước khi mua xe, hãy kiểm tra ba điều: số cây số ba tháng gần nhất, tiền nuôi xe và trả góp không quá hai mươi phần trăm thu nhập, và quỹ dự phòng ít nhất sáu tháng. [curious] Còn bạn, chọn sau vô lăng hay ghế sau taxi? Bình luận cho mình biết nhé!"
  ],
- "notes": "Số liệu minh hoạ do tự tính, giả định: giá xe lăn bánh 500 tr; bán lại sau 5 năm ~55% = 275 tr -> mất giá 225 tr. Chi phí cố định/năm: bảo hiểm + đăng kiểm + phí đường bộ 9 tr, gửi xe 1,5 tr/tháng = 18 tr, bảo dưỡng 7 tr -> 34 tr/năm -> 170 tr/5 năm. Lãi bỏ lỡ: 500 tr x (1,06^5 - 1) = 169 tr. Tổng cố định xe = 225 + 170 + 169 = 564 tr. Xăng 7 L/100 km x 25.000 đ = 1.750 đ/km; taxi giả định 15.000 đ/km. 500 km/tháng x 60 tháng = 30.000 km: xe 564 + 52,5 = 616,5 tr; taxi 450 tr. 1.500 km/tháng = 90.000 km: xe 564 + 157,5 = 721,5 tr; taxi 1.350 tr. Hoà vốn: 564 tr / (15.000 - 1.750) = 42.566 km / 60 = ~709 km/tháng ~ 23,6 km/ngày. Chưa tính lạm phát, chi phí sửa chữa lớn, phạt nguội; lãi Lan tính trên cả 500 tr (thực tế tiền taxi rút dần nên lãi thấp hơn chút).",
+ "notes": "Số liệu minh hoạ do tự tính (giả định). Xe lăn bánh 500 tr; đi 600 km/tháng = 36.000 km/5 năm. Lớp 1 nuôi xe/tháng: gửi xe 1,5 tr; bảo hiểm + phí đường + đăng kiểm 0,8 tr; bảo dưỡng + rửa xe + cầu đường 0,65 tr; xăng 600 km x 7 L/100 km x 25.000 = 1,05 tr -> 4,0 tr/tháng -> 240 tr. Lớp 2 mất giá: bán lại 55% = 275 tr -> 225 tr. Lớp 3 lãi bỏ lỡ: 500 x (1,06^5 - 1) = 169 tr. Tổng 634 tr / 36.000 km = ~17.600 đ/km; taxi giả định 15.000 đ/km -> 540 tr (rẻ hơn ~94 tr). Phần cố định (không tính xăng) = 2,95 tr x 60 + 225 + 169 = 571 tr. 400 km/tháng: 571 + 24.000 x 1.750 = 613 tr -> ~25.500 đ/km; taxi 360 tr (rẻ hơn 253 tr). Hoà vốn: 571 tr / (15.000 - 1.750) = 43.094 km -> ~718 km/tháng (~24 km/ngày); có chỗ đậu miễn phí: (571 - 90)/13.250 = 36.302 km -> ~605 km/tháng. 1.500 km/tháng: 571 + 90.000 x 1.750 = 728,5 tr -> ~8.100 đ/km; taxi 1,35 tỷ (xe lợi hơn ~621 tr). Vay 250 tr/60 tháng, 9,5%/năm, trả đều: ~5,25 tr/tháng, tổng lãi ~65 tr; + 4 tr nuôi xe = ~9,25 tr/tháng. Chưa tính lạm phát, sửa chữa lớn, phạt nguội; lãi của Lan tính trên cả 500 tr.",
  "work": "/tmp/claude-0/s/671570575431/scratchpad/oto/build"
 }
