@@ -60,13 +60,13 @@ function showroom(r: R, t: number) {r.rect(0, 0, LW, LH, '#e9edf6'); r.band(0, 9
   r.rect(0, 238, LW, 4, '#7d8bb8'); r.band(242, LH, '#f4f6fb', '#d7dce9'); for (let y = 250; y < LH; y += 10) r.rect(0, y, LW, 1, '#c9cfde');
   for (const sx of [80, 150]) for (let j = 0; j < 340; j++) r.rect(sx - j * 0.12, j, 1 + j * 0.24, 1, '#fffbe6', 0.14);
   r.disc(120, 372, 46, '#ffffff', 0.5);}
-function garage(r: R, t: number) {r.rect(0, 0, LW, LH, '#2a2d3f'); r.band(0, 120, '#1c1e2c', '#2a2d3f');
+export function garage(r: R, t: number) {r.rect(0, 0, LW, LH, '#2a2d3f'); r.band(0, 120, '#1c1e2c', '#2a2d3f');
   for (let y = 40; y < 300; y += 6) r.rect(0, y, LW, 1, '#33374d');
   r.rect(20, 150, 176, 170, INK); r.rect(22, 152, 172, 168, '#3d4260'); for (let y = 156; y < 318; y += 8) r.rect(24, y, 168, 2, '#4a5074');
   r.rect(98, 126, 20, 6, '#c7cbe0'); r.disc(108, 134, 24, '#ffe9a0', 0.12); r.rect(100, 132, 16, 2, '#fff3c4');
   r.rect(0, 320, LW, LH - 320, '#3a3d4c'); for (let i = 0; i < 6; i++) r.disc(30 + rnd(i) * 160, 345 + rnd(i + 9) * 30, 4 + rnd(i + 3) * 5, '#33364a');
   r.rect(4, 250, 14, 70, '#4a4f6a'); for (let i = 0; i < 4; i++) r.rect(6, 258 + i * 15, 10, 4, ['#ff5d6c', '#ffd34d', '#4aa9ff', '#3fe08f'][i]);}
-function gasStation(r: R, t: number, mirror = false) {streetNight(r, t);
+export function gasStation(r: R, t: number, mirror = false) {streetNight(r, t);
   const rr = mirror ? ({rect: (x: number, y: number, w: number, h: number, c: string, a?: number) => r.rect(LW - x - w, y, w, h, c, a), disc: (x: number, y: number, d: number, c: string, a?: number) => r.disc(LW - x, y, d, c, a)} as any as R) : r;
   rr.rect(4, 150, 120, 8, INK); rr.rect(5, 151, 118, 6, '#ffd34d'); rr.rect(5, 157, 118, 2, '#d99a12'); rr.rect(14, 158, 5, 150, '#c7cbe0'); rr.rect(110, 158, 5, 150, '#c7cbe0');
   rr.disc(64, 162, 40, '#fff3b0', 0.08);

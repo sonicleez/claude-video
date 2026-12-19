@@ -1,0 +1,37 @@
+{
+ "id": "xe-xang-hay-xe-dien",
+ "template": "XeMayExplainer",
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  "[cheerfully] Hùng vừa bỏ hai mươi bốn triệu mua một chiếc xe số chạy xăng. Lan chỉ bỏ hai mươi triệu mua một chiếc xe máy điện thuê pin, còn khoe: mua đã rẻ hơn, đi lại chẳng tốn tiền xăng! [curious] Hùng hỏi lại: thế tiền thuê pin, tiền đổi pin, rồi tiền xe mất giá thì sao?",
+  "[cheerfully] Hai người quyết định tính đủ chi phí trong năm năm, cùng đi ba mươi cây số mỗi ngày. Hai mức giá trên là giá lăn bánh giả định. Lan đặt cọc thêm năm trăm nghìn tiền pin, được hoàn lại khi hết hợp đồng. Chưa chạy cây số nào, Lan đã lợi bốn triệu.",
+  "[cheerfully] Nhưng Hùng vẫn tự tin, vì xe số rất tiết kiệm xăng: khoảng một phẩy bảy hai lít cho một trăm cây số. Với giá xăng giả định mười chín nghìn đồng một lít, mỗi tháng Hùng tốn gần ba trăm nghìn tiền xăng.",
+  "[playfully] Có điều, cứ mỗi một nghìn cây số, Hùng lại thay một chai dầu máy giá một trăm hai mươi nghìn. Năm năm chạy năm mươi tư nghìn bảy trăm năm mươi cây số, là năm mươi tư lần thay dầu, hết sáu triệu tư trăm tám mươi nghìn. Cộng xăng và dầu, khoảng bốn trăm linh bảy nghìn mỗi tháng. Năm năm hơn hai mươi tư triệu, còn nhiều hơn cả giá chiếc xe!",
+  "[curious] Còn Lan không cần đổ xăng, cũng chẳng thay dầu, nhưng lại có một hoá đơn mà Hùng không có: tiền thuê pin. Giả sử một trăm bảy mươi lăm nghìn mỗi tháng, đổi pin chín nghìn một lượt. Mỗi viên pin đi khoảng bốn mươi lăm cây số, nên mỗi tháng cần chừng hai mươi lượt đổi.",
+  "[excited] Nhưng Lan có lợi thế: giả sử mười chín tháng đầu được miễn phí tối đa hai mươi lượt đổi pin mỗi tháng. Lúc này Lan chỉ tốn khoảng một trăm bảy mươi tám nghìn mỗi tháng, rẻ hơn Hùng hai trăm ba mươi nghìn!",
+  "[serious] Rồi lịch lật sang tháng thứ hai mươi. Ưu đãi kết thúc, Lan phải trả mọi lượt đổi pin. Chi phí tăng lên khoảng ba trăm năm mươi tám nghìn, gần gấp đôi. Xe vẫn vậy, quãng đường vẫn vậy, chỉ có hoá đơn thay đổi. Lan vẫn rẻ hơn, nhưng chỉ còn chừng năm mươi nghìn mỗi tháng.",
+  "[cheerfully] Cộng đủ sáu mươi tháng: Lan trả mười triệu rưỡi tiền thuê pin và khoảng bảy triệu rưỡi tiền đổi pin, tổng mười tám triệu. Hùng tốn gần mười tám triệu tiền xăng, cộng sáu triệu rưỡi tiền dầu. Lan tiết kiệm gần sáu triệu tư tiền vận hành.",
+  "[cheerfully] Cộng thêm giá xe, Hùng chi khoảng bốn mươi tám triệu tư, còn Lan khoảng ba mươi tám triệu. Mô hình này chưa tính rửa xe, lốp, phanh và sửa chữa bất thường ở cả hai bên.",
+  "[playfully] Nhưng Hùng còn một quân bài: giá bán lại. Năm năm sau, giả sử Hùng bán xe được bảy triệu rưỡi, còn Lan chỉ được bốn triệu rưỡi. Hùng lấy lại nhiều hơn ba triệu.",
+  "[excited] Trừ tiền bán xe, chi phí sở hữu của Hùng còn khoảng bốn mươi triệu chín, của Lan khoảng ba mươi ba triệu rưỡi. Lan vẫn tiết kiệm hơn hơn bảy triệu tư. Nhưng nếu Hùng thay dầu mỗi hai nghìn cây số, khoảng cách sẽ giảm hơn ba triệu.",
+  "[curious] Còn nếu chỉ đi làm gần nhà, mười cây số mỗi ngày thì sao? Hùng đổ xăng ít hơn, thay dầu ít hơn. Còn tiền thuê pin của Lan vẫn đều đặn mỗi tháng, dù đi nhiều hay ít. Kết quả đảo ngược: xe xăng rẻ hơn khoảng ba triệu tám.",
+  "[excited] Ngược lại, nếu đi sáu mươi cây số mỗi ngày, xe điện có thể rẻ hơn gần hai mươi mốt triệu. [serious] Nhưng một viên pin chỉ đi chừng bốn mươi lăm cây số, nên phải có trạm đổi pin tiện đường. Tiết kiệm tiền là một chuyện, đủ pin để đi hết hành trình lại là chuyện khác.",
+  "[cheerfully] Vậy ranh giới ở đâu? Với các giả định hôm nay, điểm hoà vốn là khoảng mười bảy cây số mỗi ngày. Đi ít hơn, xe xăng có thể kinh tế hơn. Đi nhiều hơn, xe điện phát huy lợi thế.",
+  "[warmly] Cả hai đều có lý. Với xe xăng, tiền xăng và dầu chủ yếu phát sinh khi bạn chạy. Với xe điện thuê pin, có một khoản phí cố định mỗi tháng, dù đi nhiều hay ít. Chiếc xe tiết kiệm nhất không phải xe có nhiên liệu rẻ nhất, mà là xe hợp với nhu cầu của bạn nhất.",
+  "[curious] Còn bạn, mỗi ngày đi bao nhiêu cây số? Nếu có hai mươi bốn triệu, bạn chọn xe xăng hay xe điện? Bình luận cho mình biết nhé!"
+ ],
+ "notes": "Theo mạch video tham khảo; tự tính lại với cùng giả định (minh hoạ). Đi 30 km/ngày x 365 x 5 = 54.750 km. Xe xăng: lăn bánh 24 tr; 1,72 L/100 km x 19.056 đ/L = 327,8 đ/km -> xăng 17,945 tr (299k/tháng); dầu 120k mỗi 1.000 km: 54 lần = 6,48 tr (108k/tháng); bán lại 7,5 tr -> sở hữu 40,925 tr. Xe điện thuê pin: lăn bánh 20 tr, cọc pin 0,5 tr (hoàn lại); thuê pin 175k x 60 = 10,5 tr; đổi pin 9k/lượt, 45 km/pin -> 20,28 lượt/tháng; giả định 19 tháng đầu miễn phí tối đa 20 lượt/tháng -> 177,5k/tháng, sau đó 357,5k/tháng; tiền đổi pin 7,53 tr; bán lại 4,5 tr -> sở hữu 33,53 tr. Chênh 7,395 tr. Thay dầu mỗi 2.000 km: chênh còn 4,155 tr. 10 km/ngày: xăng 24,642 tr, điện 28,494 tr (xăng rẻ hơn 3,852 tr). 60 km/ngày: xăng 65,47 tr, điện 44,48 tr (điện rẻ hơn 20,99 tr). Hoà vốn ~16,8 km/ngày. Bỏ qua rửa xe, lốp, phanh, sửa chữa bất thường; giá và chính sách pin là giả định.",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref3/build"
+}

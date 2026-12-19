@@ -51,7 +51,7 @@ export class R {
 export const rnd = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x);};
 
 // ---------------- character rig ----------------
-export type St = 'idle' | 'walk' | 'cheer' | 'shrug' | 'sad' | 'point' | 'coin' | 'think' | 'wave' | 'relax';
+export type St = 'idle' | 'walk' | 'cheer' | 'shrug' | 'sad' | 'point' | 'coin' | 'think' | 'wave' | 'relax' | 'ride';
 export type Face = 'smile' | 'o' | 'sad' | 'flat';
 export type Who = 'lan' | 'hung' | 'dad' | 'boy' | 'girl';
 const PALS = {
@@ -76,7 +76,7 @@ class Buf {
     return [x1, y1];
   }
 }
-export type CharOpt = {who: Who; x: number; y?: number; t: number; st: St; face?: Face; old?: boolean; flip?: boolean; hold?: 'bags' | 'tea' | null; dim?: number; sc?: number};
+export type CharOpt = {who: Who; x: number; y?: number; t: number; st: St; face?: Face; old?: boolean; flip?: boolean; hold?: 'bags' | 'tea' | null; dim?: number; sc?: number; noShadow?: boolean};
 export function drawChar(r: R, o: CharOpt) {
   const P = PALS[o.who], b = new Buf(), cx = 22, fy = 72, t = o.t;
   const G = o.who === 'lan' || o.who === 'girl', B = o.who === 'hung' || o.who === 'boy', KID = o.who === 'boy' || o.who === 'girl';
@@ -96,6 +96,7 @@ export function drawChar(r: R, o: CharOpt) {
     case 'think': shR = 0.35; elR = -2.65; headDy = 0; break;
     case 'wave': shR = 2.5; elR = 0.5 * Math.sin(t * 11); break;
     case 'relax': shL = -2.35; elL = -1.6; shR = 2.35; elR = 1.6; break;
+    case 'ride': hipL = 1.5; kneeL = -1.5; hipR = 1.35; kneeR = -1.35; shL = 1.0; elL = 0.45; shR = 1.15; elR = 0.35; bob = Math.sin(t * 9) > 0.6 ? 1 : 0; break;
   }
   if (o.st === 'idle') bob = breathe;
   const hipY = fy - 20 + slump, shY = hipY - 15 + slump + (o.st === 'idle' ? breathe : 0), hy = shY - 9 + headDy;
@@ -147,7 +148,7 @@ export function drawChar(r: R, o: CharOpt) {
   if (G || (f === 'smile' && o.who !== 'dad')) {b.px(cx - 6, hy + 4, '#ff8fa8'); b.px(cx + 5, hy + 4, '#ff8fa8');}
   const sc = o.sc ?? 1, gy = o.y ?? FLOOR;
   const sw = Math.max(5, 11 - jump) * sc;          // shadow
-  r.rect(o.x - sw, gy + 1, sw * 2, 1, '#000000', 0.35);
+  if (!o.noShadow) r.rect(o.x - sw, gy + 1, sw * 2, 1, '#000000', 0.35);
   // EPX three times (8x) for round curves, resample to the raster size, then draw a thin outline
   const epx = (src: (string | null)[], w: number, h: number) => {
     const at = (x: number, y: number) => (x < 0 || y < 0 || x >= w || y >= h ? null : src[y * w + x]);
