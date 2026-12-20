@@ -1,7 +1,7 @@
 /**
  * SaleCityExplainer — "Mua 3 áo sale" told in the pixel city of XeMayExplainer (same sky, skyline, street,
- * calendar room, billboard, sunrise) with the Lan/Hùng character looks, named Minh (left, buys 3 shirts)
- * and Sơn (right, walks on). 8 scenes.
+ * calendar room, billboard, sunrise) with the Lan/Hùng character looks, named Lan (left, buys 3 shirts)
+ * and Hùng (right, walks on). 8 scenes.
  */
 import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
@@ -71,7 +71,7 @@ const Overlay: React.FC<{k: number; t: number}> = ({k, t}) => {
     case 0: return (<>
       <Txt t={t} at={0.2} y={190} size={78} color="#24366e">MUA 3 ÁO SALE</Txt>
       <Pill t={t} at={0.9} x={W / 2} y={340} color={C.red} text="Tiết kiệm 600K hay tiêu 600K?" size={48} />
-      <Name t={t} x={L(70)} y={L(205)} name="Minh" color={MINH} /><Name t={t} x={L(146)} y={L(205)} name="Sơn" color={SON} />
+      <Name t={t} x={L(70)} y={L(205)} name="Lan" color={MINH} /><Name t={t} x={L(146)} y={L(205)} name="Hùng" color={SON} />
     </>);
     case 1: return (<>
       <Txt t={t} at={0.1} x={L(108)} y={L(136)} size={58} color="#ffffff">SALE 50%</Txt>
@@ -80,19 +80,19 @@ const Overlay: React.FC<{k: number; t: number}> = ({k, t}) => {
       <Pill t={t} at={5.4} x={W / 2} y={520} color={C.gold} dark text="Cả hai đều CHƯA CẦN áo mới" size={44} />
     </>);
     case 2: return (<>
-      <Pill t={t} at={0.3} x={W / 2} y={260} color={C.red} text="Minh: Tiếc quá, mua luôn 3 chiếc!" size={42} />
+      <Pill t={t} at={0.3} x={W / 2} y={260} color={C.red} text="Lan: Tiếc quá, mua luôn 3 chiếc!" size={42} />
       <Row t={t} at={1.6} y={350} label="3 áo × 200K" val="600K" />
       <Pill t={t} at={3.6} x={W / 2} y={540} color="#1f8a55" text={'“Tiết kiệm” được 600K!'} size={50} />
     </>);
     case 3: return (<>
-      <Pill t={t} at={0.4} x={W / 2} y={300} color={SON} text="Sơn: Mình chưa cần" size={50} dark />
+      <Pill t={t} at={0.4} x={W / 2} y={300} color={SON} text="Hùng: Mình chưa cần" size={50} dark />
       <Txt t={t} at={1.4} y={420} size={56} color="#24366e">… rồi đi tiếp</Txt>
     </>);
     case 4: return (<>
       <Txt t={t} at={0.4} x={L(108)} y={L(80)} size={54} color="#ffffff">CUỐI THÁNG</Txt>
-      <Row t={t} at={1.2} y={L(108)} label="Ví Minh" val="−600K" valColor={RED} />
-      <Row t={t} at={3.4} y={L(108) + 120} label="Tủ Minh" val="+3 áo chưa cần" valColor={RED} />
-      <Row t={t} at={6.0} y={L(108) + 240} label="Ví Sơn" val="còn 600K ✓" valColor={GREEN} />
+      <Row t={t} at={1.2} y={L(108)} label="Ví Lan" val="−600K" valColor={RED} />
+      <Row t={t} at={3.4} y={L(108) + 120} label="Tủ Lan" val="+3 áo chưa cần" valColor={RED} />
+      <Row t={t} at={6.0} y={L(108) + 240} label="Ví Hùng" val="còn 600K ✓" valColor={GREEN} />
     </>);
     case 5: return (<>
       <Txt t={t} at={0.2} y={190} size={56}>GIẢM GIÁ CHỈ LÀ TIẾT KIỆM</Txt>
