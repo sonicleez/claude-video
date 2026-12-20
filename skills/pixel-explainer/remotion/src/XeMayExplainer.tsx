@@ -13,7 +13,7 @@ import {R, RWW, RHH, drawChar, LW, LH, INK, rnd, stars, skyline, billboard, sunr
 import {gasStation, garage} from './OtoTaxiExplainer';
 
 const K = 5, L = (v: number) => v * K;
-const CS = 1.5, BS = 1.7;                    // character scale, bike scale
+const CS = 1.0, BS = 1.15;                    // character scale, bike scale
 const ROAD = 352, SIDE = 300;
 const EV = {body: '#2fd3c0', shade: '#1f9c8e'}, GAS = {body: '#ff4f5e', shade: '#c22f45'};
 const LANC = EV.body, HUNGC = GAS.body;
