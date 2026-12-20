@@ -53,12 +53,13 @@ export const rnd = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758
 // ---------------- character rig ----------------
 export type St = 'idle' | 'walk' | 'cheer' | 'shrug' | 'sad' | 'point' | 'coin' | 'think' | 'wave' | 'relax' | 'ride';
 export type Face = 'smile' | 'o' | 'sad' | 'flat';
-export type Who = 'lan' | 'hung' | 'dad' | 'boy' | 'girl';
+export type Who = 'lan' | 'hung' | 'dad' | 'boy' | 'girl' | 'cam';
 const PALS = {
   lan: {shirt: '#3fe08f', shade: '#22a866', low: '#2f7d5b', shoe: '#ff6b8a', hair: '#4a2a1c', hl: '#7a4630'},
   hung: {shirt: '#4aa9ff', shade: '#2f74c6', low: '#2c2f4a', shoe: '#e9eefc', hair: '#1d1a26', hl: '#3d3858'},
   boy: {shirt: '#f4f6ff', shade: '#c3c9e2', low: '#2c3a6e', shoe: '#2a2236', hair: '#1d1a26', hl: '#3d3858'},
   girl: {shirt: '#f4f6ff', shade: '#c3c9e2', low: '#2c3a6e', shoe: '#ff6b8a', hair: '#3a2216', hl: '#6a4030'},
+  cam: {shirt: '#ff9a3c', shade: '#d9701c', low: '#2c2f4a', shoe: '#e9eefc', hair: '#3a2418', hl: '#6a4030'},
   dad: {shirt: '#a0643a', shade: '#7a4728', low: '#3a3346', shoe: '#2a2236', hair: '#9a97a8', hl: '#d8d5e2'},
 };
 const SKIN = '#f3c49d', SKIN2 = '#d99c78';
@@ -79,7 +80,7 @@ class Buf {
 export type CharOpt = {who: Who; x: number; y?: number; t: number; st: St; face?: Face; old?: boolean; flip?: boolean; hold?: 'bags' | 'tea' | null; dim?: number; sc?: number; noShadow?: boolean};
 export function drawChar(r: R, o: CharOpt) {
   const P = PALS[o.who], b = new Buf(), cx = 22, fy = 72, t = o.t;
-  const G = o.who === 'lan' || o.who === 'girl', B = o.who === 'hung' || o.who === 'boy', KID = o.who === 'boy' || o.who === 'girl';
+  const G = o.who === 'lan' || o.who === 'girl', B = o.who === 'hung' || o.who === 'boy' || o.who === 'cam', KID = o.who === 'boy' || o.who === 'girl';
   let jump = 0, bob = 0, headDy = 0, slump = 0;
   let hipL = -0.08, kneeL = 0, hipR = 0.08, kneeR = 0;
   let shL = -0.18, elL = -0.05, shR = 0.18, elR = 0.05;

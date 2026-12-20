@@ -6,6 +6,7 @@ import {HuiExplainer} from './HuiExplainer';
 import {OtoTaxiExplainer} from './OtoTaxiExplainer';
 import {SchoolExplainer} from './SchoolExplainer';
 import {XeMayExplainer} from './XeMayExplainer';
+import {SaleExplainer} from './SaleExplainer';
 import {PixelfxSkit, fxSkitDuration} from './PixelfxSkit';
 const SAMPLE = {scenes: [{start: 0, voiceStart: 0, voiceDur: 1}], endStart: 9, total: 10};
 export const RemotionRoot = () => (
@@ -21,6 +22,8 @@ export const RemotionRoot = () => (
     <Composition id="SchoolExplainer" component={SchoolExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="XeMayExplainer" component={XeMayExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+    <Composition id="SaleExplainer" component={SaleExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="PixelfxSkit" component={PixelfxSkit as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={{} as any} calculateMetadata={({props}) => ({durationInFrames: fxSkitDuration(props as any)})} />
