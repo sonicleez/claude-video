@@ -1,0 +1,29 @@
+{
+ "id": "minh-son-san-sale",
+ "template": "SaleCityExplainer",
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "lines": [
+  "[curious] Nhiều người không thiếu tiền vì lười… mà vì cứ tưởng mình đang tiết kiệm.",
+  "[cheerfully] Hai người cùng đi ngang một cửa hàng đang sale. Chiếc áo bốn trăm nghìn, giảm còn hai trăm nghìn. Cả hai đều chưa cần áo mới.",
+  "[excited] Thấy giảm một nửa, Minh tiếc quá, mua luôn ba chiếc… rồi mừng vì tiết kiệm được sáu trăm nghìn.",
+  "[calm] Còn Sơn thì nghĩ: mình chưa cần. Rồi đi tiếp.",
+  "[serious] Cuối tháng, ví của Minh vơi đi sáu trăm nghìn, trong tủ thêm ba chiếc áo chưa cần. Còn ví của Sơn… vẫn nguyên sáu trăm nghìn.",
+  "[serious] Giảm giá chỉ là tiết kiệm khi bạn vốn đã cần món đó. Không cần mà vẫn mua, thì đó là tiêu thêm tiền… chỉ vì tiếc món hời.",
+  "[curious] Lần sau, trước khi mua, hãy tự hỏi: nếu không giảm giá, mình có mua không?",
+  "[warmly] Gửi video này cho người bạn hay săn sale nhé. Biết đâu họ sẽ đổi cách tiết kiệm."
+ ],
+ "notes": "3 áo × 200k = 600k chi ra; 'tiết kiệm' trên giấy = 3 × (400k−200k) = 600k. Người thứ hai giữ 600k. Minh = người mua (trái, áo xanh lá); Sơn = đi tiếp (phải, áo xanh dương).",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref5/build"
+}

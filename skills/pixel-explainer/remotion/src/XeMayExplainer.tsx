@@ -64,7 +64,7 @@ const shift = (r: R, dx: number) => ({
   disc: (x: number, y: number, d: number, c: string, a?: number) => r.disc(x + dx, y, d, c, a),
   px: (x: number, y: number, c: string, a?: number) => r.px(x + dx, y, c, a),
 } as any as R);
-function cityRide(r: R, t: number, speed: number, day: boolean) {
+export function cityRide(r: R, t: number, speed: number, day: boolean) {
   if (day) {r.band(0, 210, '#6fbfff', '#ffe3b8'); r.disc(168, 54, 15, '#fff4c4');
     for (let i = 0; i < 4; i++) {const cx = (((i * 70 - t * speed * 0.15) % 280) + 280) % 280 - 40; r.disc(cx, 34 + i * 18, 7, '#ffffff'); r.disc(cx + 9, 32 + i * 18, 9, '#ffffff'); r.disc(cx + 18, 35 + i * 18, 6, '#ffffff');}}
   else {r.band(0, 280, '#070d26', '#22265a'); stars(r, t, 60, 130);}
@@ -91,7 +91,7 @@ function usedShop(r: R, t: number) {cityRide(r, t, 0, true);
   for (let i = 0; i < 8; i++) r.rect(16 + i * 23, 178, 23, 10, i % 2 ? '#ffffff' : '#ff5d6c');
   r.rect(30, 200, 156, 90, '#bfe3ff'); r.rect(30, 200, 156, 2, INK);
   r.rect(60, 158, 96, 14, '#ffffff', 0.9);}
-function calendar(r: R, t: number) {r.rect(0, 0, LW, LH, '#3b3a6b'); r.band(0, 200, '#2c2b55', '#3b3a6b'); r.rect(0, 300, LW, LH - 300, '#6a4a34'); for (let y = 300; y < LH; y += 7) r.rect(0, y, LW, 1, '#5a3d2a');
+export function calendar(r: R, t: number) {r.rect(0, 0, LW, LH, '#3b3a6b'); r.band(0, 200, '#2c2b55', '#3b3a6b'); r.rect(0, 300, LW, LH - 300, '#6a4a34'); for (let y = 300; y < LH; y += 7) r.rect(0, y, LW, 1, '#5a3d2a');
   r.rect(48, 70, 120, 130, INK); r.rect(50, 72, 116, 126, '#f4efe2'); r.rect(50, 72, 116, 30, '#ff5d6c'); r.rect(70, 64, 6, 14, '#c7cbe0'); r.rect(140, 64, 6, 14, '#c7cbe0');
   const flip = prog(t, 3, 0.6); if (flip > 0 && flip < 1) {const h = 126 * (1 - flip); r.rect(50, 72, 116, h, '#ffffff'); r.rect(50, 72 + h, 116, 2, INK);}}
 

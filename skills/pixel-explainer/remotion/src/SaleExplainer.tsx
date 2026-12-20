@@ -18,22 +18,22 @@ function paper(r: R) {
   r.rect(0, 0, LW, LH, PAPER);
   r.rect(18, FL + 1, LW - 36, 1, LINE);
 }
-function shirt(r: R, x: number, y: number, col: string, shade: string, s = 1) {
+export function shirt(r: R, x: number, y: number, col: string, shade: string, s = 1) {
   const R_ = (u: number, v: number, w: number, h: number, c: string) => r.rect(x + u * s, y + v * s, w * s, h * s, c);
   R_(-11, 0, 22, 4, INK); R_(-12, 1, 6, 9, INK); R_(6, 1, 6, 9, INK); R_(-8, 3, 16, 18, INK);
   R_(-11, 2, 4, 7, col); R_(7, 2, 4, 7, col); R_(-7, 1, 14, 19, col); R_(-7, 15, 14, 5, shade);
   R_(-3, 1, 6, 2, '#fff4ea');
 }
-function hanger(r: R, x: number, y: number) {r.rect(x - 1, y - 8, 2, 4, '#8a8a92'); r.rect(x - 10, y - 4, 20, 2, '#8a8a92');}
+export function hanger(r: R, x: number, y: number) {r.rect(x - 1, y - 8, 2, 4, '#8a8a92'); r.rect(x - 10, y - 4, 20, 2, '#8a8a92');}
 function awning(r: R, y: number) {for (let i = 0; i < 12; i++) r.rect(14 + i * 16, y, 16, 9, i % 2 ? '#ffffff' : RED); r.rect(14, y, 188, 1, INK); r.rect(14, y + 9, 188, 1, INK);}
 function tag(r: R, x: number, y: number, col: string) {r.rect(x, y, 30, 12, INK); r.rect(x + 1, y + 1, 28, 10, col); r.rect(x - 3, y + 4, 3, 4, INK);}
 function calendar(r: R, x: number, y: number) {r.rect(x, y, 44, 40, INK); r.rect(x + 1, y + 1, 42, 38, '#ffffff'); r.rect(x + 1, y + 1, 42, 10, RED);
   for (let i = 0; i < 4; i++) for (let j = 0; j < 6; j++) r.rect(x + 4 + j * 6.5, y + 15 + i * 6, 4, 3, i === 3 && j === 5 ? RED : '#d6d0c6');}
-function wallet(r: R, x: number, y: number, fat: boolean) {r.rect(x, y, 22, 14, INK); r.rect(x + 1, y + 1, 20, 12, '#8a5a32'); r.rect(x + 14, y + 5, 7, 4, '#c78a4e');
+export function wallet(r: R, x: number, y: number, fat: boolean) {r.rect(x, y, 22, 14, INK); r.rect(x + 1, y + 1, 20, 12, '#8a5a32'); r.rect(x + 14, y + 5, 7, 4, '#c78a4e');
   if (fat) for (let i = 0; i < 3; i++) {r.rect(x + 3 + i * 2, y - 4 - i, 14, 4, INK); r.rect(x + 4 + i * 2, y - 3 - i, 12, 2, '#7fd18b');}}
-function closet(r: R, x: number, y: number) {r.rect(x, y, 46, 40, INK); r.rect(x + 1, y + 1, 44, 38, '#e8dcc4'); r.rect(x + 1, y + 1, 44, 2, '#c9b894');
+export function closet(r: R, x: number, y: number) {r.rect(x, y, 46, 40, INK); r.rect(x + 1, y + 1, 44, 38, '#e8dcc4'); r.rect(x + 1, y + 1, 44, 2, '#c9b894');
   shirt(r, x + 10, y + 8, ORANGE, '#d9701c', 0.55); shirt(r, x + 23, y + 8, '#ffd24a', '#d9a521', 0.55); shirt(r, x + 36, y + 8, '#ff7fb0', '#d95488', 0.55);}
-function shareBtn(r: R, x: number, y: number) {r.rect(x, y, 40, 16, INK); r.rect(x + 1, y + 1, 38, 14, '#5b8fd8'); r.disc(x + 7, y + 8, 2, '#ffffff'); r.disc(x + 12, y + 5, 2, '#ffffff'); r.disc(x + 12, y + 11, 2, '#ffffff');}
+export function shareBtn(r: R, x: number, y: number) {r.rect(x, y, 40, 16, INK); r.rect(x + 1, y + 1, 38, 14, '#5b8fd8'); r.disc(x + 7, y + 8, 2, '#ffffff'); r.disc(x + 12, y + 5, 2, '#ffffff'); r.disc(x + 12, y + 11, 2, '#ffffff');}
 
 function paint(r: R, k: number, t: number, inEnd: boolean) {
   paper(r);
