@@ -10,13 +10,12 @@ import {ExProps, clamp, prog, pop} from './StickExplainer';
 import {R, RWW, RHH, drawChar, LW, LH, INK} from './PixelExplainer';
 
 const K = 5, L = (v: number) => v * K;
-const PAPER = '#f7f4ec', LINE = '#d9d2c3', TXT = '#3b3a40', RED = '#e2474b', GREEN = '#3c9a5b', ORANGE = '#ff9a3c', BLUE = '#4aa9ff';
+const PAPER = '#fcfcf9', LINE = '#e3dfd9', TXT = '#3b3a40', RED = '#e2474b', GREEN = '#3c9a5b', ORANGE = '#ff9a3c', BLUE = '#4aa9ff';
 const CS = 1.25, FL = 300;
 
 // ---------- pixel props ----------
 function paper(r: R) {
   r.rect(0, 0, LW, LH, PAPER);
-  for (let i = 0; i < 260; i++) {const x = (i * 73.13) % LW, y = (i * 41.7) % LH; r.rect(x, y, 1, 1, '#efe9dc');}
   r.rect(18, FL + 1, LW - 36, 1, LINE);
 }
 function shirt(r: R, x: number, y: number, col: string, shade: string, s = 1) {
