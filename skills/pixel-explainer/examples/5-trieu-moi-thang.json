@@ -1,0 +1,36 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "5-trieu-moi-thang",
+ "template": "FiveMillionExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref7/build",
+ "lines": [
+  "[curious] Nếu mỗi tháng bạn dư ra đúng năm triệu… bạn sẽ làm gì để tương lai khác đi?",
+  "[cheerfully] Lan và Hùng cũng vậy. Lo xong tiền ăn, tiền nhà, chi tiêu sinh hoạt, mỗi tháng còn đúng năm triệu. Không phải tiền vay, không phải tiền thưởng, mà là tiền mình được tự quyết.",
+  "[curious] Năm triệu nghe thì nhỏ. Nhưng giữ đều mỗi tháng, một năm là sáu mươi triệu, năm năm là ba trăm triệu tiền gốc.",
+  "[cheerfully] Cách thứ nhất: để yên trong tài khoản. Ưu điểm là cần lúc nào rút lúc đó, không lo thị trường lên xuống.",
+  "[serious] Nhưng tiền nằm im lâu sẽ bị lạm phát bào mòn. Giả sử giá cả tăng bốn phần trăm mỗi năm, năm năm sau, năm triệu hôm nay chỉ còn mua được lượng hàng chừng bốn triệu mốt. Con số vẫn vậy, sức mua thì teo lại.",
+  "[serious] Để yên rất hợp cho quỹ dự phòng khẩn cấp. Còn để toàn bộ tiền nhàn rỗi nằm im nhiều năm… thì chưa chắc là lựa chọn tốt.",
+  "[cheerfully] Cách thứ hai: gửi tiết kiệm. Đơn giản, giữ được vốn, có thêm tiền lãi. Giả sử gửi năm triệu mỗi tháng, lãi năm phần trăm một năm, sau năm năm bạn có khoảng ba trăm bốn mươi triệu, trong đó ba trăm triệu là tiền gốc.",
+  "[serious] Lãi suất thay đổi theo thời điểm và kỳ hạn, nên con số chỉ để minh hoạ. Gửi tiết kiệm không làm bạn giàu nhanh, nhưng tạo thói quen tích luỹ. Chưa có quỹ dự phòng thì đây là bước nên làm trước.",
+  "[excited] Cách thứ ba: dùng năm triệu để học. Ngoại ngữ, công nghệ, bán hàng… Nếu kỹ năng mới giúp thu nhập tăng thêm hai triệu mỗi tháng, một năm bạn có thêm hai mươi bốn triệu.",
+  "[serious] Nhưng mua khoá học không tự động ra tiền. Phải chọn đúng kỹ năng, học nghiêm túc, và biến nó thành thứ người khác sẵn sàng trả tiền.",
+  "[curious] Cách thứ tư: đầu tư. Quỹ, cổ phiếu, hay các tài sản tài chính khác. Ai cũng muốn tiền đẻ ra tiền, nhưng lợi nhuận luôn đi cùng rủi ro. Tài sản có thể tăng, cũng có thể giảm, thậm chí mất vốn.",
+  "[serious] Đừng nhầm đầu tư với đánh cược. Đừng vay tiền để đầu tư thứ mình chưa hiểu. Đừng dồn hết vào một mã, một đồng tiền ảo hay một lời hứa lãi cao. Không có kênh nào vừa lãi cao vừa không rủi ro.",
+  "[warmly] Vậy chọn cách nào? Không có đáp án chung. Chưa có dự phòng thì tích luỹ trước. Có dự phòng rồi, gửi tiết kiệm phần cần an toàn. Kỹ năng còn yếu thì đầu tư cho việc học. Đã vững nền và hiểu rủi ro, hãy dành một phần cho đầu tư dài hạn.",
+  "[warmly] Năm triệu để yên vẫn chỉ là năm triệu. Gửi tiết kiệm, nó thành quỹ dự phòng. Dùng để học, nó có thể mở ra thu nhập mới. Còn đầu tư có thể giúp tài sản lớn lên, hoặc làm bạn mất vốn nếu không hiểu mình đang làm gì.",
+  "[warmly] Còn bạn, nếu mỗi tháng dư đúng năm triệu, bạn sẽ chọn cách nào? Để lại lựa chọn trong phần bình luận nhé!"
+ ],
+ "notes": "Lạm phát giả định 4%/năm: 5tr/1.04^5 ≈ 4,11tr sức mua. Gửi 5tr/tháng, lãi 5%/năm nhập gốc hằng tháng, 60 tháng: 5*((1+0.05/12)^60-1)/(0.05/12) ≈ 340,0tr (gốc 300tr). Học: +2tr/tháng → +24tr/năm. Đầu tư: không đưa con số lợi nhuận."
+}

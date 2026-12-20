@@ -69,7 +69,7 @@ function house(r: R, x: number, y: number) {
   r.rect(x - 7, y - 18, 14, 18, '#a0643a'); r.rect(x - 24, y - 26, 12, 10, '#7fc8ff'); r.rect(x + 12, y - 26, 12, 10, '#7fc8ff');
   r.rect(x - 60, y, 120, 1, '#000000', 0.3);
 }
-function classroom(r: R, t: number, n: number) {
+export function classroom(r: R, t: number, n: number) {
   r.rect(0, 0, LW, LH, '#f1e6c8'); r.band(0, 80, '#e6d6ae', '#f1e6c8'); r.rect(0, 250, LW, LH - 250, '#a87a4a'); for (let y = 256; y < LH; y += 8) r.rect(0, y, LW, 1, '#946a3e');
   r.rect(30, 90, 156, 70, '#5a3a22'); r.rect(34, 94, 148, 62, '#2f6a4a');
   for (let i = 0; i < 5; i++) r.rect(44 + i * 26, 110 + (i % 2) * 14, 18, 2, '#e8f4ec', 0.7);
