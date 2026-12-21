@@ -1,0 +1,29 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "con-nha-ngheo-3-cach",
+ "template": "ThreePathsExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref8/build",
+ "lines": [
+  "[serious] Lan và Hùng đều sinh ra trong nhà nghèo. Không cha mẹ giàu, không quan hệ, không vốn liếng. Muốn đổi đời, họ chỉ có ba con đường.",
+  "[cheerfully] Con đường thứ nhất: học một nghề đến mức thật giỏi. Lan không cố giỏi mọi thứ, cô chỉ cần giỏi một việc mà xã hội cần.",
+  "[cheerfully] Thợ giỏi, người bán hàng giỏi, người làm dịch vụ giỏi… đều không bao giờ thiếu việc. Lan chọn bán hàng, và luyện mỗi ngày.",
+  "[serious] Con đường thứ hai: chịu khó hơn người khác. Người ta làm tám tiếng, Hùng làm thêm hai tiếng. Người ta nghỉ cuối tuần, Hùng dùng cuối tuần để học thêm.",
+  "[serious] Xuất phát điểm thấp… thì phải chạy bền hơn.",
+  "[warmly] Con đường thứ ba: giữ chữ tín tuyệt đối. Lan và Hùng không có tiền, nhưng hứa là làm, hẹn là đến. Uy tín chính là thứ vốn đầu tiên.",
+  "[warmly] Nhờ được tin, họ được giao việc, được giới thiệu khách, được người khác giúp đỡ.",
+  "[warmly] Không có con đường nào nhanh. Nhưng nghề giỏi, chịu khó và chữ tín đã đưa rất nhiều đứa trẻ nghèo như Lan và Hùng trở thành người khá giả.",
+  "[cheerfully] Còn bạn, đang đi trên con đường nào? Bình luận cho mình biết nhé!"
+ ]
+}
