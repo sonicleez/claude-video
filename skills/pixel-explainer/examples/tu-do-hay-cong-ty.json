@@ -1,0 +1,38 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "tu-do-hay-cong-ty",
+ "template": "FreelanceExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref10/build",
+ "lines": [
+  "[curious] Lan làm tự do, mỗi tháng kiếm hai mươi lăm triệu. Hùng đi làm công ty, lương mười tám triệu. Nhìn qua, Lan hơn bảy triệu mỗi tháng. Nhưng đặt lên bàn cân… kết quả lại khác hẳn.",
+  "[serious] Bắt đầu với Hùng. Lương mười tám triệu, trích mười phần trăm rưỡi bảo hiểm, gần một triệu chín. Với mức giảm trừ bản thân mười lăm triệu rưỡi, Hùng chỉ đóng khoảng ba mươi nghìn tiền thuế mỗi tháng.",
+  "[cheerfully] Cộng thêm lương tháng mười ba, chia đều ra, Hùng cầm về khoảng mười bảy triệu rưỡi mỗi tháng.",
+  "[curious] Nhưng Hùng còn một chiếc ví vô hình. Mỗi tháng, công ty đóng thêm hai mươi mốt phần trăm rưỡi bảo hiểm cho Hùng, gần ba triệu chín, tức hơn bốn mươi sáu triệu một năm. Năm năm là hơn hai trăm ba mươi triệu.",
+  "[cheerfully] Chưa kể mười hai ngày phép và mười một ngày lễ Tết vẫn hưởng nguyên lương. Tính cả tiền mặt và bảo hiểm, gói giá trị của Hùng khoảng hai trăm năm mươi sáu triệu mỗi năm.",
+  "[serious] Còn Lan, hai mươi lăm triệu nghe rất đã tai, nhưng làm tự do có bốn lỗ thủng. Thứ nhất: không làm thì không có tiền. Không có lương tháng mười ba, lễ Tết hay ốm đau là thu nhập đứng im. Trung bình Lan chỉ làm trọn khoảng mười một tháng, tổng thu hai trăm bảy mươi lăm triệu.",
+  "[serious] Thứ hai: không có hợp đồng lao động, mỗi khoản từ hai triệu trở lên thường bị tạm khấu trừ mười phần trăm thuế. Cả năm là hai mươi bảy triệu rưỡi.",
+  "[serious] Thứ ba: tự nuôi văn phòng. Máy tính, phần mềm, điện, mạng, cà phê gặp khách, ít nhất hai triệu mỗi tháng. Thứ tư: tự mua bảo hiểm y tế.",
+  "[serious] Trừ hết, Lan chỉ cầm về khoảng mười tám triệu rưỡi mỗi tháng. Hơn Hùng đúng… một triệu.",
+  "[curious] Giả sử cả hai cùng tiêu mười triệu mỗi tháng, phần dư gửi tiết kiệm sáu phần trăm. Năm năm sau, Lan có khoảng năm trăm chín mươi tư triệu, Hùng năm trăm hai mươi mốt triệu. Nhưng Hùng còn hơn hai trăm ba mươi triệu trong sổ bảo hiểm. Tính tổng tài sản, Lan thua.",
+  "[excited] Nhưng chỉ một việc là bức tranh đảo chiều: tự quyết toán thuế. Lan cũng được giảm trừ mười lăm triệu rưỡi mỗi tháng như Hùng. Thuế thật chỉ khoảng bốn triệu rưỡi một năm, Lan được hoàn lại hơn hai mươi ba triệu.",
+  "[excited] Tiền mặt mỗi tháng nhảy lên hơn hai mươi triệu. Năm năm sau, sổ tiết kiệm của Lan khoảng bảy trăm hai mươi tám triệu. Dù trích thêm một triệu hai trăm năm mươi nghìn mỗi tháng đóng bảo hiểm xã hội tự nguyện, vẫn còn khoảng sáu trăm bốn mươi triệu.",
+  "[serious] Nhưng làm tự do luôn có mùa ế khách. Nếu cả năm chỉ làm được chín tháng rưỡi, Lan chỉ còn khoảng mười bảy triệu rưỡi mỗi tháng, thua Hùng cả tiền mặt lẫn bảo hiểm. Còn nếu mất việc ba tháng, Hùng có bảo hiểm thất nghiệp khoảng ba mươi hai triệu. Lan thì không có gì.",
+  "[serious] Nói gọn cho dễ nhớ: muốn hoà vốn, làm tự do phải kiếm từ khoảng hai mươi sáu triệu, tức cao hơn lương công ty khoảng bốn mươi lăm phần trăm.",
+  "[excited] Vậy sao nhiều người giỏi vẫn ra làm tự do? Vì cú lật kèo từ năm thứ ba. Hùng tăng lương sáu phần trăm mỗi năm, năm năm có khoảng sáu trăm sáu mươi triệu tiết kiệm. Còn Lan tăng giá dần từ hai mươi lăm lên bốn mươi triệu, năm năm có hơn một tỷ một trăm triệu, bỏ xa Hùng hơn bốn trăm sáu mươi triệu.",
+  "[warmly] Trước khi nghỉ việc, hãy nhớ ba chốt an toàn: làm thêm cho đến khi thu nhập tự do gấp rưỡi lương suốt sáu tháng; để sẵn quỹ dự phòng sáu tháng; và giữ chứng từ thuế để cuối năm tự quyết toán.",
+  "[cheerfully] Còn bạn, chọn lương công ty mười tám triệu đều đặn, hay tự do hai mươi lăm triệu đầy thử thách? Bình luận cho mình biết nhé!"
+ ],
+ "notes": "Giả định: giảm trừ bản thân 15,5tr/tháng; biểu thuế 5 bậc (≤10tr/tháng 5%); BHXH NLĐ 10,5%, công ty 21,5%; tạm khấu trừ 10% khi không có HĐLĐ; Hùng: 18tr → thuế ≈30k, net 16,08tr/tháng; tháng 13 → TB ≈17,47tr/tháng (209,6tr/năm); công ty đóng 3,87tr/tháng = 46,44tr/năm, 5 năm 232,2tr; gói ≈256tr/năm. Lan: 25tr×11 = 275tr; −27,5 thuế tạm giữ −24 chi phí −1,37 BHYT = 222,13tr (18,51tr/tháng). Tiêu 10tr/tháng, gửi 6%/năm nhập gốc hằng tháng, 60 tháng: Hùng ≈521tr, Lan ≈594tr. Quyết toán: (275−186)×5% = 4,45tr, hoàn 23,05tr → 20,43tr/tháng → ≈728tr; trừ BHXH tự nguyện 1,25tr/tháng → ≈641tr. 9,5 tháng → 17,46tr/tháng → ≈521tr. Thất nghiệp 60%×18×3 = 32,4tr. Hoà vốn: thu nhập tự do x sao cho net = gói của Hùng → x ≈26,0tr (≈+45%). Tăng trưởng: Hùng +6%/năm (18→22,7tr) → ≈660tr + BH công ty ≈262tr; Lan 25,28,32,36,40tr → ≈1.123tr, hơn ≈463tr."
+}
