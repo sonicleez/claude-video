@@ -1,0 +1,30 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "tiet-kiem-cat-han",
+ "template": "CutExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref9/build",
+ "lines": [
+  "[curious] Muốn tiết kiệm, nhiều người cắt mỗi thứ một ít. Nhưng có một cách khác hiệu quả hơn nhiều.",
+  "[cheerfully] Lan và Hùng cùng muốn để dành tiền.",
+  "[cheerfully] Hùng bớt ăn, bớt cà phê, bớt đi chơi, mỗi thứ một chút. Mỗi tháng để dành được một triệu… nhưng ngày nào cũng thấy thiếu thốn.",
+  "[cheerfully] Lan thì bỏ hẳn hai thứ cô chẳng mấy quan tâm: ăn trưa bên ngoài, và gói cước điện thoại dư thừa. Mỗi tháng để dành được một triệu rưỡi.",
+  "[warmly] Còn cà phê với bạn bè, ăn uống cuối tuần… Lan vẫn giữ nguyên.",
+  "[serious] Ba tháng sau, Hùng mệt quá, bỏ cuộc. Còn Lan vẫn đều đặn suốt cả năm.",
+  "[excited] Cuối năm, Hùng để dành được ba triệu. Còn Lan… mười tám triệu.",
+  "[warmly] Tiết kiệm không phải là sống khổ. Cắt hẳn thứ mình không cần, để còn sống vui với thứ mình yêu.",
+  "[curious] Nếu là bạn, bạn sẽ tiết kiệm theo cách nào?"
+ ],
+ "notes": "Hùng: 1tr/tháng × 3 tháng = 3tr rồi bỏ cuộc. Lan: 1,5tr/tháng × 12 = 18tr."
+}
