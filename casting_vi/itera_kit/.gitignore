@@ -8,3 +8,6 @@ assets/shorts/*/
 public/getit/
 assets/getit/*.mp3
 assets/getit/*.srt
+public/getit_fb/
+assets/getit_fb/*.mp3
+assets/getit_fb/*.srt
