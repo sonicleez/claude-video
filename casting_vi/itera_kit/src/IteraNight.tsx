@@ -173,18 +173,39 @@ const Bed = () => { const t = useT(); const off = ease(t, B.bed + 0.75, B.bed + 
 const Captions = () => { const t = useT();
   for (const k of order) for (const c of D[k].cues) { const s = S[k] + c.s; if (t < s || t >= S[k] + c.e + 0.05) continue;
     const words = D[k].words.filter((w) => w.s >= c.s - 0.002 && w.s < c.e - 0.002), demo = k === 'demo';
-    return <div style={{position: 'absolute', left: 40, width: 940, top: 1320, display: 'flex', justifyContent: 'center'}}><div style={{background: demo ? INK : PAPER, border: `9px solid ${INK}`, borderRadius: 32, boxShadow: demo ? `9px 9px 0 ${RED}` : sh(9), padding: '10px 32px 18px', fontSize: 60, fontWeight: 800, lineHeight: 1.2, letterSpacing: -1, textAlign: 'center', textWrap: 'balance', transform: `scale(${interpolate(t, [s, s + 0.12], [0.88, 1], cl)})`}}>
+    return <div style={{position: 'absolute', left: 40, width: 940, top: 1342, display: 'flex', justifyContent: 'center'}}><div style={{background: demo ? INK : PAPER, border: `9px solid ${INK}`, borderRadius: 32, boxShadow: demo ? `9px 9px 0 ${RED}` : sh(9), padding: '10px 32px 18px', fontSize: 60, fontWeight: 800, lineHeight: 1.2, letterSpacing: -1, textAlign: 'center', textWrap: 'balance', transform: `scale(${interpolate(t, [s, s + 0.12], [0.88, 1], cl)})`}}>
       {words.map((w, i) => <React.Fragment key={i}><span style={{color: t >= S[k] + w.s ? (demo ? YEL : '#E0263F') : demo ? '#fff' : INK}}>{w.t}</span>{' '}</React.Fragment>)}</div></div>; }
   return null; };
+
+// ---------- funny mood tags, one per caption (null keeps the previous one) ----------
+type Tag = [emoji: string, text: string, bg: string] | null;
+const TAGS: Record<string, Tag[]> = {
+  a0: [['😪', 'Buồn ngủ cấp 10', '#B9A4FF'], ['🔋', 'Còn 1% pin', '#B9A4FF']],
+  a1: [['👅', 'Lưỡi đình công', '#FF8A7A'], ['🐶', 'Hàng xóm góp giọng', '#FFB35C']],
+  a2: [['💡', 'Giác ngộ rồi', YEL], ['⚡', 'Tay nhanh hơn não', YEL], ['👆', 'Bấm cái rụp', '#7CF5B4']],
+  a3: [['👂', 'Vểnh tai lên', '#7CF5B4']],
+  demo: [['😮‍💨', 'Mệt mà vẫn ngầu', '#B9A4FF'], ['🤨', 'Hỏi khó ghê', '#FFB35C'], ['🧘', 'Triết lý nửa đêm', '#7CF5B4'], ['🤫', 'Hóng chuyện', '#FFB3C8'], ['💅', 'Lưng đẹp có quyền', YEL], ['🕺', 'Quẩy quên mệt', '#7CF5B4']],
+  a4: [['👻', 'Nổi da gà nhẹ', '#B9A4FF'], ['🍬', 'Dẻo miệng như kẹo', '#FFB3C8'], ['🎧', 'Nói hoài không khát', YEL]],
+  a5: [['🗣️', 'Tám một mình', '#FFB3C8'], ['🤯', 'Ủa, chữ biết nói', YEL], null, ['👯', 'Phân thân chi thuật', '#B9A4FF'], ['😎', 'Đủ đồ, hơi chảnh', '#FFB35C']],
+  a6: [['😴', 'Ngủ là chân ái', '#B9A4FF'], ['🌙', 'Mơ thấy file xong', '#7CF5B4'], ['👉', 'Ngứa tay chưa?', YEL]],
+};
+const TAGLIST = order.flatMap((k) => D[k].cues.map((c, i) => ({s: S[k] + c.s, tag: TAGS[k][i]}))).filter((v) => v.tag) as {s: number; tag: NonNullable<Tag>}[];
+const MoodTag = () => { const t = useT(); const i = TAGLIST.filter((v) => t >= v.s).length - 1; if (i < 0 || t > total - 1.6) return null;
+  const {s, tag: [emoji, text, bg]} = TAGLIST[i]; const u = t - s, p = pop(t, s, 7), side = i % 2 ? 1 : -1;
+  return <div style={{position: 'absolute', left: 40, width: 940, top: 1238, display: 'flex', justifyContent: 'center'}}>
+    <div style={{display: 'flex', alignItems: 'center', gap: 14, background: bg, border: `8px solid ${INK}`, borderRadius: 50, padding: '2px 32px 8px 104px', position: 'relative', transform: `rotate(${side * 3 + side * Math.sin(u * 16) * 5 * Math.exp(-u * 3)}deg) scale(${p})`, boxShadow: sh(7)}}>
+      <span style={{position: 'absolute', left: -26, top: -26, width: 112, height: 112, boxSizing: 'border-box', borderRadius: 56, background: '#fff', border: `8px solid ${INK}`, display: 'grid', placeItems: 'center', fontSize: 64, lineHeight: 1, transform: `scale(${1 + 0.16 * Math.abs(Math.sin(u * 7))}) rotate(${Math.sin(u * 9) * 12}deg)`}}>{emoji}</span>
+      <span style={{fontSize: 52, fontWeight: 800, letterSpacing: -1.5, color: INK, whiteSpace: 'nowrap'}}>{text}</span></div></div>; };
 
 const CUTS = [S.a3 - 0.08, S.a4 - 0.08, S.a5 - 0.08, S.a6 - 0.08];
 export const IteraNight = () => { const f = useCurrentFrame(), t = f / FPS;
   return <AbsoluteFill style={{fontFamily: T.sans, background: NIGHT}}>
     {t < S.a2 + 0.45 && <Night />}{during(t, S.a2 - 0.05, CUTS[0]) && <Make />}{during(t, CUTS[0], CUTS[1]) && <Demo />}{during(t, CUTS[1], CUTS[2]) && <Feel />}{during(t, CUTS[2], CUTS[3]) && <Tools />}{t >= CUTS[3] && <Bed />}
-    <Captions />
+    <Captions /><MoodTag />
     <Audio src={staticFile('getit_fb/music.wav')} volume={(n) => { const s = n / FPS; const bed = interpolate(s, [S.a2 - 0.1, S.a2 + 0.2, S.demo - 0.2, S.demo, B.music + 0.5, B.music + 0.8, S.a4 - 0.35, S.a4, S.a6, S.a6 + 1, total - 0.9, total], [0, 0.1, 0.1, 0.03, 0.03, 0.4, 0.4, 0.1, 0.1, 0.07, 0.07, 0], cl); return bed; }} />
     {order.map((k) => <Sfx key={k} src={`itera_night/${k}.wav`} t={S[k]} v={1} />)}
     <Sfx src="fx/glitch.wav" t={B.slip + 0.05} v={0.25} /><Sfx src="fx/bark.wav" t={B.bark - 0.38} v={0.4} /><Sfx src="fx/impact.wav" t={B.on} v={0.35} />
     {[B.make, B.free + 0.1, B.tale, B.sell, B.cast, ...TOOLS.map((v) => v.at)].map((s) => <Sfx key={s} src="fx/pop.wav" t={s} v={0.35} />)}
+    {TAGLIST.map((v) => <Sfx key={v.s} src="fx/pop.wav" t={v.s} v={0.16} />)}
     {CUTS.map((s) => <Sfx key={s} src="fx/whoosh.wav" t={s - 0.1} v={0.25} />)}<Sfx src="fx/impact.wav" t={B.go} v={0.28} />
   </AbsoluteFill>; };
