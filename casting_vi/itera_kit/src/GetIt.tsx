@@ -4,11 +4,10 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {FPS, T, sec} from './brand';
+import {Data, timeline} from './timeline';
 import tiktokData from './getit.data.json';
 import facebookData from './getit_fb.data.json';
 
-type Item = {t: string; s: number; e: number};
-type Data = Record<string, {dur: number; words: Item[]; cues: Item[]}>;
 type At = (clip: string, phrase: string) => number;
 type Starts = Record<string, number>;
 type StepT = {from: number; to: number; n: number; t: string; note?: string};
@@ -22,23 +21,12 @@ type Config = {
 
 const makeTutorial = (cfg: Config) => {
 const D = cfg.data as Data;
-const ORDER = Object.keys(D), INFO = cfg.info.clip, END = ORDER[ORDER.length - 1];
-const GAP = 0.22, TAIL = 1.3;
-const START: Record<string, number> = {};
-let acc = 0.1;
-for (const k of ORDER) { START[k] = acc; acc += D[k].dur + GAP; }
-const DURATION = sec(acc + TAIL);
+const {order: ORDER, start: START, at, total} = timeline(D);
+const INFO = cfg.info.clip, END = ORDER[ORDER.length - 1];
+const DURATION = sec(total);
 
 const GOLD = '#E9BE84', GOLD2 = '#F1D3A2', INK = '#17120B', TEAL = '#7FD6C8';
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const norm = (s: string) => s.toLowerCase().replace(/[.,!?]/g, '');
-/** Absolute time (s) when a phrase starts being spoken. */
-const at = (clip: string, phrase: string) => {
-  const p = phrase.split(' '), w = D[clip].words;
-  const i = w.findIndex((_, k) => p.every((x, j) => w[k + j] && norm(w[k + j].t) === x));
-  if (i < 0) throw new Error(`phrase not found: ${clip} "${phrase}"`);
-  return START[clip] + w[i].s;
-};
 
 const shots = cfg.shots(at, START);
 const PW = 800, K = PW / 923, PH = 2000 * K, PX = 100, CY = 880, TOP = 440;
