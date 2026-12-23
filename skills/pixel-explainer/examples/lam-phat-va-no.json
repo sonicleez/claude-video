@@ -1,0 +1,33 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "lam-phat-va-no",
+ "template": "InflationExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref12/build",
+ "lines": [
+  "[curious] Vì sao có người làm việc chăm chỉ, tiết kiệm đều đặn… mà càng ngày càng thấy mình nghèo đi?",
+  "[calm] Hùng đi làm chăm chỉ, cắt giảm chi tiêu, để dành được một tỷ, và cứ để nguyên tiền mặt trong tài khoản không kỳ hạn.",
+  "[serious] Nhưng mỗi năm, lượng tiền trong nền kinh tế lại nhiều thêm. Giá đồ ăn tăng, tiền thuê nhà tăng. Đó là lạm phát.",
+  "[serious] Giả sử lạm phát 4% mỗi năm. Mười năm sau, một tỷ của Hùng vẫn là một tỷ trên giấy, nhưng chỉ mua được lượng hàng như khoảng 676 triệu hôm nay.",
+  "[cheerfully] Lan thì làm ngược lại. Lan không ôm tiền mặt, mà đến ngân hàng vay một tỷ.",
+  "[cheerfully] Lan dùng khoản vay đó mua một căn hộ cho thuê, một tài sản thật, nhìn thấy, sờ được.",
+  "[excited] Khi tiền mất giá, giá tài sản thật thường đi lên theo. Nếu căn hộ chỉ tăng ngang lạm phát, mười năm sau nó đáng khoảng một tỷ bốn trăm tám mươi triệu. Tiền thuê nhà cũng tăng theo.",
+  "[curious] Và đây mới là bí mật. Khoản nợ của Lan vẫn đúng một tỷ. Lạm phát bào mòn tiền tiết kiệm của Hùng, nhưng cũng bào mòn luôn giá trị thật của khoản nợ của Lan.",
+  "[serious] Hùng giữ đồng tiền đang mất giá. Lan vay chính đồng tiền đó, đổi lấy tài sản thật.",
+  "[serious] Nhưng khoan đã. Vay để mua tài sản không phải lúc nào cũng thắng. Lãi vay phải trả mỗi tháng. Giá nhà có thể đứng yên, thậm chí giảm. Phòng có thể trống, không ai thuê.",
+  "[warmly] Vì vậy, nếu muốn đi đường của Lan, hãy giữ quỹ dự phòng ít nhất sáu tháng, chỉ vay mức trả nợ dưới một phần ba thu nhập, và chọn tài sản có dòng tiền đủ trả lãi.",
+  "[warmly] Còn bạn, đang giữ tiền mặt như Hùng, hay mua tài sản như Lan? Bình luận cho mình biết nhé!"
+ ],
+ "notes": "Rebuild of TikTok vanco.vtmarkets 7718695090222271750 (vì sao người nghèo càng nghèo). Illustrative: inflation 4%/yr, 10 yrs factor 1.04^10=1.4802; 1 tỷ cash -> ~676tr purchasing power; asset growing with inflation -> ~1.48 tỷ; nominal debt 1 tỷ -> real ~676tr. Added a risk scene (interest, price falls, vacancy) and safety rules not in the original."
+}
