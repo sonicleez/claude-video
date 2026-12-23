@@ -28,7 +28,7 @@ for k, line in enumerate(spec["lines"]):
     if not os.path.exists(mp3):
         audio, c = itera.tts(v["voice_id"], line, v.get("provider", "elevenlabs"), v.get("model_id", "eleven_v4"), v.get("language_code", "vi"), v.get("voice_settings"))
         open(mp3, "wb").write(audio); credits += c
-        print(f"[v{k}] STT: {itera.stt(mp3).get('text')}", flush=True)
+        if not os.environ.get("SKIP_STT"): print(f"[v{k}] STT: {itera.stt(mp3).get('text')}", flush=True)
     sh("ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", TRIM, f"{work}/t{k}.wav")
 print("credits this run:", credits)
 

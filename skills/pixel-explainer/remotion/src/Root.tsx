@@ -12,6 +12,7 @@ import {FiveMillionExplainer} from './FiveMillionExplainer';
 import {ThreePathsExplainer} from './ThreePathsExplainer';
 import {CutExplainer} from './CutExplainer';
 import {FreelanceExplainer} from './FreelanceExplainer';
+import {KidsMoneyExplainer} from './KidsMoneyExplainer';
 import {PixelfxSkit, fxSkitDuration} from './PixelfxSkit';
 const SAMPLE = {scenes: [{start: 0, voiceStart: 0, voiceDur: 1}], endStart: 9, total: 10};
 export const RemotionRoot = () => (
@@ -39,6 +40,8 @@ export const RemotionRoot = () => (
     <Composition id="CutExplainer" component={CutExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="FreelanceExplainer" component={FreelanceExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+    <Composition id="KidsMoneyExplainer" component={KidsMoneyExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="PixelfxSkit" component={PixelfxSkit as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={{} as any} calculateMetadata={({props}) => ({durationInFrames: fxSkitDuration(props as any)})} />

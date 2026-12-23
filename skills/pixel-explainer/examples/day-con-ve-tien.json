@@ -1,0 +1,36 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "day-con-ve-tien",
+ "template": "KidsMoneyExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref11/build",
+ "lines": [
+  "[curious] Cùng là bố mẹ yêu con, nhưng Hùng và Lan dạy con về tiền theo hai cách rất khác nhau. Và kết quả… cũng khác hẳn.",
+  "[warmly] Hùng có cậu con trai sáu tuổi. Đến quầy thanh toán, bé cầm một bộ đồ chơi slime giá 80 nghìn: bố ơi, mua cho con nhé! Hùng vừa đi làm về mệt, chiều con cũng là cách thương con, nên… Hùng mua luôn.",
+  "[calm] Hôm nay một món đồ chơi, mai một trò chơi trên điện thoại. Chỗ này 20 nghìn, chỗ kia 40 nghìn. Trên giường bé có tới 11 con thú bông, nhưng bé chỉ nhớ tên… hai con.",
+  "[serious] Rồi một hôm Hùng nói: nhà mình chưa đủ tiền mua xe đạp mới. Bé hồn nhiên đáp: thì bố cứ quẹt thẻ đi! Bé chưa từng biết tiền từ đâu mà có.",
+  "[serious] Các nhà nghiên cứu ở Anh nhận thấy thói quen tiền bạc của trẻ hình thành rất sớm, khoảng từ năm đến bảy tuổi. Và con của Hùng… đã sáu tuổi.",
+  "[calm] Mười năm sau, cậu có công việc làm thêm đầu tiên. Đến chủ nhật, khoản lương đầu tiên đã tiêu sạch, vì chưa ai dạy cậu cách giữ tiền.",
+  "[cheerfully] Còn Lan, cũng có con gái sáu tuổi, cũng gặp đúng bộ slime đó. Nhưng Lan làm bốn việc khác. Thứ nhất, chia việc nhà làm hai loại.",
+  "[cheerfully] Tự dọn giường thì không có tiền, vì đó là trách nhiệm của mỗi người trong nhà. Còn rửa xe là một công việc: được 20 nghìn. Gấp quần áo: được 10 nghìn.",
+  "[cheerfully] Thứ hai, Lan đưa con ba chiếc lọ trong suốt: chi tiêu, tiết kiệm và giúp đỡ người khác. Đồng nào kiếm được cũng chia vào ba lọ này.",
+  "[excited] Thứ ba, Lan thưởng cho việc tiết kiệm: cứ mỗi 10 nghìn con bỏ vào lọ tiết kiệm, mẹ bỏ thêm 5 nghìn. Giống như nhiều công ty góp thêm vào quỹ hưu trí để nhân viên chịu để dành.",
+  "[curious] Thứ tư, đến cửa hàng, bé lại cầm bộ slime. Lan đồng ý ngay, vì đó là tiền của con. Nhưng 80 nghìn bằng bốn lần rửa xe. Bé lặng lẽ đặt món đồ xuống.",
+  "[warmly] Bé không còn hỏi mẹ có được mua không. Bé tự hỏi: món này có đáng bốn lần rửa xe không?",
+  "[calm] Có tuần bé vẫn phí 30 nghìn cho món đồ chơi một ngày đã hỏng. Lan để con tự trải nghiệm. Vì mất 30 nghìn lúc sáu tuổi… vẫn tốt hơn gánh nợ thẻ tín dụng 30 triệu lúc hai mươi lăm tuổi.",
+  "[excited] Đến mùa hè, bé tiết kiệm được 250 nghìn, mẹ thưởng thêm 125 nghìn. Bé tự mua đôi giày trượt patin 375 nghìn, và tối nào cũng lau sạch từng bánh xe.",
+  "[warmly] Hùng cho con tiền. Lan dạy con cách kiếm tiền. Cùng một món đồ chơi, nhưng hai bài học hoàn toàn trái ngược. Còn bạn, đang dạy con theo cách nào? Bình luận cho mình biết nhé!"
+ ],
+ "notes": "Rebuild of TikTok ZSG3B2AJF (dạy con về tiền). Numbers from the reference: slime 80k = 4 car washes x 20k; fold laundry 10k; match 5k per 10k saved (50%); summer 250k + 125k = 375k skates; 30k mistake vs 30tr credit-card debt at 25. 'Money habits formed by ~7' refers to the 2013 University of Cambridge study for the UK Money Advice Service; stated generally."
+}
