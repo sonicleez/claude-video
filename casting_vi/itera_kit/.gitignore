@@ -5,3 +5,6 @@ public/kit/
 *.mp4
 public/shorts/
 assets/shorts/*/
+public/getit/
+assets/getit/*.mp3
+assets/getit/*.srt
