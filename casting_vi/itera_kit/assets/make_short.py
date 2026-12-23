@@ -16,6 +16,8 @@ PRESET = {
  "camhong": ("elevenlabs", "x4KAhuXs2G8TfK9Zr7Q4", "eleven_v3", "vi", {"stability": 0.5, "speed": 1.0}),
  "an_bubbly": ("elevenlabs", "zIusdI28yOZPwIBus0aI", "eleven_v3", "vi", {"stability": 0.5, "speed": 1.0}),
  "minimax_south": ("minimax", "Vietnamese_Articulate_Assistant_v1", "speech-2.8-hd", "Vietnamese", {"speed": 1.0, "pitch": 0, "vol": 1.0}),
+ # Podcast nữ: cloned voice in the ITERA account; picked by the user on 2026-12-23 (8-voice test, no. 6).
+ "podcast_nu": ("minimax", "56f7e4d6-d013-478e-851f-ca4ab5da70a0", "speech-2.8-hd", "Vietnamese", {"speed": 1.0, "pitch": 0, "vol": 1.0}),
 }
 def http(method, url, data=None, headers=None, timeout=120):
     for i in range(6):
