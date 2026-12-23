@@ -4,6 +4,7 @@ import {Day01, DAY01_DURATION} from './days/Day01';
 import {Short, ShortProps, shortDuration} from './Short';
 import {Reel, reelDuration} from './Reel';
 import {TikTok, Facebook} from './GetIt';
+import {IteraNight, ITERANIGHT_DURATION} from './IteraNight';
 import {LinkWorld, LINKWORLD_DURATION} from './LinkWorld';
 // Day01 = hand-built kit layout. Short = data-driven template for daily videos (props from assets/make_short.py).
 const SAMPLE: ShortProps = {id: 'sample', tag: 'MẪU', index: '00', hook: ['ITERA'], segs: [], endKit: false};
@@ -13,6 +14,7 @@ export const RemotionRoot = () => (
     <Composition id="GetIt" component={TikTok.Component} durationInFrames={TikTok.duration} fps={FPS} width={W} height={H} />
     <Composition id="GetItFacebook" component={Facebook.Component} durationInFrames={Facebook.duration} fps={FPS} width={W} height={H} />
     <Composition id="GetItLinkWorld" component={LinkWorld} durationInFrames={LINKWORLD_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="IteraNight" component={IteraNight} durationInFrames={ITERANIGHT_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="Short" component={Short as any} durationInFrames={300} fps={FPS} width={W} height={H} defaultProps={SAMPLE as any}
       calculateMetadata={({props}) => ({durationInFrames: shortDuration(props as any)})} />
     <Composition id="Reel" component={Reel as any} durationInFrames={300} fps={FPS} width={W} height={H}

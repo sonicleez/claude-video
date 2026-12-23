@@ -18,6 +18,7 @@ def req(m,p,b=None):
     return json.load(urllib.request.urlopen(r,timeout=60))
 def get(u,f): open(f,"wb").write(urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=120).read())
 PRESET={
+ "an_human":dict(provider="elevenlabs",voice="zIusdI28yOZPwIBus0aI",model_id="eleven_v3",language_code="vi",voice_settings={"stability":0.0,"speed":1.0}),
  "annhien":dict(provider="elevenlabs",voice="8PEPqUGgvwN1Fk9KR8jV",model_id="eleven_v3",language_code="vi",voice_settings={"stability":0.5,"speed":1.0}),
  "tram":dict(provider="elevenlabs",voice="6Xq32rHt6oAu98TBDKfr",model_id="eleven_v3",language_code="vi",voice_settings={"stability":0.5,"speed":1.0}),
  "minimax_south":dict(provider="minimax",voice="Vietnamese_Articulate_Assistant_v1",model_id="speech-2.8-hd",language_code="Vietnamese",voice_settings={"speed":1.0,"pitch":0,"vol":1.0}),
@@ -29,7 +30,7 @@ PRESET={
 }
 jobs=json.load(open(sys.argv[1],encoding="utf-8")); ids={}
 for j in jobs:
-    p=dict(PRESET[j["preset"]]); v=p.pop("voice")
+    p=dict(PRESET[j["preset"]]); v=p.pop("voice"); p["voice_settings"]={**p["voice_settings"],**j.get("settings",{})}
     body={"text":j["text"],**p,"export_transcript":j.get("srt",False)}
     ids[j["name"]]=req("POST",f"/v1/text-to-speech/{v}",body)["id"]
 pend=dict(ids); cost=0

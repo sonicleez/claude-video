@@ -11,3 +11,8 @@ assets/getit/*.srt
 public/getit_fb/
 assets/getit_fb/*.mp3
 assets/getit_fb/*.srt
+public/itera_night/
+assets/itera_night/*.mp3
+assets/itera_night/*.srt
+assets/itera_night/a*.words.json
+assets/itera_night/an/

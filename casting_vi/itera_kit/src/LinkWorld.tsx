@@ -11,12 +11,12 @@ const D = raw as unknown as Data;
 const {order, start: S, at, total} = timeline(D);
 export const LINKWORLD_DURATION = sec(total);
 
-const INK = '#1D1A33', PAPER = '#FFFDF6', BLUE = '#2F6BFF', PINK = '#FF3D77', YEL = '#FFCB3D', GREEN = '#18B981', CORAL = '#FF6B4A';
-const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
-const useT = () => useCurrentFrame() / FPS;
-const pop = (t: number, from: number, damping = 11) => t < from ? 0 : spring({frame: (t - from) * FPS, fps: FPS, config: {damping, stiffness: 170, mass: 0.7}});
-const ease = (t: number, a: number, b: number, e = Easing.inOut(Easing.cubic)) => interpolate(t, [a, b], [0, 1], {...cl, easing: e});
-const sh = (n = 10) => `${n}px ${n}px 0 ${INK}`;
+export const INK = '#1D1A33', PAPER = '#FFFDF6', BLUE = '#2F6BFF', PINK = '#FF3D77', YEL = '#FFCB3D', GREEN = '#18B981', CORAL = '#FF6B4A';
+export const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+export const useT = () => useCurrentFrame() / FPS;
+export const pop = (t: number, from: number, damping = 11) => t < from ? 0 : spring({frame: (t - from) * FPS, fps: FPS, config: {damping, stiffness: 170, mass: 0.7}});
+export const ease = (t: number, a: number, b: number, e = Easing.inOut(Easing.cubic)) => interpolate(t, [a, b], [0, 1], {...cl, easing: e});
+export const sh = (n = 10) => `${n}px ${n}px 0 ${INK}`;
 
 // Beats of the story (seconds), all taken from the narration.
 const B = {
@@ -84,7 +84,7 @@ const Crop: React.FC<{img: string; r: Rect; w: number}> = ({img, r, w}) => {
 };
 type TapT = {at: number; x: number; y: number; w: number; h: number};
 /** Big cartoon hand that presses a target; (x, y) is the fingertip. */
-const Hand: React.FC<{x: number; y: number; at: number}> = ({x, y, at: a}) => {
+export const Hand: React.FC<{x: number; y: number; at: number}> = ({x, y, at: a}) => {
   const t = useT() - a; if (t < -0.5 || t > 0.75) return null;
   const inn = ease(t, -0.5, -0.1, Easing.out(Easing.back(1.4))), out = ease(t, 0.42, 0.75, Easing.in(Easing.cubic));
   const press = interpolate(t, [-0.08, 0.03, 0.2], [0, 1, 0], cl);
@@ -153,7 +153,7 @@ const Title: React.FC<{n: number; text: string; note?: string; from: number}> = 
     <div style={{marginTop: 4, fontSize: 82, fontWeight: 800, letterSpacing: -3, color: INK, whiteSpace: 'nowrap', transform: `scale(${b})`, transformOrigin: 'left center'}}>{text}</div>
   </div>;
 };
-const Burst: React.FC<{x: number; y: number; at: number; n?: number}> = ({x, y, at: a, n = 22}) => {
+export const Burst: React.FC<{x: number; y: number; at: number; n?: number}> = ({x, y, at: a, n = 22}) => {
   const t = useT() - a; if (t < 0 || t > 1.1) return null;
   return <svg style={{position: 'absolute', left: x, top: y, overflow: 'visible'}} width={1} height={1}>
     {Array.from({length: n}, (_, i) => { const an = i * 2.4, v = 420 + ((i * 97) % 420); const px = Math.cos(an) * v * t, py = Math.sin(an) * v * t + 900 * t * t;
@@ -334,7 +334,7 @@ const Captions = () => {
   return null;
 };
 
-const Sfx: React.FC<{src: string; t: number; v: number}> = ({src, t, v}) => <Sequence from={Math.max(0, sec(t))}><Audio src={staticFile(src)} volume={v} /></Sequence>;
+export const Sfx: React.FC<{src: string; t: number; v: number}> = ({src, t, v}) => <Sequence from={Math.max(0, sec(t))}><Audio src={staticFile(src)} volume={v} /></Sequence>;
 export const LinkWorld = () => (
   <AbsoluteFill style={{fontFamily: T.sans}}>
     <Bg /><Hook /><StepOne /><Machine /><StepThree /><Signs /><Finale /><Captions />
