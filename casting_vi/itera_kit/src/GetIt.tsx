@@ -99,7 +99,7 @@ const Phone = () => {
 
 const STEPS = [
   {from: START.s1, to: START.s2, n: 1, t: 'Sao chép link video'},
-  {from: START.s2, to: START.s4, n: 2, t: 'Dán vào GetIt', note: 'getit.itera102.cloud'},
+  {from: START.s2, to: START.s4, n: 2, t: 'Dán vào GetIt'},
   {from: START.s4, to: START.s5, n: 3, t: 'Lưu vào máy', note: 'iPhone'},
 ];
 const Step: React.FC<(typeof STEPS)[number]> = ({from, to, n, t, note}) => {
@@ -160,7 +160,7 @@ const End = () => {
   const glow = 0.5 + 0.5 * Math.sin(t * 5);
   return <AbsoluteFill>
     <div style={{position: 'absolute', left: 80, width: 860, top: 470, textAlign: 'center', fontSize: 190, fontWeight: 800, letterSpacing: -8, color: '#fff', transform: `scale(${a})`}}>GetIt<span style={{color: '#E8853D'}}>.</span></div>
-    <div style={{position: 'absolute', left: 80, width: 860, boxSizing: 'border-box', top: 760, textAlign: 'center', padding: '34px 0', borderRadius: 40, background: `linear-gradient(135deg, ${GOLD2}, #D9A05F)`, color: INK, fontSize: 66, fontWeight: 800, letterSpacing: -1.5, transform: `scale(${b})`, boxShadow: `0 0 ${40 + 50 * glow}px rgba(233,190,132,.5)`}}>getit.itera102.cloud</div>
+    <div style={{position: 'absolute', left: 80, width: 860, boxSizing: 'border-box', top: 760, textAlign: 'center', padding: '34px 0', borderRadius: 40, background: `linear-gradient(135deg, ${GOLD2}, #D9A05F)`, color: INK, fontSize: 66, fontWeight: 800, letterSpacing: -1.5, transform: `scale(${b})`, boxShadow: `0 0 ${40 + 50 * glow}px rgba(233,190,132,.5)`}}>Lưu lại để dùng khi cần</div>
     <div style={{position: 'absolute', left: 80, width: 860, top: 950, textAlign: 'center', color: '#fff', opacity: Math.min(1, c)}}>
       <div style={{fontSize: 46, fontWeight: 600}}>Gói miễn phí: 1 lượt tải mỗi 5 phút</div>
       <div style={{fontSize: 34, fontWeight: 500, color: '#B9B2A8', marginTop: 22}}>Giọng đọc AI làm bằng ITERA</div>
