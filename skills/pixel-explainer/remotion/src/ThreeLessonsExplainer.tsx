@@ -6,7 +6,7 @@ import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 import {FPS, W, H, T} from './brand';
 import {ExProps, C, clamp, prog, Txt, Pill} from './StickExplainer';
-import {R, RWW, RHH, drawChar, LW, LH, INK, FLOOR, room, night, sunrise} from './PixelExplainer';
+import {R, RWW, RHH, drawChar, LW, LH, INK, FLOOR, room, night, sunrise, street, cafe, bank, vault, billboard, coinStack, piggy} from './PixelExplainer';
 import {cityRide, calendar} from './XeMayExplainer';
 import {car} from './OtoTaxiExplainer';
 import {duskRoad, hills} from './OldCarExplainer';
@@ -15,9 +15,9 @@ import {jar, toyShop, kidRoom} from './KidsMoneyExplainer';
 const RED = '#ff5d6c', GREEN = '#3fe08f', LAN = '#3fe08f', HUNG = '#4aa9ff';
 
 function pond(r: R, t: number) {
-  r.rect(120, 316, 90, 22, INK); r.rect(122, 318, 86, 18, '#3a9ad9'); for (let i = 0; i < 4; i++) r.rect(128 + i * 20, 322 + (i % 2) * 6, 10, 1, '#9fdcff', 0.6 + 0.4 * Math.sin(t * 3 + i));
-  r.line(84, 270, 130, 236, '#6a4426'); const by = 322 + Math.sin(t * 4) * 1.5; r.line(130, 236, 140, by, '#ffffff'); r.disc(140, by, 2, RED);
-  const fx = 160 + Math.sin(t * 1.5) * 20; r.rect(fx, 328, 8, 4, '#ffb03a'); r.rect(fx + 8, 327, 3, 6, '#ffb03a');
+  r.rect(120, 336, 90, 22, INK); r.rect(122, 338, 86, 18, '#3a9ad9'); for (let i = 0; i < 4; i++) r.rect(128 + i * 20, 342 + (i % 2) * 6, 10, 1, '#9fdcff', 0.6 + 0.4 * Math.sin(t * 3 + i));
+  r.line(84, 300, 130, 262, '#6a4426'); const by = 342 + Math.sin(t * 4) * 1.5; r.line(130, 262, 140, by, '#ffffff'); r.disc(140, by, 2, RED);
+  const fx = 160 + Math.sin(t * 1.5) * 20; r.rect(fx, 348, 8, 4, '#ffb03a'); r.rect(fx + 8, 347, 3, 6, '#ffb03a');
 }
 function vase(r: R, x: number, y: number, broken: boolean) {
   if (!broken) {r.rect(x - 6, y - 20, 12, 20, INK); r.rect(x - 5, y - 19, 10, 18, '#7fd4ff'); return;}
@@ -30,7 +30,7 @@ function house(r: R, x: number, y: number, a: number) {
 }
 
 function paint(r: R, k: number, t: number, d: number, inEnd: boolean, et: number) {
-  if (inEnd) {duskRoad(r, et, 0.3); return;}
+  if (inEnd) {night(r, et); return;}
   const p = t / d; const P: [string, number, string, string, boolean, number][] = [];
   const L_ = (st = 'idle', face = 'smile', x = 40) => P.push(['lan', x, st, face, false, 1]);
   const H_ = (st = 'idle', face = 'smile', x = 182) => P.push(['hung', x, st, face, true, 1]);
@@ -38,18 +38,18 @@ function paint(r: R, k: number, t: number, d: number, inEnd: boolean, et: number
   const B_ = (st = 'idle', face = 'smile', x = 150) => P.push(['boy', x, st, face, true, 0.72]);
   let y = FLOOR;
   switch (k) {
-    case 0: night(r, t); r.rect(0, FLOOR + 1, LW, LH - FLOOR, '#1a2040'); L_('sad', 'sad', 60); H_('sad', 'sad', 160); break;
-    case 1: toyShop(r, t); L_('think', 'smile', 30); G_('idle', 'smile', 56); B_('cheer', 'smile', 150); H_('coin', 'smile', 184); break;
-    case 2: cityRide(r, t, 0, true); y = 300; car(r, 150, 297, {body: '#e2474b', shade: '#b23338'}, {t, sc: 1.1});
-      for (let i = 0; i < 6; i++) {const bx = 120 + ((i * 23 + t * 30) % 70), by = 250 - ((t * 40 + i * 13) % 30); r.disc(bx, by, 2, '#ffffff', 0.85);}
+    case 0: night(r, t); r.rect(0, FLOOR + 1, LW, LH - FLOOR, '#1a2350'); L_('sad', 'sad', 60); H_('sad', 'sad', 160); break;
+    case 1: street(r, t); L_('think', 'smile', 30); G_('idle', 'smile', 56); B_('cheer', 'smile', 150); H_('coin', 'smile', 184); break;
+    case 2: street(r, t); car(r, 150, FLOOR, {body: '#e2474b', shade: '#b23338'}, {t, sc: 1.1});
+      for (let i = 0; i < 6; i++) {const bx = 120 + ((i * 23 + t * 30) % 70), by = FLOOR - 50 - ((t * 40 + i * 13) % 30); r.disc(bx, by, 2, '#ffffff', 0.85);}
       L_('point'); G_('coin', 'smile', 96); break;
-    case 3: kidRoom(r, t, 0); jar(r, 80, FLOOR - 6, 0.2 + 0.7 * prog(t, d * 0.2, d * 0.6), '#3fe08f'); G_('cheer', 'smile', 50); break;
-    case 4: calendar(r, t); y = 340; G_(p < 0.5 ? 'think' : 'idle', p < 0.5 ? 'flat' : 'smile', 60); L_('idle', 'smile', 30); break;
-    case 5: hills(r, t); y = 300; jar(r, 130, 300, 0.3 + 0.65 * prog(t, d * 0.2, d * 0.7), '#3fe08f'); G_('cheer', 'smile', 96); L_('wave', 'smile', 40); break;
+    case 3: room(r, t); jar(r, 90, FLOOR - 6, 0.2 + 0.7 * prog(t, d * 0.2, d * 0.6), '#3fe08f'); G_('cheer', 'smile', 50); break;
+    case 4: billboard(r, t); G_(p < 0.5 ? 'think' : 'idle', p < 0.5 ? 'flat' : 'smile', 70); L_('idle', 'smile', 40); break;
+    case 5: bank(r, t); jar(r, 130, FLOOR - 4, 0.3 + 0.65 * prog(t, d * 0.2, d * 0.7), '#3fe08f'); piggy(r, 170, FLOOR - 4); G_('cheer', 'smile', 96); L_('wave', 'smile', 40); break;
     case 6: room(r, t); vase(r, 110, FLOOR, true); G_('sad', 'sad', 90); L_('think', 'smile', 40); break;
     case 7: sunrise(r, t); y = 330; G_('cheer', 'smile', 100); L_('cheer', 'smile', 60); break;
-    case 8: duskRoad(r, t, 0.3); y = 312; house(r, 150, 278, p < 0.45 ? 1 : Math.max(0.15, 1 - (p - 0.45) * 3)); H_('sad', 'sad', 190); L_('point', 'smile', 40); break;
-    case 9: hills(r, t); y = 300; pond(r, t); G_('cheer', 'smile', 70); L_('wave', 'smile', 36); break;
+    case 8: vault(r, t); coinStack(r, 120, FLOOR - 4, Math.round(130 * (p < 0.4 ? 1 : Math.max(0.05, 1 - (p - 0.4) * 2.2)))); H_('sad', 'sad', 182); L_('point', 'smile', 40); break;
+    case 9: sunrise(r, t); y = 330; pond(r, t); G_('cheer', 'smile', 70); L_('wave', 'smile', 36); break;
   }
   for (const [who, x, st, face, flip, sc] of P) drawChar(r, {who: who as any, x, y, t, st: st as any, face: face as any, sc, flip});
 }
@@ -100,8 +100,8 @@ const Overlay: React.FC<{k: number; t: number; d: number}> = ({k, t, d}) => {
     </>);
     case 4: return (<>
       <Pill t={t} at={0.1} x={W / 2} y={190} color={C.gold} dark text="2. BIẾT CHỜ ĐỢI" size={52} />
-      <Txt t={t} at={a(0.3)} x={540} y={600} size={60} color="#c22f45">1 tuần</Txt>
-      <Txt t={t} at={a(0.6)} x={540} y={700} size={60} color="#24366e">→ 1 tháng</Txt>
+      <Txt t={t} at={a(0.3)} x={540} y={760} size={80} color={C.gold}>1 tuần</Txt>
+      <Txt t={t} at={a(0.6)} x={540} y={900} size={80} color="#ffffff">→ 1 tháng</Txt>
     </>);
     case 5: return (<>
       <Row t={t} at={0.2} y={190} label="Kiên nhẫn" val="✓" vc={GREEN} />
@@ -139,7 +139,7 @@ export const ThreeLessonsExplainer: React.FC<ExProps> = (p) => {
   const next = k + 1 < p.scenes.length ? p.scenes[k + 1].start : p.endStart, d = next - p.scenes[k].start;
   const wipe = Math.min(interpolate(local, [0, 0.25], [0, 1], clamp), interpolate(t, [next - 0.22, next], [1, 0], clamp));
   return (
-    <AbsoluteFill style={{background: '#120a24'}}>
+    <AbsoluteFill style={{background: '#050a1c'}}>
       <AbsoluteFill style={{clipPath: `circle(${inEnd ? 2000 : wipe * 1300}px at 50% 55%)`}}>
         <World k={k} t={local} d={d} inEnd={inEnd} et={et} />
         {!inEnd && <Overlay k={k} t={local} d={d} />}
