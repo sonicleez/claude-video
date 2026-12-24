@@ -1,6 +1,6 @@
 /**
  * TwoTeachersExplainer — Lan (left) and Hùng (right), classmates taught money two ways: his dad ("study, get a stable job") vs her mom
- * (left, "make money work for you"). Asset vs liability, saving vs investing, selling, spending, school, a book tip.
+ * (left, "make money work for you"). Asset vs liability, saving vs investing, selling, spending, school.
  */
 import React, {useLayoutEffect, useRef} from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
@@ -43,8 +43,7 @@ function paint(r: R, k: number, t: number, d: number, inEnd: boolean, et: number
     case 6: cafe(r, t); L_('cheer'); H_('shrug', 'o'); break;
     case 7: showroom(r, t); y = 300; L_('point'); H_('cheer'); break;
     case 8: classroom(r, t, 10); L_('think'); H_('think', 'flat'); break;
-    case 9: room(r, t); book(r, 140, FLOOR - 30, t); L_('point'); break;
-    case 10: hills(r, t); y = 300; L_('wave'); H_('wave'); break;
+    case 9: hills(r, t); y = 300; L_('wave'); H_('wave'); break;
   }
   for (const [who, x, st, face, flip, sc] of P) drawChar(r, {who: who as any, x, y, t, st: st as any, face: face as any, sc, flip});
 }
@@ -120,13 +119,6 @@ const Overlay: React.FC<{k: number; t: number; d: number}> = ({k, t, d}) => {
       <Pill t={t} at={a(0.55)} x={W / 2} y={940} color={C.red} text="Quản lý dòng tiền" size={46} />
     </>);
     case 9: return (<>
-      <Txt t={t} at={0.2} y={170} size={50} color="#ffffff">GỢI Ý SÁCH</Txt>
-      <Pill t={t} at={a(0.1)} x={W / 2} y={260} color={C.gold} dark text="Cha giàu cha nghèo" size={52} />
-      <Txt t={t} at={a(0.15)} y={350} size={36} color="#c7cbe0">Robert Kiyosaki</Txt>
-      <Row t={t} at={a(0.35)} y={430} label="Tài sản & tiêu sản" size={34} />
-      <Row t={t} at={a(0.5)} y={530} label="Dòng tiền cá nhân" size={34} />
-    </>);
-    case 10: return (<>
       <Txt t={t} at={0.2} y={170} size={44} color="#24366e">Đừng để 10 năm nữa phải tiếc</Txt>
       <Txt t={t} at={a(0.15)} y={240} size={50} color="#c22f45">“Giá mà biết sớm hơn”</Txt>
       <Pill t={t} at={a(0.45)} x={290} y={360} color={LAN} dark text="Giống Lan" size={42} />
