@@ -22,8 +22,8 @@ const B = {
 const during = (t: number, a: number, b: number) => t >= a && t < b;
 
 // ---------- the microphone ----------
-type Mood = 'tired' | 'angry' | 'happy' | 'laugh' | 'hush' | 'cry' | 'sleep' | 'back' | 'groove';
-const Mic: React.FC<{x: number; y: number; k?: number; mood: Mood; rot?: number}> = ({x, y, k = 1, mood, rot = 0}) => {
+export type Mood = 'tired' | 'angry' | 'happy' | 'laugh' | 'hush' | 'cry' | 'sleep' | 'back' | 'groove';
+export const Mic: React.FC<{x: number; y: number; k?: number; mood: Mood; rot?: number}> = ({x, y, k = 1, mood, rot = 0}) => {
   const t = useT(); const s = {stroke: INK, strokeWidth: 12, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const};
   const shake = mood === 'angry' ? Math.sin(t * 60) * 7 : mood === 'laugh' ? Math.sin(t * 38) * 6 : mood === 'cry' ? Math.sin(t * 44) * 3 : 0;
   const bob = mood === 'groove' ? -Math.abs(Math.sin(t * 9)) * 60 : mood === 'laugh' ? -Math.abs(Math.sin(t * 19)) * 26 : Math.sin(t * 2.6) * 6;
@@ -67,7 +67,7 @@ const Mic: React.FC<{x: number; y: number; k?: number; mood: Mood; rot?: number}
 };
 
 // ---------- background ----------
-const Rays: React.FC<{c: string; o: number; spin?: number}> = ({c, o, spin = 8}) => { const t = useT();
+export const Rays: React.FC<{c: string; o: number; spin?: number}> = ({c, o, spin = 8}) => { const t = useT();
   return <svg width={1080} height={1920} style={{position: 'absolute', opacity: o}}><g transform={`translate(540 860) rotate(${t * spin})`}>{Array.from({length: 14}, (_, i) => <path key={i} d="M0 0 L-150 -1700 L150 -1700 Z" fill={c} transform={`rotate(${(i * 360) / 14})`} />)}</g></svg>; };
 const Room: React.FC<{lamp: number; lift?: number}> = ({lamp, lift = 0}) => { const t = useT();
   return <AbsoluteFill style={{background: NIGHT}}><svg width={1080} height={1920}>
@@ -90,9 +90,9 @@ const Head: React.FC<{text: string; from: number; c?: string; bg?: string; y?: n
   return <div style={{position: 'absolute', left: 50, width: 980, top: y, display: 'flex', justifyContent: 'center'}}><div style={{background: bg, color: c, border: `11px solid ${INK}`, borderRadius: 34, boxShadow: sh(12), padding: '6px 38px 20px', fontSize: size, fontWeight: 800, letterSpacing: -3, lineHeight: 1.15, whiteSpace: 'nowrap', transform: `scale(${p}) rotate(-2deg)`}}>{text}</div></div>;
 };
 type Rect = [number, number, number, number]; // in 923x2000 screenshot space
-const Crop: React.FC<{img: string; r: Rect; w: number}> = ({img, r, w}) => { const k = w / r[2];
+export const Crop: React.FC<{img: string; r: Rect; w: number}> = ({img, r, w}) => { const k = w / r[2];
   return <div style={{width: w, height: r[3] * k, overflow: 'hidden', position: 'relative'}}><Img src={staticFile(`itera_night/${img}.jpg`)} style={{position: 'absolute', width: 923 * k, height: 2000 * k, left: -r[0] * k, top: -r[1] * k}} /></div>; };
-const Frame: React.FC<{children: React.ReactNode; x: number; y: number; from: number; tilt?: number; hit?: number; dir?: number}> = ({children, x, y, from, tilt = 0, hit = -9, dir = 1}) => {
+export const Frame: React.FC<{children: React.ReactNode; x: number; y: number; from: number; tilt?: number; hit?: number; dir?: number}> = ({children, x, y, from, tilt = 0, hit = -9, dir = 1}) => {
   const t = useT(); if (t < from) return null; const p = pop(t, from, 12); const h = interpolate(t - hit, [0, 0.06, 0.24], [0, 1, 0], cl);
   return <div style={{position: 'absolute', left: x, top: y, transform: `translateX(${(1 - p) * 1000 * dir}px) rotate(${tilt + (1 - p) * 16 * dir}deg) scale(${1 - h * 0.06})`}}><div style={{border: `10px solid ${INK}`, borderRadius: 40, overflow: 'hidden', boxShadow: sh(14), background: '#08080B'}}>{children}</div></div>; };
 

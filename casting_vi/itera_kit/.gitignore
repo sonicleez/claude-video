@@ -16,3 +16,7 @@ assets/itera_night/*.mp3
 assets/itera_night/*.srt
 assets/itera_night/a*.words.json
 assets/itera_night/an/
+public/itera_intro/
+assets/itera_intro/*.mp3
+assets/itera_intro/*.srt
+assets/itera_intro/*.words.json

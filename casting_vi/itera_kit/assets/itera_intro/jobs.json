@@ -1,0 +1,14 @@
+[
+{"name": "n0", "preset": "podcast_nu", "text": "Làm có một video ngắn, mà ngồi thu âm cả tiếng đồng hồ?"},
+{"name": "n1", "preset": "podcast_nu", "text": "Nói vấp, thu lại. Xe chạy ồn, thu lại. Rồi lại, thu lại nữa!"},
+{"name": "n2", "preset": "podcast_nu", "text": "Thôi khỏi! Mở Itera lên, dán kịch bản, chọn giọng, bấm tạo. Xong!"},
+{"name": "n3", "preset": "podcast_nu", "text": "Muốn giọng cười?"},
+{"name": "v3", "preset": "an_human", "text": "[laughs] Ha ha ha! Trời ơi, có liền!"},
+{"name": "n4", "preset": "podcast_nu", "text": "Hay muốn thì thầm?"},
+{"name": "v4", "preset": "an_human", "text": "[whispers] Suỵt... có luôn nè."},
+{"name": "n5", "preset": "podcast_nu", "text": "Muốn khóc?"},
+{"name": "v5", "preset": "an_human", "text": "[crying] Hu hu... cũng có nữa..."},
+{"name": "n6", "preset": "podcast_nu", "text": "Làm tóm tắt phim hả? Thả file phụ đề vào, Itera đọc thành giọng nói luôn."},
+{"name": "n7", "preset": "podcast_nu", "text": "Khỏi cài phần mềm, chạy ngay trên trình duyệt."},
+{"name": "n8", "preset": "podcast_nu", "text": "Mà thích nhất là, bắt đầu miễn phí! Vào Itera, thử liền nha!"}
+]
