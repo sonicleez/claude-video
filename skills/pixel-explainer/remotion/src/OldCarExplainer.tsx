@@ -16,7 +16,7 @@ function mountains(r: R, base: number, amp: number, col: string, seed: number, s
   for (let x = 0; x < LW; x++) {const u = x + shift; const h = amp * (0.55 + 0.25 * Math.sin(u * 0.045 + seed) + 0.2 * Math.sin(u * 0.11 + seed * 2));
     r.rect(x, Math.round(base - h), 1, Math.round(h) + 2, col);}
 }
-function duskRoad(r: R, t: number, speed = 0) {
+export function duskRoad(r: R, t: number, speed = 0) {
   r.band(0, 120, '#2a1650', '#7a2d6e'); r.band(120, 210, '#7a2d6e', '#ff8a5c'); r.band(210, 250, '#ff8a5c', '#ffc27a');
   stars(r, t, 40, 90); r.disc(150, 222, 30, '#ffe2a0'); r.disc(150, 222, 26, '#fff0c4');
   for (let i = 0; i < 4; i++) r.rect(118, 214 + i * 6, 64, 2, '#ff9a6a');
@@ -28,7 +28,7 @@ function duskRoad(r: R, t: number, speed = 0) {
   for (let x = -40; x < LW + 40; x += 40) r.rect(x + ((-t * speed * 120) % 40 + 40) % 40, 316, 20, 3, '#ffd34d');
   r.rect(0, 340, LW, LH - 340, '#211c33');
 }
-function showroom(r: R, t: number) {
+export function showroom(r: R, t: number) {
   r.band(0, LH, '#140c2a', '#24163f');
   r.rect(0, 40, LW, 6, '#ff4fb0'); r.rect(0, 46, LW, 2, '#ff4fb0', 0.4);
   for (const cx of [60, 160]) for (let y = 50; y < 300; y++) {const w = (y - 50) * 0.32; r.rect(cx - w, y, w * 2, 1, '#ffe9ff', 0.05);}
@@ -36,14 +36,14 @@ function showroom(r: R, t: number) {
   r.rect(110, GROUND - 2, 100, 6, '#3a2a60'); r.disc(160, GROUND + 2, 46, '#ff4fb0', 0.08);
   for (let i = 0; i < 5; i++) {const x = 20 + i * 44; r.rect(x, 70, 2, 2, '#ffe08a', 0.6 + 0.4 * Math.sin(t * 3 + i));}
 }
-function parking(r: R, t: number) {
+export function parking(r: R, t: number) {
   r.rect(0, 0, LW, LH, '#1b2230'); r.rect(0, 0, LW, 60, '#141a25');
   for (let i = 0; i < 3; i++) {const x = 30 + i * 78; r.rect(x - 20, 56, 40, 4, '#d8f4ff', 0.55 + 0.45 * ((Math.floor(t * 8 + i * 5) % 37) ? 1 : 0));
     for (let y = 60; y < 200; y++) r.rect(x - 20 - (y - 60) * 0.2, y, 40 + (y - 60) * 0.4, 1, '#d8f4ff', 0.03);}
   for (const x of [8, 200]) {r.rect(x, 60, 14, GROUND - 60, '#2c3546'); r.rect(x, 200, 14, 10, '#ffd34d');}
   r.rect(0, GROUND, LW, LH - GROUND, '#252d3c'); for (let x = 20; x < LW; x += 60) r.rect(x, GROUND + 6, 3, 50, '#ffd34d');
 }
-function hills(r: R, t: number) {
+export function hills(r: R, t: number) {
   r.band(0, 280, '#8fd3ff', '#ffe3b8'); r.disc(170, 120, 20, '#fff4c4');
   for (let i = 0; i < 3; i++) {const x = ((i * 90 + t * 6) % 280) - 40; r.disc(x, 50 + i * 18, 9, '#ffffff'); r.disc(x + 10, 46 + i * 18, 11, '#ffffff'); r.disc(x + 22, 50 + i * 18, 8, '#ffffff');}
   mountains(r, 250, 60, '#7cc48a', 2, 0); mountains(r, 280, 40, '#4fa368', 5, 0);

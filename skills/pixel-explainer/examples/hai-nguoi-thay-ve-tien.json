@@ -1,0 +1,32 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "hai-nguoi-thay-ve-tien",
+ "template": "TwoTeachersExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref14/build",
+ "lines": [
+  "[curious] Lan và Hùng học cùng lớp, nhà cũng bình thường như nhau. Nhưng lớn lên, hai người đi hai con đường rất khác, chỉ vì được dạy về tiền theo hai cách.",
+  "[calm] Ngày nhỏ, bố của Hùng dạy: con học thật giỏi, tìm một công việc ổn định, thế là đủ.",
+  "[cheerfully] Còn mẹ của Lan nói: học giỏi là tốt, nhưng con hãy học thêm cách khiến tiền làm việc cho mình.",
+  "[serious] Một bên chọn an toàn, một bên chọn tự do. Hai đứa trẻ lớn lên với hai cách nghĩ đó.",
+  "[curious] Bài học đầu tiên Lan nhớ mãi: tài sản là thứ bỏ tiền vào túi mình. Tiêu sản là thứ lấy tiền ra khỏi túi mình.",
+  "[calm] Đi làm rồi, Hùng chỉ gửi tiết kiệm vì sợ rủi ro. Lan cũng để dành trước, rồi học đầu tư dần từ số vốn nhỏ, chấp nhận rủi ro có tính toán, để tiền sinh ra tiền.",
+  "[calm] Hùng ngại bán hàng, sợ bị nói là hám tiền. Lan hiểu rằng, bán đúng thứ có giá trị chính là đang giúp người khác.",
+  "[serious] Hùng tiêu tiền cho niềm vui trước mắt. Lan tiêu tiền để mua tài sản, xây một hệ thống làm ra tiền.",
+  "[serious] Cả hai đều học giỏi. Nhưng trường học dạy ta trở thành nhân viên giỏi, hiếm khi dạy ta quản lý dòng tiền của chính mình.",
+  "[warmly] Nếu muốn bắt đầu như Lan, cuốn Cha giàu cha nghèo của Robert Kiyosaki là một gợi ý hay: hiểu tài sản, tiêu sản, và dòng tiền cá nhân.",
+  "[warmly] Đừng để mười năm nữa phải tiếc: giá mà mình biết sớm hơn. Còn bạn, đang nghĩ về tiền giống Hùng hay giống Lan? Bình luận nhé!"
+ ],
+ "notes": "Rebuild of TikTok @ngheroingam1 7494260809783184647 (photo slideshow + voice, Rich Dad Poor Dad recommendation). Reframed as bố Hùng vs cô Lan teaching bé Bin; dropped the father's death and the 'link dưới video' affiliate line; added a calculated-risk note to investing."
+}
