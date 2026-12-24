@@ -20,3 +20,7 @@ public/itera_intro/
 assets/itera_intro/*.mp3
 assets/itera_intro/*.srt
 assets/itera_intro/*.words.json
+public/getit_tt2/
+assets/getit_tt2/*.mp3
+assets/getit_tt2/*.srt
+assets/getit_tt2/*.words.json
