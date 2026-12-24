@@ -24,3 +24,7 @@ public/getit_tt2/
 assets/getit_tt2/*.mp3
 assets/getit_tt2/*.srt
 assets/getit_tt2/*.words.json
+public/getit_yt/
+assets/getit_yt/*.mp3
+assets/getit_yt/*.srt
+assets/getit_yt/*.words.json
