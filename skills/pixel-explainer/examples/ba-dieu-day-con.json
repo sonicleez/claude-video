@@ -1,0 +1,31 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "ba-dieu-day-con",
+ "template": "ThreeLessonsExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref15/build",
+ "lines": [
+  "[serious] Lan và Hùng đều từng nghèo, từng thiếu thốn, từng bị người ta coi thường. Cả hai thề rằng con mình sẽ không phải khổ như vậy.",
+  "[calm] Hùng chọn cách cho con mọi thứ con xin. Còn Lan hiểu rằng, cho con tiền thôi là chưa đủ. Có ba điều Lan dạy con.",
+  "[cheerfully] Điều thứ nhất: tiền phải đổi bằng công sức. Con làm việc nhà để được thưởng, rồi tự để dành mua món đồ mình thích.",
+  "[warmly] Đứa trẻ hiểu giá trị của đồng tiền sẽ không phung phí khi lớn lên.",
+  "[calm] Điều thứ hai: biết chờ đợi. Muốn một món đồ, Lan để con đợi, một tuần, rồi một tháng.",
+  "[warmly] Đứa trẻ biết chờ sẽ biết kiên nhẫn, biết tiết kiệm, và không chạy theo những thứ hào nhoáng nhất thời. Mà kiên nhẫn là phẩm chất rất quan trọng để giữ được tiền.",
+  "[calm] Điều thứ ba: thất bại không đáng sợ. Khi con làm hỏng việc, Lan không mắng, mà hỏi: lần sau con sẽ làm khác thế nào?",
+  "[cheerfully] Người dám thử và không sợ sai mới có cơ hội làm nên chuyện lớn.",
+  "[serious] Có những cha mẹ để lại cho con căn nhà, mảnh đất, rồi con tiêu hết chỉ trong vài năm. Có những cha mẹ không để lại gì, nhưng con tự xây được cơ nghiệp. Khác biệt nằm ở những bài học từ nhỏ.",
+  "[warmly] Muốn con giàu, đừng chỉ cho con cá. Hãy dạy con cách câu cá, và cả cách giữ cá nữa. Còn bạn, đang dạy con giống Hùng hay giống Lan? Bình luận nhé!"
+ ],
+ "notes": "Rebuild of Facebook reel 1AT4DvCrH2 (3 điều cha mẹ phải dạy con về tiền). Hùng = gives the child everything; Lan = teaches earn, wait, fail-safely. No numbers in the source."
+}

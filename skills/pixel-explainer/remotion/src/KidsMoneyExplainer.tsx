@@ -12,13 +12,13 @@ import {car} from './OtoTaxiExplainer';
 
 const SIDE = 300, RED = '#ff5d6c', GREEN = '#3fe08f', LAN = '#3fe08f', HUNG = '#4aa9ff';
 
-function jar(r: R, x: number, y: number, fill: number, lid: string) {
+export function jar(r: R, x: number, y: number, fill: number, lid: string) {
   r.rect(x - 14, y - 40, 28, 40, INK); r.rect(x - 13, y - 39, 26, 38, '#e6f4ff');
   const h = Math.round(36 * Math.max(0, Math.min(1, fill)));
   if (h > 0) {r.rect(x - 12, y - 2 - h, 24, h, '#ffd34d'); for (let j = 0; j < h; j += 4) r.rect(x - 12, y - 2 - h + j, 24, 1, '#e6a82e');}
   r.rect(x - 15, y - 45, 30, 6, INK); r.rect(x - 14, y - 44, 28, 4, lid); r.rect(x - 10, y - 36, 3, 24, '#ffffff', 0.6);
 }
-function toyShop(r: R, t: number) {
+export function toyShop(r: R, t: number) {
   r.rect(0, 0, LW, LH, '#f4e9ff'); r.band(0, 90, '#e2cff7', '#f4e9ff');
   for (let s = 0; s < 2; s++) {const y = 150 + s * 50; r.rect(10, y + 36, 196, 4, '#8a5a32');
     for (let i = 0; i < 9; i++) {const c = ['#ff7aa8', '#7fd4ff', '#ffd34d', '#8de08f', '#c79cff'][(i + s) % 5]; const hh = 18 + ((i * 7 + s * 3) % 12);
@@ -27,7 +27,7 @@ function toyShop(r: R, t: number) {
   r.rect(96, 262, 80, 68, INK); r.rect(98, 264, 76, 66, '#5a6bd8'); r.rect(98, 264, 76, 6, '#8a99ff');
   r.rect(150, 240, 20, 22, INK); r.rect(151, 241, 18, 14, '#a6f0d0'); r.rect(118, 252, 22, 12, INK); r.rect(119, 253, 20, 10, '#7fe0b0');
 }
-function kidRoom(r: R, t: number, plush: number) {
+export function kidRoom(r: R, t: number, plush: number) {
   room(r, t);
   r.rect(110, 270, 96, 60, INK); r.rect(112, 272, 92, 40, '#ffb0d0'); r.rect(112, 300, 92, 30, '#8a5a32'); r.rect(112, 262, 26, 14, '#ffffff');
   const n = Math.round(11 * plush);
