@@ -28,3 +28,7 @@ public/getit_yt/
 assets/getit_yt/*.mp3
 assets/getit_yt/*.srt
 assets/getit_yt/*.words.json
+public/itera_start/
+assets/itera_start/*.mp3
+assets/itera_start/*.srt
+assets/itera_start/*.words.json
