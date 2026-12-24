@@ -17,6 +17,7 @@ import {InflationExplainer} from './InflationExplainer';
 import {OldCarExplainer} from './OldCarExplainer';
 import {TwoTeachersExplainer} from './TwoTeachersExplainer';
 import {ThreeLessonsExplainer} from './ThreeLessonsExplainer';
+import {FourThingsExplainer} from './FourThingsExplainer';
 import {PixelfxSkit, fxSkitDuration} from './PixelfxSkit';
 const SAMPLE = {scenes: [{start: 0, voiceStart: 0, voiceDur: 1}], endStart: 9, total: 10};
 export const RemotionRoot = () => (
@@ -54,6 +55,8 @@ export const RemotionRoot = () => (
     <Composition id="TwoTeachersExplainer" component={TwoTeachersExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="ThreeLessonsExplainer" component={ThreeLessonsExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+    <Composition id="FourThingsExplainer" component={FourThingsExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="PixelfxSkit" component={PixelfxSkit as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={{} as any} calculateMetadata={({props}) => ({durationInFrames: fxSkitDuration(props as any)})} />

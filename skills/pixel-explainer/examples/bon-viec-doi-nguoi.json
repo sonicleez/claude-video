@@ -1,0 +1,29 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "bon-viec-doi-nguoi",
+ "template": "FourThingsExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref16/build",
+ "lines": [
+  "[curious] Lan và Hùng cùng ra trường, cùng đi làm. Mười năm sau, cuộc sống hai người khác hẳn, vì Lan luôn giữ bốn việc này.",
+  "[cheerfully] Việc thứ nhất: học về tiền. Nhiều người nói tiền giải quyết được chín mươi phần trăm vấn đề trong cuộc sống, mười phần trăm còn lại, tiền cũng giúp xoa dịu.",
+  "[calm] Còn Hùng thì cứ làm đủ sống, chưa bao giờ ngồi tìm hiểu đồng tiền vận hành ra sao.",
+  "[calm] Việc thứ hai: học hiểu con người. Khi nhìn ra bản chất của người khác, Lan ít bị lợi dụng, và biết cách đối nhân xử thế.",
+  "[serious] Việc thứ ba: thương lấy cơ thể mình. Hùng thức khuya, bỏ bữa, làm thêm triền miên. Sai lầm lớn nhất là dùng sức khỏe để đổi lấy những thứ ngoài thân.",
+  "[cheerfully] Việc thứ tư: giữ kỷ luật, tự giác, và học tập suốt đời. Mỗi ngày Lan đọc một chút, tập một chút, tiến lên một chút.",
+  "[warmly] Kiếm tiền để có quyền lựa chọn. Hiểu người để biết cách đối nhân xử thế. Giữ sức khỏe để còn thời gian tận hưởng. Và giữ kỷ luật để không tự đánh mất mình.",
+  "[warmly] Khi bốn thứ ấy đều vững, bạn không cần cầu cạnh ai, cũng chẳng dễ bị cuộc đời đánh gục. Bạn đang giữ được mấy việc rồi? Bình luận nhé!"
+ ],
+ "notes": "Rebuild of Facebook reel 1AT5zG4X6B (đời người chỉ cần làm 4 việc). Lan keeps the four habits, Hùng neglects money knowledge and health. '90% problems' kept as a saying ('nhiều người nói'); 'bất khả chiến bại' softened to 'ít bị lợi dụng'. Hụi-video backdrops."
+}
