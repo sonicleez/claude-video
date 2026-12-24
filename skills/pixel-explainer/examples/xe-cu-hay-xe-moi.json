@@ -1,0 +1,33 @@
+{
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "id": "xe-cu-hay-xe-moi",
+ "template": "OldCarExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref13/build",
+ "lines": [
+  "[curious] Lan thừa sức mua một chiếc ô tô mới tinh. Nhưng Lan vẫn lái chiếc xe cũ đã chạy hơn hai trăm bốn mươi nghìn cây số.",
+  "[calm] Không phải vì Lan keo kiệt. Mà vì Lan hiểu: mua xe mới nhiều khi chỉ là trả một khoản phí mỗi tháng… để trông như mình đang rất thành công.",
+  "[serious] Còn Hùng thì thích xe mới. Giả sử một chiếc xe mới giá khoảng một tỷ ba trăm hai mươi sáu triệu.",
+  "[serious] Hùng làm như phần lớn mọi người: trả trước khoảng một trăm năm mươi triệu, vay phần còn lại trong sáu năm, lãi suất 7%. Mỗi tháng trả góp khoảng 20 triệu.",
+  "[serious] Sáu năm như vậy, riêng tiền lãi đã khoảng hai trăm sáu mươi triệu.",
+  "[curious] Chưa hết. Xe mới thường mất khoảng một nửa giá trị trong năm năm đầu. Chiếc xe hơn một tỷ, năm năm sau chỉ còn khoảng sáu trăm triệu.",
+  "[calm] Trả xong khoản cuối, Hùng lại đổi sang xe mới và vay tiếp. Vậy là khoản trả góp 20 triệu mỗi tháng… chưa bao giờ biến mất.",
+  "[cheerfully] Lan thì khác. Trả xong khoản cuối, Lan cứ thế lái tiếp, cho đến khi chiếc xe thật sự không chạy nổi nữa.",
+  "[excited] Chín năm tiếp theo không còn trả góp, mỗi tháng Lan giữ lại 20 triệu. Cộng lại là hơn hai tỷ một trăm năm mươi triệu. Nếu gửi tiết kiệm lãi 6%, con số đó lên gần hai tỷ chín.",
+  "[calm] Hơn hai tỷ đó, là số tiền Hùng sẵn sàng trả… để chiếc xe trông thật ngầu trên mạng xã hội.",
+  "[serious] Tất nhiên, xe cũ phải được bảo dưỡng đều và còn an toàn. Khi tiền sửa mỗi năm bắt đầu gần bằng tiền trả góp, đó mới là lúc nên đổi xe.",
+  "[warmly] Chiếc xe đã trả hết nợ gần như luôn là chiếc xe rẻ nhất bạn từng sở hữu. Nếu bạn quen một người như Lan, gửi video này cho họ nhé!"
+ ],
+ "notes": "Rebuild of TikTok ZSGKfap4v (giữ xe cũ vs đổi xe mới). Illustrative: new car 1.326 tỷ; down ~153tr, loan ~1.173 tỷ, 72 months at 7% -> 20.0tr/month; interest ~267tr; -55% value after 5 years -> ~597tr; 9 years x 12 x 20tr = 2.16 tỷ; invested monthly at 6% -> ~2.86 tỷ. Added a maintenance/safety caveat not in the original."
+}
