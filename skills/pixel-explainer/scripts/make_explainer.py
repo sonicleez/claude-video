@@ -7,7 +7,8 @@ original lo-fi bed from lofi_synth.py) -> librosa beat tracking -> scene cuts sn
 with ducking -> Remotion render (remotion/) -> mux. Output: <work>/<id>.mp4
 
 Spec: {"id", "template": "PixelExplainer"|"StickExplainer", "voice": {"voice_id","provider","model_id",
-"language_code","voice_settings"}, "lines": [9 narration lines, one per scene], "music"?: path, "work"?: dir}
+"language_code","voice_settings"}, "lines": [narration lines, one per scene; a line may be {"who","text"}
+with "voices": {who: voice} for dialogue], "music"?: path, "work"?: dir}
 The templates' scenes 0..8 are written for the savings story in examples/; for a new topic edit the
 per-scene settings (paint) and overlays (Overlay) in remotion/src/PixelExplainer.tsx to match the new lines.
 """
@@ -25,8 +26,11 @@ v = spec["voice"]; credits = 0
 TRIM = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,loudnorm=I=-16:TP=-1.5,aresample=48000,aformat=channel_layouts=stereo"
 for k, line in enumerate(spec["lines"]):
     mp3 = f"{work}/v{k}.mp3"
+    vv = v
+    if isinstance(line, dict):  # dialogue line: {"who": "lan", "text": "..."} with spec["voices"][who]
+        vv = spec.get("voices", {}).get(line.get("who"), v); line = line["text"]
     if not os.path.exists(mp3):
-        audio, c = itera.tts(v["voice_id"], line, v.get("provider", "elevenlabs"), v.get("model_id", "eleven_v4"), v.get("language_code", "vi"), v.get("voice_settings"))
+        audio, c = itera.tts(vv["voice_id"], line, vv.get("provider", "elevenlabs"), vv.get("model_id", "eleven_v4"), vv.get("language_code", "vi"), vv.get("voice_settings"))
         open(mp3, "wb").write(audio); credits += c
         if not os.environ.get("SKIP_STT"): print(f"[v{k}] STT: {itera.stt(mp3).get('text')}", flush=True)
     sh("ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", TRIM, f"{work}/t{k}.wav")

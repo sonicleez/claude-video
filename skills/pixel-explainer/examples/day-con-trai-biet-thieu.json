@@ -1,0 +1,96 @@
+{
+ "id": "day-con-trai-biet-thieu",
+ "template": "BietThieuExplainer",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref17/build",
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "voices": {
+  "hung": {
+   "name": "Minh Sơn (vui vẻ)",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.12,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "speed": 1.06
+   }
+  },
+  "lan": {
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "hung",
+   "text": "[calm] Ngày xưa, thế hệ mình lớn lên trong thiếu thốn, đến đôi dép mới cũng phải chờ Tết mới dám mơ."
+  },
+  {
+   "who": "hung",
+   "text": "[warmly] Vậy nên bây giờ có chút điều kiện, hễ con trai ngỏ lời thích món gì là anh gật đầu ngay tắp lự. Mình khổ rồi, không thể để con chịu thiệt với bạn bè."
+  },
+  {
+   "who": "lan",
+   "text": "[curious] Nhưng anh có nhận ra, sự đủ đầy không cần cố gắng ấy, đang âm thầm lấy đi thứ quý giá nhất của một cậu con trai không?"
+  },
+  {
+   "who": "lan",
+   "text": "[serious] Khi mọi mong muốn đều được đáp ứng chỉ sau một cái gật đầu của ba mẹ, đứa trẻ sẽ mất dần khả năng trân trọng, và đánh mất luôn cả động lực vươn lên."
+  },
+  {
+   "who": "lan",
+   "text": "[serious] Con không biết cảm giác khao khát một thứ gì đó đến mức phải tự mình nỗ lực, và dần coi sự chu cấp của gia đình là điều hiển nhiên."
+  },
+  {
+   "who": "hung",
+   "text": "[curious] Vậy phải làm sao hả em?"
+  },
+  {
+   "who": "lan",
+   "text": "[warmly] Ông bà xưa có một câu triết lý rất sâu sắc: dạy con trai biết thiếu."
+  },
+  {
+   "who": "lan",
+   "text": "[calm] Biết thiếu ở đây không phải là bắt con sống kham khổ, hay gieo vào lòng con nỗi mặc cảm nghèo hèn, mà là ba mẹ chủ động giữ lại một khoảng trống vừa đủ, để con hiểu rằng không có món quà nào tự nhiên rơi xuống, nếu ta không bỏ công sức tương xứng."
+  },
+  {
+   "who": "lan",
+   "text": "[calm] Lần tới, khi con trai đòi mua một đôi giày mới hay một món đồ chơi đắt tiền, dù trong ví anh hoàn toàn đủ khả năng chi trả, anh thử nói thế này nhé."
+  },
+  {
+   "who": "hung",
+   "text": "[warmly] Món này vượt quá mức ba mẹ chi cho con rồi. Nếu con thực sự thích, ba mẹ sẽ góp một nửa. Nửa còn lại, con tự lên kế hoạch tiết kiệm, hoặc làm thêm việc lớn trong nhà để đổi lấy nhé."
+  },
+  {
+   "who": "lan",
+   "text": "[warmly] Khoảnh khắc con phải tự tay gom từng đồng tiền lẻ, đó mới là lúc lòng tự tôn và bản lĩnh của một người đàn ông thực sự bắt đầu."
+  },
+  {
+   "who": "lan",
+   "text": "[warmly] Ba mẹ không thể ở bên bao bọc con mọi lúc, nhưng có thể chuẩn bị hành trang vững vàng nhất cho con."
+  }
+ ],
+ "notes": "Rebuild of Facebook video 1DcGkaKy8Y (Dạy con trai biết thiếu). Original narration kept almost word for word, split into a Hùng/Lan dialogue ('bạn' -> 'anh'); added one bridge line (Vậy phải làm sao hả em?) and 'thế này nhé'. Dropped the channel's subscribe call and the book advert at the end. Hùng = Minh Sơn (v4), Lan = Ân (v3). Hụi-video backdrops."
+}
