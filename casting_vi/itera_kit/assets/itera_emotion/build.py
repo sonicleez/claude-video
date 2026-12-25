@@ -5,7 +5,7 @@ import json, re, subprocess as sp
 import numpy as np
 A = "assets/itera_emotion/"; SR = 48000
 raw = np.frombuffer(sp.run(["ffmpeg", "-v", "error", "-i", A + "dung.mp3", "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout, np.float32)
-# --- staging of the take: longer pauses, room and level per mood. Pitch, speed and words stay exactly as generated. ---
+# --- staging of the take: longer pauses, tone and level per mood, no reverb on the voice. Pitch, speed and words stay exactly as generated. ---
 GAPS = [(6.62, .5), (9.95, .55), (15.35, .25), (16.9, .45), (19.5, .55), (22.2, 1.75), (29.52, .4), (32.5, .55)]      # (time in dung.mp3, silence added), all inside pauses
 M = lambda t: t + sum(g for a, g in GAPS if a <= t)
 def band(x, lo, hi):
@@ -21,11 +21,9 @@ edges = [0] + [g[0] for g in GAPS] + [END]
 FX = {6.62: "sad", 16.9: "story", 19.5: "story", 9.95: "fun", 29.52: "angry"}
 for a, b in zip(edges, edges[1:]):
     x = dry[int(a * SR):int(b * SR)].copy(); k = FX.get(a, ""); f = int(.012 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
-    if k == "angry": x = np.tanh(x * 2.6) * .62; put(raw, reverb(x, .5, .3), M(a))
-    if k == "sad": x = band(x, 60, 6500) * .95; put(raw, reverb(x, 2.4, .42), M(a))
-    if k == "story":
-        x = x + band(x, 70, 260) * .5; put(raw, reverb(x, 2.6, .24, 250, 3200, .06), M(a))
-        for i in (1, 2, 3): put(raw, band(x, 400, 2600) * .15 * .5 ** i, M(a) + .34 * i)
+    if k == "angry": x = np.tanh(x * 2.6) * .62
+    if k == "sad": x = band(x, 60, 6500) * .95
+    if k == "story": x = x + band(x, 70, 260) * .5
     if k == "fun": x = (x + band(x, 2500, 9000) * .35) * 1.12
     put(raw, x, M(a))
 # --- music and ambience for the sad / story / angry scenes, on the same clock ---
