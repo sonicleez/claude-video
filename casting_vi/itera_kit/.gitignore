@@ -32,3 +32,7 @@ public/itera_start/
 assets/itera_start/*.mp3
 assets/itera_start/*.srt
 assets/itera_start/*.words.json
+public/itera_emotion/
+assets/itera_emotion/*.mp3
+assets/itera_emotion/*.srt
+assets/itera_emotion/*.words.json
