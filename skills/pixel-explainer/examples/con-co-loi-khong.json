@@ -36,10 +36,10 @@
    "model_id": "eleven_v4",
    "language_code": "vi",
    "voice_settings": {
-    "stability": 0.2,
+    "stability": 0.05,
     "similarity_boost": 0.8,
-    "style": 0.5,
-    "speed": 1.04
+    "style": 0.85,
+    "speed": 1.06
    }
   },
   "lan": {
@@ -49,10 +49,10 @@
    "model_id": "eleven_v3",
    "language_code": "vi",
    "voice_settings": {
-    "stability": 0.5,
+    "stability": 0.0,
     "similarity_boost": 0.8,
-    "style": 0.3,
-    "speed": 1.0
+    "style": 0.6,
+    "speed": 1.04
    }
   },
   "bin": {
@@ -88,20 +88,20 @@
    "text": "[calm] Tiệc sinh nhật bé Na đang vui vẻ, thì cả phòng bỗng nghe một tiếng hét."
   },
   {
-   "who": "na",
-   "text": "[angry] Trả đây! Xe của Na mà!"
-  },
-  {
-   "who": "bin",
-   "text": "[shouting] Không! Của Bin! Bin lấy trước!"
+   "who": "narr",
+   "text": "[tense] Bé Na hét lên, đòi lại chiếc ô tô của mình. Bin thì ôm khư khư, nhất quyết không trả, còn khăng khăng là mình lấy trước."
   },
   {
    "who": "narr",
-   "text": "[tense] Hai đứa giằng qua giằng lại chiếc ô tô. Rồi Bin dùng hết sức, đẩy mạnh một cái."
+   "text": "[tense] Hai đứa giằng qua giằng lại, mặt đỏ bừng, đứa nào cũng không chịu buông."
   },
   {
-   "who": "na",
-   "text": "[crying] Oa... đau quá... mẹ ơi!"
+   "who": "narr",
+   "text": "[urgent] Rồi Bin dùng hết sức, đẩy mạnh một cái."
+  },
+  {
+   "who": "narr",
+   "text": "[sad] Bé Na òa khóc, vừa khóc vừa gọi mẹ trong nước mắt."
   },
   {
    "who": "narr",
@@ -109,23 +109,23 @@
   },
   {
    "who": "hung",
-   "text": "[angry] Bin! Trả xe cho bạn, rồi xin lỗi bạn Na ngay!"
+   "text": "[shouting] Bin! Trả xe cho bạn! Xin lỗi bạn Na ngay, nghe chưa!"
   },
   {
    "who": "lan",
-   "text": "[firm] Anh nhỏ tiếng thôi. Con mới bốn tuổi, nó biết gì đâu mà lỗi với phải."
+   "text": "[angry] Anh thôi đi! Con mới bốn tuổi, nó biết gì đâu mà lỗi với phải!"
   },
   {
    "who": "hung",
-   "text": "[frustrated] Bốn tuổi thì không biết đẩy bạn là sai à?"
+   "text": "[furious] Bốn tuổi thì không biết đẩy bạn là sai à? Em định bênh con đến bao giờ?"
   },
   {
    "who": "lan",
-   "text": "Trẻ con giành đồ chơi là chuyện bình thường. Lớn lên tự khắc nó hiểu."
+   "text": "[angry] Bênh gì mà bênh! Trẻ con giành đồ chơi là chuyện bình thường, lớn lên tự khắc nó hiểu!"
   },
   {
    "who": "hung",
-   "text": "[firm] Không ai tự khắc hiểu cả em ạ. Không dạy bây giờ, thì bao giờ mới dạy?"
+   "text": "[shouting] Không ai tự khắc hiểu cả! Không dạy bây giờ, thì bao giờ mới dạy?"
   },
   {
    "who": "narr",
@@ -133,23 +133,23 @@
   },
   {
    "who": "lan",
-   "text": "[upset] Dạy thì về nhà dạy. Anh mắng con trước mặt cả chục người, con xấu hổ thì sao?"
+   "text": "[angry, voice shaking] Dạy thì về nhà mà dạy! Anh quát con trước mặt cả chục người, con xấu hổ thì anh có thương không?"
   },
   {
    "who": "hung",
-   "text": "[angry] Con làm sai trước mặt mọi người, thì xin lỗi trước mặt mọi người. Bạn Na cũng đang khóc trước mặt mọi người đấy!"
+   "text": "[yelling] Con làm sai trước mặt mọi người, thì phải xin lỗi trước mặt mọi người! Bạn Na cũng đang khóc trước mặt mọi người đấy!"
   },
   {
    "who": "lan",
-   "text": "[bitter] Anh lúc nào cũng nghiêm khắc y như ba anh."
+   "text": "[bitter] Anh lúc nào cũng gia trưởng, y như ba anh!"
   },
   {
    "who": "hung",
-   "text": "Ba anh bắt anh xin lỗi từ bé. Nhờ vậy anh mới biết, làm sai thì phải nhận."
+   "text": "[angry] Ba anh bắt anh xin lỗi từ bé! Nhờ vậy anh mới biết, làm sai thì phải nhận!"
   },
   {
    "who": "lan",
-   "text": "[quietly] Ừ. Và đến giờ anh vẫn sợ ba anh. Anh muốn Bin cũng sợ anh như thế à?"
+   "text": "[cold, trembling] Ừ. Và đến giờ anh vẫn sợ ba anh. Anh muốn Bin cũng sợ anh như thế à?"
   },
   {
    "who": "narr",
@@ -157,23 +157,23 @@
   },
   {
    "who": "hung",
-   "text": "[softly] Anh không muốn con sợ anh. Anh chỉ sợ mai này con giành đồ của người khác, mà không thấy mình sai."
+   "text": "[voice breaking] Anh không muốn con sợ anh... Anh chỉ sợ mai này con giành đồ của người khác, mà không thấy mình sai."
   },
   {
    "who": "lan",
-   "text": "[emotional] Còn em sợ con lớn lên chỉ biết nói con xin lỗi vì sợ bị mắng, chứ không hiểu vì sao mình sai."
+   "text": "[crying] Còn em sợ con lớn lên chỉ biết nói con xin lỗi vì sợ bị mắng, chứ không hiểu vì sao mình sai!"
   },
   {
    "who": "hung",
-   "text": "Vậy em định để yên à?"
+   "text": "[frustrated] Vậy em định để yên à?"
   },
   {
    "who": "lan",
-   "text": "Em định ôm con, hỏi con vì sao lại đẩy bạn."
+   "text": "[firm] Em sẽ ôm con, hỏi con vì sao lại đẩy bạn!"
   },
   {
    "who": "hung",
-   "text": "[firm] Hỏi xong thì sao? Bạn Na vẫn đau, chiếc xe vẫn nằm trong tay con."
+   "text": "[raising voice] Hỏi xong thì sao? Bạn Na vẫn đau, chiếc xe vẫn nằm trong tay con!"
   },
   {
    "who": "narr",

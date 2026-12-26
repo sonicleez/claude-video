@@ -19,6 +19,7 @@ for (const w of ['hung', 'lan'] as Who[]) for (const e of ['neutral', 'angry', '
 SPRITES.push(['nam', 'nervous', 0], ['nam', 'nervous', 1], ['nam', 'smug', 0], ['binh', 'closed', 0], ['binh', 'neutral', 0], ['binh', 'neutral', 1],
   ['tre', 'smug', 0], ['tre', 'smug', 1], ['tre', 'neutral', 0]);
 for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'cry'] as Expr[]) SPRITES.push(['bin', e, 0], ['bin', e, 1]);
+SPRITES.push(['lan', 'cry', 0], ['lan', 'cry', 1]);
 SPRITES.push(['na', 'angry', 0], ['na', 'angry', 1], ['na', 'cry', 0], ['na', 'cry', 1], ['na', 'shocked', 0], ['na', 'neutral', 0]);
 export const spriteName = (s: [Who, Expr, number]) => `${s[0]}_${s[1]}_${s[2]}`;
 export const BGS = ['office', 'desk', 'factory', 'machines_run', 'machines_stop', 'road', 'car', 'rays_red', 'rays_gold', 'rays_purple', 'party'] as const;

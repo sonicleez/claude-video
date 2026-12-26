@@ -7,21 +7,21 @@ import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame} from 'remot
 import {FPS, W, H, T} from './brand';
 import {ExProps, clamp} from './StickExplainer';
 
-const SPEAKER = ['narr','na','bin','narr','na','narr','hung','lan','hung','lan','hung','narr','lan','hung','lan','hung','lan','narr','hung','lan','hung','lan','hung','narr','bin','narr'];
-const CAPS: string[][] = [["Tiệc sinh nhật bé Na đang vui vẻ,", "thì cả phòng bỗng nghe một tiếng hét."], ["Trả đây! Xe của Na mà!"], ["Không! Của Bin! Bin lấy trước!"], ["Hai đứa giằng qua giằng lại chiếc ô tô.", "Rồi Bin dùng hết sức, đẩy mạnh một cái."], ["Oa... đau quá... mẹ ơi!"], ["Bé Na ngã sõng soài xuống sàn,", "ly nước cam đổ tung tóe.", "Cả bữa tiệc im bặt. Bin đứng đó,", "tay vẫn ôm chặt chiếc xe."], ["Bin! Trả xe cho bạn,", "rồi xin lỗi bạn Na ngay!"], ["Anh nhỏ tiếng thôi. Con mới bốn tuổi,", "nó biết gì đâu mà lỗi với phải."], ["Bốn tuổi thì không biết đẩy bạn là sai à?"], ["Trẻ con giành đồ chơi là chuyện bình thường.", "Lớn lên tự khắc nó hiểu."], ["Không ai tự khắc hiểu cả em ạ.", "Không dạy bây giờ, thì bao giờ mới dạy?"], ["Lan kéo Bin ra sau lưng mình."], ["Dạy thì về nhà dạy.", "Anh mắng con trước mặt cả chục người,", "con xấu hổ thì sao?"], ["Con làm sai trước mặt mọi người,", "thì xin lỗi trước mặt mọi người.", "Bạn Na cũng đang khóc trước mặt mọi người đấy!"], ["Anh lúc nào cũng nghiêm khắc y như ba anh."], ["Ba anh bắt anh xin lỗi từ bé.", "Nhờ vậy anh mới biết,", "làm sai thì phải nhận."], ["Ừ. Và đến giờ anh vẫn sợ ba anh.", "Anh muốn Bin cũng sợ anh như thế à?"], ["Câu nói làm Hùng khựng lại."], ["Anh không muốn con sợ anh.", "Anh chỉ sợ mai này con giành đồ của người khác,", "mà không thấy mình sai."], ["Còn em sợ con lớn lên chỉ biết nói con xin lỗi vì sợ bị mắng,", "chứ không hiểu vì sao mình sai."], ["Vậy em định để yên à?"], ["Em định ôm con,", "hỏi con vì sao lại đẩy bạn."], ["Hỏi xong thì sao? Bạn Na vẫn đau,", "chiếc xe vẫn nằm trong tay con."], ["Lúc đó, Bin ngước lên nhìn ba,", "rồi nhìn mẹ, và hỏi rất nhỏ."], ["Vậy... con có lỗi không ạ?"], ["Cả Lan và Hùng đều im lặng.", "Nếu là bạn,", "bạn sẽ trả lời bé thế nào?", "Bình luận cho mình biết,", "bạn đứng về phía Lan, hay phía Hùng nhé."]];
+const SPEAKER = ['narr','narr','narr','narr','narr','narr','hung','lan','hung','lan','hung','narr','lan','hung','lan','hung','lan','narr','hung','lan','hung','lan','hung','narr','bin','narr'];
+const CAPS: string[][] = [["Tiệc sinh nhật bé Na đang vui vẻ,", "thì cả phòng bỗng nghe một tiếng hét."], ["Bé Na hét lên,", "đòi lại chiếc ô tô của mình.", "Bin thì ôm khư khư, nhất quyết không trả,", "còn khăng khăng là mình lấy trước."], ["Hai đứa giằng qua giằng lại, mặt đỏ bừng,", "đứa nào cũng không chịu buông."], ["Rồi Bin dùng hết sức, đẩy mạnh một cái."], ["Bé Na òa khóc,", "vừa khóc vừa gọi mẹ trong nước mắt."], ["Bé Na ngã sõng soài xuống sàn,", "ly nước cam đổ tung tóe.", "Cả bữa tiệc im bặt. Bin đứng đó,", "tay vẫn ôm chặt chiếc xe."], ["Bin! Trả xe cho bạn!", "Xin lỗi bạn Na ngay, nghe chưa!"], ["Anh thôi đi! Con mới bốn tuổi,", "nó biết gì đâu mà lỗi với phải!"], ["Bốn tuổi thì không biết đẩy bạn là sai à?", "Em định bênh con đến bao giờ?"], ["Bênh gì mà bênh!", "Trẻ con giành đồ chơi là chuyện bình thường,", "lớn lên tự khắc nó hiểu!"], ["Không ai tự khắc hiểu cả!", "Không dạy bây giờ, thì bao giờ mới dạy?"], ["Lan kéo Bin ra sau lưng mình."], ["Dạy thì về nhà mà dạy!", "Anh quát con trước mặt cả chục người,", "con xấu hổ thì anh có thương không?"], ["Con làm sai trước mặt mọi người,", "thì phải xin lỗi trước mặt mọi người!", "Bạn Na cũng đang khóc trước mặt mọi người đấy!"], ["Anh lúc nào cũng gia trưởng,", "y như ba anh!"], ["Ba anh bắt anh xin lỗi từ bé!", "Nhờ vậy anh mới biết,", "làm sai thì phải nhận!"], ["Ừ. Và đến giờ anh vẫn sợ ba anh.", "Anh muốn Bin cũng sợ anh như thế à?"], ["Câu nói làm Hùng khựng lại."], ["Anh không muốn con sợ anh...", "Anh chỉ sợ mai này con giành đồ của người khác,", "mà không thấy mình sai."], ["Còn em sợ con lớn lên chỉ biết nói con xin lỗi vì sợ bị mắng,", "chứ không hiểu vì sao mình sai!"], ["Vậy em định để yên à?"], ["Em sẽ ôm con,", "hỏi con vì sao lại đẩy bạn!"], ["Hỏi xong thì sao? Bạn Na vẫn đau,", "chiếc xe vẫn nằm trong tay con!"], ["Lúc đó, Bin ngước lên nhìn ba,", "rồi nhìn mẹ, và hỏi rất nhỏ."], ["Vậy... con có lỗi không ạ?"], ["Cả Lan và Hùng đều im lặng.", "Nếu là bạn,", "bạn sẽ trả lời bé thế nào?", "Bình luận cho mình biết,", "bạn đứng về phía Lan, hay phía Hùng nhé."]];
 // shot per line: [startFraction, shot, sticker?]
 const SEQ: [number, string, string?][][] = [
-  [[0, 'tug0']], [[0, 'tug']], [[0, 'tug', 'GIẰNG CO!']], [[0, 'tug'], [0.62, 'push']], [[0, 'cry']], [[0, 'frozen', 'CẢ PHÒNG IM BẶT']],
-  [[0, 'two', 'XIN LỖI BẠN NGAY!']], [[0, 'two']], [[0, 'two']], [[0, 'two']], [[0, 'two']], [[0, 'shield']], [[0, 'shield']],
-  [[0, 'HUNG', 'BẠN NA CŨNG ĐANG KHÓC!']], [[0, 'shield']], [[0, 'shield']], [[0, 'LAN', 'ANH VẪN SỢ BA ANH']], [[0, 'shield']],
-  [[0, 'shield']], [[0, 'shield']], [[0, 'shield']], [[0, 'shield']], [[0, 'shield']], [[0, 'binq']], [[0, 'binq']], [[0, 'poll']],
+  [[0, 'tug0']], [[0, 'tug']], [[0, 'tug', 'GIẰNG CO!']], [[0, 'tug'], [0.42, 'push']], [[0, 'cry']], [[0, 'frozen', 'CẢ PHÒNG IM BẶT']],
+  [[0, 'HUNG', 'TRẢ XE NGAY!']], [[0, 'LAN', 'CON MỚI 4 TUỔI!']], [[0, 'two']], [[0, 'two']], [[0, 'HUNG', 'BAO GIỜ MỚI DẠY?']], [[0, 'shield']],
+  [[0, 'LAN', 'CON XẤU HỔ THÌ SAO?']], [[0, 'HUNG', 'BẠN NA CŨNG ĐANG KHÓC!']], [[0, 'shield', 'GIA TRƯỞNG!']], [[0, 'shield']], [[0, 'LAN', 'ANH VẪN SỢ BA ANH']],
+  [[0, 'shield']], [[0, 'shield']], [[0, 'LAN']], [[0, 'shield']], [[0, 'shield']], [[0, 'HUNG', 'HỎI XONG THÌ SAO?']], [[0, 'binq']], [[0, 'binq']], [[0, 'poll']],
 ];
 // expressions per line for the adults [lan, hung]
 const FACE: [string, string][] = [
   ['neutral','neutral'],['neutral','neutral'],['neutral','neutral'],['neutral','neutral'],['shocked','shocked'],['shocked','shocked'],
-  ['shocked','angry'],['angry','angry'],['neutral','angry'],['neutral','angry'],['nervous','angry'],['angry','shocked'],['angry','angry'],
-  ['shocked','angry'],['angry','angry'],['angry','neutral'],['neutral','shocked'],['nervous','shocked'],['neutral','nervous'],['nervous','nervous'],
-  ['neutral','neutral'],['neutral','nervous'],['nervous','angry'],['nervous','nervous'],['nervous','nervous'],['nervous','nervous'],
+  ['shocked','angry'],['angry','angry'],['angry','angry'],['angry','angry'],['angry','angry'],['angry','shocked'],['angry','angry'],
+  ['angry','angry'],['angry','angry'],['angry','angry'],['nervous','shocked'],['nervous','shocked'],['nervous','nervous'],['cry','nervous'],
+  ['nervous','angry'],['angry','angry'],['nervous','angry'],['nervous','nervous'],['nervous','nervous'],['nervous','nervous'],
 ];
 const NAME: Record<string, [string, string]> = {narr: ['NGƯỜI KỂ', '#e8e4f0'], hung: ['HÙNG', '#c8dcff'], lan: ['LAN', '#ffc8d6'], bin: ['BÉ BIN', '#f3d58a'], na: ['BÉ NA', '#d8c8f4']};
 const INK = '#2a1f2e', YEL = '#e2bb4e', RED = '#c8464f', GREEN = '#3e9468';
@@ -30,10 +30,11 @@ const PX: React.CSSProperties = {position: 'absolute'};
 const BG: React.FC<{n: string; dark?: number}> = ({n, dark}) => <Img src={A(n)} style={{...PX, left: 0, top: 0, width: W, height: H, filter: dark ? `brightness(${dark})` : undefined}} />;
 const sprite = (who: string, e: string, open: boolean, t: number, seed: number) => {
   let ex = e; const ok: Record<string, string[]> = {bin: ['neutral', 'angry', 'shocked', 'nervous', 'cry'], na: ['angry', 'cry', 'shocked', 'neutral'],
-    lan: ['neutral', 'angry', 'shocked', 'nervous', 'smug', 'closed'], hung: ['neutral', 'angry', 'shocked', 'nervous', 'smug', 'closed']};
+    lan: ['neutral', 'angry', 'shocked', 'nervous', 'smug', 'closed', 'cry'], hung: ['neutral', 'angry', 'shocked', 'nervous', 'smug', 'closed']};
   if (!ok[who].includes(ex)) ex = ok[who][0];
   const twoMouths: Record<string, string[]> = {na: ['angry', 'cry']};
-  const blink = (who === 'lan' || who === 'hung') && ex !== 'shocked' && ((t * 1.1 + seed) % 3.7) < 0.1 && !open;
+
+  const blink = (who === 'lan' || who === 'hung') && ex !== 'shocked' && ex !== 'cry' && ((t * 1.1 + seed) % 3.7) < 0.1 && !open;
   if (blink) ex = 'closed';
   const canOpen = ex !== 'closed' && (who !== 'na' || twoMouths.na.includes(ex));
   return `${who}_${ex}_${open && canOpen ? 1 : 0}`;
@@ -68,6 +69,9 @@ const Tag: React.FC<{text: string; x: number; bg: string}> = ({text, x, bg}) => 
 const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
 
 
+const Heat: React.FC<{on: boolean; t: number; children: React.ReactNode}> = ({on, t, children}) => {const sh = on ? Math.round(Math.sin(t * 55) * 5) : 0;
+  return (<div style={{position: 'absolute', inset: 0, transform: `translate(${sh}px, ${-sh}px)`}}>{children}
+    {on && <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 50%, rgba(120,10,20,.4) 100%)'}} />}</div>);};
 const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: number; d: number}> = ({k, shot, sticker, t, st, d}) => {
   const spk = SPEAKER[k]; const talk = t < d - 0.25 && Math.floor(t * 8) % 2 === 1; const lt = t - st; const [lf, hf] = FACE[k] || ['neutral', 'neutral'];
   const Stk = () => sticker ? <Sticker t={lt} text={sticker} y={430} rot={-4} /> : null;
@@ -88,20 +92,24 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
     case 'cry': {const drops = [0, 1, 2, 3, 4, 5].map((i) => {const ph = ((t * 1.4 + i / 6) % 1); return {x: 540 + (i % 2 ? 64 : -64) + (i % 3) * 6, y: 900 + ph * 380, o: 1 - ph};});
       return (<><BG n="party" dark={0.62} /><Ch who="na" e="cry" open={spk === 'na' && talk || t < d - 0.2} x={220} y={150} k={4} t={t} />
         {svg(drops.map((p, i) => <path key={i} d={`M ${p.x} ${p.y} q 10 18 0 26 q -10 -8 0 -26 Z`} fill="#9fd8f4" stroke="#4a8ab0" strokeWidth={2} opacity={p.o} />))}
-        <Sign t={lt} text="OA… ĐAU QUÁ!" color={YEL} y={300} /></>);}
+        <Sign t={lt} text="NA ÒA KHÓC" color={YEL} y={300} /></>);}
     case 'frozen': return (<><BG n="party" />
       <Ch who="na" e="cry" x={690} y={800} k={2} t={t} rot={-80} ox={0.3} />
       <Ch who="bin" e="shocked" x={300} y={740} k={2} t={t} />{svg(<><ToyCar x={460} y={1300} s={1.1} r={-8} /><Juice x={860} y={1430} p={1} /></>)}<Stk /></>);
-    case 'two': return (<><BG n="party" />
+    case 'two': return (<Heat on={(spk === 'hung' ? hf : lf) === 'angry' && talk} t={t}><BG n="party" />
       <Ch who="lan" e={lf} open={spk === 'lan' && talk} x={-20} y={600} k={3} t={t} dim={spk !== 'lan' && spk !== 'narr'} seed={2} />
       <Ch who="hung" e={hf} open={spk === 'hung' && talk} x={580} y={600} k={3} t={t} dim={spk !== 'hung' && spk !== 'narr'} seed={1} />
-      <Ch who="bin" e="nervous" x={380} y={1010} k={2} t={t} seed={3} />{svg(<ToyCar x={540} y={1572} s={0.9} />)}<Stk /></>);
-    case 'shield': return (<><BG n="party" />
+      <Ch who="bin" e="nervous" x={380} y={1010} k={2} t={t} seed={3} />{svg(<ToyCar x={540} y={1572} s={0.9} />)}<Stk /></Heat>);
+    case 'shield': return (<Heat on={(spk === 'hung' ? hf : lf) === 'angry' && talk} t={t}><BG n="party" />
       <Ch who="bin" e="nervous" x={250} y={1010} k={2} t={t} seed={3} />
       <Ch who="lan" e={lf} open={spk === 'lan' && talk} x={60} y={600} k={3} t={t} dim={spk !== 'lan' && spk !== 'narr'} seed={2} />
-      <Ch who="hung" e={hf} open={spk === 'hung' && talk} x={600} y={600} k={3} t={t} dim={spk !== 'hung' && spk !== 'narr'} seed={1} /><Stk /></>);
-    case 'HUNG': return (<><BG n="rays_red" /><Ch who="hung" e="angry" open={talk} x={220} y={330} k={4} t={t} /><Sign t={lt} text={sticker || ''} color={YEL} y={300} /></>);
-    case 'LAN': return (<><BG n="rays_purple" /><Ch who="lan" e="nervous" open={talk} x={220} y={330} k={4} t={t} /><Sign t={lt} text={sticker || ''} color={YEL} y={300} /></>);
+      <Ch who="hung" e={hf} open={spk === 'hung' && talk} x={600} y={600} k={3} t={t} dim={spk !== 'hung' && spk !== 'narr'} seed={1} /><Stk /></Heat>);
+    case 'HUNG': case 'LAN': {const who = shot === 'HUNG' ? 'hung' : 'lan', e = shot === 'HUNG' ? hf : lf; const hot = e === 'angry' && talk;
+      const sh = hot ? Math.round(Math.sin(t * 55) * 6) : 0, zoom = 1 + interpolate(lt, [0, 0.3], [0.06, 0], clamp);
+      return (<div style={{position: 'absolute', inset: 0, transform: `translate(${sh}px, ${-sh}px) scale(${zoom})`}}><BG n={shot === 'HUNG' ? 'rays_red' : (e === 'angry' ? 'rays_red' : 'rays_purple')} />
+        <Ch who={who} e={e} open={talk} x={220} y={330} k={4} t={t} />
+        {e === 'angry' && <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 45%, rgba(120,10,20,.45) 100%)'}} />}
+        {sticker && <Sign t={lt} text={sticker} color={YEL} y={300} />}</div>);}
     case 'binq': return (<><BG n="party" dark={0.5} /><div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle at 50% 50%, rgba(0,0,0,0) 30%, rgba(0,0,0,.55) 75%)'}} />
       <Ch who="bin" e="nervous" open={spk === 'bin' && talk} x={220} y={150} k={4} t={t} />{svg(<ToyCar x={540} y={1240} s={1.6} />)}
       {spk === 'bin' && <Sign t={lt} text="Con có lỗi không ạ?" color="#f3d58a" y={330} />}</>);
