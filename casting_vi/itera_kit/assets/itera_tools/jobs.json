@@ -1,0 +1,62 @@
+[
+{
+"name": "h0",
+"preset": "podcast_nu",
+"text": "Một mình, mà làm được cả cuộc trò chuyện! Ba cách này, có sẵn trong Itera."
+},
+{
+"name": "a0",
+"preset": "podcast_nu",
+"text": "Cách một, tạo hội thoại. Mở menu, chọn hội thoại."
+},
+{
+"name": "a1",
+"preset": "podcast_nu",
+"text": "Mỗi dòng ghi tên nhân vật, hai chấm, rồi tới lời thoại."
+},
+{
+"name": "a2",
+"preset": "podcast_nu",
+"text": "Bấm cài đặt, chọn giọng cho từng người. Rồi bấm tạo giọng nói. Nghe thử nè."
+},
+{
+"name": "b0",
+"preset": "podcast_nu",
+"text": "Cách hai, biến phụ đề thành giọng nói. Mở menu, chọn ét rờ tê thành giọng nói."
+},
+{
+"name": "b1",
+"preset": "podcast_nu",
+"text": "Dán phụ đề vào, hoặc tải file lên. Giọng sẽ đọc theo đúng mốc thời gian."
+},
+{
+"name": "b2",
+"preset": "podcast_nu",
+"text": "Chọn giọng trong cài đặt, rồi bấm tạo giọng nói. Nghe thử nha."
+},
+{
+"name": "c0",
+"preset": "podcast_nu",
+"text": "Cách ba, nhân bản giọng nói. Mở menu, chọn nhân bản giọng nói, rồi bấm nút đỏ này."
+},
+{
+"name": "c1",
+"preset": "podcast_nu",
+"text": "Tải file ghi âm lên, dài từ mười giây, tới năm phút. Đặt tên, chọn ngôn ngữ, và giới tính."
+},
+{
+"name": "c2",
+"preset": "podcast_nu",
+"text": "Mỗi giọng tốn một ngàn credit. Khi nào hiện sẵn sàng, thì bấm sử dụng."
+},
+{
+"name": "c3",
+"preset": "podcast_nu",
+"text": "Nhớ nha, chỉ nhân bản giọng của mình, hoặc của người đã đồng ý."
+},
+{
+"name": "e0",
+"preset": "podcast_nu",
+"text": "Ba cách này, bạn thử cách nào trước? Bình luận cho mình biết nha."
+}
+]

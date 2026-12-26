@@ -1,0 +1,47 @@
+[
+{
+"name": "d1",
+"preset": "minhtri",
+"text": "Em ơi, cơm chín chưa?"
+},
+{
+"name": "d2",
+"preset": "an_human",
+"text": "Chín rồi anh... mà chín bên nhà hàng xóm!"
+},
+{
+"name": "d3",
+"preset": "minhtri",
+"text": "Ủa, vậy nhà mình ăn gì?"
+},
+{
+"name": "d4",
+"preset": "an_human",
+"text": "[laughs] Ăn năn đi anh! Ai biểu không chịu rửa chén!"
+},
+{
+"name": "f1",
+"preset": "an_human",
+"text": "Alo shop ơi, áo này còn size không?"
+},
+{
+"name": "f2",
+"preset": "an_human",
+"text": "Dạ còn chị! Còn đúng một size... của em bé!"
+},
+{
+"name": "f3",
+"preset": "an_human",
+"text": "[sighs] Thôi, để chị nhịn ăn tối!"
+},
+{
+"name": "k1",
+"preset": "minhtri",
+"text": "[curious] Ủa, Dung đang thu âm hả?"
+},
+{
+"name": "k2",
+"preset": "minhtri",
+"text": "[surprised] Trời ơi, giọng nhân bản đó hả?"
+}
+]

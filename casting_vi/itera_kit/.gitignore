@@ -44,3 +44,7 @@ public/itera_guide/
 assets/itera_guide/*.mp3
 assets/itera_guide/*.srt
 assets/itera_guide/*.words.json
+public/itera_tools/
+assets/itera_tools/*.mp3
+assets/itera_tools/*.srt
+assets/itera_tools/*.words.json
