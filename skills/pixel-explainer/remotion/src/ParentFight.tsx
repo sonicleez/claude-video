@@ -8,10 +8,10 @@ import {FPS, W, H, T} from './brand';
 import {ExProps, clamp} from './StickExplainer';
 
 const SPEAKER = ['narr','narr','narr','narr','narr','narr','hung','lan','hung','lan','hung','narr','lan','hung','lan','hung','lan','narr','hung','lan','hung','lan','hung','narr','bin','narr'];
-const CAPS: string[][] = [["Tiệc sinh nhật bé Na đang vui vẻ,", "thì cả phòng bỗng nghe một tiếng hét."], ["Bé Na hét lên,", "đòi lại chiếc ô tô của mình.", "Bin thì ôm khư khư, nhất quyết không trả,", "còn khăng khăng là mình lấy trước."], ["Hai đứa giằng qua giằng lại, mặt đỏ bừng,", "đứa nào cũng không chịu buông."], ["Rồi Bin dùng hết sức, đẩy mạnh một cái."], ["Bé Na òa khóc,", "vừa khóc vừa gọi mẹ trong nước mắt."], ["Bé Na ngã sõng soài xuống sàn,", "ly nước cam đổ tung tóe.", "Cả bữa tiệc im bặt. Bin đứng đó,", "tay vẫn ôm chặt chiếc xe."], ["Bin! Trả xe cho bạn!", "Xin lỗi bạn Na ngay, nghe chưa!"], ["Anh thôi đi! Con mới bốn tuổi,", "nó biết gì đâu mà lỗi với phải!"], ["Bốn tuổi thì không biết đẩy bạn là sai à?", "Em định bênh con đến bao giờ?"], ["Bênh gì mà bênh!", "Trẻ con giành đồ chơi là chuyện bình thường,", "lớn lên tự khắc nó hiểu!"], ["Không ai tự khắc hiểu cả!", "Không dạy bây giờ, thì bao giờ mới dạy?"], ["Lan kéo Bin ra sau lưng mình."], ["Dạy thì về nhà mà dạy!", "Anh quát con trước mặt cả chục người,", "con xấu hổ thì anh có thương không?"], ["Con làm sai trước mặt mọi người,", "thì phải xin lỗi trước mặt mọi người!", "Bạn Na cũng đang khóc trước mặt mọi người đấy!"], ["Anh lúc nào cũng gia trưởng,", "y như ba anh!"], ["Ba anh bắt anh xin lỗi từ bé!", "Nhờ vậy anh mới biết,", "làm sai thì phải nhận!"], ["Ừ. Và đến giờ anh vẫn sợ ba anh.", "Anh muốn Bin cũng sợ anh như thế à?"], ["Câu nói làm Hùng khựng lại."], ["Anh không muốn con sợ anh...", "Anh chỉ sợ mai này con giành đồ của người khác,", "mà không thấy mình sai."], ["Còn em sợ con lớn lên chỉ biết nói con xin lỗi vì sợ bị mắng,", "chứ không hiểu vì sao mình sai!"], ["Vậy em định để yên à?"], ["Em sẽ ôm con,", "hỏi con vì sao lại đẩy bạn!"], ["Hỏi xong thì sao? Bạn Na vẫn đau,", "chiếc xe vẫn nằm trong tay con!"], ["Lúc đó, Bin ngước lên nhìn ba,", "rồi nhìn mẹ, và hỏi rất nhỏ."], ["Vậy... con có lỗi không ạ?"], ["Cả Lan và Hùng đều im lặng.", "Nếu là bạn,", "bạn sẽ trả lời bé thế nào?", "Bình luận cho mình biết,", "bạn đứng về phía Lan, hay phía Hùng nhé."]];
+const CAPS: string[][] = [["Tiệc sinh nhật bé Na đang vui,", "bỗng có tiếng hét."], ["Bin và Na giành nhau chiếc ô tô."], ["Không đứa nào chịu buông."], ["Bin đẩy mạnh."], ["Na ngã, òa khóc."], ["Cả bữa tiệc im bặt."], ["Bin! Trả xe cho bạn!", "Xin lỗi bạn Na ngay, nghe chưa!"], ["Anh thôi đi! Con mới bốn tuổi,", "nó biết gì đâu mà lỗi với phải!"], ["Bốn tuổi thì không biết đẩy bạn là sai à?", "Em định bênh con đến bao giờ?"], ["Bênh gì mà bênh!", "Trẻ con giành đồ chơi là chuyện bình thường,", "lớn lên tự khắc nó hiểu!"], ["Không ai tự khắc hiểu cả!", "Không dạy bây giờ, thì bao giờ mới dạy?"], ["Lan kéo Bin ra sau lưng mình."], ["Dạy thì về nhà mà dạy!", "Anh quát con trước mặt cả chục người,", "con xấu hổ thì anh có thương không?"], ["Con làm sai trước mặt mọi người,", "thì phải xin lỗi trước mặt mọi người!", "Bạn Na cũng đang khóc trước mặt mọi người đấy!"], ["Anh lúc nào cũng gia trưởng,", "y như ba anh!"], ["Ba anh bắt anh xin lỗi từ bé!", "Nhờ vậy anh mới biết,", "làm sai thì phải nhận!"], ["Ừ. Và đến giờ anh vẫn sợ ba anh.", "Anh muốn Bin cũng sợ anh như thế à?"], ["Câu nói làm Hùng khựng lại."], ["Anh không muốn con sợ anh...", "Anh chỉ sợ mai này con giành đồ của người khác,", "mà không thấy mình sai."], ["Còn em sợ con lớn lên chỉ biết nói con xin lỗi vì sợ bị mắng,", "chứ không hiểu vì sao mình sai!"], ["Vậy em định để yên à?"], ["Em sẽ ôm con,", "hỏi con vì sao lại đẩy bạn!"], ["Hỏi xong thì sao? Bạn Na vẫn đau,", "chiếc xe vẫn nằm trong tay con!"], ["Lúc đó, Bin ngước lên nhìn ba,", "rồi nhìn mẹ, và hỏi rất nhỏ."], ["Vậy... con có lỗi không ạ?"], ["Cả Lan và Hùng đều im lặng.", "Nếu là bạn,", "bạn sẽ trả lời bé thế nào?", "Bình luận cho mình biết,", "bạn đứng về phía Lan, hay phía Hùng nhé."]];
 // shot per line: [startFraction, shot, sticker?]
 const SEQ: [number, string, string?][][] = [
-  [[0, 'tug0']], [[0, 'tug']], [[0, 'tug', 'GIẰNG CO!']], [[0, 'tug'], [0.42, 'push']], [[0, 'cry']], [[0, 'frozen', 'CẢ PHÒNG IM BẶT']],
+  [[0, 'tug0']], [[0, 'tug']], [[0, 'tug', 'GIẰNG CO!']], [[0, 'tug'], [0.15, 'push']], [[0, 'cry']], [[0, 'frozen', 'CẢ PHÒNG IM BẶT']],
   [[0, 'HUNG', 'TRẢ XE NGAY!']], [[0, 'LAN', 'CON MỚI 4 TUỔI!']], [[0, 'two']], [[0, 'two']], [[0, 'HUNG', 'BAO GIỜ MỚI DẠY?']], [[0, 'shield']],
   [[0, 'LAN', 'CON XẤU HỔ THÌ SAO?']], [[0, 'HUNG', 'BẠN NA CŨNG ĐANG KHÓC!']], [[0, 'shield', 'GIA TRƯỞNG!']], [[0, 'shield']], [[0, 'LAN', 'ANH VẪN SỢ BA ANH']],
   [[0, 'shield']], [[0, 'shield']], [[0, 'LAN']], [[0, 'shield']], [[0, 'shield']], [[0, 'HUNG', 'HỎI XONG THÌ SAO?']], [[0, 'binq']], [[0, 'binq']], [[0, 'poll']],
@@ -40,7 +40,7 @@ const sprite = (who: string, e: string, open: boolean, t: number, seed: number) 
   return `${who}_${ex}_${open && canOpen ? 1 : 0}`;
 };
 const Ch: React.FC<{who: string; e: string; open?: boolean; x: number; y: number; k: number; t: number; dim?: boolean; seed?: number; rot?: number; ox?: number}> = ({who, e, open = false, x, y, k, t, dim, seed = 0, rot = 0, ox = 0.5}) => {
-  const bob = Math.round(Math.sin(t * 2.4 + seed) * 1.2) * k; const shake = (e === 'angry' || e === 'cry') && open ? Math.round(Math.sin(t * 40)) * k : 0;
+  const bob = Math.round(Math.sin(t * 2.4 + seed) * 1.2) * k; const shake = 0;
   return <Img src={A(sprite(who, e, open, t, seed))} style={{...PX, left: x + shake, top: y + bob, width: 160 * k, height: 400 * k, transform: rot ? `rotate(${rot}deg)` : undefined, transformOrigin: `${ox * 100}% 89%`, filter: dim ? 'brightness(0.86)' : undefined}} />;
 };
 const svg = (c: React.ReactNode) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{c}</svg>;
@@ -69,9 +69,9 @@ const Tag: React.FC<{text: string; x: number; bg: string}> = ({text, x, bg}) => 
 const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
 
 
-const Heat: React.FC<{on: boolean; t: number; children: React.ReactNode}> = ({on, t, children}) => {const sh = on ? Math.round(Math.sin(t * 55) * 5) : 0;
+const Heat: React.FC<{on: boolean; t: number; children: React.ReactNode}> = ({children}) => {const sh = 0;
   return (<div style={{position: 'absolute', inset: 0, transform: `translate(${sh}px, ${-sh}px)`}}>{children}
-    {on && <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 50%, rgba(120,10,20,.4) 100%)'}} />}</div>);};
+    </div>);};
 const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: number; d: number}> = ({k, shot, sticker, t, st, d}) => {
   const spk = SPEAKER[k]; const talk = t < d - 0.25 && Math.floor(t * 8) % 2 === 1; const lt = t - st; const [lf, hf] = FACE[k] || ['neutral', 'neutral'];
   const Stk = () => sticker ? <Sticker t={lt} text={sticker} y={430} rot={-4} /> : null;
@@ -82,7 +82,7 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
         <Ch who="na" e={shot === 'tug0' ? 'neutral' : 'angry'} open={spk === 'na' && talk} x={530 + w} y={740} k={2} t={t} rot={-6 * hard + w * 0.1} seed={2} />
         {svg(<ToyCar x={540 + w} y={1296} s={1.1} r={w * 0.3} />)}{svg(<Juice x={860} y={1430} p={0} />)}<Stk /></>);}
     case 'push': {const p = interpolate(lt, [0, 0.35], [0, 1], clamp), q = interpolate(lt, [0.1, 0.9], [0, 1], clamp);
-      const shake = lt < 0.6 ? Math.round(Math.sin(lt * 70) * 14 * (1 - lt / 0.6)) : 0;
+      const shake = 0;
       return (<div style={{position: 'absolute', inset: 0, transform: `translate(${shake}px, ${-shake}px)`}}><BG n="party" />
         <Ch who="bin" e="angry" x={230 + 90 * p} y={740} k={2} t={t} rot={14 * (1 - q)} />
         <Ch who="na" e={p < 1 ? 'shocked' : 'cry'} open={false} x={530 + 160 * p} y={740 + 60 * p} k={2} t={t} rot={-80 * p} ox={0.3} />
@@ -105,10 +105,9 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
       <Ch who="lan" e={lf} open={spk === 'lan' && talk} x={60} y={600} k={3} t={t} dim={spk !== 'lan' && spk !== 'narr'} seed={2} />
       <Ch who="hung" e={hf} open={spk === 'hung' && talk} x={600} y={600} k={3} t={t} dim={spk !== 'hung' && spk !== 'narr'} seed={1} /><Stk /></Heat>);
     case 'HUNG': case 'LAN': {const who = shot === 'HUNG' ? 'hung' : 'lan', e = shot === 'HUNG' ? hf : lf; const hot = e === 'angry' && talk;
-      const sh = hot ? Math.round(Math.sin(t * 55) * 6) : 0, zoom = 1 + interpolate(lt, [0, 0.3], [0.06, 0], clamp);
+      const sh = 0 * (hot ? 1 : 0), zoom = 1 + interpolate(lt, [0, 0.3], [0.06, 0], clamp);
       return (<div style={{position: 'absolute', inset: 0, transform: `translate(${sh}px, ${-sh}px) scale(${zoom})`}}><BG n={shot === 'HUNG' ? 'rays_red' : (e === 'angry' ? 'rays_red' : 'rays_purple')} />
         <Ch who={who} e={e} open={talk} x={220} y={330} k={4} t={t} />
-        {e === 'angry' && <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 45%, rgba(120,10,20,.45) 100%)'}} />}
         {sticker && <Sign t={lt} text={sticker} color={YEL} y={300} />}</div>);}
     case 'binq': return (<><BG n="party" dark={0.5} /><div style={{position: 'absolute', inset: 0, background: 'radial-gradient(circle at 50% 50%, rgba(0,0,0,0) 30%, rgba(0,0,0,.55) 75%)'}} />
       <Ch who="bin" e="nervous" open={spk === 'bin' && talk} x={220} y={150} k={4} t={t} />{svg(<ToyCar x={540} y={1240} s={1.6} />)}
