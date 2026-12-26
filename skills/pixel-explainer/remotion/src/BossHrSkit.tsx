@@ -16,7 +16,7 @@ const SHOT: [string, string][] = [
   ['hung','neutral'], ['lan','smug'], ['hung','shocked'], ['lan','smug'], ['hung','angry'], ['lan','neutral'], ['hung','shocked'],
   ['lan','neutral'], ['hung','shocked'], ['lan','shocked'], ['hung','neutral'],
 ];
-const CAST = (f: string) => staticFile(`cast/boss-hr/${f}.png`);
+const CAST = (f: string) => staticFile(`cast/boss-hr2/${f}.png`);
 const px: React.CSSProperties = {position: 'absolute', left: 0, top: 0, width: W, height: H, imageRendering: 'pixelated'};
 
 // [lan face, hung face] per line in the two-shot; inset cut-away for factory / line
