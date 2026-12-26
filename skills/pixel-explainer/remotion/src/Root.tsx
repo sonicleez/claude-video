@@ -77,8 +77,8 @@ export const RemotionRoot = () => (
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="BossHrAnime" component={BossHrAnime as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
-    <Composition id="AnimeSprite" component={AnimeSprite} durationInFrames={SPRITES.length} fps={30} width={160} height={400} />
-    <Composition id="AnimeBg" component={AnimeBg} durationInFrames={BGS.length} fps={30} width={360} height={640} />
+    <Composition id="AnimeSprite" component={AnimeSprite} durationInFrames={SPRITES.length} fps={30} width={320} height={800} />
+    <Composition id="AnimeBg" component={AnimeBg} durationInFrames={BGS.length} fps={30} width={720} height={1280} />
     <Composition id="PixelfxSkit" component={PixelfxSkit as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={{} as any} calculateMetadata={({props}) => ({durationInFrames: fxSkitDuration(props as any)})} />
   </>

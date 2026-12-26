@@ -7,7 +7,7 @@ import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 
 const OUT = '#33232d', SKIN = '#f6d4ba', SKIN_SH = '#e3ab8f', SKIN_HL = '#fde6d4', BLUSH = '#f19a9a', WHITE = '#fbfaf7';
-const SW = 8;
+const SW = 5;
 
 type Who = 'hung' | 'lan' | 'nam' | 'binh' | 'tre';
 type Expr = 'neutral' | 'angry' | 'shocked' | 'nervous' | 'smug' | 'closed';
@@ -26,13 +26,13 @@ const IRIS: Record<Who, [string, string]> = {hung: ['#3a2c26', '#7a5a44'], lan: 
 
 const P: React.FC<{d: string; f: string; s?: boolean; w?: number; o?: number}> = ({d, f, s = true, w = SW, o}) =>
   <path d={d} fill={f} stroke={s ? OUT : 'none'} strokeWidth={w} strokeLinejoin="round" opacity={o} />;
-const L: React.FC<{d: string; c?: string; w?: number}> = ({d, c = OUT, w = 5}) => <path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
+const L: React.FC<{d: string; c?: string; w?: number}> = ({d, c = OUT, w = 3.2}) => <path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
 const mx = (d: string) => d.replace(/(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)/g, (_, x, y) => `${640 - +x} ${y}`); // mirror around x=320
 
 // ---------- face parts
 const Eye: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
   const cx = 320 + side * 40, cy = 206, [ir, ir2] = IRIS[who]; const id = `ec${side}`;
-  if (e === 'closed') return <L d={side < 0 ? `M ${cx - 28} ${cy} Q ${cx} ${cy + 14} ${cx + 26} ${cy - 2}` : `M ${cx - 26} ${cy - 2} Q ${cx} ${cy + 14} ${cx + 28} ${cy}`} w={7} />;
+  if (e === 'closed') return <L d={side < 0 ? `M ${cx - 28} ${cy} Q ${cx} ${cy + 14} ${cx + 26} ${cy - 2}` : `M ${cx - 26} ${cy - 2} Q ${cx} ${cy + 14} ${cx + 28} ${cy}`} w={4.3} />;
   const white = `M ${cx - 30} ${cy + 2} C ${cx - 26} ${cy - 24} ${cx + 24} ${cy - 26} ${cx + 30} ${cy - 4} C ${cx + 26} ${cy + 20} ${cx - 22} ${cy + 24} ${cx - 30} ${cy + 2} Z`;
   const shock = e === 'shocked'; const look = e === 'nervous' ? -side * 0 + 6 : 0;
   const rx = shock ? 9 : 17, ry = shock ? 12 : 23;
@@ -51,12 +51,12 @@ const Eye: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
       <path d={`M ${cx - 40} ${cy - 30} L ${cx + 40} ${cy - 30} L ${cx + 40} ${cy - 14} Q ${cx} ${cy - 22} ${cx - 40} ${cy - 14} Z`} fill="rgba(60,30,40,.18)" />
       {lid && <path d={lid} fill={SKIN} />}
     </g>
-    {e === 'angry' ? <L d={side < 0 ? `M ${cx - 34} ${cy - 18} L ${cx + 34} ${cy + 2}` : `M ${cx - 34} ${cy + 2} L ${cx + 34} ${cy - 18}`} w={9} />
-      : e === 'smug' ? <L d={`M ${cx - 34} ${cy - 6} Q ${cx} ${cy - 12} ${cx + 34} ${cy - 6}`} w={9} />
-      : <L d={`M ${cx - 34} ${cy + 2} C ${cx - 28} ${cy - 26} ${cx + 24} ${cy - 30} ${cx + 36} ${cy - 8}`} w={9} />}
-    <L d={`M ${cx + side * 30} ${cy - 10} L ${cx + side * 42} ${cy - 18}`} w={6} />
-    {who === 'lan' && e !== 'smug' && e !== 'angry' && <><L d={`M ${cx + side * 22} ${cy - 22} L ${cx + side * 30} ${cy - 34}`} w={4} /><L d={`M ${cx + side * 10} ${cy - 26} L ${cx + side * 14} ${cy - 36}`} w={4} /></>}
-    <L d={`M ${cx - 22} ${cy + 20} Q ${cx} ${cy + 26} ${cx + 22} ${cy + 18}`} w={3} />
+    {e === 'angry' ? <L d={side < 0 ? `M ${cx - 34} ${cy - 18} L ${cx + 34} ${cy + 2}` : `M ${cx - 34} ${cy + 2} L ${cx + 34} ${cy - 18}`} w={5.6} />
+      : e === 'smug' ? <L d={`M ${cx - 34} ${cy - 6} Q ${cx} ${cy - 12} ${cx + 34} ${cy - 6}`} w={5.6} />
+      : <L d={`M ${cx - 34} ${cy + 2} C ${cx - 28} ${cy - 26} ${cx + 24} ${cy - 30} ${cx + 36} ${cy - 8}`} w={5.6} />}
+    <L d={`M ${cx + side * 30} ${cy - 10} L ${cx + side * 42} ${cy - 18}`} w={3.7} />
+    {who === 'lan' && e !== 'smug' && e !== 'angry' && <><L d={`M ${cx + side * 22} ${cy - 22} L ${cx + side * 30} ${cy - 34}`} w={2.5} /><L d={`M ${cx + side * 10} ${cy - 26} L ${cx + side * 14} ${cy - 36}`} w={2.5} /></>}
+    <L d={`M ${cx - 22} ${cy + 20} Q ${cx} ${cy + 26} ${cx + 22} ${cy + 18}`} w={1.9} />
   </g>);
 };
 const Brow: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
@@ -71,25 +71,25 @@ const Brow: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
 };
 const Mouth: React.FC<{e: Expr; open: boolean}> = ({e, open}) => {
   if (open || e === 'shocked') {
-    if (e === 'shocked') return <g><ellipse cx={320} cy={280} rx={13} ry={17} fill="#6e2632" stroke={OUT} strokeWidth={5} /><ellipse cx={320} cy={290} rx={7} ry={5} fill="#e46a78" /></g>;
+    if (e === 'shocked') return <g><ellipse cx={320} cy={280} rx={13} ry={17} fill="#6e2632" stroke={OUT} strokeWidth={3.1} /><ellipse cx={320} cy={290} rx={7} ry={5} fill="#e46a78" /></g>;
     const big = e === 'angry';
-    return (<g><path d={big ? 'M 296 264 Q 320 258 344 264 Q 340 300 320 302 Q 300 300 296 264 Z' : 'M 302 266 Q 320 262 338 266 Q 334 292 320 294 Q 306 292 302 266 Z'} fill="#6e2632" stroke={OUT} strokeWidth={5} strokeLinejoin="round" />
+    return (<g><path d={big ? 'M 296 264 Q 320 258 344 264 Q 340 300 320 302 Q 300 300 296 264 Z' : 'M 302 266 Q 320 262 338 266 Q 334 292 320 294 Q 306 292 302 266 Z'} fill="#6e2632" stroke={OUT} strokeWidth={3.1} strokeLinejoin="round" />
       <path d={big ? 'M 300 266 L 340 266 L 338 274 L 302 274 Z' : 'M 305 268 L 335 268 L 333 274 L 307 274 Z'} fill="#fff" />
       <ellipse cx={320} cy={big ? 292 : 286} rx={big ? 12 : 9} ry={5} fill="#e46a78" /></g>);
   }
-  if (e === 'angry') return <L d="M 302 278 Q 320 266 338 278" w={5} />;
-  if (e === 'nervous') return <L d="M 300 274 L 308 268 L 316 276 L 324 268 L 332 276 L 340 270" w={4} />;
-  if (e === 'smug') return <L d="M 302 270 Q 322 284 342 264" w={5} />;
-  if (e === 'closed') return <L d="M 304 270 Q 320 282 336 270" w={5} />;
-  return <L d="M 306 272 Q 320 280 334 272" w={5} />;
+  if (e === 'angry') return <L d="M 302 278 Q 320 266 338 278" w={3.1} />;
+  if (e === 'nervous') return <L d="M 300 274 L 308 268 L 316 276 L 324 268 L 332 276 L 340 270" w={2.5} />;
+  if (e === 'smug') return <L d="M 302 270 Q 322 284 342 264" w={3.1} />;
+  if (e === 'closed') return <L d="M 304 270 Q 320 282 336 270" w={3.1} />;
+  return <L d="M 306 272 Q 320 280 334 272" w={3.1} />;
 };
 
 // ---------- hair
 const HairBack: React.FC<{who: Who}> = ({who}) => {
   const [c] = HAIR[who];
-  if (who === 'lan') return (<g><circle cx={320} cy={58} r={52} fill={c} stroke={OUT} strokeWidth={SW} /><L d="M 290 40 Q 320 22 350 40" c={HAIR.lan[1]} w={7} />
+  if (who === 'lan') return (<g><circle cx={320} cy={58} r={52} fill={c} stroke={OUT} strokeWidth={SW} /><L d="M 290 40 Q 320 22 350 40" c={HAIR.lan[1]} w={4.3} />
     <path d="M 226 214 C 208 104 258 58 320 58 C 382 58 432 104 414 214 Z" fill={c} stroke={OUT} strokeWidth={SW} />
-    <path d="M 282 100 L 358 100 L 352 116 L 288 116 Z" fill="#e8869e" stroke={OUT} strokeWidth={5} /></g>);
+    <path d="M 282 100 L 358 100 L 352 116 L 288 116 Z" fill="#e8869e" stroke={OUT} strokeWidth={3.1} /></g>);
   if (who === 'binh' || who === 'tre') return <path d="M 226 230 C 214 150 240 110 320 110 C 400 110 426 150 414 230 Z" fill={c} stroke={OUT} strokeWidth={SW} />;
   return <path d="M 224 214 C 208 100 258 56 322 56 C 388 56 434 102 416 214 Z" fill={c} stroke={OUT} strokeWidth={SW} />;
 };
@@ -97,14 +97,14 @@ const HairFront: React.FC<{who: Who}> = ({who}) => {
   const [c, hl] = HAIR[who];
   if (who === 'hung') return (<g>
     <P d="M 228 196 C 220 112 262 62 322 60 C 386 60 428 106 416 196 L 404 156 C 398 136 384 122 364 114 L 374 156 L 346 120 L 332 150 L 312 116 L 288 152 L 292 118 C 262 130 246 150 238 178 Z" f={c} />
-    <P d="M 330 62 C 338 30 372 22 388 36 C 368 36 352 44 344 64 Z" f={c} w={6} />
+    <P d="M 330 62 C 338 30 372 22 388 36 C 368 36 352 44 344 64 Z" f={c} w={3.7} />
     <path d="M 290 84 Q 320 76 350 82 L 348 90 Q 320 84 292 92 Z" fill={hl} />
     <path d="M 252 140 L 262 120 L 266 142 Z" fill={hl} /><path d="M 392 130 L 400 146 L 388 146 Z" fill={hl} />
   </g>);
   if (who === 'lan') return (<g>
     <P d="M 228 214 C 218 118 262 66 320 64 C 380 66 424 118 412 214 L 400 262 C 398 210 390 160 366 128 C 356 160 336 176 310 186 C 324 160 326 136 320 118 C 300 150 276 170 246 180 C 240 204 238 234 242 264 Z" f={c} />
-    <P d="M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z" f={c} w={6} />
-    <P d={mx('M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z')} f={c} w={6} />
+    <P d="M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z" f={c} w={3.7} />
+    <P d={mx('M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z')} f={c} w={3.7} />
     <path d="M 262 100 Q 320 80 378 100 L 374 112 Q 320 94 266 112 Z" fill={hl} />
     <path d="M 234 230 L 240 214 L 242 260 Z" fill={hl} />
   </g>);
@@ -115,16 +115,16 @@ const HairFront: React.FC<{who: Who}> = ({who}) => {
   if (who === 'binh') return (<g>
     <P d="M 222 168 C 222 70 418 70 418 168 Z" f="#2c3d63" />
     <P d="M 214 150 L 426 150 L 428 186 L 212 186 Z" f="#243356" />
-    {[240, 270, 300, 330, 360, 390].map((x) => <L key={x} d={`M ${x} 154 L ${x} 182`} c="#1a2644" w={4} />)}
-    <circle cx={320} cy={64} r={14} fill="#2c3d63" stroke={OUT} strokeWidth={6} />
-    <P d="M 222 186 L 238 186 L 236 236 L 226 226 Z" f={c} w={5} /><P d={mx('M 222 186 L 238 186 L 236 236 L 226 226 Z')} f={c} w={5} />
+    {[240, 270, 300, 330, 360, 390].map((x) => <L key={x} d={`M ${x} 154 L ${x} 182`} c="#1a2644" w={2.5} />)}
+    <circle cx={320} cy={64} r={14} fill="#2c3d63" stroke={OUT} strokeWidth={3.7} />
+    <P d="M 222 186 L 238 186 L 236 236 L 226 226 Z" f={c} w={3.1} /><P d={mx('M 222 186 L 238 186 L 236 236 L 226 226 Z')} f={c} w={3.1} />
   </g>);
   // tre: cap
   return (<g>
     <P d="M 226 176 C 226 76 414 76 414 176 Z" f="#2c3d63" />
     <P d="M 214 164 L 446 164 C 462 172 456 192 430 190 L 214 190 Z" f="#1d2a4a" />
-    <P d="M 300 104 L 340 104 L 344 140 L 320 152 L 296 140 Z" f="#d9b44a" w={5} />
-    <P d="M 222 190 L 240 190 L 238 230 L 228 220 Z" f={c} w={5} /><P d={mx('M 222 190 L 240 190 L 238 230 L 228 220 Z')} f={c} w={5} />
+    <P d="M 300 104 L 340 104 L 344 140 L 320 152 L 296 140 Z" f="#d9b44a" w={3.1} />
+    <P d="M 222 190 L 240 190 L 238 230 L 228 220 Z" f={c} w={3.1} /><P d={mx('M 222 190 L 240 190 L 238 230 L 228 220 Z')} f={c} w={3.1} />
   </g>);
 };
 
@@ -142,34 +142,35 @@ const Arm: React.FC<{f: Fit; side: -1 | 1; who: Who}> = ({f, side, who}) => {
   const tr = (d: string) => side < 0 ? d : mx(d);
   const path = 'M 206 392 C 184 470 172 540 176 602 C 180 680 184 740 186 792';
   return (<g>
-    <path d={tr(path)} fill="none" stroke={OUT} strokeWidth={68} strokeLinecap="round" />
+    <path d={tr(path)} fill="none" stroke={OUT} strokeWidth={62} strokeLinecap="round" />
     <path d={tr(path)} fill="none" stroke={f.sleeve} strokeWidth={54} strokeLinecap="round" />
-    <path d={tr('M 218 410 C 200 480 194 540 196 602 C 200 680 202 740 202 790')} fill="none" stroke={f.sleeveSh} strokeWidth={14} strokeLinecap="round" />
-    <L d={tr('M 150 590 Q 168 604 188 592')} w={4} /><L d={tr('M 152 612 Q 166 620 180 614')} c={f.sleeveSh} w={4} />
-    <P d={tr('M 160 776 L 212 776 L 212 806 L 160 806 Z')} f={f.cuff} w={6} />
-    {who === 'hung' && <circle cx={side < 0 ? 200 : 440} cy={791} r={5} fill="#fff" stroke={OUT} strokeWidth={3} />}
-    <P d={tr('M 156 806 C 150 840 160 872 182 878 C 204 880 214 852 210 806 Z')} f={SKIN} w={7} />
-    <P d={tr('M 206 820 C 222 826 226 846 214 856 L 204 842 Z')} f={SKIN} w={6} />
-    {[166, 178, 190].map((x) => <L key={x} d={tr(`M ${x} 850 L ${x + 1} 872`)} c={SKIN_SH} w={4} />)}
+    <path d={tr('M 218 410 C 200 480 194 540 196 602 C 200 680 202 740 202 790')} fill="none" stroke={f.sleeveSh} strokeWidth={8.7} strokeLinecap="round" />
+    <L d={tr('M 150 590 Q 168 604 188 592')} w={2.5} /><L d={tr('M 152 612 Q 166 620 180 614')} c={f.sleeveSh} w={2.5} />
+    <P d={tr('M 160 776 L 212 776 L 212 806 L 160 806 Z')} f={f.cuff} w={3.7} />
+    {who === 'hung' && <circle cx={side < 0 ? 200 : 440} cy={791} r={5} fill="#fff" stroke={OUT} strokeWidth={1.9} />}
+    <P d={tr('M 156 806 C 150 840 160 872 182 878 C 204 880 214 852 210 806 Z')} f={SKIN} w={4.3} />
+    <P d={tr('M 206 820 C 222 826 226 846 214 856 L 204 842 Z')} f={SKIN} w={3.7} />
+    {[166, 178, 190].map((x) => <L key={x} d={tr(`M ${x} 850 L ${x + 1} 872`)} c={SKIN_SH} w={2.5} />)}
   </g>);
 };
-const Legs: React.FC<{f: Fit; who: Who}> = ({f, who}) => {
+const Legs: React.FC<{f: Fit; who: Who}> = (pp) => <g transform="translate(320 740) scale(1.14 0.86) translate(-320 -740)"><LegsRaw {...pp} /></g>;
+const LegsRaw: React.FC<{f: Fit; who: Who}> = ({f, who}) => {
   const shoeL = 'M 238 1478 L 304 1478 L 306 1540 L 214 1544 C 204 1544 204 1520 222 1512 Z';
   if (f.skirt) return (<g>
     <P d="M 246 1050 L 306 1050 L 300 1250 L 296 1486 L 258 1486 L 250 1250 Z" f={SKIN} /><P d={mx('M 246 1050 L 306 1050 L 300 1250 L 296 1486 L 258 1486 L 250 1250 Z')} f={SKIN} />
     <path d="M 284 1060 L 298 1060 L 292 1480 L 286 1480 Z" fill={SKIN_SH} /><path d={mx('M 284 1060 L 298 1060 L 292 1480 L 286 1480 Z')} fill={SKIN_SH} />
     <P d="M 252 1476 L 300 1476 L 304 1520 L 222 1540 C 210 1540 214 1518 232 1510 Z" f={f.shoe} /><P d={mx('M 252 1476 L 300 1476 L 304 1520 L 222 1540 C 210 1540 214 1518 232 1510 Z')} f={f.shoe} />
-    <P d="M 292 1516 L 304 1516 L 304 1548 L 294 1548 Z" f={f.shoe} w={5} /><P d={mx('M 292 1516 L 304 1516 L 304 1548 L 294 1548 Z')} f={f.shoe} w={5} />
+    <P d="M 292 1516 L 304 1516 L 304 1548 L 294 1548 Z" f={f.shoe} w={3.1} /><P d={mx('M 292 1516 L 304 1516 L 304 1548 L 294 1548 Z')} f={f.shoe} w={3.1} />
     <P d="M 212 700 L 428 700 L 442 1070 L 198 1070 Z" f={f.skirt} />
-    <path d="M 380 712 L 424 712 L 436 1060 L 400 1060 Z" fill="rgba(0,0,0,.18)" /><L d="M 320 980 L 320 1068" w={5} />
+    <path d="M 380 712 L 424 712 L 436 1060 L 400 1060 Z" fill="rgba(0,0,0,.18)" /><L d="M 320 980 L 320 1068" w={3.1} />
   </g>);
   return (<g>
     <P d="M 226 740 L 318 740 L 312 1150 L 304 1488 L 246 1488 L 236 1150 Z" f={f.pants} /><P d={mx('M 226 740 L 318 740 L 312 1150 L 304 1488 L 246 1488 L 236 1150 Z')} f={f.pants} />
     <path d="M 290 760 L 314 760 L 306 1480 L 290 1480 Z" fill="rgba(0,0,0,.2)" /><path d={mx('M 290 760 L 314 760 L 306 1480 L 290 1480 Z')} fill="rgba(0,0,0,.2)" />
-    <L d="M 262 800 L 258 1460" c="rgba(255,255,255,.12)" w={4} /><L d={mx('M 262 800 L 258 1460')} c="rgba(255,255,255,.12)" w={4} />
-    {who === 'nam' && <><L d="M 250 1140 Q 272 1150 296 1140" c="#5a78a6" w={5} /><L d={mx('M 250 1140 Q 272 1150 296 1140')} c="#5a78a6" w={5} /></>}
+    <L d="M 262 800 L 258 1460" c="rgba(255,255,255,.12)" w={2.5} /><L d={mx('M 262 800 L 258 1460')} c="rgba(255,255,255,.12)" w={2.5} />
+    {who === 'nam' && <><L d="M 250 1140 Q 272 1150 296 1140" c="#5a78a6" w={3.1} /><L d={mx('M 250 1140 Q 272 1150 296 1140')} c="#5a78a6" w={3.1} /></>}
     <P d={shoeL} f={f.shoe} /><P d={mx(shoeL)} f={f.shoe} />
-    <L d="M 214 1536 L 306 1532" c={who === 'nam' ? '#b8b4ac' : '#14101a'} w={6} /><L d={mx('M 214 1536 L 306 1532')} c={who === 'nam' ? '#b8b4ac' : '#14101a'} w={6} />
+    <L d="M 214 1536 L 306 1532" c={who === 'nam' ? '#b8b4ac' : '#14101a'} w={3.7} /><L d={mx('M 214 1536 L 306 1532')} c={who === 'nam' ? '#b8b4ac' : '#14101a'} w={3.7} />
     <path d="M 226 1500 L 244 1494 L 240 1506 Z" fill="rgba(255,255,255,.35)" /><path d={mx('M 226 1500 L 244 1494 L 240 1506 Z')} fill="rgba(255,255,255,.35)" />
   </g>);
 };
@@ -177,39 +178,39 @@ const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
   const shade = <path d="M 400 372 C 440 380 458 400 456 440 L 438 600 L 424 750 L 380 750 Z" fill={f.topSh} />;
   if (who === 'hung') return (<g>
     <P d={TORSO} f={f.top} />{shade}
-    <P d="M 288 332 L 320 374 L 300 396 L 274 352 Z" f="#d6e7f8" w={6} /><P d={mx('M 288 332 L 320 374 L 300 396 L 274 352 Z')} f="#d6e7f8" w={6} />
-    <P d="M 308 372 L 332 372 L 342 600 L 320 628 L 298 600 Z" f="#e57a2c" w={6} />
-    {[420, 470, 520, 570].map((y) => <L key={y} d={`M ${304 + (y - 400) * 0.04} ${y} L ${336 - (y - 400) * 0.04} ${y + 16}`} c="#b85a1e" w={5} />)}
-    <P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={6} />
+    <P d="M 288 332 L 320 374 L 300 396 L 274 352 Z" f="#d6e7f8" w={3.7} /><P d={mx('M 288 332 L 320 374 L 300 396 L 274 352 Z')} f="#d6e7f8" w={3.7} />
+    <P d="M 308 372 L 332 372 L 342 600 L 320 628 L 298 600 Z" f="#e57a2c" w={3.7} />
+    {[420, 470, 520, 570].map((y) => <L key={y} d={`M ${304 + (y - 400) * 0.04} ${y} L ${336 - (y - 400) * 0.04} ${y + 16}`} c="#b85a1e" w={3.1} />)}
+    <P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={3.7} />
     <P d="M 210 404 L 280 382 L 320 530 L 360 382 L 430 404 L 452 600 L 440 742 L 334 764 L 320 742 L 306 764 L 200 742 L 188 600 Z" f="#202a44" />
     <path d="M 392 400 L 430 408 L 450 600 L 438 738 L 384 752 Z" fill="#171f36" />
-    <L d="M 230 520 L 270 520" c="#3a4a6a" w={5} /><L d={mx('M 230 520 L 270 520')} c="#3a4a6a" w={5} />
-    {[566, 616, 666, 716].map((y) => <circle key={y} cx={320} cy={y} r={7} fill="#cfa84e" stroke={OUT} strokeWidth={3} />)}
+    <L d="M 230 520 L 270 520" c="#3a4a6a" w={3.1} /><L d={mx('M 230 520 L 270 520')} c="#3a4a6a" w={3.1} />
+    {[566, 616, 666, 716].map((y) => <circle key={y} cx={320} cy={y} r={7} fill="#cfa84e" stroke={OUT} strokeWidth={1.9} />)}
   </g>);
   if (who === 'lan') return (<g>
     <P d="M 206 362 C 232 342 282 336 320 336 C 358 336 408 342 434 362 C 462 374 468 402 464 440 L 444 600 L 436 710 L 204 710 L 196 600 L 176 440 C 172 402 178 374 206 362 Z" f={f.top} />
     <path d="M 398 372 C 438 380 454 400 452 440 L 434 600 L 428 706 L 384 706 Z" fill={f.topSh} />
-    <P d="M 280 338 L 360 338 L 320 560 Z" f="#ffffff" w={6} />
-    <L d="M 292 352 Q 320 400 348 352" c="#d9b24a" w={4} /><P d="M 314 396 L 326 396 L 320 410 Z" f="#f3d47a" w={3} />
-    <P d="M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z" f={f.topSh} w={6} /><P d={mx('M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z')} f={f.topSh} w={6} />
-    {[600, 650].map((y) => <circle key={y} cx={320} cy={y} r={7} fill="#fff" stroke={OUT} strokeWidth={3} />)}
-    <L d="M 232 560 L 282 560" c={f.topSh} w={5} /><L d={mx('M 232 560 L 282 560')} c={f.topSh} w={5} />
-    <P d="M 362 470 L 412 470 L 412 502 L 362 502 Z" f="#ffffff" w={5} /><path d="M 370 480 L 404 480 L 404 492 L 370 492 Z" fill="#3a4a7a" />
+    <P d="M 280 338 L 360 338 L 320 560 Z" f="#ffffff" w={3.7} />
+    <L d="M 292 352 Q 320 400 348 352" c="#d9b24a" w={2.5} /><P d="M 314 396 L 326 396 L 320 410 Z" f="#f3d47a" w={1.9} />
+    <P d="M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z" f={f.topSh} w={3.7} /><P d={mx('M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z')} f={f.topSh} w={3.7} />
+    {[600, 650].map((y) => <circle key={y} cx={320} cy={y} r={7} fill="#fff" stroke={OUT} strokeWidth={1.9} />)}
+    <L d="M 232 560 L 282 560" c={f.topSh} w={3.1} /><L d={mx('M 232 560 L 282 560')} c={f.topSh} w={3.1} />
+    <P d="M 362 470 L 412 470 L 412 502 L 362 502 Z" f="#ffffff" w={3.1} /><path d="M 370 480 L 404 480 L 404 492 L 370 492 Z" fill="#3a4a7a" />
   </g>);
   if (who === 'nam') return (<g>
     <P d={TORSO} f={f.top} />{shade}
-    <P d="M 280 338 L 360 338 L 352 760 L 288 760 Z" f="#f2efe8" w={6} />
-    <P d="M 282 336 L 252 420 L 300 760 L 216 760 L 204 420 Z" f={f.top} w={6} /><P d={mx('M 282 336 L 252 420 L 300 760 L 216 760 L 204 420 Z')} f={f.top} w={6} />
-    <L d="M 230 620 L 270 620" c={f.topSh} w={5} /><L d={mx('M 230 620 L 270 620')} c={f.topSh} w={5} />
+    <P d="M 280 338 L 360 338 L 352 760 L 288 760 Z" f="#f2efe8" w={3.7} />
+    <P d="M 282 336 L 252 420 L 300 760 L 216 760 L 204 420 Z" f={f.top} w={3.7} /><P d={mx('M 282 336 L 252 420 L 300 760 L 216 760 L 204 420 Z')} f={f.top} w={3.7} />
+    <L d="M 230 620 L 270 620" c={f.topSh} w={3.1} /><L d={mx('M 230 620 L 270 620')} c={f.topSh} w={3.1} />
   </g>);
   return (<g>
     <P d={TORSO} f={f.top} />{shade}
-    <P d="M 286 334 L 320 372 L 296 392 L 270 350 Z" f={f.topSh} w={6} /><P d={mx('M 286 334 L 320 372 L 296 392 L 270 350 Z')} f={f.topSh} w={6} />
-    <L d="M 320 372 L 320 700" c={f.topSh} w={5} />{[430, 500, 570, 640].map((y) => <circle key={y} cx={320} cy={y} r={6} fill="#cfd4de" stroke={OUT} strokeWidth={3} />)}
-    <P d="M 232 440 L 290 440 L 290 480 L 232 480 Z" f={f.topSh} w={5} /><P d={mx('M 232 440 L 290 440 L 290 480 L 232 480 Z')} f={f.topSh} w={5} />
-    <P d="M 362 410 L 410 410 L 406 438 L 366 438 Z" f="#d9b44a" w={5} />
-    <P d="M 196 382 L 250 362 L 254 384 L 202 402 Z" f="#2a3d62" w={5} /><P d={mx('M 196 382 L 250 362 L 254 384 L 202 402 Z')} f="#2a3d62" w={5} />
-    <P d="M 206 720 L 434 720 L 434 752 L 206 752 Z" f="#1a1a22" w={6} /><P d="M 302 716 L 338 716 L 338 756 L 302 756 Z" f="#cfd4de" w={5} />
+    <P d="M 286 334 L 320 372 L 296 392 L 270 350 Z" f={f.topSh} w={3.7} /><P d={mx('M 286 334 L 320 372 L 296 392 L 270 350 Z')} f={f.topSh} w={3.7} />
+    <L d="M 320 372 L 320 700" c={f.topSh} w={3.1} />{[430, 500, 570, 640].map((y) => <circle key={y} cx={320} cy={y} r={6} fill="#cfd4de" stroke={OUT} strokeWidth={1.9} />)}
+    <P d="M 232 440 L 290 440 L 290 480 L 232 480 Z" f={f.topSh} w={3.1} /><P d={mx('M 232 440 L 290 440 L 290 480 L 232 480 Z')} f={f.topSh} w={3.1} />
+    <P d="M 362 410 L 410 410 L 406 438 L 366 438 Z" f="#d9b44a" w={3.1} />
+    <P d="M 196 382 L 250 362 L 254 384 L 202 402 Z" f="#2a3d62" w={3.1} /><P d={mx('M 196 382 L 250 362 L 254 384 L 202 402 Z')} f="#2a3d62" w={3.1} />
+    <P d="M 206 720 L 434 720 L 434 752 L 206 752 Z" f="#1a1a22" w={3.7} /><P d="M 302 716 L 338 716 L 338 756 L 302 756 Z" f="#cfd4de" w={3.1} />
   </g>);
 };
 
@@ -222,40 +223,64 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e,
     <Torso who={who} f={f} />
     <P d="M 292 280 L 348 280 L 350 350 L 290 350 Z" f={SKIN} />
     <path d="M 292 296 Q 320 336 348 296 L 348 324 Q 320 350 292 324 Z" fill={SKIN_SH} />
-    {who === 'hung' && <><P d="M 288 332 L 320 374 L 300 396 L 274 352 Z" f="#d6e7f8" w={6} /><P d={mx('M 288 332 L 320 374 L 300 396 L 274 352 Z')} f="#d6e7f8" w={6} /><P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={6} /></>}
-    {who === 'lan' && <P d="M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z" f={f.topSh} w={6} />}
-    {who === 'lan' && <P d={mx('M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z')} f={f.topSh} w={6} />}
-    <P d="M 234 196 C 218 190 214 222 230 232 C 236 236 240 232 240 226 Z" f={SKIN} w={6} /><P d={mx('M 234 196 C 218 190 214 222 230 232 C 236 236 240 232 240 226 Z')} f={SKIN} w={6} />
+    {who === 'hung' && <><P d="M 288 332 L 320 374 L 300 396 L 274 352 Z" f="#d6e7f8" w={3.7} /><P d={mx('M 288 332 L 320 374 L 300 396 L 274 352 Z')} f="#d6e7f8" w={3.7} /><P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={3.7} /></>}
+    {who === 'lan' && <P d="M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z" f={f.topSh} w={3.7} />}
+    {who === 'lan' && <P d={mx('M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z')} f={f.topSh} w={3.7} />}
+    <P d="M 234 196 C 218 190 214 222 230 232 C 236 236 240 232 240 226 Z" f={SKIN} w={3.7} /><P d={mx('M 234 196 C 218 190 214 222 230 232 C 236 236 240 232 240 226 Z')} f={SKIN} w={3.7} />
     <P d="M 232 170 C 232 110 270 80 320 80 C 370 80 408 110 408 170 L 404 222 C 398 258 360 296 320 304 C 280 296 242 258 236 222 Z" f={SKIN} />
     <path d="M 400 214 C 396 256 362 292 320 302 C 352 286 382 256 390 216 Z" fill={SKIN_SH} />
     <path d="M 252 236 L 262 230 L 262 244 Z" fill={SKIN_HL} />
-    {who === 'binh' && <><L d="M 286 128 Q 320 120 354 128" c={SKIN_SH} w={4} /><L d="M 292 140 Q 320 134 348 140" c={SKIN_SH} w={4} />
-      <L d="M 236 214 L 246 220" c={SKIN_SH} w={4} /><L d="M 404 214 L 394 220" c={SKIN_SH} w={4} /></>}
+    {who === 'binh' && <><L d="M 286 128 Q 320 120 354 128" c={SKIN_SH} w={2.5} /><L d="M 292 140 Q 320 134 348 140" c={SKIN_SH} w={2.5} />
+      <L d="M 236 214 L 246 220" c={SKIN_SH} w={2.5} /><L d="M 404 214 L 394 220" c={SKIN_SH} w={2.5} /></>}
     <ellipse cx={272} cy={246} rx={18} ry={7} fill={BLUSH} opacity={0.75} /><ellipse cx={368} cy={246} rx={18} ry={7} fill={BLUSH} opacity={0.75} />
-    {[262, 270, 278].map((x) => <L key={x} d={`M ${x} 242 L ${x - 4} 250`} c="#e07a80" w={2} />)}
-    {[362, 370, 378].map((x) => <L key={x} d={`M ${x} 242 L ${x - 4} 250`} c="#e07a80" w={2} />)}
+    {[262, 270, 278].map((x) => <L key={x} d={`M ${x} 242 L ${x - 4} 250`} c="#e07a80" w={1.2} />)}
+    {[362, 370, 378].map((x) => <L key={x} d={`M ${x} 242 L ${x - 4} 250`} c="#e07a80" w={1.2} />)}
     <Eye who={who} e={e} side={-1} /><Eye who={who} e={e} side={1} />
     <Brow who={who} e={e} side={-1} /><Brow who={who} e={e} side={1} />
-    <L d="M 324 236 L 318 252 L 327 254" c={SKIN_SH} w={4} />
-    {who === 'binh' && <P d="M 288 262 C 300 248 316 252 320 258 C 324 252 340 248 352 262 C 340 266 330 264 320 266 C 310 264 300 266 288 262 Z" f="#d8d8de" w={4} />}
+    <L d="M 324 236 L 318 252 L 327 254" c={SKIN_SH} w={2.5} />
+    {who === 'binh' && <P d="M 288 262 C 300 248 316 252 320 258 C 324 252 340 248 352 262 C 340 266 330 264 320 266 C 310 264 300 266 288 262 Z" f="#d8d8de" w={2.5} />}
     <Mouth e={e} open={open} />
     <HairFront who={who} />
-    {who === 'hung' && <g fill="rgba(255,255,255,.12)" stroke="#2a2030" strokeWidth={6}>
+    {who === 'hung' && <g fill="rgba(255,255,255,.12)" stroke="#2a2030" strokeWidth={3.7}>
       <rect x={240} y={176} width={76} height={58} rx={14} /><rect x={324} y={176} width={76} height={58} rx={14} />
       <path d="M 316 198 Q 320 192 324 198" fill="none" /><path d="M 240 196 L 226 190" fill="none" /><path d="M 400 196 L 414 190" fill="none" />
-      <path d="M 252 186 L 266 186" stroke="#fff" strokeWidth={4} fill="none" /><path d="M 336 186 L 350 186" stroke="#fff" strokeWidth={4} fill="none" /></g>}
-    {(e === 'nervous' || e === 'shocked') && <P d="M 414 120 C 426 140 430 156 418 162 C 406 156 408 140 414 120 Z" f="#8fd4f4" w={5} />}
-    {e === 'angry' && <g stroke="#c8464f" strokeWidth={8} strokeLinecap="round"><path d="M 392 88 L 404 100" /><path d="M 418 88 L 406 100" /><path d="M 392 114 L 404 102" /><path d="M 418 114 L 406 102" /></g>}
+      <path d="M 252 186 L 266 186" stroke="#fff" strokeWidth={2.5} fill="none" /><path d="M 336 186 L 350 186" stroke="#fff" strokeWidth={2.5} fill="none" /></g>}
+    {(e === 'nervous' || e === 'shocked') && <P d="M 414 120 C 426 140 430 156 418 162 C 406 156 408 140 414 120 Z" f="#8fd4f4" w={3.1} />}
+    {e === 'angry' && <g stroke="#c8464f" strokeWidth={5.0} strokeLinecap="round"><path d="M 392 88 L 404 100" /><path d="M 418 88 L 406 100" /><path d="M 392 114 L 404 102" /><path d="M 418 114 L 406 102" /></g>}
   </g>);
 };
 
 export const AnimeSprite: React.FC = () => {
   const f = useCurrentFrame(); const s = SPRITES[Math.min(f, SPRITES.length - 1)];
-  return (<AbsoluteFill><svg width={160} height={400} viewBox="0 0 640 1600" shapeRendering="crispEdges"><AnimeChar who={s[0]} e={s[1]} open={!!s[2]} /></svg></AbsoluteFill>);
+  return (<AbsoluteFill><svg width={320} height={800} viewBox="0 0 640 1600"><AnimeChar who={s[0]} e={s[1]} open={!!s[2]} /></svg></AbsoluteFill>);
 };
 
 // ---------- sets (viewBox 1080x1920 rendered at 360x640)
 const rnd = (i: number) => {const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x);};
+
+// natural forms: layered mountains with lit/shadow faces, pines and round-crown trees with light and shade
+const Mtn: React.FC<{x: number; y: number; l: number; r: number; base: number; lit: string; sh: string; snow?: boolean}> = ({x, y, l, r, base, lit, sh, snow}) => {
+  const j = (i: number, a: number) => (rnd(x + i * 7.3) - 0.5) * a;
+  const left = `M ${x - l} ${base} L ${x - l * 0.62} ${y + (base - y) * 0.55 + j(1, 30)} L ${x - l * 0.35} ${y + (base - y) * 0.42 + j(2, 26)} L ${x - l * 0.14} ${y + (base - y) * 0.16 + j(3, 16)} L ${x} ${y}`;
+  const right = `L ${x + r * 0.18} ${y + (base - y) * 0.2 + j(4, 16)} L ${x + r * 0.42} ${y + (base - y) * 0.38 + j(5, 26)} L ${x + r * 0.7} ${y + (base - y) * 0.6 + j(6, 30)} L ${x + r} ${base} Z`;
+  return (<g><path d={left + right} fill={lit} />
+    <path d={`M ${x} ${y} L ${x + r * 0.18} ${y + (base - y) * 0.2 + j(4, 16)} L ${x + r * 0.42} ${y + (base - y) * 0.38 + j(5, 26)} L ${x + r * 0.7} ${y + (base - y) * 0.6 + j(6, 30)} L ${x + r} ${base} L ${x + r * 0.08} ${base} L ${x + r * 0.12} ${y + (base - y) * 0.55} L ${x - r * 0.04} ${y + (base - y) * 0.25} Z`} fill={sh} />
+    {[0.3, 0.5, 0.7].map((k, i) => <path key={i} d={`M ${x - l * k * 0.6} ${y + (base - y) * k} L ${x - l * k * 0.3} ${y + (base - y) * (k + 0.12)}`} stroke={sh} strokeWidth={3} opacity={0.6} />)}
+    {snow && <path d={`M ${x - l * 0.14} ${y + (base - y) * 0.16} L ${x} ${y} L ${x + r * 0.18} ${y + (base - y) * 0.2} L ${x + r * 0.06} ${y + (base - y) * 0.15} L ${x - 6} ${y + (base - y) * 0.2} Z`} fill="#e9edf0" />}
+  </g>);
+};
+const Pine: React.FC<{x: number; y: number; h: number; c?: string; d?: string}> = ({x, y, h, c = '#3f6a4a', d = '#2c4e38'}) => (<g>
+  <rect x={x - h * 0.04} y={y - h * 0.18} width={h * 0.08} height={h * 0.2} fill="#5a3e2a" />
+  {[0, 1, 2, 3].map((i) => {const w = h * (0.42 - i * 0.08), top = y - h * (0.18 + i * 0.2), tip = top - h * 0.34;
+    return <g key={i}><path d={`M ${x - w} ${top} Q ${x - w * 0.4} ${top - h * 0.05} ${x} ${tip} Q ${x + w * 0.4} ${top - h * 0.05} ${x + w} ${top} Q ${x} ${top + h * 0.05} ${x - w} ${top} Z`} fill={c} />
+      <path d={`M ${x} ${tip} Q ${x + w * 0.4} ${top - h * 0.05} ${x + w} ${top} Q ${x + w * 0.5} ${top + h * 0.03} ${x + w * 0.1} ${top + h * 0.02} Z`} fill={d} /></g>;})}
+</g>);
+const Tree: React.FC<{x: number; y: number; r: number; c?: string; d?: string; l?: string}> = ({x, y, r, c = '#4d7a54', d = '#36583e', l = '#6a9a6a'}) => (<g>
+  <path d={`M ${x - r * 0.1} ${y} L ${x - r * 0.06} ${y - r * 0.9} L ${x + r * 0.06} ${y - r * 0.9} L ${x + r * 0.12} ${y} Z`} fill="#5a3e2a" /><path d={`M ${x} ${y - r * 0.7} L ${x - r * 0.3} ${y - r * 1.05}`} stroke="#5a3e2a" strokeWidth={r * 0.06} />
+  {[[0, -1.4, 0.7], [-0.45, -1.15, 0.5], [0.45, -1.15, 0.52], [-0.2, -1.75, 0.5], [0.25, -1.7, 0.48]].map(([dx, dy, rr], i) => <circle key={i} cx={x + dx * r} cy={y + dy * r} r={rr * r} fill={c} />)}
+  {[[0.3, -1.1, 0.45], [0.45, -1.5, 0.35], [0.1, -0.95, 0.4]].map(([dx, dy, rr], i) => <circle key={i} cx={x + dx * r} cy={y + dy * r} r={rr * r} fill={d} />)}
+  {[[-0.35, -1.6, 0.22], [-0.5, -1.25, 0.18], [-0.05, -1.95, 0.2]].map(([dx, dy, rr], i) => <circle key={i} cx={x + dx * r} cy={y + dy * r} r={rr * r} fill={l} />)}
+</g>);
 const Grad: React.FC<{id: string; stops: [number, string][]}> = ({id, stops}) => <linearGradient id={id} x1="0" y1="0" x2="0" y2="1">{stops.map(([o, c]) => <stop key={o} offset={o} stopColor={c} />)}</linearGradient>;
 const City: React.FC<{x0: number; x1: number; y0: number; y1: number}> = ({x0, x1, y0, y1}) => {
   const far = [] as React.ReactNode[], near = [] as React.ReactNode[];
@@ -286,101 +311,106 @@ const Office: React.FC = () => (<g>
   <rect x={110} y={190} width={860} height={24} fill="#141a2b" /><rect x={110} y={1086} width={860} height={30} fill="#141a2b" />
   <rect x={110} y={190} width={24} height={926} fill="#141a2b" /><rect x={946} y={190} width={24} height={926} fill="#141a2b" />
   <rect x={528} y={190} width={22} height={926} fill="#141a2b" /><rect x={110} y={640} width={860} height={16} fill="#141a2b" />
-  <rect x={0} y={1116} width={1080} height={290} fill="#2e2a42" />{[0, 270, 540, 810].map((x) => <rect key={x} x={x + 20} y={1140} width={230} height={240} fill="none" stroke="#3b3654" strokeWidth={8} />)}
+  <rect x={0} y={1116} width={1080} height={290} fill="#2e2a42" />{[0, 270, 540, 810].map((x) => <rect key={x} x={x + 20} y={1140} width={230} height={240} fill="none" stroke="#3b3654" strokeWidth={4.8} />)}
   <rect x={0} y={1110} width={1080} height={10} fill="#4a4462" />
   <rect x={980} y={120} width={100} height={990} fill="#3a2c26" />{Array.from({length: 5}).map((_, r) => <g key={r}><rect x={980} y={240 + r * 180} width={100} height={12} fill="#2a1e1a" />
     {Array.from({length: 4}).map((_, c) => <rect key={c} x={988 + c * 22} y={170 + r * 180 - rnd(r * 9 + c) * 30} width={18} height={70 + rnd(r * 9 + c) * 30} fill={['#7a3a3a', '#3a5a7a', '#c8a050', '#4a7a5a'][(r + c) % 4]} />)}</g>)}
   <rect x={20} y={980} width={90} height={130} fill="#8a5a3e" /><rect x={14} y={970} width={102} height={20} fill="#6a4430" />
-  {Array.from({length: 9}).map((_, i) => <path key={i} d={`M 65 980 Q ${10 + i * 14} ${860 - rnd(i) * 160} ${-10 + i * 18} ${760 - rnd(i + 3) * 140}`} stroke={i % 2 ? '#4a7a52' : '#5f9466'} strokeWidth={26} fill="none" />)}
-  <rect x={30} y={130} width={70} height={50} fill="#e8e2d2" stroke="#6a5a3a" strokeWidth={8} /><rect x={42} y={142} width={46} height={8} fill="#a8905a" />
+  {Array.from({length: 9}).map((_, i) => <path key={i} d={`M 65 980 Q ${10 + i * 14} ${860 - rnd(i) * 160} ${-10 + i * 18} ${760 - rnd(i + 3) * 140}`} stroke={i % 2 ? '#4a7a52' : '#5f9466'} strokeWidth={15.6} fill="none" />)}
+  <rect x={30} y={130} width={70} height={50} fill="#e8e2d2" stroke="#6a5a3a" strokeWidth={4.8} /><rect x={42} y={142} width={46} height={8} fill="#a8905a" />
 </g>);
 const Desk: React.FC = () => (<g>
   <rect x={0} y={1380} width={1080} height={56} fill="#8f5f40" /><rect x={0} y={1380} width={1080} height={10} fill="#b07a54" />
   {[1394, 1410, 1424].map((y, i) => <rect key={y} x={40 + i * 120} y={y} width={300 + i * 60} height={3} fill="#7a4e34" />)}
   <rect x={0} y={1436} width={1080} height={484} fill="#5a3825" />
-  {[0, 360, 720].map((x) => <rect key={x} x={x + 30} y={1470} width={300} height={400} fill="#64402b" stroke="#4a2c1c" strokeWidth={8} />)}
+  {[0, 360, 720].map((x) => <rect key={x} x={x + 30} y={1470} width={300} height={400} fill="#64402b" stroke="#4a2c1c" strokeWidth={4.8} />)}
   {Array.from({length: 14}).map((_, i) => <rect key={i} x={50 + rnd(i) * 900} y={1490 + rnd(i + 4) * 360} width={60 + rnd(i + 8) * 120} height={3} fill="#4e301f" />)}
   <rect x={0} y={1432} width={1080} height={6} fill="#33221a" />
-  <rect x={470} y={1300} width={140} height={84} fill="#9aa0ae" stroke="#33232d" strokeWidth={8} /><rect x={530} y={1330} width={20} height={20} fill="#d8dce6" />
+  <rect x={470} y={1300} width={140} height={84} fill="#9aa0ae" stroke="#33232d" strokeWidth={4.8} /><rect x={530} y={1330} width={20} height={20} fill="#d8dce6" />
   <rect x={440} y={1374} width={200} height={12} fill="#7a808e" />
-  <rect x={170} y={1300} width={64} height={82} fill="#cf6e2a" stroke="#33232d" strokeWidth={8} /><path d="M 234 1318 C 262 1318 262 1362 234 1362" stroke="#33232d" strokeWidth={10} fill="none" />
+  <rect x={170} y={1300} width={64} height={82} fill="#cf6e2a" stroke="#33232d" strokeWidth={4.8} /><path d="M 234 1318 C 262 1318 262 1362 234 1362" stroke="#33232d" strokeWidth={6.0} fill="none" />
   <rect x={176} y={1306} width={14} height={60} fill="#e08a4a" />
-  <rect x={700} y={1352} width={150} height={30} fill="#f2efe6" stroke="#33232d" strokeWidth={6} /><rect x={712} y={1340} width={140} height={14} fill="#e2ddd0" stroke="#33232d" strokeWidth={5} />
-  <rect x={900} y={1310} width={40} height={72} fill="#3a4a6a" stroke="#33232d" strokeWidth={6} />{[906, 918, 930].map((x, i) => <rect key={x} x={x} y={1280 + i * 6} width={6} height={36} fill={['#c8464f', '#3a7ad8', '#222'][i]} />)}
-  <rect x={250} y={1396} width={120} height={26} fill="#d8b45a" stroke="#33232d" strokeWidth={5} />
+  <rect x={700} y={1352} width={150} height={30} fill="#f2efe6" stroke="#33232d" strokeWidth={3.6} /><rect x={712} y={1340} width={140} height={14} fill="#e2ddd0" stroke="#33232d" strokeWidth={3.0} />
+  <rect x={900} y={1310} width={40} height={72} fill="#3a4a6a" stroke="#33232d" strokeWidth={3.6} />{[906, 918, 930].map((x, i) => <rect key={x} x={x} y={1280 + i * 6} width={6} height={36} fill={['#c8464f', '#3a7ad8', '#222'][i]} />)}
+  <rect x={250} y={1396} width={120} height={26} fill="#d8b45a" stroke="#33232d" strokeWidth={3.0} />
 </g>);
 const Factory: React.FC = () => (<g>
   <defs><Grad id="dsky" stops={[[0, '#7d9fbb'], [1, '#c9d6de']]} /></defs>
   <rect width={1080} height={1200} fill="url(#dsky)" />
-  {[[120, 220], [560, 320], [880, 180]].map(([x, y], i) => <g key={i} fill="#e8edf0">{[0, 1, 2, 3].map((k) => <rect key={k} x={x + k * 40 - (k % 2) * 10} y={y - (k % 2) * 24} width={110} height={48} />)}<rect x={x - 20} y={y + 30} width={220} height={24} fill="#d4dce2" /></g>)}
+  {[[120, 220], [560, 320], [880, 180]].map(([x, y], i) => <g key={i}>{[[0, 0, 50], [55, -22, 62], [120, -4, 52], [170, 12, 38], [-40, 14, 36]].map(([dx, dy, r], k) => <circle key={k} cx={x + dx} cy={y + dy} r={r} fill="#eef2f4" />)}
+    <rect x={x - 76} y={y + 14} width={290} height={36} rx={18} fill="#dde4ea" /></g>)}
   <circle cx={880} cy={420} r={56} fill="#e2cf8e" />
-  {Array.from({length: 22}).map((_, i) => <rect key={i} x={i * 52 - 10} y={980 - rnd(i) * 80} width={70} height={240} fill={i % 2 ? '#56745a' : '#4a6650'} />)}
-  <rect x={760} y={430} width={70} height={240} fill="#8a5444" stroke="#33232d" strokeWidth={8} />{[470, 520, 570, 620].map((y) => <rect key={y} x={760} y={y} width={70} height={6} fill="#6e4034" />)}
+  <Mtn x={300} y={820} l={420} r={380} base={1180} lit="#9fb2c4" sh="#8a9fb3" /><Mtn x={850} y={780} l={360} r={420} base={1180} lit="#a6b8c8" sh="#8a9fb3" />
+  {Array.from({length: 12}).map((_, i) => <Tree key={i} x={i * 96 + rnd(i) * 30} y={1180} r={56 + rnd(i + 2) * 24} />)}
+  <rect x={760} y={430} width={70} height={240} fill="#8a5444" stroke="#33232d" strokeWidth={4.8} />{[470, 520, 570, 620].map((y) => <rect key={y} x={760} y={y} width={70} height={6} fill="#6e4034" />)}
   {[0, 1, 2].map((i) => <rect key={i} x={770 + i * 30 - i * i * 4} y={370 - i * 60} width={60 + i * 20} height={50} fill="#dde2e6" opacity={0.8 - i * 0.2} />)}
-  <path d="M 120 760 L 120 1180 L 900 1180 L 900 760 L 805 640 L 805 760 L 640 640 L 640 760 L 475 640 L 475 760 L 310 640 L 310 760 L 145 640 Z" fill="#a8735a" stroke="#33232d" strokeWidth={8} strokeLinejoin="round" />
-  {[0, 1, 2, 3, 4].map((k) => <path key={k} d={`M ${145 + k * 165} 640 L ${145 + k * 165} 760 L ${310 + k * 165} 760 Z`} fill="#7d8794" stroke="#33232d" strokeWidth={6} />)}
+  <path d="M 120 760 L 120 1180 L 900 1180 L 900 760 L 805 640 L 805 760 L 640 640 L 640 760 L 475 640 L 475 760 L 310 640 L 310 760 L 145 640 Z" fill="#a8735a" stroke="#33232d" strokeWidth={4.8} strokeLinejoin="round" />
+  {[0, 1, 2, 3, 4].map((k) => <path key={k} d={`M ${145 + k * 165} 640 L ${145 + k * 165} 760 L ${310 + k * 165} 760 Z`} fill="#7d8794" stroke="#33232d" strokeWidth={3.6} />)}
   {Array.from({length: 13}).map((_, r) => <rect key={r} x={124} y={790 + r * 30} width={772} height={3} fill="#8e5e48" />)}
   {Array.from({length: 13}).map((_, r) => Array.from({length: 12}).map((_, c) => <rect key={`${r}${c}`} x={140 + c * 64 + (r % 2) * 32} y={790 + r * 30} width={3} height={30} fill="#8e5e48" />))}
-  {[170, 320, 470, 760].map((x) => <g key={x}><rect x={x} y={830} width={110} height={80} fill="#4a5866" stroke="#33232d" strokeWidth={6} /><rect x={x + 8} y={838} width={44} height={64} fill="#9fb6c6" /><rect x={x + 58} y={838} width={44} height={64} fill="#8aa2b4" /><rect x={x + 12} y={842} width={8} height={40} fill="#d4e2ea" /></g>)}
-  <rect x={580} y={950} width={170} height={230} fill="#7a8088" stroke="#33232d" strokeWidth={8} />{Array.from({length: 10}).map((_, i) => <rect key={i} x={584} y={960 + i * 22} width={162} height={4} fill="#5e646c" />)}
-  <rect x={300} y={940} width={200} height={40} fill="#2f3f5a" stroke="#33232d" strokeWidth={5} /><rect x={316} y={952} width={168} height={8} fill="#d9b44a" />
+  {[170, 320, 470, 760].map((x) => <g key={x}><rect x={x} y={830} width={110} height={80} fill="#4a5866" stroke="#33232d" strokeWidth={3.6} /><rect x={x + 8} y={838} width={44} height={64} fill="#9fb6c6" /><rect x={x + 58} y={838} width={44} height={64} fill="#8aa2b4" /><rect x={x + 12} y={842} width={8} height={40} fill="#d4e2ea" /></g>)}
+  <rect x={580} y={950} width={170} height={230} fill="#7a8088" stroke="#33232d" strokeWidth={4.8} />{Array.from({length: 10}).map((_, i) => <rect key={i} x={584} y={960 + i * 22} width={162} height={4} fill="#5e646c" />)}
+  <rect x={300} y={940} width={200} height={40} fill="#2f3f5a" stroke="#33232d" strokeWidth={3.0} /><rect x={316} y={952} width={168} height={8} fill="#d9b44a" />
   <rect x={0} y={1180} width={1080} height={740} fill="#6a6e76" /><rect x={0} y={1180} width={1080} height={14} fill="#8a8e96" />
-  {Array.from({length: 8}).map((_, i) => <path key={i} d={`M ${rnd(i) * 1000} ${1240 + rnd(i + 5) * 600} l 40 12 l 30 -8 l 26 14`} stroke="#55585f" strokeWidth={4} fill="none" />)}
+  {Array.from({length: 8}).map((_, i) => <path key={i} d={`M ${rnd(i) * 1000} ${1240 + rnd(i + 5) * 600} l 40 12 l 30 -8 l 26 14`} stroke="#55585f" strokeWidth={2.4} fill="none" />)}
   {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={i * 240 + 40} y={1700} width={140} height={14} fill="#d8d4c6" />)}
-  <rect x={40} y={1000} width={190} height={190} fill="#d9d2c0" stroke="#33232d" strokeWidth={7} /><rect x={30} y={980} width={210} height={30} fill="#3f5c8c" stroke="#33232d" strokeWidth={6} />
-  <rect x={70} y={1040} width={130} height={70} fill="#9fb6c6" stroke="#33232d" strokeWidth={5} /><rect x={78} y={1048} width={12} height={50} fill="#d4e2ea" />
-  <rect x={950} y={1080} width={120} height={110} fill="#4a6650" /><rect x={1000} y={1120} width={14} height={80} fill="#5a3e2a" />
+  <rect x={40} y={1000} width={190} height={190} fill="#d9d2c0" stroke="#33232d" strokeWidth={4.2} /><rect x={30} y={980} width={210} height={30} fill="#3f5c8c" stroke="#33232d" strokeWidth={3.6} />
+  <rect x={70} y={1040} width={130} height={70} fill="#9fb6c6" stroke="#33232d" strokeWidth={3.0} /><rect x={78} y={1048} width={12} height={50} fill="#d4e2ea" />
+  <Tree x={1010} y={1200} r={70} /><Tree x={40} y={1300} r={0} />
 </g>);
 const Machines: React.FC<{stop: boolean}> = ({stop}) => (<g>
   <rect width={1080} height={1920} fill="#2c3344" /><rect width={1080} height={120} fill="#1e2330" />
   {[60, 360, 660, 960].map((x) => <rect key={x} x={x} y={0} width={40} height={1150} fill="#252b3a" />)}
-  {[300, 340].map((y) => <rect key={y} x={0} y={y} width={1080} height={22} fill="#6e7888" stroke="#1e2330" strokeWidth={4} />)}
+  {[300, 340].map((y) => <rect key={y} x={0} y={y} width={1080} height={22} fill="#6e7888" stroke="#1e2330" strokeWidth={2.4} />)}
   {[0, 1, 2].map((i) => <rect key={i} x={i * 400 + 150} y={290} width={30} height={84} fill="#5a6474" />)}
   {[110, 590].map((x) => <g key={x}>
-    <rect x={x} y={520} width={380} height={560} fill="#8792a6" stroke="#33232d" strokeWidth={8} /><rect x={x} y={520} width={380} height={30} fill="#a2acbe" />
-    <rect x={x + 30} y={580} width={200} height={110} fill="#1b2232" stroke="#33232d" strokeWidth={6} />
+    <rect x={x} y={520} width={380} height={560} fill="#8792a6" stroke="#33232d" strokeWidth={4.8} /><rect x={x} y={520} width={380} height={30} fill="#a2acbe" />
+    <rect x={x + 30} y={580} width={200} height={110} fill="#1b2232" stroke="#33232d" strokeWidth={3.6} />
     {[0, 1, 2].map((k) => <rect key={k} x={x + 44} y={600 + k * 26} width={60 + rnd(x + k) * 100} height={12} fill={stop ? '#c8464f' : '#4ec08a'} />)}
-    <circle cx={x + 290} cy={610} r={26} fill={stop ? '#c8464f' : '#3e9468'} stroke="#33232d" strokeWidth={6} /><circle cx={x + 340} cy={610} r={18} fill={stop ? '#6a3036' : '#cfa84e'} stroke="#33232d" strokeWidth={5} />
-    <circle cx={x + 300} cy={690} r={36} fill="#e6e8ec" stroke="#33232d" strokeWidth={6} /><path d={`M ${x + 300} 690 L ${x + 300 + (stop ? -20 : 24)} ${690 - (stop ? 6 : 22)}`} stroke="#c8464f" strokeWidth={6} />
+    <circle cx={x + 290} cy={610} r={26} fill={stop ? '#c8464f' : '#3e9468'} stroke="#33232d" strokeWidth={3.6} /><circle cx={x + 340} cy={610} r={18} fill={stop ? '#6a3036' : '#cfa84e'} stroke="#33232d" strokeWidth={3.0} />
+    <circle cx={x + 300} cy={690} r={36} fill="#e6e8ec" stroke="#33232d" strokeWidth={3.6} /><path d={`M ${x + 300} 690 L ${x + 300 + (stop ? -20 : 24)} ${690 - (stop ? 6 : 22)}`} stroke="#c8464f" strokeWidth={3.6} />
     {[[x + 120, 870, 90, '#cf6e2a'], [x + 280, 860, 66, '#c2c8d2']].map(([cx, cy, r, col], i) => <g key={i}>
-      {Array.from({length: 10}).map((_, j) => <rect key={j} x={(cx as number) - 14} y={(cy as number) - (r as number) - 22} width={28} height={36} fill={col as string} stroke="#33232d" strokeWidth={5} transform={`rotate(${j * 36} ${cx} ${cy})`} />)}
-      <circle cx={cx as number} cy={cy as number} r={r as number} fill={col as string} stroke="#33232d" strokeWidth={7} /><circle cx={cx as number} cy={cy as number} r={(r as number) * 0.35} fill="#2c3344" stroke="#33232d" strokeWidth={5} /></g>)}
-    {[0, 1, 2, 3].map((k) => <rect key={k} x={x + 20 + k * 90} y={1000} width={60} height={60} fill="#6e7888" stroke="#33232d" strokeWidth={4} />)}
+      {Array.from({length: 10}).map((_, j) => <rect key={j} x={(cx as number) - 14} y={(cy as number) - (r as number) - 22} width={28} height={36} fill={col as string} stroke="#33232d" strokeWidth={3.0} transform={`rotate(${j * 36} ${cx} ${cy})`} />)}
+      <circle cx={cx as number} cy={cy as number} r={r as number} fill={col as string} stroke="#33232d" strokeWidth={4.2} /><circle cx={cx as number} cy={cy as number} r={(r as number) * 0.35} fill="#2c3344" stroke="#33232d" strokeWidth={3.0} /></g>)}
+    {[0, 1, 2, 3].map((k) => <rect key={k} x={x + 20 + k * 90} y={1000} width={60} height={60} fill="#6e7888" stroke="#33232d" strokeWidth={2.4} />)}
   </g>)}
   <rect x={0} y={1080} width={1080} height={840} fill="#4a4f5a" />{Array.from({length: 12}).map((_, i) => <rect key={i} x={i * 100 - 20} y={1080} width={50} height={30} fill={i % 2 ? '#1e1e24' : '#d9b44a'} transform={`skewX(-30)`} />)}
-  <rect x={0} y={1110} width={1080} height={70} fill="#1e2330" />{Array.from({length: 14}).map((_, i) => <circle key={i} cx={i * 80 + 20} cy={1145} r={18} fill="#7d8796" stroke="#33232d" strokeWidth={4} />)}
+  <rect x={0} y={1110} width={1080} height={70} fill="#1e2330" />{Array.from({length: 14}).map((_, i) => <circle key={i} cx={i * 80 + 20} cy={1145} r={18} fill="#7d8796" stroke="#33232d" strokeWidth={2.4} />)}
   {Array.from({length: 6}).map((_, i) => <rect key={i} x={rnd(i) * 1000} y={1240 + rnd(i + 2) * 500} width={80 + rnd(i + 4) * 80} height={4} fill="#3e434e" />)}
 </g>);
 const Road: React.FC = () => (<g>
   <defs><Grad id="rsky" stops={[[0, '#7d9fbb'], [1, '#d2dade']]} /></defs>
   <rect width={1080} height={1200} fill="url(#rsky)" />
   <circle cx={820} cy={330} r={56} fill="#e2cf8e" />
-  <path d="M -40 1000 L 220 640 L 420 860 L 640 600 L 900 900 L 1120 700 L 1120 1100 L -40 1100 Z" fill="#7d93a8" />
-  <path d="M -40 1060 L 160 860 L 380 1000 L 600 820 L 840 1010 L 1120 880 L 1120 1100 L -40 1100 Z" fill="#668097" />
-  <rect x={0} y={1060} width={1080} height={160} fill="#5b8a62" />{Array.from({length: 26}).map((_, i) => <rect key={i} x={i * 42} y={1030 - rnd(i) * 50} width={34} height={90} fill={i % 2 ? '#467052' : '#3f6649'} />)}
-  <rect x={0} y={1200} width={1080} height={30} fill="#9ca2aa" />{Array.from({length: 10}).map((_, i) => <rect key={i} x={i * 110 + 20} y={1170} width={12} height={50} fill="#c4c8ce" stroke="#33232d" strokeWidth={4} />)}
-  <rect x={0} y={1176} width={1080} height={14} fill="#d2d6dc" stroke="#33232d" strokeWidth={4} />
+  <Mtn x={250} y={560} l={420} r={380} base={1110} lit="#9fb2c4" sh="#8499ae" snow /><Mtn x={760} y={500} l={380} r={460} base={1110} lit="#a6b8c8" sh="#8a9fb3" snow />
+  <Mtn x={80} y={760} l={300} r={300} base={1110} lit="#7f97a8" sh="#687f92" /><Mtn x={560} y={720} l={320} r={340} base={1110} lit="#7a92a4" sh="#637a8e" /><Mtn x={1000} y={780} l={300} r={260} base={1110} lit="#7f97a8" sh="#687f92" />
+  <path d="M -20 1110 C 160 930, 360 960, 520 1040 C 680 940, 900 930, 1100 1060 L 1100 1220 L -20 1220 Z" fill="#5f8a62" /><path d="M 520 1040 C 680 940, 900 930, 1100 1060 L 1100 1100 C 900 990, 700 990, 560 1070 Z" fill="#4e7654" />
+  {Array.from({length: 18}).map((_, i) => <Pine key={i} x={i * 64 + 10 + rnd(i) * 20} y={1110 + rnd(i + 3) * 40 - (i > 8 ? 30 : 0)} h={60 + rnd(i + 9) * 50} c="#46704f" d="#335640" />)}
+  <rect x={0} y={1150} width={1080} height={70} fill="#5b8a62" />
+  {[60, 210, 880, 1010].map((x, i) => <Tree key={x} x={x} y={1200} r={52 + i * 6} />)}
+  <rect x={0} y={1200} width={1080} height={30} fill="#9ca2aa" />{Array.from({length: 10}).map((_, i) => <rect key={i} x={i * 110 + 20} y={1170} width={12} height={50} fill="#c4c8ce" stroke="#33232d" strokeWidth={2.4} />)}
+  <rect x={0} y={1176} width={1080} height={14} fill="#d2d6dc" stroke="#33232d" strokeWidth={2.4} />
   <rect x={0} y={1230} width={1080} height={300} fill="#4a4f5a" /><rect x={0} y={1230} width={1080} height={10} fill="#e8e4d8" /><rect x={0} y={1520} width={1080} height={10} fill="#e8e4d8" />
   {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={i * 240 + 40} y={1370} width={140} height={16} fill="#e8e4d8" />)}
   <rect x={0} y={1530} width={1080} height={390} fill="#5b8a62" />{Array.from({length: 30}).map((_, i) => <rect key={i} x={rnd(i) * 1060} y={1560 + rnd(i + 7) * 340} width={10} height={14} fill="#467052" />)}
 </g>);
 const Car: React.FC = () => (<g transform="translate(330 860) scale(1.0)">
-  <path d="M 20 150 L 20 100 C 20 76 44 64 80 62 L 130 12 C 140 4 150 0 170 0 L 300 0 C 320 0 334 6 344 16 L 392 62 L 432 70 C 452 74 462 92 462 116 L 462 150 Z" fill="#c86a2c" stroke="#33232d" strokeWidth={9} strokeLinejoin="round" />
-  <path d="M 150 18 L 226 18 L 226 62 L 108 62 Z" fill="#a8c4d6" stroke="#33232d" strokeWidth={6} /><path d="M 244 18 L 318 18 L 364 62 L 244 62 Z" fill="#a8c4d6" stroke="#33232d" strokeWidth={6} />
+  <path d="M 20 150 L 20 100 C 20 76 44 64 80 62 L 130 12 C 140 4 150 0 170 0 L 300 0 C 320 0 334 6 344 16 L 392 62 L 432 70 C 452 74 462 92 462 116 L 462 150 Z" fill="#c86a2c" stroke="#33232d" strokeWidth={5.4} strokeLinejoin="round" />
+  <path d="M 150 18 L 226 18 L 226 62 L 108 62 Z" fill="#a8c4d6" stroke="#33232d" strokeWidth={3.6} /><path d="M 244 18 L 318 18 L 364 62 L 244 62 Z" fill="#a8c4d6" stroke="#33232d" strokeWidth={3.6} />
   <path d="M 160 24 L 176 24 L 150 56 L 134 56 Z" fill="#d8e6ee" /><rect x={234} y={70} width={6} height={70} fill="#33232d" /><rect x={260} y={92} width={30} height={8} fill="#33232d" />
-  <path d="M 20 112 L 462 112" stroke="#a0521e" strokeWidth={6} /><rect x={440} y={84} width={22} height={18} fill="#f2e6a8" stroke="#33232d" strokeWidth={5} /><rect x={20} y={84} width={16} height={18} fill="#c8464f" stroke="#33232d" strokeWidth={5} />
-  {[110, 370].map((x) => <g key={x}><circle cx={x} cy={152} r={46} fill="#222" stroke="#33232d" strokeWidth={6} /><circle cx={x} cy={152} r={24} fill="#c2c8d2" stroke="#33232d" strokeWidth={5} />
+  <path d="M 20 112 L 462 112" stroke="#a0521e" strokeWidth={3.6} /><rect x={440} y={84} width={22} height={18} fill="#f2e6a8" stroke="#33232d" strokeWidth={3.0} /><rect x={20} y={84} width={16} height={18} fill="#c8464f" stroke="#33232d" strokeWidth={3.0} />
+  {[110, 370].map((x) => <g key={x}><circle cx={x} cy={152} r={46} fill="#222" stroke="#33232d" strokeWidth={3.6} /><circle cx={x} cy={152} r={24} fill="#c2c8d2" stroke="#33232d" strokeWidth={3.0} />
     {[0, 72, 144, 216, 288].map((a) => <rect key={a} x={x - 3} y={132} width={6} height={20} fill="#7d8796" transform={`rotate(${a} ${x} 152)`} />)}</g>)}
 </g>);
 const Rays: React.FC<{a: string; b: string}> = ({a, b}) => (<g>
   <rect width={1080} height={1920} fill={a} />
   <g transform="translate(540 800)">{Array.from({length: 20}).map((_, i) => <path key={i} d="M 0 0 L 1500 -110 L 1500 110 Z" fill={b} transform={`rotate(${i * 18})`} />)}</g>
-  {Array.from({length: 40}).map((_, i) => {const ang = rnd(i) * Math.PI * 2, r0 = 520 + rnd(i + 3) * 200; return <path key={i} d={`M ${540 + Math.cos(ang) * r0} ${800 + Math.sin(ang) * r0} L ${540 + Math.cos(ang) * (r0 + 260)} ${800 + Math.sin(ang) * (r0 + 260)}`} stroke="rgba(255,255,255,.22)" strokeWidth={6} />;})}
+  {Array.from({length: 40}).map((_, i) => {const ang = rnd(i) * Math.PI * 2, r0 = 520 + rnd(i + 3) * 200; return <path key={i} d={`M ${540 + Math.cos(ang) * r0} ${800 + Math.sin(ang) * r0} L ${540 + Math.cos(ang) * (r0 + 260)} ${800 + Math.sin(ang) * (r0 + 260)}`} stroke="rgba(255,255,255,.22)" strokeWidth={3.6} />;})}
 </g>);
 
 export const AnimeBg: React.FC = () => {
   const f = useCurrentFrame(); const n = BGS[Math.min(f, BGS.length - 1)];
-  return (<AbsoluteFill><svg width={360} height={640} viewBox="0 0 1080 1920" shapeRendering="crispEdges">
+  return (<AbsoluteFill><svg width={720} height={1280} viewBox="0 0 1080 1920">
     {n === 'office' && <Office />}{n === 'desk' && <Desk />}{n === 'factory' && <Factory />}
     {n === 'machines_run' && <Machines stop={false} />}{n === 'machines_stop' && <Machines stop />}{n === 'road' && <Road />}{n === 'car' && <Car />}
     {n === 'rays_red' && <Rays a="#8a3a45" b="#a24c57" />}{n === 'rays_gold' && <Rays a="#9a7038" b="#b48648" />}{n === 'rays_purple' && <Rays a="#44427a" b="#5a5794" />}

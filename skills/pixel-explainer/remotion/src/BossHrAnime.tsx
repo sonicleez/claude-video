@@ -27,7 +27,7 @@ const SEQ: [number, string, string?][][] = [
 
 const INK = '#2a1f2e', YEL = '#e2bb4e', RED = '#c8464f', GREEN = '#3e9468';
 const A = (n: string) => staticFile(`cast/anime/${n}.png`);
-const PX: React.CSSProperties = {position: 'absolute', imageRendering: 'pixelated'};
+const PX: React.CSSProperties = {position: 'absolute'};
 const BG: React.FC<{n: string; dark?: number}> = ({n, dark}) => <Img src={A(n)} style={{...PX, left: 0, top: 0, width: W, height: H, filter: dark ? `brightness(${dark})` : undefined}} />;
 const MAP: Record<string, string> = {neutral: 'neutral', angry: 'angry', shocked: 'shocked', nervous: 'nervous', smug: 'smug', closed: 'closed'};
 const sprite = (who: string, e: string, open: boolean, t: number, seed: number) => {
@@ -74,21 +74,21 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
         {parts.map((s, i) => <Sticker key={i} t={lt - i * 0.45} text={s} y={520 + i * 100} rot={i % 2 ? 3 : -4} />)}</>);}
     case 'HA': return (<><BG n="rays_red" /><Ch who="hung" e="angry" open={talk} x={220} y={540} k={4} t={t} />{sticker && <Sign t={lt} text={sticker} color={YEL} y={300} />}</>);
     case 'nam': {const got = interpolate(lt, [0.3, 2], [0, 21], clamp);
-      return (<><BG n="office" dark={0.55} /><Ch who="nam" e="nervous" x={100} y={660} k={2} t={t} />
+      return (<><BG n="office" dark={0.55} /><Ch who="nam" e="nervous" x={100} y={720} k={2} t={t} />
         <div style={{position: 'absolute', left: 230, top: 0, width: W}}><Card t={lt} w={420} y={600}><div><div style={{fontSize: 38, fontWeight: 900, color: RED}}>Khiếu nại: 17</div><div style={{fontSize: 30, marginTop: 10}}>Đòi về</div>
           <div style={{height: 34, border: `5px solid ${INK}`, borderRadius: 18, marginTop: 6, overflow: 'hidden'}}><div style={{height: '100%', width: `${got / 28 * 100}%`, background: GREEN}} /></div>
           <div style={{fontSize: 50, fontWeight: 900, marginTop: 8}}>{Math.round(got)} / 28 tỷ</div></div></Card></div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 1460, textAlign: 'center'}}><span style={{background: '#fff', border: `5px solid ${INK}`, borderRadius: 14, fontFamily: T.sans, fontWeight: 900, fontSize: 32, padding: '4px 18px', color: INK}}>ANH NAM · THU HỒI CÔNG NỢ</span></div></>);}
-    case 'award': return (<><BG n="rays_red" /><Ch who="lan" e="shocked" x={100} y={720} k={2} t={t} />
-      {[0, 1, 2].map((i) => <Ch key={i} who="nam" e="smug" x={520 + i * 150} y={760 + (i % 2) * 30} k={2} t={t} seed={i} />)}
+    case 'award': return (<><BG n="rays_red" /><Ch who="lan" e="shocked" x={100} y={780} k={2} t={t} />
+      {[0, 1, 2].map((i) => <Ch key={i} who="nam" e="smug" x={520 + i * 150} y={820 + (i % 2) * 30} k={2} t={t} seed={i} />)}
       {svg(<g transform={`translate(800 ${760 + Math.round(Math.sin(t * 4) * 2) * 3}) rotate(-4)`}><rect x={-180} y={-70} width={360} height={140} rx={10} fill={YEL} stroke={INK} strokeWidth={8} />
         <text x={0} y={-8} fontSize={46} fontWeight={900} textAnchor="middle" fill={INK} fontFamily={T.sans}>BẰNG KHEN</text><text x={0} y={42} fontSize={30} fontWeight={800} textAnchor="middle" fill={RED} fontFamily={T.sans}>PHÒNG HR</text></g>)}
       <Sign t={lt} text="Con nợ tặng bằng khen" y={300} /></>);
-    case 'old': case 'rent0': case 'rent20': return (<><BG n="factory" /><Ch who="binh" e={shot === 'old' ? 'closed' : 'neutral'} open={false} x={380} y={780} k={2} t={t} />
+    case 'old': case 'rent0': case 'rent20': return (<><BG n="factory" /><Ch who="binh" e={shot === 'old' ? 'closed' : 'neutral'} open={false} x={380} y={840} k={2} t={t} />
       {shot === 'old' && <Sign t={lt} text="PHƠI NẮNG CẢ NGÀY" sub="BÁC BÌNH · 60+ · 20 TRIỆU" y={420} />}
       {shot === 'rent0' && <Sign t={lt} text="TIỀN THUÊ: 0 ĐỒNG" sub="Ông chủ xưởng làm bảo vệ cho vui" color={GREEN} y={420} />}
       {shot === 'rent20' && <Sign t={lt} text="TIỀN THUÊ: 20 TRIỆU/THÁNG" sub="+ tặng kèm 1 ông bảo vệ" color="#cf6e2a" y={420} />}</>);
-    case 'young': return (<><BG n="factory" /><Ch who="tre" e="smug" x={380} y={780} k={2} t={t} /><Sign t={lt} text="TIẾT KIỆM 12 TRIỆU" sub="CẬU TRẺ ĐẸP TRAI · 8 TRIỆU" color={GREEN} y={420} /></>);
+    case 'young': return (<><BG n="factory" /><Ch who="tre" e="smug" x={380} y={840} k={2} t={t} /><Sign t={lt} text="TIẾT KIỆM 12 TRIỆU" sub="CẬU TRẺ ĐẸP TRAI · 8 TRIỆU" color={GREEN} y={420} /></>);
     case 'run': case 'stop': case 'fix': return (<><BG n={shot === 'stop' ? 'machines_stop' : 'machines_run'} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 360, display: 'flex', justifyContent: 'center'}}><div style={{background: '#1c2436', color: '#fff', border: `7px solid ${INK}`, borderRadius: 20, fontFamily: T.sans, fontWeight: 900, fontSize: 52, padding: '10px 30px', display: 'flex', alignItems: 'center', gap: 20}}>
         <span style={{width: 40, height: 40, borderRadius: 20, background: shot === 'stop' ? RED : GREEN, display: 'inline-block'}} />{shot === 'run' ? 'ĐANG CHẠY' : shot === 'stop' ? 'DỪNG 1 NGÀY: −1 TỶ' : 'TUẤN SỬA: 30 PHÚT'}</div></div>
