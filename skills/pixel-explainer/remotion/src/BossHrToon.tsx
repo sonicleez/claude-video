@@ -24,7 +24,7 @@ const SEQ: [number, string, string?][][] = [
   [[0, 'two']], [[0, 'two'], [0.25, 'intern']], [[0, 'two']], [[0, 'two']], [[0, 'invest']], [[0, 'two', '?!']], [[0, 'two'], [0.4, 'HA', 'THỰC TẬP LÀM SẾP!']],
 ];
 
-const INK = '#2a1f2e', SKIN = '#fbdcc4', CHEEK = '#f7a3a3', NAVY = '#1f2a44', SUIT = '#2e3a56', SUIT2 = '#24304a', TIE = '#f07a24', YEL = '#ffd34d', RED = '#e8505b', CREAM = '#fff8ea', GREEN = '#3cb878';
+const INK = '#2a1f2e', SKIN = '#fbdcc4', CHEEK = '#f7a3a3', NAVY = '#1f2a44', SUIT = '#2e3a56', SUIT2 = '#24304a', TIE = '#f07a24', YEL = '#e2bb4e', RED = '#c8464f', CREAM = '#fff8ea', GREEN = '#3e9468';
 const SW = 7;
 
 type Look = {hair: 'boss' | 'bun' | 'beanie' | 'cap' | 'short'; glasses?: boolean; suit?: string; suit2?: string; tie?: string | null; badge?: string; grey?: boolean; mustache?: boolean; shirt?: string; vest?: boolean; blouse?: boolean; sleeve?: string; pants?: string};
@@ -139,11 +139,11 @@ const Desk: React.FC = () => (<g><rect x={0} y={1390} width={W} height={530} fil
 const DeskTop: React.FC<{t: number}> = ({t}) => (<g><rect x={420} y={1360} width={150} height={26} rx={4} fill="#fff" stroke={INK} strokeWidth={5} />
   <rect x={180} y={1300} width={70} height={84} rx={10} fill="#f07a24" stroke={INK} strokeWidth={6} /><path d="M 250 1320 C 280 1320, 280 1364, 250 1364" stroke={INK} strokeWidth={8} fill="none" />
   {[0, 1, 2].map((i) => <path key={i} d={`M ${196 + i * 18} ${1288 - ((t * 30 + i * 12) % 40)} q 6 -10 0 -20`} stroke="#ffffff" strokeOpacity={0.5} strokeWidth={4} fill="none" />)}</g>);
-const Factory: React.FC<{t: number}> = ({t}) => (<g><rect width={W} height={H} fill="#a8d6f8" /><circle cx={840} cy={300} r={80} fill="#ffe27a" />
+const Factory: React.FC<{t: number}> = ({t}) => (<g><rect width={W} height={H} fill="#7d9fb8" /><circle cx={840} cy={300} r={80} fill="#d9bf6e" />
   {[[150, 250], [520, 380]].map(([x, y], i) => <g key={i} transform={`translate(${(x + t * 12) % 1300 - 100} ${y})`} fill="#fff"><circle cx={0} cy={0} r={40} /><circle cx={50} cy={-16} r={52} /><circle cx={100} cy={0} r={40} /></g>)}
-  <rect x={0} y={1140} width={W} height={780} fill="#9aa2b0" /><rect x={760} y={560} width={70} height={300} fill="#c0644a" stroke={INK} strokeWidth={7} />
-  <path d="M 140 1140 L 140 760 L 330 640 L 330 760 L 520 640 L 520 760 L 710 640 L 710 760 L 880 760 L 880 1140 Z" fill="#e8c890" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
-  {[200, 380, 560, 730].map((x) => <rect key={x} x={x} y={860} width={110} height={70} rx={6} fill="#dff2ff" stroke={INK} strokeWidth={6} />)}
+  <rect x={0} y={1140} width={W} height={780} fill="#7c8492" /><rect x={760} y={560} width={70} height={300} fill="#c0644a" stroke={INK} strokeWidth={7} />
+  <path d="M 140 1140 L 140 760 L 330 640 L 330 760 L 520 640 L 520 760 L 710 640 L 710 760 L 880 760 L 880 1140 Z" fill="#c2a47a" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+  {[200, 380, 560, 730].map((x) => <rect key={x} x={x} y={860} width={110} height={70} rx={6} fill="#b9cddb" stroke={INK} strokeWidth={6} />)}
   <rect x={560} y={980} width={180} height={160} fill="#5a6070" stroke={INK} strokeWidth={6} /></g>);
 const Rays: React.FC<{t: number; a: string; b: string}> = ({t, a, b}) => (<g><rect width={W} height={H} fill={a} />
   <g transform={`translate(540 820) rotate(${t * 10})`}>{Array.from({length: 18}).map((_, i) => <path key={i} d="M 0 0 L 1400 -120 L 1400 120 Z" fill={b} transform={`rotate(${i * 20})`} />)}</g>
@@ -157,11 +157,11 @@ const Machines: React.FC<{t: number; stop: boolean}> = ({t, stop}) => (<g><rect 
   <rect x={0} y={1130} width={W} height={50} fill="#1c2436" stroke={INK} strokeWidth={6} />
   {Array.from({length: 14}).map((_, i) => <circle key={i} cx={((i * 80 + (stop ? 0 : t * 120)) % 1160) - 40} cy={1155} r={16} fill="#8a96b0" />)}</g>);
 const Car: React.FC<{t: number}> = ({t}) => {const x = ((t * 240) % 1700) - 450;
-  return (<g><rect width={W} height={H} fill="#a8d6f8" /><circle cx={820} cy={330} r={70} fill="#ffe27a" />
-    <path d="M -50 1060 L 300 700 L 650 1060 Z" fill="#8fb4c8" /><path d="M 400 1060 L 760 760 L 1130 1060 Z" fill="#7aa4b8" />
-    <rect x={0} y={1060} width={W} height={860} fill="#7ac07a" /><rect x={0} y={1180} width={W} height={260} fill="#4a5060" />
+  return (<g><rect width={W} height={H} fill="#7d9fb8" /><circle cx={820} cy={330} r={70} fill="#d9bf6e" />
+    <path d="M -50 1060 L 300 700 L 650 1060 Z" fill="#6f8ea0" /><path d="M 400 1060 L 760 760 L 1130 1060 Z" fill="#628396" />
+    <rect x={0} y={1060} width={W} height={860} fill="#5b8a62" /><rect x={0} y={1180} width={W} height={260} fill="#4a5060" />
     {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={i * 240 + 40} y={1300} width={140} height={18} rx={8} fill="#fff" />)}
-    <g transform={`translate(${x} 1090)`}><path d="M 20 110 L 20 70 C 20 50, 40 40, 70 40 L 110 0 L 280 0 L 330 40 L 380 50 C 400 54, 410 70, 410 90 L 410 110 Z" fill="#f07a24" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
+    <g transform={`translate(${x} 1090)`}><path d="M 20 110 L 20 70 C 20 50, 40 40, 70 40 L 110 0 L 280 0 L 330 40 L 380 50 C 400 54, 410 70, 410 90 L 410 110 Z" fill="#cf6e2a" stroke={INK} strokeWidth={8} strokeLinejoin="round" />
       <path d="M 125 14 L 190 14 L 190 40 L 100 40 Z" fill="#cdebff" stroke={INK} strokeWidth={5} /><path d="M 210 14 L 270 14 L 305 40 L 210 40 Z" fill="#cdebff" stroke={INK} strokeWidth={5} />
       <circle cx={100} cy={116} r={36} fill={INK} /><circle cx={100} cy={116} r={16} fill="#d8dce6" /><circle cx={330} cy={116} r={36} fill={INK} /><circle cx={330} cy={116} r={16} fill="#d8dce6" /></g></g>);
 };
@@ -197,14 +197,14 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
 </Svg>
         <Tag text="SẾP HÙNG" x={290} bg="#c8dcff" /><Tag text="LAN · HR" x={790} bg="#ffc8d6" />
         {parts.map((s, i) => <Sticker key={i} t={lt - i * 0.45} text={s} y={520 + i * 100} rot={i % 2 ? 3 : -4} />)}</>);}
-    case 'HA': return (<><Svg><Rays t={t} a="#e8505b" b="#f0727a" /><Chibi who="hung" e="angry" open={talk} x={540} y={1000} s={1.6} t={t} /></Svg>{sticker && <Sign t={lt} text={sticker} color={YEL} y={300} />}</>);
+    case 'HA': return (<><Svg><Rays t={t} a="#8e3b46" b="#9e4752" /><Chibi who="hung" e="angry" open={talk} x={540} y={1000} s={1.6} t={t} /></Svg>{sticker && <Sign t={lt} text={sticker} color={YEL} y={300} />}</>);
     case 'nam': {const got = interpolate(lt, [0.3, 2], [0, 21], clamp);
-      return (<><Svg><rect width={W} height={H} fill="#5a6a8a" /><Chibi who="nam" e="nervous" x={300} y={880} s={1.1} t={t} full /></Svg>
+      return (<><Svg><rect width={W} height={H} fill="#465472" /><Chibi who="nam" e="nervous" x={300} y={880} s={1.1} t={t} full /></Svg>
         <div style={{position: 'absolute', left: 230, top: 0, width: W}}><Card t={lt} w={420} y={600}><div><div style={{fontSize: 38, fontWeight: 900, color: RED}}>Khiếu nại: 17</div><div style={{fontSize: 30, marginTop: 10}}>Đòi về</div>
           <div style={{height: 34, border: `5px solid ${INK}`, borderRadius: 18, marginTop: 6, overflow: 'hidden'}}><div style={{height: '100%', width: `${got / 28 * 100}%`, background: GREEN}} /></div>
           <div style={{fontSize: 50, fontWeight: 900, marginTop: 8}}>{Math.round(got)} / 28 tỷ</div></div></Card></div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 1450, textAlign: 'center'}}><span style={{background: '#fff', border: `5px solid ${INK}`, borderRadius: 14, fontFamily: T.sans, fontWeight: 900, fontSize: 32, padding: '4px 18px', color: INK}}>ANH NAM · THU HỒI CÔNG NỢ</span></div></>);}
-    case 'award': return (<><Svg><Rays t={t} a="#e8505b" b="#f0727a" /><Chibi who="lan" e="shocked" x={300} y={900} s={1.2} t={t} full />
+    case 'award': return (<><Svg><Rays t={t} a="#8e3b46" b="#9e4752" /><Chibi who="lan" e="shocked" x={300} y={900} s={1.2} t={t} full />
       {[0, 1, 2].map((i) => <Chibi key={i} who="nam" e="smug" x={640 + i * 150} y={990 + (i % 2) * 20} s={0.62} t={t + i} full />)}
       <g transform={`translate(790 ${930 + Math.sin(t * 4) * 6}) rotate(-4)`}><rect x={-170} y={-70} width={340} height={140} rx={14} fill={YEL} stroke={INK} strokeWidth={8} />
         <text x={0} y={-8} fontSize={46} fontWeight={900} textAnchor="middle" fill={INK} fontFamily={T.sans}>BẰNG KHEN</text><text x={0} y={42} fontSize={30} fontWeight={800} textAnchor="middle" fill={RED} fontFamily={T.sans}>PHÒNG HR</text></g></Svg>
@@ -222,16 +222,16 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
       <path d="M -50 0 L -12 40 L 60 -40" stroke="#fff" strokeWidth={20} fill="none" strokeLinecap="round" strokeLinejoin="round" /></g></Svg>
       <div style={{position: 'absolute', left: 0, right: 0, top: 420, textAlign: 'center'}}><span style={{background: '#fff', border: `5px solid ${INK}`, borderRadius: 14, fontFamily: T.sans, fontWeight: 800, fontSize: 38, padding: '6px 20px', color: INK}}>Cả năm không đâm… phí tiền à?</span></div></>);
     case 'check': {const items = ['Làm lâu năm', 'Lương rõ cao', 'Đóng góp ít', 'Nói nhiều hơn làm'];
-      return (<><Svg><rect width={W} height={H} fill="#3a4666" /></Svg><Card t={lt} y={440}><div style={{fontWeight: 900, fontSize: 50, color: RED, marginBottom: 18}}>TIÊU CHÍ CHO NGHỈ</div>
+      return (<><Svg><rect width={W} height={H} fill="#2f3a56" /></Svg><Card t={lt} y={440}><div style={{fontWeight: 900, fontSize: 50, color: RED, marginBottom: 18}}>TIÊU CHÍ CHO NGHỈ</div>
         {items.map((it, i) => {const on = lt > 0.6 + i * (d - st) * 0.18;
           return <div key={i} style={{display: 'flex', alignItems: 'center', gap: 22, fontSize: 46, fontWeight: 700, margin: '14px 0'}}>
             <div style={{width: 54, height: 54, border: `6px solid ${INK}`, borderRadius: 12, display: 'flex', alignItems: 'center', justifyContent: 'center', color: GREEN, fontSize: 50, fontWeight: 900}}>{on ? '✓' : ''}</div>{it}</div>;})}</Card></>);}
-    case 'intern': return (<><Svg><Rays t={t} a="#6a5ad8" b="#8070ea" /></Svg><Card t={lt} y={480}>
+    case 'intern': return (<><Svg><Rays t={t} a="#46447e" b="#524f8e" /></Svg><Card t={lt} y={480}>
       <div style={{fontWeight: 900, fontSize: 46, textAlign: 'center', marginBottom: 16}}>THỰC TẬP SINH</div>
       <div style={{display: 'flex', gap: 28, alignItems: 'center'}}><svg width={150} height={160} viewBox="-130 -150 260 280" style={{border: `6px solid ${INK}`, borderRadius: 18, background: '#dff2ff', flex: 'none'}}><Chibi who="lan" e="neutral" x={0} y={0} s={0.9} t={0} /></svg>
         <div><div style={{fontSize: 60, fontWeight: 900}}>LINH</div><div style={{fontSize: 30}}>Vào tuần trước</div><div style={{fontSize: 44, fontWeight: 900, marginTop: 10}}>Excel <span style={{color: RED}}>✗</span></div></div></div>
       <div style={{height: 96}} />{lt > (d - st) * 0.7 && <div style={{position: 'absolute', right: 24, bottom: 24, transform: 'rotate(-10deg)', border: `8px solid ${RED}`, borderRadius: 12, color: RED, fontWeight: 900, fontSize: 64, padding: '4px 20px'}}>CHO NGHỈ</div>}</Card></>);
-    case 'invest': return (<><Svg><Rays t={t} a="#f0a63a" b="#ffc45a" /><Chibi who="hung" e="shocked" open={talk} x={430} y={1050} s={1.35} t={t} />
+    case 'invest': return (<><Svg><Rays t={t} a="#a0743a" b="#b08244" /><Chibi who="hung" e="shocked" open={talk} x={430} y={1050} s={1.35} t={t} />
       <g transform="translate(800 980)"><path d="M -110 60 C -130 -60, -60 -110, 0 -110 C 60 -110, 130 -60, 110 60 C 100 120, -100 120, -110 60 Z" fill="#c9935a" stroke={INK} strokeWidth={8} />
         <path d="M -40 -110 L -20 -150 L 20 -150 L 40 -110" fill="#c9935a" stroke={INK} strokeWidth={8} strokeLinejoin="round" /><text x={0} y={30} fontSize={64} fontWeight={900} textAnchor="middle" fill={INK} fontFamily={T.sans}>100 TỶ</text></g></Svg>
       <Sign t={lt} text="BỐ LINH RÓT 100 TỶ" color={RED} y={300} /></>);
@@ -257,7 +257,7 @@ export const BossHrToon: React.FC<ExProps> = (p) => {
   return (
     <AbsoluteFill style={{background: NAVY}}>
       {!inEnd && <Shot k={k} shot={seq[si][1]} sticker={seq[si][2]} t={local} st={seq[si][0] * d} d={d} />}
-      {inEnd && (<><Svg><Rays t={et} a="#e8505b" b="#f0727a" /><Chibi who="hung" e="smug" x={540} y={1060} s={1.5} t={et} /></Svg>
+      {inEnd && (<><Svg><Rays t={et} a="#8e3b46" b="#9e4752" /><Chibi who="hung" e="smug" x={540} y={1060} s={1.5} t={et} /></Svg>
         <Sign t={et} text="THỰC TẬP LÀM SẾP!" color={YEL} y={340} /></>)}
       <div style={{position: 'absolute', left: 0, right: 0, top: 70, display: 'flex', justifyContent: 'center'}}><div style={{background: '#2a2235', color: YEL, borderRadius: 16, fontFamily: T.sans, fontWeight: 900, fontSize: 46, padding: '8px 30px', boxShadow: '0 6px 0 rgba(0,0,0,.3)'}}>CẮT GIẢM NHÂN SỰ</div></div>
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 420, background: 'linear-gradient(180deg, rgba(20,16,30,0) 0%, rgba(20,16,30,.55) 40%, rgba(20,16,30,.75) 100%)'}} />
