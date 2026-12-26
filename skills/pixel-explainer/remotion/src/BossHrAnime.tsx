@@ -67,12 +67,12 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
   switch (shot) {
     case 'two': {const parts = sticker ? sticker.split('|') : [];
       return (<><BG n="office" />
-        <Ch who="hung" e={hf} open={spk === 'hung' && talk} x={50} y={860} k={3} t={t} dim={spk !== 'hung'} seed={1} />
-        <Ch who="lan" e={lf} open={spk === 'lan' && talk} x={550} y={860} k={3} t={t} dim={spk !== 'lan'} seed={2} />
+        <Ch who="hung" e={hf} open={spk === 'hung' && talk} x={50} y={660} k={3} t={t} dim={spk !== 'hung'} seed={1} />
+        <Ch who="lan" e={lf} open={spk === 'lan' && talk} x={550} y={660} k={3} t={t} dim={spk !== 'lan'} seed={2} />
         <BG n="desk" />
         <Tag text="SẾP HÙNG" x={290} bg="#c8dcff" /><Tag text="LAN · HR" x={790} bg="#ffc8d6" />
         {parts.map((s, i) => <Sticker key={i} t={lt - i * 0.45} text={s} y={520 + i * 100} rot={i % 2 ? 3 : -4} />)}</>);}
-    case 'HA': return (<><BG n="rays_red" /><Ch who="hung" e="angry" open={talk} x={220} y={540} k={4} t={t} />{sticker && <Sign t={lt} text={sticker} color={YEL} y={300} />}</>);
+    case 'HA': return (<><BG n="rays_red" /><Ch who="hung" e="angry" open={talk} x={220} y={360} k={4} t={t} />{sticker && <Sign t={lt} text={sticker} color={YEL} y={300} />}</>);
     case 'nam': {const got = interpolate(lt, [0.3, 2], [0, 21], clamp);
       return (<><BG n="office" dark={0.55} /><Ch who="nam" e="nervous" x={100} y={720} k={2} t={t} />
         <div style={{position: 'absolute', left: 230, top: 0, width: W}}><Card t={lt} w={420} y={600}><div><div style={{fontSize: 38, fontWeight: 900, color: RED}}>Khiếu nại: 17</div><div style={{fontSize: 30, marginTop: 10}}>Đòi về</div>
@@ -109,7 +109,7 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
           <Img src={A('lan_neutral_0')} style={{...PX, left: -105, top: -15, width: 360, height: 900}} /></div>
         <div><div style={{fontSize: 60, fontWeight: 900}}>LINH</div><div style={{fontSize: 30}}>Vào tuần trước</div><div style={{fontSize: 44, fontWeight: 900, marginTop: 10}}>Excel <span style={{color: RED}}>✗</span></div></div></div>
       <div style={{height: 96}} />{lt > (d - st) * 0.7 && <div style={{position: 'absolute', right: 24, bottom: 24, transform: 'rotate(-10deg)', border: `8px solid ${RED}`, borderRadius: 12, color: RED, fontWeight: 900, fontSize: 64, padding: '4px 20px'}}>CHO NGHỈ</div>}</Card></>);
-    case 'invest': return (<><BG n="rays_gold" /><Ch who="hung" e="shocked" open={talk} x={80} y={560} k={4} t={t} />
+    case 'invest': return (<><BG n="rays_gold" /><Ch who="hung" e="shocked" open={talk} x={80} y={380} k={4} t={t} />
       {svg(<g transform="translate(830 1000)"><path d="M -110 60 C -130 -60, -60 -110, 0 -110 C 60 -110, 130 -60, 110 60 C 100 120, -100 120, -110 60 Z" fill="#b8874f" stroke={INK} strokeWidth={8} />
         <path d="M -40 -110 L -20 -150 L 20 -150 L 40 -110" fill="#b8874f" stroke={INK} strokeWidth={8} strokeLinejoin="round" /><text x={0} y={30} fontSize={64} fontWeight={900} textAnchor="middle" fill={INK} fontFamily={T.sans}>100 TỶ</text></g>)}
       <Sign t={lt} text="BỐ LINH RÓT 100 TỶ" color={RED} y={300} /></>);
@@ -135,7 +135,7 @@ export const BossHrAnime: React.FC<ExProps> = (p) => {
   return (
     <AbsoluteFill style={{background: '#1f2a44'}}>
       {!inEnd && <Shot k={k} shot={seq[si][1]} sticker={seq[si][2]} t={local} st={seq[si][0] * d} d={d} />}
-      {inEnd && (<><BG n="rays_red" /><Ch who="hung" e="smug" x={220} y={560} k={4} t={et} /><Sign t={et} text="THỰC TẬP LÀM SẾP!" color={YEL} y={340} /></>)}
+      {inEnd && (<><BG n="rays_red" /><Ch who="hung" e="smug" x={220} y={380} k={4} t={et} /><Sign t={et} text="THỰC TẬP LÀM SẾP!" color={YEL} y={340} /></>)}
       <div style={{position: 'absolute', left: 0, right: 0, top: 70, display: 'flex', justifyContent: 'center'}}><div style={{background: '#2a2235', color: YEL, borderRadius: 16, fontFamily: T.sans, fontWeight: 900, fontSize: 46, padding: '8px 30px', boxShadow: '0 6px 0 rgba(0,0,0,.3)'}}>CẮT GIẢM NHÂN SỰ</div></div>
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 420, background: 'linear-gradient(180deg, rgba(20,16,30,0) 0%, rgba(20,16,30,.55) 40%, rgba(20,16,30,.78) 100%)'}} />
       {!inEnd && <Caption k={k} t={local} d={d} />}
