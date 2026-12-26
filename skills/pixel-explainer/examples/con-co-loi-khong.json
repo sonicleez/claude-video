@@ -1,0 +1,192 @@
+{
+ "id": "con-co-loi-khong",
+ "template": "ParentFight",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref20/build",
+ "voice": {
+  "name": "Hoàng Nhật (podcast nữ)",
+  "voice_id": "5jnkbQPqmyPooaHfN7ng",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Hoàng Nhật (podcast nữ)",
+   "voice_id": "5jnkbQPqmyPooaHfN7ng",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.2,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.04
+   }
+  },
+  "lan": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "bin": {
+   "name": "Bé trai (Valf)",
+   "voice_id": "loY1uopAz31XyhAEhNSa",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.85,
+    "speed": 1.08
+   },
+   "pitch": 1.12
+  },
+  "na": {
+   "name": "Bé gái (An Nhiên)",
+   "voice_id": "8PEPqUGgvwN1Fk9KR8jV",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "speed": 1.05
+   },
+   "pitch": 1.18
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "[calm] Tiệc sinh nhật bé Na đang vui vẻ, thì cả phòng bỗng nghe một tiếng hét."
+  },
+  {
+   "who": "na",
+   "text": "[angry] Trả đây! Xe của Na mà!"
+  },
+  {
+   "who": "bin",
+   "text": "[shouting] Không! Của Bin! Bin lấy trước!"
+  },
+  {
+   "who": "narr",
+   "text": "[tense] Hai đứa giằng qua giằng lại chiếc ô tô. Rồi Bin dùng hết sức, đẩy mạnh một cái."
+  },
+  {
+   "who": "na",
+   "text": "[crying] Oa... đau quá... mẹ ơi!"
+  },
+  {
+   "who": "narr",
+   "text": "[serious] Bé Na ngã sõng soài xuống sàn, ly nước cam đổ tung tóe. Cả bữa tiệc im bặt. Bin đứng đó, tay vẫn ôm chặt chiếc xe."
+  },
+  {
+   "who": "hung",
+   "text": "[angry] Bin! Trả xe cho bạn, rồi xin lỗi bạn Na ngay!"
+  },
+  {
+   "who": "lan",
+   "text": "[firm] Anh nhỏ tiếng thôi. Con mới bốn tuổi, nó biết gì đâu mà lỗi với phải."
+  },
+  {
+   "who": "hung",
+   "text": "[frustrated] Bốn tuổi thì không biết đẩy bạn là sai à?"
+  },
+  {
+   "who": "lan",
+   "text": "Trẻ con giành đồ chơi là chuyện bình thường. Lớn lên tự khắc nó hiểu."
+  },
+  {
+   "who": "hung",
+   "text": "[firm] Không ai tự khắc hiểu cả em ạ. Không dạy bây giờ, thì bao giờ mới dạy?"
+  },
+  {
+   "who": "narr",
+   "text": "Lan kéo Bin ra sau lưng mình."
+  },
+  {
+   "who": "lan",
+   "text": "[upset] Dạy thì về nhà dạy. Anh mắng con trước mặt cả chục người, con xấu hổ thì sao?"
+  },
+  {
+   "who": "hung",
+   "text": "[angry] Con làm sai trước mặt mọi người, thì xin lỗi trước mặt mọi người. Bạn Na cũng đang khóc trước mặt mọi người đấy!"
+  },
+  {
+   "who": "lan",
+   "text": "[bitter] Anh lúc nào cũng nghiêm khắc y như ba anh."
+  },
+  {
+   "who": "hung",
+   "text": "Ba anh bắt anh xin lỗi từ bé. Nhờ vậy anh mới biết, làm sai thì phải nhận."
+  },
+  {
+   "who": "lan",
+   "text": "[quietly] Ừ. Và đến giờ anh vẫn sợ ba anh. Anh muốn Bin cũng sợ anh như thế à?"
+  },
+  {
+   "who": "narr",
+   "text": "[slowly] Câu nói làm Hùng khựng lại."
+  },
+  {
+   "who": "hung",
+   "text": "[softly] Anh không muốn con sợ anh. Anh chỉ sợ mai này con giành đồ của người khác, mà không thấy mình sai."
+  },
+  {
+   "who": "lan",
+   "text": "[emotional] Còn em sợ con lớn lên chỉ biết nói con xin lỗi vì sợ bị mắng, chứ không hiểu vì sao mình sai."
+  },
+  {
+   "who": "hung",
+   "text": "Vậy em định để yên à?"
+  },
+  {
+   "who": "lan",
+   "text": "Em định ôm con, hỏi con vì sao lại đẩy bạn."
+  },
+  {
+   "who": "hung",
+   "text": "[firm] Hỏi xong thì sao? Bạn Na vẫn đau, chiếc xe vẫn nằm trong tay con."
+  },
+  {
+   "who": "narr",
+   "text": "[softly] Lúc đó, Bin ngước lên nhìn ba, rồi nhìn mẹ, và hỏi rất nhỏ."
+  },
+  {
+   "who": "bin",
+   "text": "[timidly] Vậy... con có lỗi không ạ?"
+  },
+  {
+   "who": "narr",
+   "text": "[slowly] Cả Lan và Hùng đều im lặng. Nếu là bạn, bạn sẽ trả lời bé thế nào? Bình luận cho mình biết, bạn đứng về phía Lan, hay phía Hùng nhé."
+  }
+ ],
+ "notes": "Story by request: Lan (con còn nhỏ, không có lỗi) vs Hùng (dạy nhận lỗi từ nhỏ) after Bin pushes Na at a birthday party. Open ending, poll for comments."
+}
