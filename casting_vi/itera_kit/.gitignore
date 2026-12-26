@@ -40,3 +40,7 @@ public/getit_short/
 assets/getit_short/*.mp3
 assets/getit_short/*.srt
 assets/getit_short/*.words.json
+public/itera_guide/
+assets/itera_guide/*.mp3
+assets/itera_guide/*.srt
+assets/itera_guide/*.words.json
