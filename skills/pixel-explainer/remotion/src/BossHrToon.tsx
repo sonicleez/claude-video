@@ -17,11 +17,11 @@ const FACE: [string, string][] = [
 const CAPS: string[][] = [["Cô bị điên à? Tôi bảo cô cắt giảm chi phí,", "nâng cao hiệu quả làm việc.", "Ai bảo cô đi đuổi thằng Nam bên phòng thu hồi công nợ hả?"], ["Ơ… nhưng mà riêng tháng trước,", "anh ấy bị khách hàng khiếu nại tận mười bảy lần sếp ạ.", "Điểm hài lòng của khách hàng thấp nhất cả công ty luôn đấy ạ."], ["Cô để cho con nợ chấm KPI của thằng đòi nợ à?", "Nó đi đòi nợ người ta thì người ta khiếu nại nó chứ sao."], ["Năm ngoái, khách nợ công ty hai mươi tám tỷ,", "một mình nó đòi về được hai mươi mốt tỷ.", "Cô đuổi nó đi,", "khéo mấy hôm nữa đám con nợ còn mang bằng khen đến tận công ty tặng cô đấy."], ["Thế còn bác Bình bảo vệ,", "suốt ngày ngồi phơi nắng ngoài cổng ấy ạ.", "Em cũng cho nghỉ luôn rồi."], ["Hơn sáu mươi tuổi,", "cả ngày chả làm gì mà tháng nào cũng lĩnh hai mươi triệu.", "Em tuyển được một cậu trẻ khỏe hơn,", "đẹp trai lắm, có tám triệu một tháng thôi."], ["Trời ơi,", "cô có biết cả cái nhà xưởng này là của ai không?", "Của ông ấy đấy. Ông ấy về hưu,", "ở nhà buồn quá nên mới sang đây làm bảo vệ cho vui.", "Còn cả cái nhà xưởng này,", "ông ấy cho công ty mình dùng miễn phí."], ["À,", "thảo nào lúc đi bác ấy còn dặn em báo một tiếng với phòng kế toán."], ["Thì đấy,", "từ tháng sau người ta bắt đầu thu tiền thuê xưởng chứ còn gì nữa.", "Tôi bỏ có hai mươi triệu một tháng,", "thuê được cả cái nhà xưởng,", "người ta còn khuyến mại thêm một ông bảo vệ.", "Cô lại đi cắt ông bảo vệ làm cái gì?"], ["Thế…", "thế anh Tuấn bên bảo trì thì chắc là cho nghỉ được chứ ạ?", "Lương tháng bảy mươi triệu,", "mà cả năm ngoái sửa máy có đúng ba lần."], ["Cô phải cầu cho nó cả năm không phải sửa lần nào ấy.", "Mấy cái máy nhập khẩu kia,", "mỗi lần mời chuyên gia nước ngoài sang sửa là mất ba bốn trăm triệu.", "Dây chuyền mà dừng một ngày,", "công ty mất cả tỷ bạc. Thằng Tuấn nó sang,", "loay hoay nửa tiếng là xong."], ["Thì em thấy ngày thường anh ấy cũng có việc gì làm đâu."], ["Tôi trả tiền cho nó là để mua bảo hiểm cho cả cái dây chuyền sản xuất này.", "Thế cô mua bảo hiểm ô tô,", "cuối năm không đâm phát nào thì cô thấy phí tiền à?"], ["Bị khách khiếu nại cũng không được đuổi,", "lương cao cũng không được đuổi,", "cả ngày ngồi không cũng không được đuổi.", "Thế thì em biết đuổi ai bây giờ?"], ["Thì cô tìm cho tôi cái đứa nào làm ở công ty lâu năm rồi,", "lương thì rõ cao,", "đóng góp thì chẳng được bao nhiêu,", "suốt ngày chỉ thấy nói nhiều hơn làm ấy."], ["À,", "thế thì cả công ty mình chỉ có đúng một người thôi sếp ạ."], ["Ai?"], ["Thì chính là sếp đấy ạ."], ["Thôi!", "Thế cô không tìm được đứa nào không có quan hệ,", "không có chuyên môn,", "lại mới vào công ty hay sao?"], ["Có chứ ạ.", "Ngoài sếp ra thì còn có con bé Linh,", "thực tập sinh mới vào tuần trước ấy.", "Đến cái Excel còn chẳng biết dùng.", "Sáng nay em đuổi luôn rồi."], ["Hả? Thế lúc đi nó có nói gì không?"], ["Nó bảo nó về mách bố.", "Em còn mắng cho nó một trận cơ.", "Lớn đầu rồi đi làm mà cứ động tí là về mách bố mách mẹ,", "tưởng công ty này là của nhà mình chắc."], ["Trời ơi! Sắp là của nhà nó rồi đấy.", "Bố nó đang chuẩn bị rót một trăm tỷ vào công ty mình.", "Người ta cho con gái sang đây trước để làm quen với công việc."], ["Hả? Thế sao lại cho nó làm thực tập sinh ạ?"], ["Nó đến đây thực tập làm sếp mà."]];
 // shot list per line: [fraction, shot, sticker?]
 const SEQ: [number, string, string?][][] = [
-  [[0, 'two']], [[0, 'two', 'KHIẾU NẠI 17 LẦN']], [[0, 'two']], [[0, 'nam'], [0.6, 'award']],
-  [[0, 'old']], [[0, 'old'], [0.5, 'young']], [[0, 'HA', 'NHÀ XƯỞNG LÀ CỦA ÔNG ẤY!'], [0.45, 'rent0']], [[0, 'two']],
-  [[0, 'two'], [0.3, 'rent20']], [[0, 'two', '70 TRIỆU · SỬA 3 LẦN/NĂM']], [[0, 'run'], [0.5, 'stop'], [0.8, 'fix']], [[0, 'two']],
-  [[0, 'car']], [[0, 'two', 'KHIẾU NẠI ✗|LƯƠNG CAO ✗|NGỒI KHÔNG ✗']], [[0, 'check']], [[0, 'two']], [[0, 'two']], [[0, 'two']],
-  [[0, 'two']], [[0, 'intern']], [[0, 'two']], [[0, 'two']], [[0, 'invest']], [[0, 'two', '?!']], [[0, 'HA', 'THỰC TẬP LÀM SẾP!']],
+  [[0, 'two']], [[0, 'two'], [0.35, 'two', 'KHIẾU NẠI 17 LẦN']], [[0, 'two'], [0.6, 'nam']], [[0, 'nam'], [0.45, 'two'], [0.7, 'award']],
+  [[0, 'two'], [0.25, 'old']], [[0, 'old'], [0.7, 'young']], [[0, 'two'], [0.15, 'HA', 'NHÀ XƯỞNG LÀ CỦA ÔNG ẤY!'], [0.55, 'rent0']], [[0, 'two']],
+  [[0, 'two'], [0.3, 'rent20']], [[0, 'two', '70 TRIỆU · SỬA 3 LẦN/NĂM']], [[0, 'two'], [0.15, 'run'], [0.55, 'stop'], [0.82, 'fix']], [[0, 'two']],
+  [[0, 'two'], [0.2, 'car']], [[0, 'two', 'KHIẾU NẠI ✗|LƯƠNG CAO ✗|NGỒI KHÔNG ✗']], [[0, 'two'], [0.2, 'check']], [[0, 'two']], [[0, 'two']], [[0, 'two']],
+  [[0, 'two']], [[0, 'two'], [0.25, 'intern']], [[0, 'two']], [[0, 'two']], [[0, 'invest']], [[0, 'two', '?!']], [[0, 'two'], [0.4, 'HA', 'THỰC TẬP LÀM SẾP!']],
 ];
 
 const INK = '#2a1f2e', SKIN = '#fbdcc4', CHEEK = '#f7a3a3', NAVY = '#1f2a44', SUIT = '#2e3a56', SUIT2 = '#24304a', TIE = '#f07a24', YEL = '#ffd34d', RED = '#e8505b', CREAM = '#fff8ea', GREEN = '#3cb878';
@@ -39,8 +39,8 @@ const LOOKS: Record<string, Look> = {
 const Eyes: React.FC<{e: string; blink: boolean}> = ({e, blink}) => (<>{[-38, 38].map((x) => {
   if (e === 'closed' || blink) return <path key={x} d={`M ${x - 13} 12 Q ${x} 22 ${x + 13} 12`} stroke={INK} strokeWidth={6} fill="none" strokeLinecap="round" />;
   if (e === 'smug') return <g key={x}><ellipse cx={x} cy={14} rx={13} ry={9} fill={INK} /><path d={`M ${x - 16} 8 L ${x + 16} 8`} stroke={INK} strokeWidth={6} strokeLinecap="round" /></g>;
-  const r = e === 'shocked' ? 9 : 13, ry = e === 'shocked' ? 9 : 16;
-  return <g key={x}><ellipse cx={x} cy={10} rx={r} ry={ry} fill={INK} /><circle cx={x - 4} cy={4} r={e === 'shocked' ? 3.5 : 5} fill="#fff" /><circle cx={x + 4} cy={16} r={2} fill="#fff" /></g>;
+  const r = e === 'shocked' ? 10 : 15, ry = e === 'shocked' ? 10 : 19;
+  return <g key={x}><ellipse cx={x} cy={14} rx={r} ry={ry} fill={INK} /><circle cx={x - 5} cy={6} r={e === 'shocked' ? 4 : 7} fill="#fff" /><circle cx={x + 5} cy={22} r={3} fill="#fff" /></g>;
 })}</>);
 const Brows: React.FC<{e: string}> = ({e}) => (<>{[-1, 1].map((s) => {
   const x = s * 38; let d = `M ${x - 15} -22 Q ${x} -28 ${x + 15} -22`;
@@ -59,11 +59,12 @@ const Mouth: React.FC<{e: string; open: boolean}> = ({e, open}) => {
 };
 const Hair: React.FC<{l: Look}> = ({l}) => {
   const hc = l.grey ? '#d8d8de' : '#22181f';
-  if (l.hair === 'boss') return (<g><path d="M -108 30 C -118 -160, 118 -160, 108 26 C 100 -6, 92 -26, 76 -38 C 34 -56, -26 -54, -66 -34 C -88 -20, -100 4, -108 30 Z" fill={hc} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-    <path d="M 30 -98 C 58 -140, 112 -132, 126 -96 C 100 -112, 70 -108, 54 -90 Z" fill={hc} stroke={INK} strokeWidth={SW} strokeLinejoin="round" /></g>);
-  if (l.hair === 'bun') return (<g><circle cx={0} cy={-132} r={46} fill={hc} stroke={INK} strokeWidth={SW} />
-    <path d="M -110 46 C -124 -162, 124 -162, 110 46 C 104 8, 96 -18, 80 -34 C 40 -60, -40 -60, -80 -34 C -96 -18, -104 8, -110 46 Z" fill={hc} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-    <path d="M -92 -30 C -50 -96, 50 -96, 92 -30" stroke="#f4f1ea" strokeWidth={6} fill="none" strokeLinecap="round" /></g>);
+  if (l.hair === 'boss') return (<g><path d="M -106 22 C -114 -66, -70 -114, 0 -114 C 70 -114, 114 -66, 106 22 C 98 -8, 86 -28, 68 -40 C 50 -24, 20 -20, -8 -30 C -30 -16, -60 -14, -82 -26 C -94 -12, -102 4, -106 22 Z" fill={hc} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <path d="M 30 -106 C 58 -154, 122 -150, 134 -110 C 110 -126, 76 -122, 54 -98 Z" fill={hc} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <path d="M -60 -90 C -40 -104, -10 -106, 12 -100" stroke="#4a3e52" strokeWidth={6} fill="none" strokeLinecap="round" /></g>);
+  if (l.hair === 'bun') return (<g><circle cx={0} cy={-128} r={44} fill={hc} stroke={INK} strokeWidth={SW} /><path d="M -22 -150 C -10 -160, 10 -160, 20 -152" stroke="#4a3e52" strokeWidth={6} fill="none" strokeLinecap="round" />
+    <path d="M -108 44 C -116 -66, -70 -114, 0 -114 C 70 -114, 116 -66, 108 44 C 102 12, 94 -14, 80 -30 C 52 -50, 20 -54, 0 -42 C -20 -54, -52 -50, -80 -30 C -94 -14, -102 12, -108 44 Z" fill={hc} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    <path d="M -96 -46 C -50 -104, 50 -104, 96 -46" stroke="#f4f1ea" strokeWidth={8} fill="none" strokeLinecap="round" /></g>);
   if (l.hair === 'beanie') return (<g><path d="M -104 20 C -104 -40, -60 -10, -96 -4 Z" fill={hc} /><path d="M 104 20 C 104 -40, 60 -10, 96 -4 Z" fill={hc} />
     <path d="M -100 -18 C -100 -120, 100 -120, 100 -18 Z" fill="#2c3e6a" stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
     <rect x={-106} y={-32} width={212} height={30} rx={14} fill="#22325a" stroke={INK} strokeWidth={SW} /><circle cx={0} cy={-114} r={12} fill="#2c3e6a" stroke={INK} strokeWidth={5} /></g>);
@@ -76,7 +77,7 @@ const Hair: React.FC<{l: Look}> = ({l}) => {
 const Chibi: React.FC<{who: string; e: string; open?: boolean; x: number; y: number; s: number; t: number; full?: boolean; dim?: boolean}> = ({who, e, open = false, x, y, s, t, full, dim}) => {
   const l = LOOKS[who]; const bob = Math.sin(t * 2.6 + x) * 4; const blink = (t * 1.3 + x / 97) % 4 < 0.12 && e !== 'shocked';
   const shake = e === 'angry' && open ? Math.sin(t * 50) * 3 : 0;
-  return (<g transform={`translate(${x + shake} ${y + bob}) scale(${s})`} opacity={dim ? 0.9 : 1} style={{filter: dim ? 'brightness(0.85)' : undefined}}>
+  return (<g transform={`translate(${x + shake} ${y + bob}) scale(${s})`} style={{filter: dim ? 'brightness(0.94)' : undefined}}>
     {full && (<g><rect x={-42} y={250} width={34} height={110} rx={14} fill="#1f2638" stroke={INK} strokeWidth={SW} /><rect x={8} y={250} width={34} height={110} rx={14} fill="#1f2638" stroke={INK} strokeWidth={SW} />
       <rect x={-54} y={348} width={50} height={26} rx={12} fill="#fff" stroke={INK} strokeWidth={SW} /><rect x={4} y={348} width={50} height={26} rx={12} fill="#fff" stroke={INK} strokeWidth={SW} />
       <rect x={-112} y={110} width={32} height={140} rx={16} fill={l.suit2} stroke={INK} strokeWidth={SW} /><rect x={80} y={110} width={32} height={140} rx={16} fill={l.suit2} stroke={INK} strokeWidth={SW} />
@@ -90,9 +91,9 @@ const Chibi: React.FC<{who: string; e: string; open?: boolean; x: number; y: num
     {[-1, 1].map((sx) => <circle key={sx} cx={sx * 98} cy={14} r={20} fill={SKIN} stroke={INK} strokeWidth={SW} />)}
     <circle cx={0} cy={0} r={100} fill={SKIN} stroke={INK} strokeWidth={SW} />
     <Hair l={l} />
-    <ellipse cx={-62} cy={42} rx={20} ry={12} fill={CHEEK} opacity={0.85} /><ellipse cx={62} cy={42} rx={20} ry={12} fill={CHEEK} opacity={0.85} />
+    <ellipse cx={-62} cy={46} rx={24} ry={14} fill={CHEEK} opacity={0.8} /><ellipse cx={62} cy={46} rx={24} ry={14} fill={CHEEK} opacity={0.8} />
     <Brows e={e} /><Eyes e={who === 'binh' && e !== 'shocked' ? 'closed' : e} blink={blink} />
-    {l.glasses && <g fill="none" stroke={INK} strokeWidth={6}><circle cx={-38} cy={10} r={30} /><circle cx={38} cy={10} r={30} /><path d="M -8 8 Q 0 2 8 8" /></g>}
+    {l.glasses && <g fill="none" stroke={INK} strokeWidth={5.5}><circle cx={-38} cy={13} r={32} /><circle cx={38} cy={13} r={32} /><path d="M -7 10 Q 0 4 7 10" /><path d="M -70 8 L -96 2" /><path d="M 70 8 L 96 2" /></g>}
     {l.mustache && <path d="M -30 44 C -20 30, -4 34, 0 40 C 4 34, 20 30, 30 44 C 20 46, 8 44, 0 46 C -8 44, -20 46, -30 44 Z" fill="#d8d8de" stroke={INK} strokeWidth={4} />}
     <Mouth e={e} open={open} />
     {(e === 'nervous' || e === 'shocked') && <path d="M 96 -60 C 108 -40, 112 -26, 100 -20 C 88 -26, 90 -40, 96 -60 Z" fill="#7fd0ff" stroke={INK} strokeWidth={4} />}
@@ -157,7 +158,7 @@ const Sticker: React.FC<{t: number; text: string; y: number; rot: number}> = ({t
   <div style={{position: 'absolute', left: 0, right: 0, top: y, display: 'flex', justifyContent: 'center'}}><div style={{transform: `scale(${pop(t)}) rotate(${rot}deg)`, background: RED, color: '#fff',
     border: `6px solid ${INK}`, borderRadius: 18, fontFamily: T.sans, fontWeight: 900, fontSize: 44, padding: '6px 24px', boxShadow: '0 8px 0 rgba(0,0,0,.25)'}}>{text}</div></div>);
 const Tag: React.FC<{text: string; x: number; bg: string}> = ({text, x, bg}) => (
-  <div style={{position: 'absolute', left: x, top: 1440, transform: 'translateX(-50%)', background: bg, color: INK, border: `5px solid ${INK}`, borderRadius: 14, fontFamily: T.sans, fontWeight: 900, fontSize: 32, padding: '2px 18px'}}>{text}</div>);
+  <div style={{position: 'absolute', left: x, top: 1450, transform: 'translateX(-50%)', background: bg, color: INK, border: `5px solid ${INK}`, borderRadius: 14, fontFamily: T.sans, fontWeight: 900, fontSize: 32, padding: '2px 18px'}}>{text}</div>);
 const Svg: React.FC<{children: React.ReactNode}> = ({children}) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{children}</svg>;
 
 const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: number; d: number}> = ({k, shot, sticker, t, st, d}) => {
@@ -165,10 +166,19 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
   const [lf, hf] = FACE[k] || ['neutral', 'neutral'];
   switch (shot) {
     case 'two': {const parts = sticker ? sticker.split('|') : [];
-      return (<><Svg><Office t={t} /><Chibi who="lan" e={lf} open={spk === 'lan' && talk} x={330} y={1150} s={1.05} t={t} dim={spk !== 'lan'} />
-        <Chibi who="hung" e={hf} open={spk === 'hung' && talk} x={750} y={1150} s={1.05} t={t} dim={spk !== 'hung'} /><Desk /><DeskTop t={t} /></Svg>
-        <Tag text="LAN · HR" x={330} bg="#ffc8d6" /><Tag text="SẾP HÙNG" x={750} bg="#c8dcff" />
-        {parts.map((s, i) => <Sticker key={i} t={lt - i * 0.45} text={s} y={640 + i * 100} rot={i % 2 ? 3 : -4} />)}</>);}
+      return (<><Svg><Office t={t} />
+        <Chibi who="hung" e={hf} open={spk === 'hung' && talk} x={290} y={990} s={2.1} t={t} dim={spk !== 'hung'} />
+        <Chibi who="lan" e={lf} open={spk === 'lan' && talk} x={790} y={990} s={2.1} t={t} dim={spk !== 'lan'} />
+        <Desk />
+        <path d="M 430 1230 C 470 1300, 470 1350, 440 1386" stroke={INK} strokeWidth={62} fill="none" strokeLinecap="round" /><path d="M 430 1230 C 470 1300, 470 1350, 440 1386" stroke="#a9c8ee" strokeWidth={48} fill="none" strokeLinecap="round" />
+        <circle cx={444} cy={1388} r={26} fill={SKIN} stroke={INK} strokeWidth={SW} />
+        <rect x={470} y={1300} width={84} height={96} rx={12} fill={TIE} stroke={INK} strokeWidth={SW} /><path d="M 554 1322 C 590 1322, 590 1372, 554 1372" stroke={INK} strokeWidth={9} fill="none" />
+        {[0, 1, 2].map((i) => <path key={i} d={`M ${490 + i * 20} ${1286 - ((t * 30 + i * 12) % 40)} q 7 -10 0 -20`} stroke="#ffffff" strokeOpacity={0.5} strokeWidth={5} fill="none" />)}
+        <rect x={600} y={1368} width={190} height={28} rx={5} fill="#fff" stroke={INK} strokeWidth={5} />
+        <path d="M 650 1230 C 620 1300, 630 1350, 660 1380" stroke={INK} strokeWidth={62} fill="none" strokeLinecap="round" /><path d="M 650 1230 C 620 1300, 630 1350, 660 1380" stroke={SUIT} strokeWidth={48} fill="none" strokeLinecap="round" />
+        <circle cx={664} cy={1380} r={26} fill={SKIN} stroke={INK} strokeWidth={SW} /></Svg>
+        <Tag text="SẾP HÙNG" x={290} bg="#c8dcff" /><Tag text="LAN · HR" x={790} bg="#ffc8d6" />
+        {parts.map((s, i) => <Sticker key={i} t={lt - i * 0.45} text={s} y={520 + i * 100} rot={i % 2 ? 3 : -4} />)}</>);}
     case 'HA': return (<><Svg><Rays t={t} a="#e8505b" b="#f0727a" /><Chibi who="hung" e="angry" open={talk} x={540} y={1000} s={1.6} t={t} /></Svg>{sticker && <Sign t={lt} text={sticker} color={YEL} y={300} />}</>);
     case 'nam': {const got = interpolate(lt, [0.3, 2], [0, 21], clamp);
       return (<><Svg><rect width={W} height={H} fill="#5a6a8a" /><Chibi who="nam" e="nervous" x={300} y={940} s={1.1} t={t} full /></Svg>
@@ -176,7 +186,11 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
           <div style={{height: 34, border: `5px solid ${INK}`, borderRadius: 18, marginTop: 6, overflow: 'hidden'}}><div style={{height: '100%', width: `${got / 28 * 100}%`, background: GREEN}} /></div>
           <div style={{fontSize: 50, fontWeight: 900, marginTop: 8}}>{Math.round(got)} / 28 tỷ</div></div></Card></div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 1450, textAlign: 'center'}}><span style={{background: '#fff', border: `5px solid ${INK}`, borderRadius: 14, fontFamily: T.sans, fontWeight: 900, fontSize: 32, padding: '4px 18px', color: INK}}>ANH NAM · THU HỒI CÔNG NỢ</span></div></>);}
-    case 'award': return (<><Svg><Rays t={t} a="#e8505b" b="#f0727a" /><Chibi who="lan" e="shocked" x={540} y={1050} s={1.4} t={t} /></Svg><Sign t={lt} text="Con nợ tặng bằng khen" sub="Trân trọng trao tặng PHÒNG HR" y={300} /></>);
+    case 'award': return (<><Svg><Rays t={t} a="#e8505b" b="#f0727a" /><Chibi who="lan" e="shocked" x={300} y={960} s={1.2} t={t} full />
+      {[0, 1, 2].map((i) => <Chibi key={i} who="nam" e="smug" x={640 + i * 150} y={1030 + (i % 2) * 20} s={0.62} t={t + i} full />)}
+      <g transform={`translate(790 ${930 + Math.sin(t * 4) * 6}) rotate(-4)`}><rect x={-170} y={-70} width={340} height={140} rx={14} fill={YEL} stroke={INK} strokeWidth={8} />
+        <text x={0} y={-8} fontSize={46} fontWeight={900} textAnchor="middle" fill={INK} fontFamily={T.sans}>BẰNG KHEN</text><text x={0} y={42} fontSize={30} fontWeight={800} textAnchor="middle" fill={RED} fontFamily={T.sans}>PHÒNG HR</text></g></Svg>
+      <Sign t={lt} text="Con nợ tặng bằng khen" y={300} /></>);
     case 'old': case 'rent0': case 'rent20': return (<><Svg><Factory t={t} /><Chibi who="binh" e={shot === 'old' ? 'closed' : 'neutral'} x={540} y={1060} s={0.95} t={t} full /></Svg>
       {shot === 'old' && <Sign t={lt} text="PHƠI NẮNG CẢ NGÀY" sub="BÁC BÌNH · 60+ · 20 TRIỆU" y={420} />}
       {shot === 'rent0' && <Sign t={lt} text="TIỀN THUÊ: 0 ĐỒNG" sub="Ông chủ xưởng làm bảo vệ cho vui" color={GREEN} y={420} />}
