@@ -8,6 +8,7 @@ import {TikTokLive, TIKTOKLIVE_DURATION} from './TikTokLive';
 import {YouTubeMystery, YOUTUBEMYSTERY_DURATION} from './YouTubeMystery';
 import {IteraStart, ITERASTART_DURATION} from './IteraStart';
 import {IteraEmotion, ITERAEMOTION_DURATION} from './IteraEmotion';
+import {GetItShort, GETITSHORT_DURATION} from './GetItShort';
 import {IteraIntro, ITERAINTRO_DURATION} from './IteraIntro';
 import {IteraNight, ITERANIGHT_DURATION} from './IteraNight';
 import {LinkWorld, LINKWORLD_DURATION} from './LinkWorld';
@@ -25,6 +26,7 @@ export const RemotionRoot = () => (
     <Composition id="GetItYouTubeMystery" component={YouTubeMystery} durationInFrames={YOUTUBEMYSTERY_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="IteraStart" component={IteraStart} durationInFrames={ITERASTART_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="IteraEmotion" component={IteraEmotion} durationInFrames={ITERAEMOTION_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="GetItShort" component={GetItShort} durationInFrames={GETITSHORT_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="Short" component={Short as any} durationInFrames={300} fps={FPS} width={W} height={H} defaultProps={SAMPLE as any}
       calculateMetadata={({props}) => ({durationInFrames: shortDuration(props as any)})} />
     <Composition id="Reel" component={Reel as any} durationInFrames={300} fps={FPS} width={W} height={H}

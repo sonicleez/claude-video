@@ -36,3 +36,7 @@ public/itera_emotion/
 assets/itera_emotion/*.mp3
 assets/itera_emotion/*.srt
 assets/itera_emotion/*.words.json
+public/getit_short/
+assets/getit_short/*.mp3
+assets/getit_short/*.srt
+assets/getit_short/*.words.json
