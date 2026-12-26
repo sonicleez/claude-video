@@ -459,11 +459,15 @@ const Rays: React.FC<{a: string; b: string}> = ({a, b}) => (<g>
 
 
 const Party: React.FC = () => (<g>
-  <rect width={1080} height={1920} fill="#e8d8bc" />{Array.from({length: 14}).map((_, i) => <rect key={i} x={i * 80 + 20} y={0} width={28} height={1420} fill="#e0cdb0" />)}
-  <rect x={0} y={1180} width={1080} height={240} fill="#cdb592" /><rect x={0} y={1176} width={1080} height={10} fill="#b49a78" />
-  <rect x={620} y={240} width={380} height={520} fill="#9fbfd4" stroke="#6a5040" strokeWidth={10} /><rect x={806} y={240} width={10} height={520} fill="#6a5040" /><rect x={620} y={496} width={380} height={10} fill="#6a5040" />
-  <path d="M 640 260 L 700 250 L 640 760 Z" fill="#c8dcea" opacity={0.7} /><rect x={634} y={520} width={160} height={232} fill="#b2cedf" /><rect x={830} y={260} width={160} height={232} fill="#b2cedf" />
-  <path d="M 600 220 Q 660 500 620 790 L 580 790 L 580 220 Z" fill="#b5585e" /><path d="M 1020 220 Q 960 500 1000 790 L 1040 790 L 1040 220 Z" fill="#b5585e" /><rect x={570} y={210} width={480} height={20} fill="#6a5040" />
+  <rect width={1080} height={1920} fill="#b89a74" />{Array.from({length: 14}).map((_, i) => <rect key={i} x={i * 80 + 20} y={0} width={28} height={1420} fill="#ad8f6a" />)}
+  <ellipse cx={300} cy={700} rx={520} ry={600} fill="#d8b888" opacity={0.35} />
+  <rect x={0} y={1180} width={1080} height={240} fill="#9c7f5c" /><rect x={0} y={1176} width={1080} height={10} fill="#86694a" />
+  <rect x={620} y={240} width={380} height={520} fill="#1a2244" stroke="#4a3428" strokeWidth={10} />
+  {Array.from({length: 18}).map((_, i) => <rect key={i} x={630 + rnd(i + 70) * 360} y={250 + rnd(i + 90) * 230} width={4} height={4} fill="#d8dcf0" />)}
+  <circle cx={930} cy={320} r={34} fill="#e6e2cc" /><circle cx={944} cy={312} r={30} fill="#1a2244" />
+  {[0, 1, 2, 3, 4, 5].map((i) => <g key={i}><rect x={630 + i * 64} y={760 - 80 - rnd(i + 3) * 160} width={58} height={240} fill={i % 2 ? '#242d52' : '#2c3660'} />{[0, 1, 2, 3].map((r) => [0, 1].map((c) => rnd(i * 9 + r * 3 + c) > 0.4 && <rect key={`${r}${c}`} x={640 + i * 64 + c * 24} y={760 - 60 - rnd(i + 3) * 160 + r * 40} width={12} height={16} fill="#e9c272" />))}</g>)}<rect x={806} y={240} width={10} height={520} fill="#6a5040" /><rect x={620} y={496} width={380} height={10} fill="#6a5040" />
+  <path d="M 640 260 L 700 250 L 640 760 Z" fill="#ffffff" opacity={0.06} />
+  <path d="M 600 220 Q 660 500 620 790 L 580 790 L 580 220 Z" fill="#8a3e46" /><path d="M 1020 220 Q 960 500 1000 790 L 1040 790 L 1040 220 Z" fill="#8a3e46" /><rect x={570} y={210} width={480} height={20} fill="#6a5040" />
   <path d="M 40 160 Q 300 280 560 160" fill="none" stroke="#6a5040" strokeWidth={4} />{Array.from({length: 9}).map((_, i) => {const x = 70 + i * 56, y = 160 + Math.sin((i + 0.5) / 9 * Math.PI) * 120 - 4;
     return <path key={i} d={`M ${x - 22} ${y} L ${x + 22} ${y} L ${x} ${y + 50} Z`} fill={['#c8464f', '#e2bb4e', '#3e9468', '#4a7ac8'][i % 4]} stroke="#33232d" strokeWidth={3} />;})}
   <rect x={120} y={360} width={400} height={84} rx={12} fill="#f4efe4" stroke="#6a5040" strokeWidth={6} /><text x={320} y={414} fontSize={34} fontWeight={900} textAnchor="middle" fill="#b5585e" fontFamily="Be Vietnam Pro, sans-serif">MỪNG SINH NHẬT NA</text>
@@ -475,9 +479,16 @@ const Party: React.FC = () => (<g>
   <rect x={210} y={800} width={180} height={100} rx={10} fill="#f2e2d0" stroke="#33232d" strokeWidth={5} /><rect x={210} y={800} width={180} height={26} rx={10} fill="#e8a0b0" /><path d="M 210 826 Q 240 846 270 826 Q 300 846 330 826 Q 360 846 390 826" fill="#e8a0b0" />
   <rect x={296} y={756} width={10} height={44} fill="#4a7ac8" /><path d="M 301 740 Q 310 752 301 758 Q 292 752 301 740 Z" fill="#f2c14e" />
   <rect x={110} y={846} width={70} height={56} fill="#4a7ac8" stroke="#33232d" strokeWidth={4} /><rect x={140} y={846} width={10} height={56} fill="#e2bb4e" /><rect x={420} y={836} width={66} height={66} fill="#3e9468" stroke="#33232d" strokeWidth={4} /><rect x={420} y={862} width={66} height={10} fill="#c8464f" />
-  <rect x={0} y={1420} width={1080} height={500} fill="#b08460" />{Array.from({length: 7}).map((_, i) => <rect key={i} x={0} y={1460 + i * 66} width={1080} height={4} fill="#94694a" />)}
-  {Array.from({length: 18}).map((_, i) => <rect key={i} x={(i * 173) % 1080} y={1424 + Math.floor(i / 3) * 66} width={4} height={62} fill="#94694a" />)}
+  <rect x={0} y={1420} width={1080} height={500} fill="#8a6446" />{Array.from({length: 7}).map((_, i) => <rect key={i} x={0} y={1460 + i * 66} width={1080} height={4} fill="#734f36" />)}
+  {Array.from({length: 18}).map((_, i) => <rect key={i} x={(i * 173) % 1080} y={1424 + Math.floor(i / 3) * 66} width={4} height={62} fill="#734f36" />)}
   <rect x={0} y={1416} width={1080} height={8} fill="#7a5438" />
+  <path d="M 0 120 Q 270 210 540 120 Q 810 210 1080 120" fill="none" stroke="#3a2a22" strokeWidth={3} />
+  {Array.from({length: 22}).map((_, i) => {const x = i * 50 + 10, u = (x % 540) / 540, y = 120 + Math.sin(u * Math.PI) * 90; const c = ['#ffd77a', '#ff9a8a', '#9ad8ff', '#b8f0a0'][i % 4];
+    return <g key={i}><circle cx={x} cy={y + 14} r={22} fill={c} opacity={0.25} /><circle cx={x} cy={y + 14} r={9} fill={c} /></g>;})}
+  <rect x={540} y={1060} width={14} height={120} fill="#4a3428" /><path d="M 500 1060 L 594 1060 L 574 1000 L 520 1000 Z" fill="#f0d090" stroke="#33232d" strokeWidth={4} />
+  <ellipse cx={547} cy={1080} rx={180} ry={120} fill="#ffe0a0" opacity={0.18} />
+  {[[90, 620], [170, 560], [250, 640], [960, 900], [1040, 840]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx={58} ry={70} fill="#1a1430" opacity={0.18} />)}
+  <rect x={0} y={0} width={1080} height={1920} fill="#2a1e3a" opacity={0.12} />
 </g>);
 export const AnimeBg: React.FC = () => {
   const f = useCurrentFrame(); const n = BGS[Math.min(f, BGS.length - 1)];
