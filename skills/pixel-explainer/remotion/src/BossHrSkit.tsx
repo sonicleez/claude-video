@@ -19,17 +19,35 @@ const SHOT: [string, string][] = [
 const CAST = (f: string) => staticFile(`cast/boss-hr/${f}.png`);
 const px: React.CSSProperties = {position: 'absolute', left: 0, top: 0, width: W, height: H, imageRendering: 'pixelated'};
 
+// [lan face, hung face] per line in the two-shot; inset cut-away for factory / line
+const FACE: [string, string][] = [
+  ['nervous','angry'], ['nervous','neutral'], ['nervous','angry'], ['nervous','angry'], ['smug','neutral'], ['smug','shocked'], ['nervous','angry'],
+  ['nervous','angry'], ['nervous','angry'], ['nervous','neutral'], ['nervous','angry'], ['nervous','neutral'], ['nervous','neutral'], ['nervous','neutral'],
+  ['neutral','neutral'], ['smug','neutral'], ['smug','shocked'], ['smug','shocked'], ['nervous','angry'], ['neutral','neutral'], ['neutral','shocked'],
+  ['neutral','shocked'], ['shocked','shocked'], ['shocked','neutral'], ['shocked','neutral'],
+];
+const Inset: React.FC<{k: number; t: number; d: number}> = ({k, t, d}) => {
+  const shot = SHOT[k]?.[0]; if (shot !== 'factory' && shot !== 'line') return null;
+  const o = interpolate(t, [0, 0.3], [0, 1], clamp);
+  const stop = shot === 'line' && t / d > 0.45;
+  return (<div style={{position: 'absolute', left: 290, top: 400, width: 500, height: 360, overflow: 'hidden', border: '8px solid #16101f', outline: '6px solid #ffd34d', borderRadius: 18, opacity: o, transform: `scale(${0.92 + 0.08 * o})`}}>
+    <div style={{position: 'absolute', left: shot === 'factory' ? -128 : -74, top: shot === 'factory' ? -520 : -372, width: W, height: H, transformOrigin: '0 0', transform: `scale(${shot === 'factory' ? 0.7 : 0.6})`}}>
+      <Img src={CAST(shot === 'factory' ? 'factory' : stop ? 'line_stop' : 'line_run')} style={px} />
+      {shot === 'factory' && <Img src={CAST(`binh_${k === 5 ? 'neutral' : 'smug'}_0`)} style={{...px, transformOrigin: '50% 100%', transform: `translateY(${280 + Math.round(Math.sin(t * 2.4)) * 5}px) scale(1.25)`}} />}
+    </div></div>);
+};
 const World: React.FC<{k: number; t: number; d: number; inEnd: boolean; et: number}> = ({k, t, d, inEnd, et}) => {
-  if (inEnd) return (<><Img src={CAST('office')} style={px} /><Img src={CAST('desk')} style={px} /></>);
-  const [shot, expr] = SHOT[k] || ['hung', 'neutral'];
-  const talking = SPEAKER[k] === shot && t < d - 0.25 && Math.floor(t * 8) % 2 === 1;
-  const bob = Math.round(Math.sin(t * 2.4)) * 5;
-  const shake = expr === 'angry' && t < 0.5 ? Math.round(Math.sin(t * 60) * 2) * 5 : 0;
-  const bust = (who: string, e: string, open: boolean) => (
-    <Img src={CAST(`${who}_${e}_${open ? 1 : 0}`)} style={{...px, transformOrigin: '50% 100%', transform: `translate(${shake}px, ${280 + bob}px) scale(1.25)`}} />);
-  if (shot === 'factory') return (<><Img src={CAST('factory')} style={px} />{bust('binh', k === 4 ? 'smug' : k === 5 ? 'neutral' : 'smug', false)}</>);
-  if (shot === 'line') {const stop = t / d > 0.45; return (<Img src={CAST(stop ? 'line_stop' : 'line_run')} style={{...px, transform: stop ? 'none' : `translateY(${Math.round(Math.sin(t * 20)) * 4}px)`}} />);}
-  return (<><Img src={CAST('office')} style={px} />{bust(shot, expr, talking)}<Img src={CAST('desk')} style={px} /></>);
+  const [lf, hf] = inEnd ? ['smug', 'shocked'] : (FACE[k] || ['neutral', 'neutral']);
+  const spk = inEnd ? '' : SPEAKER[k];
+  const mouth = Math.floor(t * 8) % 2 === 1 && t < d - 0.25;
+  const bust = (who: string, e: string, dx: number) => {
+    const me = spk === who; const bob = Math.round(Math.sin(t * 2.4 + (who === 'lan' ? 0 : 1.7))) * 4;
+    const shake = me && e === 'angry' && t < 0.5 ? Math.round(Math.sin(t * 60) * 2) * 4 : 0;
+    return <Img src={CAST(`${who}_${e}_${me && mouth ? 1 : 0}`)} style={{...px, transformOrigin: '50% 100%', filter: me || !spk ? 'none' : 'brightness(0.82)',
+      transform: `translate(${dx + shake}px, ${bob}px) scale(${me ? 0.84 : 0.8})`}} />;
+  };
+  return (<><Img src={CAST('office')} style={px} />{bust('lan', lf, -262)}{bust('hung', hf, 262)}<Img src={CAST('desk')} style={px} />
+    {!inEnd && <Inset k={k} t={t} d={d} />}</>);
 };
 
 const Speaker: React.FC<{k: number; t: number}> = ({k, t}) => {
@@ -63,19 +81,19 @@ const Overlay: React.FC<{k: number; t: number; d: number}> = ({k, t, d}) => {
     case 3: return (<><Row t={t} at={0.3} y={180} label="Khách nợ công ty" val="28 tỷ" vc={RED} />
       <Row t={t} at={a(0.3)} y={290} label="Một mình Nam đòi về" val="21 tỷ" vc={GREEN} />
       <Txt t={t} at={a(0.7)} y={410} size={36} color={GOLD}>con nợ mang bằng khen tặng cô</Txt></>);
-    case 4: return (<><Txt t={t} at={0.2} y={190} size={46} color="#2a2a55">Bác Bình bảo vệ</Txt>
+    case 4: return (<><Txt t={t} at={0.2} y={190} size={46} color="#ffffff">Bác Bình bảo vệ</Txt>
       <Pill t={t} at={a(0.5)} x={W / 2} y={290} color={LAN} dark text="Em cho nghỉ luôn rồi" size={44} /></>);
     case 5: return (<><Row t={t} at={0.2} y={180} label="Bác Bình · hơn 60 tuổi" val="20 tr" vc={RED} />
       <Row t={t} at={a(0.45)} y={290} label="Cậu trẻ, đẹp trai" val="8 tr" vc={GREEN} /></>);
-    case 6: return (<><Txt t={t} at={0.3} y={190} size={44} color="#2a2a55">Nhà xưởng là của bác ấy</Txt>
+    case 6: return (<><Txt t={t} at={0.3} y={190} size={44} color="#ffffff">Nhà xưởng là của bác ấy</Txt>
       <Pill t={t} at={a(0.7)} x={W / 2} y={290} color={GOLD} dark text="cho dùng 0 ĐỒNG" size={50} /></>);
     case 7: return (<Txt t={t} at={0.3} y={200} size={40} color="#ffffff">“Nhớ báo một tiếng với kế toán”</Txt>);
     case 8: return (<Card t={t} at={0.4} x={W / 2} y={170} top="20 TRIỆU / THÁNG" lines={['thuê cả nhà xưởng', '+ tặng 1 ông bảo vệ']} color={GREEN} />);
     case 9: return (<><Row t={t} at={0.3} y={180} label="Anh Tuấn bảo trì" val="70 tr/tháng" vc={RED} />
       <Row t={t} at={a(0.55)} y={290} label="Cả năm sửa máy" val="3 lần" vc={GOLD} /></>);
-    case 10: return (<><Row t={t} at={0.2} y={1380} label="Mời chuyên gia nước ngoài" val="300–400 tr" vc={RED} size={34} />
-      <Row t={t} at={a(0.45)} y={1480} label="Dây chuyền dừng 1 ngày" val="−1 tỷ" vc={RED} size={34} />
-      <Row t={t} at={a(0.75)} y={1580} label="Tuấn loay hoay" val="30 phút" vc={GREEN} size={34} /></>);
+    case 10: return (<><Row t={t} at={0.2} y={150} label="Mời chuyên gia nước ngoài" val="300–400 tr" vc={RED} size={34} />
+      <Row t={t} at={a(0.45)} y={240} label="Dây chuyền dừng 1 ngày" val="−1 tỷ" vc={RED} size={34} />
+      <Row t={t} at={a(0.75)} y={330} label="Tuấn loay hoay" val="30 phút" vc={GREEN} size={34} /></>);
     case 11: return (<Txt t={t} at={0.2} y={200} size={40} color="#ffffff">“Ngày thường có làm gì đâu…”</Txt>);
     case 12: return (<><Pill t={t} at={0.3} x={W / 2} y={190} color={GOLD} dark text="Lương Tuấn = BẢO HIỂM" size={48} />
       <Txt t={t} at={a(0.55)} y={300} size={38} color="#ffffff">không đâm xe thì phí tiền à?</Txt></>);
