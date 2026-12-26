@@ -27,10 +27,10 @@ const SEQ: [number, string, string?][][] = [
 const INK = '#2a1f2e', SKIN = '#fbdcc4', CHEEK = '#f7a3a3', NAVY = '#1f2a44', SUIT = '#2e3a56', SUIT2 = '#24304a', TIE = '#f07a24', YEL = '#ffd34d', RED = '#e8505b', CREAM = '#fff8ea', GREEN = '#3cb878';
 const SW = 7;
 
-type Look = {hair: 'boss' | 'bun' | 'beanie' | 'cap' | 'short'; glasses?: boolean; suit?: string; suit2?: string; tie?: string | null; badge?: string; grey?: boolean; mustache?: boolean; shirt?: string};
+type Look = {hair: 'boss' | 'bun' | 'beanie' | 'cap' | 'short'; glasses?: boolean; suit?: string; suit2?: string; tie?: string | null; badge?: string; grey?: boolean; mustache?: boolean; shirt?: string; vest?: boolean; blouse?: boolean; sleeve?: string; pants?: string};
 const LOOKS: Record<string, Look> = {
-  hung: {hair: 'boss', glasses: true, suit: SUIT, suit2: SUIT2, tie: TIE},
-  lan: {hair: 'bun', suit: SUIT, suit2: SUIT2, tie: TIE, badge: 'HR'},
+  hung: {hair: 'boss', glasses: true, suit: '#1f2a44', suit2: '#18213a', tie: TIE, vest: true, shirt: '#a9cdf0', sleeve: '#a9cdf0', pants: '#1f2a44'},
+  lan: {hair: 'bun', suit: '#f497b4', suit2: '#e27a9c', tie: null, blouse: true, badge: 'HR', sleeve: '#f497b4', pants: '#2e3a56'},
   binh: {hair: 'beanie', grey: true, mustache: true, suit: '#3e5a8c', suit2: '#33507e', tie: null, shirt: '#3e5a8c'},
   tre: {hair: 'cap', suit: '#3e5a8c', suit2: '#33507e', tie: null, shirt: '#3e5a8c'},
   nam: {hair: 'short', suit: '#6aa06a', suit2: '#5a8e5a', tie: null, shirt: '#6aa06a'},
@@ -78,16 +78,36 @@ const Chibi: React.FC<{who: string; e: string; open?: boolean; x: number; y: num
   const l = LOOKS[who]; const bob = Math.sin(t * 2.6 + x) * 4; const blink = (t * 1.3 + x / 97) % 4 < 0.12 && e !== 'shocked';
   const shake = e === 'angry' && open ? Math.sin(t * 50) * 3 : 0;
   return (<g transform={`translate(${x + shake} ${y + bob}) scale(${s})`} style={{filter: dim ? 'brightness(0.94)' : undefined}}>
-    {full && (<g><rect x={-42} y={250} width={34} height={110} rx={14} fill="#1f2638" stroke={INK} strokeWidth={SW} /><rect x={8} y={250} width={34} height={110} rx={14} fill="#1f2638" stroke={INK} strokeWidth={SW} />
-      <rect x={-54} y={348} width={50} height={26} rx={12} fill="#fff" stroke={INK} strokeWidth={SW} /><rect x={4} y={348} width={50} height={26} rx={12} fill="#fff" stroke={INK} strokeWidth={SW} />
-      <rect x={-112} y={110} width={32} height={140} rx={16} fill={l.suit2} stroke={INK} strokeWidth={SW} /><rect x={80} y={110} width={32} height={140} rx={16} fill={l.suit2} stroke={INK} strokeWidth={SW} />
-      <circle cx={-96} cy={256} r={18} fill={SKIN} stroke={INK} strokeWidth={SW} /><circle cx={96} cy={256} r={18} fill={SKIN} stroke={INK} strokeWidth={SW} /></g>)}
-    <path d={`M -96 ${full ? 270 : 300} L -96 150 C -96 108, -60 92, -30 92 L 30 92 C 60 92, 96 108, 96 150 L 96 ${full ? 270 : 300} Z`} fill={l.suit} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
-    {l.tie !== null && <><path d="M -30 92 L 30 92 L 0 160 Z" fill="#f4f1ea" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+    {full && (<g>{[-1, 1].map((sx) => <g key={sx}>
+        <path d={`M ${sx * 24} 300 L ${sx * 24} 440`} stroke={INK} strokeWidth={44} strokeLinecap="round" /><path d={`M ${sx * 24} 300 L ${sx * 24} 440`} stroke={l.pants || '#1f2638'} strokeWidth={30} strokeLinecap="round" />
+        <path d={`M ${sx * 28} 330 L ${sx * 28} 420`} stroke="rgba(0,0,0,.18)" strokeWidth={4} strokeLinecap="round" />
+        <path d={sx < 0 ? 'M -58 468 C -58 446, -36 438, -10 442 L -4 452 L -4 470 L -58 470 Z' : 'M 58 468 C 58 446, 36 438, 10 442 L 4 452 L 4 470 L 58 470 Z'} fill="#3a2a2a" stroke={INK} strokeWidth={6} strokeLinejoin="round" />
+        <rect x={sx < 0 ? -62 : 0} y={466} width={62} height={9} rx={4} fill="#f4f1ea" stroke={INK} strokeWidth={4} /></g>)}</g>)}
+    {(() => {const sl = l.sleeve || l.suit2 || SUIT2;
+      const arm = (sx: number) => full ? `M ${sx * 80} 116 C ${sx * 104} 180, ${sx * 108} 250, ${sx * 100} 288` : `M ${sx * 84} 124 C ${sx * 112} 160, ${sx * 108} 196, ${sx * 86} 204`;
+      const hx = (sx: number) => full ? sx * 100 : sx * 82, hy = full ? 300 : 206;
+      return [-1, 1].map((sx) => <g key={sx}><path d={arm(sx)} stroke={INK} strokeWidth={42} fill="none" strokeLinecap="round" /><path d={arm(sx)} stroke={sl} strokeWidth={28} fill="none" strokeLinecap="round" />
+        <path d={full ? `M ${sx * 88} 282 L ${sx * 112} 284` : `M ${sx * 74} 196 L ${sx * 96} 208`} stroke="#ffffff" strokeWidth={9} strokeLinecap="round" />
+        <g transform={`translate(${hx(sx)} ${hy})`}><ellipse cx={0} cy={0} rx={19} ry={16} fill={SKIN} stroke={INK} strokeWidth={6} />
+          <ellipse cx={-sx * 15} cy={-6} rx={7} ry={9} fill={SKIN} stroke={INK} strokeWidth={5} />
+          {[-6, 1, 8].map((fx) => <path key={fx} d={`M ${fx} 4 L ${fx} 13`} stroke={INK} strokeWidth={3} strokeLinecap="round" />)}</g></g>);})()}
+    <path d={`M -84 ${full ? 310 : 300} L -86 146 C -86 108, -58 92, -30 92 L 30 92 C 58 92, 86 108, 86 146 L 84 ${full ? 310 : 300} Z`} fill={l.vest ? l.shirt : l.suit} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+    {l.vest && <><path d="M -30 92 L 30 92 L 0 150 Z" fill={l.shirt} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <path d="M -30 90 L -6 120 L -24 132 Z" fill="#d4e7fb" stroke={INK} strokeWidth={5} strokeLinejoin="round" /><path d="M 30 90 L 6 120 L 24 132 Z" fill="#d4e7fb" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <path d="M -9 100 L 9 100 L 14 186 L 0 202 L -14 186 Z" fill={l.tie as string} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <path d={`M -68 110 L -36 104 L 0 190 L 36 104 L 68 110 L 72 ${full ? 310 : 300} L -72 ${full ? 310 : 300} Z`} fill={l.suit} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />
+      <path d="M -60 150 L -36 150" stroke="#3a4a6a" strokeWidth={5} strokeLinecap="round" /><path d="M 36 150 L 60 150" stroke="#3a4a6a" strokeWidth={5} strokeLinecap="round" />
+      {[214, 246, 278].filter((y) => y < (full ? 308 : 298)).map((y) => <circle key={y} cx={0} cy={y} r={6} fill="#c9a24a" stroke={INK} strokeWidth={3} />)}</>}
+    {!l.vest && l.tie && <><path d="M -30 92 L 30 92 L 0 160 Z" fill="#f4f1ea" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
       <path d="M -9 100 L 9 100 L 14 186 L 0 202 L -14 186 Z" fill={l.tie} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
       <path d="M -30 92 L -6 150 L -40 122 Z" fill={l.suit2} stroke={INK} strokeWidth={5} strokeLinejoin="round" /><path d="M 30 92 L 6 150 L 40 122 Z" fill={l.suit2} stroke={INK} strokeWidth={5} strokeLinejoin="round" /></>}
-    {l.tie === null && <path d="M -28 94 Q 0 118 28 94" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />}
+    {l.blouse && <><path d="M -32 92 L 32 92 L 0 168 Z" fill="#ffffff" stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      <path d="M -20 96 Q 0 126 20 96" stroke="#e8c25a" strokeWidth={4} fill="none" /><circle cx={0} cy={118} r={6} fill="#ffe08a" stroke={INK} strokeWidth={3} />
+      <path d="M -32 92 L -4 168 L -44 128 L -40 104 Z" fill={l.suit2} stroke={INK} strokeWidth={5} strokeLinejoin="round" /><path d="M 32 92 L 4 168 L 44 128 L 40 104 Z" fill={l.suit2} stroke={INK} strokeWidth={5} strokeLinejoin="round" />
+      {[200, 236].map((y) => <circle key={y} cx={-6} cy={y} r={5} fill="#fff" stroke={INK} strokeWidth={3} />)}</>}
+    {!l.tie && !l.blouse && <path d="M -28 94 Q 0 118 28 94" stroke={INK} strokeWidth={5} fill="none" strokeLinecap="round" />}
     {l.badge && <g><rect x={38} y={150} width={40} height={26} rx={5} fill="#fff" stroke={INK} strokeWidth={4} /><text x={58} y={170} fontSize={18} fontWeight={900} textAnchor="middle" fill={INK} fontFamily={T.sans}>{l.badge}</text></g>}
+    <g transform="translate(0 22) scale(0.76)">
     {[-1, 1].map((sx) => <circle key={sx} cx={sx * 98} cy={14} r={20} fill={SKIN} stroke={INK} strokeWidth={SW} />)}
     <circle cx={0} cy={0} r={100} fill={SKIN} stroke={INK} strokeWidth={SW} />
     <Hair l={l} />
@@ -98,6 +118,7 @@ const Chibi: React.FC<{who: string; e: string; open?: boolean; x: number; y: num
     <Mouth e={e} open={open} />
     {(e === 'nervous' || e === 'shocked') && <path d="M 96 -60 C 108 -40, 112 -26, 100 -20 C 88 -26, 90 -40, 96 -60 Z" fill="#7fd0ff" stroke={INK} strokeWidth={4} />}
     {e === 'angry' && <g stroke={RED} strokeWidth={8} strokeLinecap="round"><path d="M 70 -96 L 82 -84" /><path d="M 96 -96 L 84 -84" /><path d="M 70 -70 L 82 -82" /><path d="M 96 -70 L 84 -82" /></g>}
+    </g>
   </g>);
 };
 
@@ -167,35 +188,32 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
   switch (shot) {
     case 'two': {const parts = sticker ? sticker.split('|') : [];
       return (<><Svg><Office t={t} />
-        <Chibi who="hung" e={hf} open={spk === 'hung' && talk} x={290} y={990} s={2.1} t={t} dim={spk !== 'hung'} />
-        <Chibi who="lan" e={lf} open={spk === 'lan' && talk} x={790} y={990} s={2.1} t={t} dim={spk !== 'lan'} />
+        <Chibi who="hung" e={hf} open={spk === 'hung' && talk} x={290} y={960} s={2.3} t={t} dim={spk !== 'hung'} />
+        <Chibi who="lan" e={lf} open={spk === 'lan' && talk} x={790} y={960} s={2.3} t={t} dim={spk !== 'lan'} />
         <Desk />
-        <path d="M 430 1230 C 470 1300, 470 1350, 440 1386" stroke={INK} strokeWidth={62} fill="none" strokeLinecap="round" /><path d="M 430 1230 C 470 1300, 470 1350, 440 1386" stroke="#a9c8ee" strokeWidth={48} fill="none" strokeLinecap="round" />
-        <circle cx={444} cy={1388} r={26} fill={SKIN} stroke={INK} strokeWidth={SW} />
-        <rect x={470} y={1300} width={84} height={96} rx={12} fill={TIE} stroke={INK} strokeWidth={SW} /><path d="M 554 1322 C 590 1322, 590 1372, 554 1372" stroke={INK} strokeWidth={9} fill="none" />
-        {[0, 1, 2].map((i) => <path key={i} d={`M ${490 + i * 20} ${1286 - ((t * 30 + i * 12) % 40)} q 7 -10 0 -20`} stroke="#ffffff" strokeOpacity={0.5} strokeWidth={5} fill="none" />)}
-        <rect x={600} y={1368} width={190} height={28} rx={5} fill="#fff" stroke={INK} strokeWidth={5} />
-        <path d="M 650 1230 C 620 1300, 630 1350, 660 1380" stroke={INK} strokeWidth={62} fill="none" strokeLinecap="round" /><path d="M 650 1230 C 620 1300, 630 1350, 660 1380" stroke={SUIT} strokeWidth={48} fill="none" strokeLinecap="round" />
-        <circle cx={664} cy={1380} r={26} fill={SKIN} stroke={INK} strokeWidth={SW} /></Svg>
+        <rect x={500} y={1300} width={84} height={96} rx={12} fill={TIE} stroke={INK} strokeWidth={SW} /><path d="M 584 1322 C 620 1322, 620 1372, 584 1372" stroke={INK} strokeWidth={9} fill="none" />
+        {[0, 1, 2].map((i) => <path key={i} d={`M ${520 + i * 20} ${1286 - ((t * 30 + i * 12) % 40)} q 7 -10 0 -20`} stroke="#ffffff" strokeOpacity={0.5} strokeWidth={5} fill="none" />)}
+        <rect x={560} y={1372} width={130} height={24} rx={5} fill="#fff" stroke={INK} strokeWidth={5} transform="rotate(-4 625 1384)" />
+</Svg>
         <Tag text="SẾP HÙNG" x={290} bg="#c8dcff" /><Tag text="LAN · HR" x={790} bg="#ffc8d6" />
         {parts.map((s, i) => <Sticker key={i} t={lt - i * 0.45} text={s} y={520 + i * 100} rot={i % 2 ? 3 : -4} />)}</>);}
     case 'HA': return (<><Svg><Rays t={t} a="#e8505b" b="#f0727a" /><Chibi who="hung" e="angry" open={talk} x={540} y={1000} s={1.6} t={t} /></Svg>{sticker && <Sign t={lt} text={sticker} color={YEL} y={300} />}</>);
     case 'nam': {const got = interpolate(lt, [0.3, 2], [0, 21], clamp);
-      return (<><Svg><rect width={W} height={H} fill="#5a6a8a" /><Chibi who="nam" e="nervous" x={300} y={940} s={1.1} t={t} full /></Svg>
+      return (<><Svg><rect width={W} height={H} fill="#5a6a8a" /><Chibi who="nam" e="nervous" x={300} y={880} s={1.1} t={t} full /></Svg>
         <div style={{position: 'absolute', left: 230, top: 0, width: W}}><Card t={lt} w={420} y={600}><div><div style={{fontSize: 38, fontWeight: 900, color: RED}}>Khiếu nại: 17</div><div style={{fontSize: 30, marginTop: 10}}>Đòi về</div>
           <div style={{height: 34, border: `5px solid ${INK}`, borderRadius: 18, marginTop: 6, overflow: 'hidden'}}><div style={{height: '100%', width: `${got / 28 * 100}%`, background: GREEN}} /></div>
           <div style={{fontSize: 50, fontWeight: 900, marginTop: 8}}>{Math.round(got)} / 28 tỷ</div></div></Card></div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 1450, textAlign: 'center'}}><span style={{background: '#fff', border: `5px solid ${INK}`, borderRadius: 14, fontFamily: T.sans, fontWeight: 900, fontSize: 32, padding: '4px 18px', color: INK}}>ANH NAM · THU HỒI CÔNG NỢ</span></div></>);}
-    case 'award': return (<><Svg><Rays t={t} a="#e8505b" b="#f0727a" /><Chibi who="lan" e="shocked" x={300} y={960} s={1.2} t={t} full />
-      {[0, 1, 2].map((i) => <Chibi key={i} who="nam" e="smug" x={640 + i * 150} y={1030 + (i % 2) * 20} s={0.62} t={t + i} full />)}
+    case 'award': return (<><Svg><Rays t={t} a="#e8505b" b="#f0727a" /><Chibi who="lan" e="shocked" x={300} y={900} s={1.2} t={t} full />
+      {[0, 1, 2].map((i) => <Chibi key={i} who="nam" e="smug" x={640 + i * 150} y={990 + (i % 2) * 20} s={0.62} t={t + i} full />)}
       <g transform={`translate(790 ${930 + Math.sin(t * 4) * 6}) rotate(-4)`}><rect x={-170} y={-70} width={340} height={140} rx={14} fill={YEL} stroke={INK} strokeWidth={8} />
         <text x={0} y={-8} fontSize={46} fontWeight={900} textAnchor="middle" fill={INK} fontFamily={T.sans}>BẰNG KHEN</text><text x={0} y={42} fontSize={30} fontWeight={800} textAnchor="middle" fill={RED} fontFamily={T.sans}>PHÒNG HR</text></g></Svg>
       <Sign t={lt} text="Con nợ tặng bằng khen" y={300} /></>);
-    case 'old': case 'rent0': case 'rent20': return (<><Svg><Factory t={t} /><Chibi who="binh" e={shot === 'old' ? 'closed' : 'neutral'} x={540} y={1060} s={0.95} t={t} full /></Svg>
+    case 'old': case 'rent0': case 'rent20': return (<><Svg><Factory t={t} /><Chibi who="binh" e={shot === 'old' ? 'closed' : 'neutral'} x={540} y={1000} s={0.95} t={t} full /></Svg>
       {shot === 'old' && <Sign t={lt} text="PHƠI NẮNG CẢ NGÀY" sub="BÁC BÌNH · 60+ · 20 TRIỆU" y={420} />}
       {shot === 'rent0' && <Sign t={lt} text="TIỀN THUÊ: 0 ĐỒNG" sub="Ông chủ xưởng làm bảo vệ cho vui" color={GREEN} y={420} />}
       {shot === 'rent20' && <Sign t={lt} text="TIỀN THUÊ: 20 TRIỆU/THÁNG" sub="+ tặng kèm 1 ông bảo vệ" color="#f07a24" y={420} />}</>);
-    case 'young': return (<><Svg><Factory t={t} /><Chibi who="tre" e="smug" x={540} y={1060} s={0.95} t={t} full /></Svg><Sign t={lt} text="TIẾT KIỆM 12 TRIỆU" sub="CẬU TRẺ ĐẸP TRAI · 8 TRIỆU" color={GREEN} y={420} /></>);
+    case 'young': return (<><Svg><Factory t={t} /><Chibi who="tre" e="smug" x={540} y={1000} s={0.95} t={t} full /></Svg><Sign t={lt} text="TIẾT KIỆM 12 TRIỆU" sub="CẬU TRẺ ĐẸP TRAI · 8 TRIỆU" color={GREEN} y={420} /></>);
     case 'run': case 'stop': case 'fix': return (<><Svg><Machines t={t} stop={shot === 'stop'} /></Svg>
       <div style={{position: 'absolute', left: 0, right: 0, top: 360, display: 'flex', justifyContent: 'center'}}><div style={{background: '#1c2436', color: '#fff', border: `7px solid ${INK}`, borderRadius: 20, fontFamily: T.sans, fontWeight: 900, fontSize: 52, padding: '10px 30px', display: 'flex', alignItems: 'center', gap: 20}}>
         <span style={{width: 40, height: 40, borderRadius: 20, background: shot === 'stop' ? RED : GREEN, display: 'inline-block'}} />{shot === 'run' ? 'ĐANG CHẠY' : shot === 'stop' ? 'DỪNG 1 NGÀY: −1 TỶ' : 'TUẤN SỬA: 30 PHÚT'}</div></div>
