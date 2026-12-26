@@ -44,6 +44,10 @@ CAST = {
                 hair=['#3a2830', '#2a1d24', '#1a1118', '#5e4450'], glasses=False, style='bun', skin=SKIN, iris='#4a2e24', accent='#3fe08f', lips='#e05a70'),
     'binh': dict(suit=['#6a8aaa', '#56789a', '#46647f', '#344d64', '#25384a'], shirt='#dfe8f0', tie=['#3a4a5e', '#2a3a4e', '#1f2c3c', '#141e2a'],
                  hair=['#e4e4e8', '#c4c4ca', '#a0a0a8', '#ffffff'], glasses=False, style='cap', skin=SKIN_OLD, iris='#3a3a3a', mustache=True),
+    'nam': dict(suit=['#7aa06a', '#668a58', '#527248', '#3e5a36', '#2c4226'], shirt='#f4f1ea', tie=['#5a6a7a', '#465666', '#344452', '#24323e'],
+                hair=['#3a2e26', '#2a201a', '#1a1410', '#5a4a3e'], glasses=False, style='side', skin=SKIN, iris='#4a2e24'),
+    'tre': dict(suit=['#6a8aaa', '#56789a', '#46647f', '#344d64', '#25384a'], shirt='#dfe8f0', tie=['#3a4a5e', '#2a3a4e', '#1f2c3c', '#141e2a'],
+                hair=['#3a2e36', '#2a2028', '#1a1218', '#5a4a56'], glasses=False, style='cap', skin=SKIN, iris='#3a2a22'),
 }
 
 def bust(who, expr, mouth):
