@@ -39,7 +39,7 @@ const Eye: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
   let lid: string | null = null;
   if (e === 'angry') lid = side < 0 ? `M ${cx - 40} ${cy - 40} L ${cx + 40} ${cy - 40} L ${cx + 40} ${cy - 2} L ${cx - 40} ${cy - 22} Z` : `M ${cx - 40} ${cy - 40} L ${cx + 40} ${cy - 40} L ${cx + 40} ${cy - 22} L ${cx - 40} ${cy - 2} Z`;
   if (e === 'smug') lid = `M ${cx - 40} ${cy - 40} L ${cx + 40} ${cy - 40} L ${cx + 40} ${cy - 6} L ${cx - 40} ${cy - 6} Z`;
-  return (<g>
+  return (<g transform={`translate(${cx} ${cy}) scale(1.06) translate(${-cx} ${-cy})`}>
     <defs><clipPath id={id}><path d={white} /></clipPath></defs>
     <path d={white} fill={WHITE} />
     <g clipPath={`url(#${id})`}>
@@ -53,7 +53,7 @@ const Eye: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
     </g>
     {e === 'angry' ? <L d={side < 0 ? `M ${cx - 34} ${cy - 18} L ${cx + 34} ${cy + 2}` : `M ${cx - 34} ${cy + 2} L ${cx + 34} ${cy - 18}`} w={5.6} />
       : e === 'smug' ? <L d={`M ${cx - 34} ${cy - 6} Q ${cx} ${cy - 12} ${cx + 34} ${cy - 6}`} w={5.6} />
-      : <L d={`M ${cx - 34} ${cy + 2} C ${cx - 28} ${cy - 26} ${cx + 24} ${cy - 30} ${cx + 36} ${cy - 8}`} w={5.6} />}
+      : <L d={side < 0 ? `M ${cx - 34} ${cy + 2} C ${cx - 28} ${cy - 26} ${cx + 18} ${cy - 28} ${cx + 26} ${cy - 12}` : `M ${cx + 34} ${cy + 2} C ${cx + 28} ${cy - 26} ${cx - 18} ${cy - 28} ${cx - 26} ${cy - 12}`} w={5.6} />}
     <L d={`M ${cx + side * 30} ${cy - 10} L ${cx + side * 42} ${cy - 18}`} w={3.7} />
     {who === 'lan' && e !== 'smug' && e !== 'angry' && <><L d={`M ${cx + side * 22} ${cy - 22} L ${cx + side * 30} ${cy - 34}`} w={2.5} /><L d={`M ${cx + side * 10} ${cy - 26} L ${cx + side * 14} ${cy - 36}`} w={2.5} /></>}
     <L d={`M ${cx - 22} ${cy + 20} Q ${cx} ${cy + 26} ${cx + 22} ${cy + 18}`} w={1.9} />
@@ -113,15 +113,15 @@ const HairFront: React.FC<{who: Who}> = ({who}) => {
     <path d="M 266 94 Q 320 76 372 92 L 368 104 Q 320 88 270 106 Z" fill={hl} />
   </g>);
   if (who === 'binh') return (<g>
-    <P d="M 222 168 C 222 70 418 70 418 168 Z" f="#2c3d63" />
+    <P d="M 222 168 C 222 34 418 34 418 168 Z" f="#2c3d63" />
     <P d="M 214 150 L 426 150 L 428 186 L 212 186 Z" f="#243356" />
     {[240, 270, 300, 330, 360, 390].map((x) => <L key={x} d={`M ${x} 154 L ${x} 182`} c="#1a2644" w={2.5} />)}
-    <circle cx={320} cy={64} r={14} fill="#2c3d63" stroke={OUT} strokeWidth={3.7} />
+    <circle cx={320} cy={50} r={14} fill="#2c3d63" stroke={OUT} strokeWidth={3.7} />
     <P d="M 222 186 L 238 186 L 236 236 L 226 226 Z" f={c} w={3.1} /><P d={mx('M 222 186 L 238 186 L 236 236 L 226 226 Z')} f={c} w={3.1} />
   </g>);
   // tre: cap
   return (<g>
-    <P d="M 226 176 C 226 76 414 76 414 176 Z" f="#2c3d63" />
+    <P d="M 226 176 C 226 40 414 40 414 176 Z" f="#2c3d63" />
     <P d="M 214 164 L 446 164 C 462 172 456 192 430 190 L 214 190 Z" f="#1d2a4a" />
     <P d="M 300 104 L 340 104 L 344 140 L 320 152 L 296 140 Z" f="#d9b44a" w={3.1} />
     <P d="M 222 190 L 240 190 L 238 230 L 228 220 Z" f={c} w={3.1} /><P d={mx('M 222 190 L 240 190 L 238 230 L 228 220 Z')} f={c} w={3.1} />
@@ -153,7 +153,7 @@ const Arm: React.FC<{f: Fit; side: -1 | 1; who: Who}> = ({f, side, who}) => {
     {[166, 178, 190].map((x) => <L key={x} d={tr(`M ${x} 850 L ${x + 1} 872`)} c={SKIN_SH} w={2.5} />)}
   </g>);
 };
-const Legs: React.FC<{f: Fit; who: Who}> = (pp) => <g transform="translate(320 740) scale(1.14 0.86) translate(-320 -740)"><LegsRaw {...pp} /></g>;
+const Legs: React.FC<{f: Fit; who: Who}> = (pp) => <g transform="translate(320 740) scale(1.16 0.76) translate(-320 -740)"><LegsRaw {...pp} /></g>;
 const LegsRaw: React.FC<{f: Fit; who: Who}> = ({f, who}) => {
   const shoeL = 'M 238 1478 L 304 1478 L 306 1540 L 214 1544 C 204 1544 204 1520 222 1512 Z';
   if (f.skirt) return (<g>
@@ -216,18 +216,19 @@ const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
 
 export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e, open}) => {
   const f = FIT[who];
-  return (<g>
-    <HairBack who={who} />
+  return (<g transform="translate(0 84)">
+    <g transform="translate(320 300) scale(1.2) translate(-320 -300)"><HairBack who={who} /></g>
     <Legs f={f} who={who} />
-    <Arm f={f} side={-1} who={who} /><Arm f={f} side={1} who={who} />
+    <g transform="translate(320 390) scale(1 0.9) translate(-320 -390)"><Arm f={f} side={-1} who={who} /><Arm f={f} side={1} who={who} /></g>
     <Torso who={who} f={f} />
     <P d="M 292 280 L 348 280 L 350 350 L 290 350 Z" f={SKIN} />
     <path d="M 292 296 Q 320 336 348 296 L 348 324 Q 320 350 292 324 Z" fill={SKIN_SH} />
     {who === 'hung' && <><P d="M 288 332 L 320 374 L 300 396 L 274 352 Z" f="#d6e7f8" w={3.7} /><P d={mx('M 288 332 L 320 374 L 300 396 L 274 352 Z')} f="#d6e7f8" w={3.7} /><P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={3.7} /></>}
     {who === 'lan' && <P d="M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z" f={f.topSh} w={3.7} />}
     {who === 'lan' && <P d={mx('M 282 336 L 244 400 L 274 436 L 256 456 L 316 566 Z')} f={f.topSh} w={3.7} />}
+    <g transform="translate(320 300) scale(1.2) translate(-320 -300)">
     <P d="M 234 196 C 218 190 214 222 230 232 C 236 236 240 232 240 226 Z" f={SKIN} w={3.7} /><P d={mx('M 234 196 C 218 190 214 222 230 232 C 236 236 240 232 240 226 Z')} f={SKIN} w={3.7} />
-    <P d="M 232 170 C 232 110 270 80 320 80 C 370 80 408 110 408 170 L 404 222 C 398 258 360 296 320 304 C 280 296 242 258 236 222 Z" f={SKIN} />
+    <P d="M 232 170 C 232 110 270 80 320 80 C 370 80 408 110 408 170 L 406 224 C 402 270 364 302 320 306 C 276 302 238 270 234 224 Z" f={SKIN} />
     <path d="M 400 214 C 396 256 362 292 320 302 C 352 286 382 256 390 216 Z" fill={SKIN_SH} />
     <path d="M 252 236 L 262 230 L 262 244 Z" fill={SKIN_HL} />
     {who === 'binh' && <><L d="M 286 128 Q 320 120 354 128" c={SKIN_SH} w={2.5} /><L d="M 292 140 Q 320 134 348 140" c={SKIN_SH} w={2.5} />
@@ -247,6 +248,7 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e,
       <path d="M 252 186 L 266 186" stroke="#fff" strokeWidth={2.5} fill="none" /><path d="M 336 186 L 350 186" stroke="#fff" strokeWidth={2.5} fill="none" /></g>}
     {(e === 'nervous' || e === 'shocked') && <P d="M 414 120 C 426 140 430 156 418 162 C 406 156 408 140 414 120 Z" f="#8fd4f4" w={3.1} />}
     {e === 'angry' && <g stroke="#c8464f" strokeWidth={5.0} strokeLinecap="round"><path d="M 392 88 L 404 100" /><path d="M 418 88 L 406 100" /><path d="M 392 114 L 404 102" /><path d="M 418 114 L 406 102" /></g>}
+    </g>
   </g>);
 };
 
