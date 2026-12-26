@@ -152,7 +152,7 @@ const FIT: Record<Who, Fit> = {
   nam: {top: '#5f9a66', topSh: '#4a7d52', sleeve: '#5f9a66', sleeveSh: '#4a7d52', cuff: '#4a7d52', pants: '#3e5a86', shoe: '#e8e4dc'},
   binh: {top: '#3f5c8c', topSh: '#314a74', sleeve: '#3f5c8c', sleeveSh: '#314a74', cuff: '#314a74', pants: '#1f2a44', shoe: '#1a1a22'},
   bin: {top: '#e2b04a', topSh: '#c3912e', sleeve: '#e2b04a', sleeveSh: '#c3912e', cuff: '#c3912e', pants: '#3e6aa8', shoe: '#c8464f', shorts: true, shortSleeve: true},
-  na: {top: '#f2a2bc', topSh: '#d9829e', sleeve: '#f2a2bc', sleeveSh: '#d9829e', cuff: '#d9829e', pants: '#f2a2bc', shoe: '#c8464f', skirt: '#f2a2bc', shortSleeve: true},
+  na: {top: '#a990d6', topSh: '#8c74bc', sleeve: '#a990d6', sleeveSh: '#8c74bc', cuff: '#8c74bc', pants: '#a990d6', shoe: '#c8464f', skirt: '#a990d6', shortSleeve: true},
   lanp: {top: '#e68aa8', topSh: '#c96e8c', sleeve: '#e68aa8', sleeveSh: '#c96e8c', cuff: '#c96e8c', pants: '#e68aa8', shoe: '#2a2230', skirt: '#e68aa8', shortSleeve: true},
   tre: {top: '#3f5c8c', topSh: '#314a74', sleeve: '#3f5c8c', sleeveSh: '#314a74', cuff: '#314a74', pants: '#1f2a44', shoe: '#1a1a22'},
 };

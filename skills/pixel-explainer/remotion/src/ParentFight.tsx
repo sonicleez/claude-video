@@ -37,7 +37,7 @@ const sprite = (who: string, e: string, open: boolean, t: number, seed: number) 
   const blink = (who === 'lan' || who === 'hung') && ex !== 'shocked' && ex !== 'cry' && ((t * 1.1 + seed) % 3.7) < 0.1 && !open;
   if (blink) ex = 'closed';
   const canOpen = ex !== 'closed' && (who !== 'na' || twoMouths.na.includes(ex));
-  return `${who === 'lan' ? 'lanp' : who}_${ex}_${open && canOpen ? 1 : 0}`;
+  return `${who}_${ex}_${open && canOpen ? 1 : 0}`;
 };
 const Ch: React.FC<{who: string; e: string; open?: boolean; x: number; y: number; k: number; t: number; dim?: boolean; seed?: number; rot?: number; ox?: number}> = ({who, e, open = false, x, y, k, t, dim, seed = 0, rot = 0, ox = 0.5}) => {
   const bob = Math.round(Math.sin(t * 2.4 + seed) * 1.2) * k; const shake = 0;
@@ -120,7 +120,7 @@ const Poll: React.FC<{t: number}> = ({t}) => (<><BG n="party" dark={0.42} />
   {[['A · LAN', 'Con còn nhỏ, chưa biết gì thì chưa có lỗi', '#ffc8d6', 'lan', 70], ['B · HÙNG', 'Phải dạy con nhận lỗi từ khi còn nhỏ', '#c8dcff', 'hung', 590]].map(([h, s, c, who, x], i) => (
     <div key={i} style={{position: 'absolute', left: x as number, top: 560, width: 420, transform: `scale(${interpolate(t, [0.3 + i * 0.25, 0.55 + i * 0.25], [0.3, 1], clamp)})`}}>
       <div style={{position: 'relative', height: 520, borderRadius: 30, background: c as string, border: `7px solid ${INK}`, overflow: 'hidden'}}>
-        <Img src={A(`${who === 'lan' ? 'lanp' : who}_neutral_0`)} style={{...PX, left: 50, top: -40, width: 320, height: 800}} /></div>
+        <Img src={A(`${who}_neutral_0`)} style={{...PX, left: 50, top: -40, width: 320, height: 800}} /></div>
       <div style={{marginTop: 18, background: '#fff', border: `6px solid ${INK}`, borderRadius: 22, padding: '14px 20px', fontFamily: T.sans, color: INK, textAlign: 'center'}}>
         <div style={{fontWeight: 900, fontSize: 46}}>{h}</div><div style={{fontWeight: 700, fontSize: 32, marginTop: 6}}>{s}</div></div></div>))}
 </>);
