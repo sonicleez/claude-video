@@ -152,7 +152,7 @@ const FIT: Record<Who, Fit> = {
   nam: {top: '#5f9a66', topSh: '#4a7d52', sleeve: '#5f9a66', sleeveSh: '#4a7d52', cuff: '#4a7d52', pants: '#3e5a86', shoe: '#e8e4dc'},
   binh: {top: '#3f5c8c', topSh: '#314a74', sleeve: '#3f5c8c', sleeveSh: '#314a74', cuff: '#314a74', pants: '#1f2a44', shoe: '#1a1a22'},
   bin: {top: '#e2b04a', topSh: '#c3912e', sleeve: '#e2b04a', sleeveSh: '#c3912e', cuff: '#c3912e', pants: '#3e6aa8', shoe: '#c8464f', shorts: true, shortSleeve: true},
-  na: {top: '#a990d6', topSh: '#8c74bc', sleeve: '#a990d6', sleeveSh: '#8c74bc', cuff: '#8c74bc', pants: '#a990d6', shoe: '#c8464f', skirt: '#a990d6', shortSleeve: true},
+  na: {top: '#f6f3ec', topSh: '#d9d2c4', sleeve: '#f6f3ec', sleeveSh: '#d9d2c4', cuff: '#d9d2c4', pants: '#f6f3ec', shoe: '#c8464f', skirt: '#f6f3ec', shortSleeve: true},
   lanp: {top: '#e68aa8', topSh: '#c96e8c', sleeve: '#e68aa8', sleeveSh: '#c96e8c', cuff: '#c96e8c', pants: '#e68aa8', shoe: '#2a2230', skirt: '#e68aa8', shortSleeve: true},
   tre: {top: '#3f5c8c', topSh: '#314a74', sleeve: '#3f5c8c', sleeveSh: '#314a74', cuff: '#314a74', pants: '#1f2a44', shoe: '#1a1a22'},
 };
@@ -204,7 +204,7 @@ const LegsRaw: React.FC<{f: Fit; who: Who}> = ({f, who}) => {
     <L d="M 240 1494 L 300 1494" c="#33232d" w={4} /><L d={mx('M 240 1494 L 300 1494')} c="#33232d" w={4} />
     <P d="M 206 700 Q 320 690 434 700 Q 470 860 478 990 Q 320 1016 162 990 Q 170 860 206 700 Z" f={f.skirt} />
     <path d="M 380 712 Q 430 760 464 980 Q 430 990 400 994 Q 396 860 380 712 Z" fill="rgba(0,0,0,.15)" />
-    <path d="M 162 990 Q 320 1016 478 990 L 478 1006 Q 320 1032 162 1006 Z" fill="#f2efe8" stroke={OUT} strokeWidth={3} />
+    <path d="M 162 990 Q 320 1016 478 990 L 478 1006 Q 320 1032 162 1006 Z" fill="#f0b8c8" stroke={OUT} strokeWidth={3} />
   </g>);
   if (f.skirt) return (<g>
     <P d="M 246 1050 Q 276 1046 306 1050 Q 306 1150 300 1250 Q 296 1370 296 1486 Q 277 1490 258 1486 Q 256 1370 250 1250 Q 242 1150 246 1050 Z" f={SKIN} /><P d={mx('M 246 1050 Q 276 1046 306 1050 Q 306 1150 300 1250 Q 296 1370 296 1486 Q 277 1490 258 1486 Q 256 1370 250 1250 Q 242 1150 246 1050 Z')} f={SKIN} />
@@ -260,7 +260,7 @@ const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
     <P d="M 320 470 L 334 506 L 372 508 L 342 532 L 352 570 L 320 548 L 288 570 L 298 532 L 268 508 L 306 506 Z" f="#f2efe8" w={3} /></g>);
   if (who === 'na') return (<g><P d={TORSO} f={f.top} />{shade}
     <P d="M 320 344 Q 286 330 262 348 Q 262 390 304 390 Q 318 380 320 360 Z" f="#f2efe8" w={3} /><P d={mx('M 320 344 Q 286 330 262 348 Q 262 390 304 390 Q 318 380 320 360 Z')} f="#f2efe8" w={3} />
-    <P d="M 200 640 Q 320 660 440 640 L 442 680 Q 320 700 198 680 Z" f="#f2efe8" w={3} /><P d="M 300 650 L 270 700 L 300 690 Z" f="#f2efe8" w={3} /><P d="M 340 650 L 370 700 L 340 690 Z" f="#f2efe8" w={3} /></g>);
+    <P d="M 200 640 Q 320 660 440 640 L 442 680 Q 320 700 198 680 Z" f="#e68aa8" w={3} /><P d="M 300 650 L 270 700 L 300 690 Z" f="#e68aa8" w={3} /><P d="M 340 650 L 370 700 L 340 690 Z" f="#e68aa8" w={3} /></g>);
   if (who === 'nam') return (<g>
     <P d={TORSO} f={f.top} />{shade}
     <P d="M 280 338 Q 320 330 360 338 Q 356 560 352 762 Q 320 768 288 762 Q 284 560 280 338 Z" f="#f2efe8" w={3.7} />
