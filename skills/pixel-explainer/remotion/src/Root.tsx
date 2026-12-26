@@ -20,6 +20,7 @@ import {ThreeLessonsExplainer} from './ThreeLessonsExplainer';
 import {FourThingsExplainer} from './FourThingsExplainer';
 import {BietThieuExplainer} from './BietThieuExplainer';
 import {BossHrSkit} from './BossHrSkit';
+import {BossHrClip} from './BossHrClip';
 import {PixelfxSkit, fxSkitDuration} from './PixelfxSkit';
 const SAMPLE = {scenes: [{start: 0, voiceStart: 0, voiceDur: 1}], endStart: 9, total: 10};
 export const RemotionRoot = () => (
@@ -63,6 +64,8 @@ export const RemotionRoot = () => (
     <Composition id="BietThieuExplainer" component={BietThieuExplainer as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="BossHrSkit" component={BossHrSkit as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+    <Composition id="BossHrClip" component={BossHrClip as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="PixelfxSkit" component={PixelfxSkit as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={{} as any} calculateMetadata={({props}) => ({durationInFrames: fxSkitDuration(props as any)})} />
