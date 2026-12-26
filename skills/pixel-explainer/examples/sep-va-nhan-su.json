@@ -1,0 +1,148 @@
+{
+ "id": "sep-va-nhan-su",
+ "template": "BossHrSkit",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref18/build",
+ "voice": {
+  "name": "Minh Sơn (vui vẻ)",
+  "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.12,
+   "similarity_boost": 0.8,
+   "style": 0.6,
+   "speed": 1.06
+  }
+ },
+ "voices": {
+  "hung": {
+   "name": "Minh Sơn (vui vẻ)",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.12,
+    "similarity_boost": 0.8,
+    "style": 0.6,
+    "speed": 1.06
+   }
+  },
+  "lan": {
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "hung",
+   "text": "[angry] Cô bị điên à? Tôi bảo cô cắt giảm chi phí, nâng cao hiệu quả làm việc. Ai bảo cô đi đuổi thằng Nam bên phòng thu hồi công nợ hả?"
+  },
+  {
+   "who": "lan",
+   "text": "[nervous] Ơ… nhưng mà riêng tháng trước, anh ấy bị khách hàng khiếu nại tận mười bảy lần sếp ạ. Điểm hài lòng của khách hàng thấp nhất cả công ty luôn đấy ạ."
+  },
+  {
+   "who": "hung",
+   "text": "[angry] Cô để cho con nợ chấm KPI của thằng đòi nợ à? Nó đi đòi nợ người ta thì người ta khiếu nại nó chứ sao."
+  },
+  {
+   "who": "hung",
+   "text": "[annoyed] Năm ngoái, khách nợ công ty hai mươi tám tỷ, một mình nó đòi về được hai mươi mốt tỷ. Cô đuổi nó đi, khéo mấy hôm nữa đám con nợ còn mang bằng khen đến tận công ty tặng cô đấy."
+  },
+  {
+   "who": "lan",
+   "text": "[cheerfully] Thế còn bác Bình bảo vệ, suốt ngày ngồi phơi nắng ngoài cổng ấy ạ. Em cũng cho nghỉ luôn rồi."
+  },
+  {
+   "who": "lan",
+   "text": "[proudly] Hơn sáu mươi tuổi, cả ngày chả làm gì mà tháng nào cũng lĩnh hai mươi triệu. Em tuyển được một cậu trẻ khỏe hơn, đẹp trai lắm, có tám triệu một tháng thôi."
+  },
+  {
+   "who": "hung",
+   "text": "[exasperated] Trời ơi, cô có biết cả cái nhà xưởng này là của ai không? Của ông ấy đấy. Ông ấy về hưu, ở nhà buồn quá nên mới sang đây làm bảo vệ cho vui. Còn cả cái nhà xưởng này, ông ấy cho công ty mình dùng miễn phí."
+  },
+  {
+   "who": "lan",
+   "text": "[nervous] À, thảo nào lúc đi bác ấy còn dặn em báo một tiếng với phòng kế toán."
+  },
+  {
+   "who": "hung",
+   "text": "[annoyed] Thì đấy, từ tháng sau người ta bắt đầu thu tiền thuê xưởng chứ còn gì nữa. Tôi bỏ có hai mươi triệu một tháng, thuê được cả cái nhà xưởng, người ta còn khuyến mại thêm một ông bảo vệ. Cô lại đi cắt ông bảo vệ làm cái gì?"
+  },
+  {
+   "who": "lan",
+   "text": "[nervous] Thế… thế anh Tuấn bên bảo trì thì chắc là cho nghỉ được chứ ạ? Lương tháng bảy mươi triệu, mà cả năm ngoái sửa máy có đúng ba lần."
+  },
+  {
+   "who": "hung",
+   "text": "[exasperated] Cô phải cầu cho nó cả năm không phải sửa lần nào ấy. Mấy cái máy nhập khẩu kia, mỗi lần mời chuyên gia nước ngoài sang sửa là mất ba bốn trăm triệu. Dây chuyền mà dừng một ngày, công ty mất cả tỷ bạc. Thằng Tuấn nó sang, loay hoay nửa tiếng là xong."
+  },
+  {
+   "who": "lan",
+   "text": "[hesitant] Thì em thấy ngày thường anh ấy cũng có việc gì làm đâu."
+  },
+  {
+   "who": "hung",
+   "text": "[annoyed] Tôi trả tiền cho nó là để mua bảo hiểm cho cả cái dây chuyền sản xuất này. Thế cô mua bảo hiểm ô tô, cuối năm không đâm phát nào thì cô thấy phí tiền à?"
+  },
+  {
+   "who": "lan",
+   "text": "[whining] Bị khách khiếu nại cũng không được đuổi, lương cao cũng không được đuổi, cả ngày ngồi không cũng không được đuổi. Thế thì em biết đuổi ai bây giờ?"
+  },
+  {
+   "who": "hung",
+   "text": "[serious] Thì cô tìm cho tôi cái đứa nào làm ở công ty lâu năm rồi, lương thì rõ cao, đóng góp thì chẳng được bao nhiêu, suốt ngày chỉ thấy nói nhiều hơn làm ấy."
+  },
+  {
+   "who": "lan",
+   "text": "[innocently] À, thế thì cả công ty mình chỉ có đúng một người thôi sếp ạ."
+  },
+  {
+   "who": "hung",
+   "text": "[curious] Ai?"
+  },
+  {
+   "who": "lan",
+   "text": "[innocently] Thì chính là sếp đấy ạ."
+  },
+  {
+   "who": "hung",
+   "text": "[annoyed] Thôi! Thế cô không tìm được đứa nào không có quan hệ, không có chuyên môn, lại mới vào công ty hay sao?"
+  },
+  {
+   "who": "lan",
+   "text": "[cheerfully] Có chứ ạ. Ngoài sếp ra thì còn có con bé Linh, thực tập sinh mới vào tuần trước ấy. Đến cái Excel còn chẳng biết dùng. Sáng nay em đuổi luôn rồi."
+  },
+  {
+   "who": "hung",
+   "text": "[worried] Hả? Thế lúc đi nó có nói gì không?"
+  },
+  {
+   "who": "lan",
+   "text": "[cheerfully] Nó bảo nó về mách bố. Em còn mắng cho nó một trận cơ. Lớn đầu rồi đi làm mà cứ động tí là về mách bố mách mẹ, tưởng công ty này là của nhà mình chắc."
+  },
+  {
+   "who": "hung",
+   "text": "[panicked] Trời ơi! Sắp là của nhà nó rồi đấy. Bố nó đang chuẩn bị rót một trăm tỷ vào công ty mình. Người ta cho con gái sang đây trước để làm quen với công việc."
+  },
+  {
+   "who": "lan",
+   "text": "[shocked] Hả? Thế sao lại cho nó làm thực tập sinh ạ?"
+  },
+  {
+   "who": "hung",
+   "text": "[deadpan] Nó đến đây thực tập làm sếp mà."
+  }
+ ],
+ "notes": "Rebuild of TikTok ZSt17dMwg (sếp và HR cắt giảm nhân sự). Dialogue kept close to the original; boss = Hùng (Minh Sơn), HR = Lan (Ân). The debt collector originally named Hùng is renamed Nam to avoid clashing with the boss. 'Mẹ' -> 'Trời ơi', 'Vãi' -> 'Hả'. Night office with city window as in the original."
+}
