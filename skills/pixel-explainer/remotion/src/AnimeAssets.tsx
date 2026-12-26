@@ -119,7 +119,7 @@ const HairFront: React.FC<{who: Who}> = ({who}) => {
     <P d="M 232 190 C 214 260 216 340 232 392 C 246 340 250 260 250 204 Z" f={c} w={3.7} />
     <P d={mx('M 232 190 C 214 260 216 340 232 392 C 246 340 250 260 250 204 Z')} f={c} w={3.7} />
     <path d="M 268 96 Q 320 78 372 96 L 368 108 Q 320 92 272 110 Z" fill={hl} />
-    <g transform="translate(384 126) rotate(24)"><rect x={-30} y={-8} width={60} height={16} rx={8} fill="#d8b25a" stroke={OUT} strokeWidth={3} />{[-18, -6, 6, 18].map((x) => <circle key={x} cx={x} cy={0} r={5} fill="#fbf6ec" stroke={OUT} strokeWidth={1.6} />)}</g>
+    <g transform="translate(384 128) rotate(18)"><P d="M 0 0 L -30 -20 L -30 20 Z" f="#f06a96" /><P d="M 0 0 L 30 -20 L 30 20 Z" f="#f06a96" /><circle r={8} fill="#d84f7c" stroke={OUT} strokeWidth={3} /></g>
   </g>);
   if (who === 'lan' || who === 'lanp') return (<g>
     <P d="M 228 214 C 218 118 262 66 320 64 C 380 66 424 118 412 214 L 400 262 C 398 210 390 160 366 128 C 356 160 336 176 310 186 C 324 160 326 136 320 118 C 300 150 276 170 246 180 C 240 204 238 234 242 264 Z" f={c} />
@@ -163,7 +163,7 @@ const FIT: Record<Who, Fit> = {
   binh: {top: '#3f5c8c', topSh: '#314a74', sleeve: '#3f5c8c', sleeveSh: '#314a74', cuff: '#314a74', pants: '#1f2a44', shoe: '#1a1a22'},
   bin: {top: '#e2b04a', topSh: '#c3912e', sleeve: '#e2b04a', sleeveSh: '#c3912e', cuff: '#c3912e', pants: '#3e6aa8', shoe: '#c8464f', shorts: true, shortSleeve: true},
   na: {top: '#f6f3ec', topSh: '#d9d2c4', sleeve: '#f6f3ec', sleeveSh: '#d9d2c4', cuff: '#d9d2c4', pants: '#f6f3ec', shoe: '#c8464f', skirt: '#f6f3ec', shortSleeve: true},
-  lanp: {top: '#d98a9c', topSh: '#bb6c80', sleeve: SKIN, sleeveSh: SKIN_SH, cuff: SKIN_SH, pants: '#d98a9c', shoe: '#d8b59a', skirt: '#d98a9c', shortSleeve: true},
+  lanp: {top: '#f59cbc', topSh: '#de7ea0', sleeve: '#f59cbc', sleeveSh: '#de7ea0', cuff: '#de7ea0', pants: '#f59cbc', shoe: '#e86a92', skirt: '#f59cbc', shortSleeve: true},
   tre: {top: '#3f5c8c', topSh: '#314a74', sleeve: '#3f5c8c', sleeveSh: '#314a74', cuff: '#314a74', pants: '#1f2a44', shoe: '#1a1a22'},
 };
 const TORSO = 'M 204 362 C 232 342 282 336 320 336 C 358 336 408 342 436 362 C 466 374 472 402 468 440 C 462 520 452 580 446 620 C 440 680 438 720 434 752 Q 320 774 206 752 C 202 720 200 680 194 620 C 188 580 178 520 172 440 C 168 402 174 374 204 362 Z';
@@ -202,12 +202,11 @@ const LegsRaw: React.FC<{f: Fit; who: Who}> = ({f, who}) => {
     <P d="M 246 900 Q 276 896 306 900 Q 306 1150 300 1250 Q 296 1370 296 1486 Q 277 1490 258 1486 Q 256 1370 250 1250 Q 242 1150 246 900 Z" f={SKIN} /><P d={mx('M 246 900 Q 276 896 306 900 Q 306 1150 300 1250 Q 296 1370 296 1486 Q 277 1490 258 1486 Q 256 1370 250 1250 Q 242 1150 246 900 Z')} f={SKIN} />
     <path d="M 284 940 L 298 940 L 292 1480 L 286 1480 Z" fill={SKIN_SH} /><path d={mx('M 284 940 L 298 940 L 292 1480 L 286 1480 Z')} fill={SKIN_SH} />
     <P d="M 252 1476 L 300 1476 L 304 1520 L 222 1540 C 210 1540 214 1518 232 1510 Z" f={f.shoe} /><P d={mx('M 252 1476 L 300 1476 L 304 1520 L 222 1540 C 210 1540 214 1518 232 1510 Z')} f={f.shoe} />
-    <L d="M 256 1484 Q 278 1500 300 1484" c="#d8b25a" w={5} /><L d={mx('M 256 1484 Q 278 1500 300 1484')} c="#d8b25a" w={5} />
-    <P d="M 206 700 Q 320 690 434 700 Q 476 840 490 990 Q 320 1018 150 990 Q 164 840 206 700 Z" f={f.skirt} />
-    <path d="M 378 712 Q 436 800 466 990 Q 440 998 414 1002 Q 404 850 378 712 Z" fill={f.topSh} />
-    <path d="M 252 730 Q 226 850 206 980" fill="none" stroke="#f3c4cf" strokeWidth={9} strokeLinecap="round" />
-    <path d="M 284 730 Q 274 860 266 996" fill="none" stroke="#f3c4cf" strokeWidth={4} strokeLinecap="round" opacity={0.7} />
-    {[0, 1, 2].map((i) => <path key={i} d={`M ${300 + i * 34} 740 Q ${304 + i * 40} 870 ${308 + i * 48} 1000`} fill="none" stroke={f.topSh} strokeWidth={3} />)}
+    <L d="M 256 1484 Q 278 1500 300 1484" c="#f6c0d2" w={5} /><L d={mx('M 256 1484 Q 278 1500 300 1484')} c="#f6c0d2" w={5} />
+    <P d="M 206 700 Q 320 690 434 700 Q 486 830 500 958 Q 460 980 420 968 Q 380 990 340 972 Q 300 990 260 972 Q 220 990 180 968 Q 160 976 140 958 Q 154 830 206 700 Z" f={f.skirt} />
+    <path d="M 380 712 Q 440 790 476 962 Q 450 972 420 968 Q 406 840 380 712 Z" fill={f.topSh} />
+    {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${250 + i * 46} 760 Q ${232 + i * 58} 870 ${210 + i * 72} 966`} fill="none" stroke={f.topSh} strokeWidth={3} />)}
+    <path d="M 250 760 Q 236 860 216 950" fill="none" stroke="#ffd0e0" strokeWidth={7} strokeLinecap="round" />
   </g>);
   if (f.skirt && who === 'na') return (<g>
     <P d="M 246 960 Q 276 956 306 960 Q 306 1150 300 1250 Q 296 1370 296 1486 Q 277 1490 258 1486 Q 256 1370 250 1250 Q 242 1150 246 960 Z" f={SKIN} /><P d={mx('M 246 960 Q 276 956 306 960 Q 306 1150 300 1250 Q 296 1370 296 1486 Q 277 1490 258 1486 Q 256 1370 250 1250 Q 242 1150 246 960 Z')} f={SKIN} />
@@ -260,16 +259,14 @@ const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
     <P d="M 362 470 L 412 470 L 412 502 L 362 502 Z" f="#ffffff" w={3.1} /><path d="M 370 480 L 404 480 L 404 492 L 370 492 Z" fill="#3a4a7a" />
   </g>);
   if (who === 'lanp') return (<g>
-    <P d="M 206 362 C 232 342 282 336 320 336 C 358 336 408 342 434 362 C 452 372 460 392 456 412 L 184 412 C 180 392 188 372 206 362 Z" f={SKIN} />
-    <path d="M 214 360 Q 236 376 252 404" fill="none" stroke={SKIN_SH} strokeWidth={4} /><path d="M 426 360 Q 404 376 388 404" fill="none" stroke={SKIN_SH} strokeWidth={4} />
-    <P d="M 190 420 C 188 470 190 520 200 580 C 204 630 206 670 208 706 Q 320 726 432 706 C 434 670 436 630 440 580 C 450 520 452 470 450 420 Q 320 440 190 420 Z" f={f.top} />
-    <path d="M 404 432 C 436 470 440 520 432 580 C 426 640 428 680 426 708 Q 404 714 388 716 C 394 620 400 520 404 432 Z" fill={f.topSh} />
-    <path d="M 236 470 Q 244 560 234 650" fill="none" stroke="#f3c4cf" strokeWidth={7} strokeLinecap="round" />
-    <path d="M 320 460 Q 316 580 320 700" fill="none" stroke={f.topSh} strokeWidth={3} />
-    <P d="M 178 412 Q 212 396 246 414 Q 282 398 320 416 Q 358 398 394 414 Q 428 396 462 412 L 458 446 Q 426 432 394 450 Q 358 434 320 452 Q 282 434 246 450 Q 214 432 182 446 Z" f="#e7a3b2" w={3} />
-    <path d="M 196 430 Q 214 422 232 432 M 260 432 Q 282 424 304 434 M 336 434 Q 358 424 380 432 M 408 432 Q 426 422 444 430" fill="none" stroke={f.topSh} strokeWidth={3} />
-    {[0, 1, 2, 3, 4, 5, 6].map((i) => {const u = (i - 3) / 3; return <circle key={i} cx={320 + u * 40} cy={362 + (1 - u * u) * 16} r={6} fill="#fbf6ec" stroke={OUT} strokeWidth={2} />;})}
-    <P d="M 208 682 Q 320 700 432 682 L 432 700 Q 320 718 208 700 Z" f="#d8b25a" w={2.5} /><rect x={308} y={684} width={24} height={22} rx={4} fill="#f0d27a" stroke={OUT} strokeWidth={2.5} />
+    <P d="M 206 362 C 232 342 282 336 320 336 C 358 336 408 342 434 362 C 462 374 468 402 464 440 C 456 520 444 572 440 610 C 436 650 440 682 432 706 Q 320 726 208 706 C 200 682 204 650 200 610 C 196 572 184 520 176 440 C 172 402 178 374 206 362 Z" f={f.top} />
+    <path d="M 398 372 C 438 380 454 400 452 440 C 446 520 436 572 432 610 C 428 650 432 684 426 708 Q 404 714 384 716 C 388 600 394 480 398 372 Z" fill={f.topSh} />
+    <P d="M 262 338 Q 320 330 378 338 L 380 392 Q 350 370 320 400 Q 290 370 260 392 Z" f={SKIN} w={3} />
+    <path d="M 262 392 Q 290 372 320 402 Q 350 372 380 392" fill="none" stroke="#ffd0e0" strokeWidth={8} strokeLinecap="round" />
+    <circle cx={320} cy={372} r={7} fill="#fff3d6" stroke={OUT} strokeWidth={2} />
+    <path d="M 240 470 Q 250 560 236 640" fill="none" stroke="#ffd0e0" strokeWidth={8} strokeLinecap="round" />
+    <P d="M 210 660 Q 320 680 432 660 L 434 704 Q 320 724 208 704 Z" f="#ffffff" w={3} />
+    <P d="M 320 682 L 270 650 L 272 716 Z" f="#ffffff" w={3} /><P d="M 320 682 L 370 650 L 368 716 Z" f="#ffffff" w={3} /><circle cx={320} cy={682} r={11} fill="#ffd0e0" stroke={OUT} strokeWidth={3} />
   </g>);
   if (who === 'bin') return (<g><P d={TORSO} f={f.top} />{shade}
     <path d="M 278 340 Q 320 384 362 340" fill="none" stroke={f.topSh} strokeWidth={14} /><path d="M 278 340 Q 320 384 362 340" fill="none" stroke={OUT} strokeWidth={3} />
