@@ -85,14 +85,14 @@ const Two: React.FC<{k: number; t: number; d: number; sticker?: string; lt: numb
     const me = spk === who; const bob = Math.round(Math.sin(t * 2.4 + (who === 'lan' ? 0 : 1.7))) * 4;
     const shake = me && e === 'angry' && t < 0.5 ? Math.round(Math.sin(t * 60) * 2) * 4 : 0;
     return <Img src={A(`${who}_${e}_${me && mouth ? 1 : 0}`)} style={{...px, transformOrigin: '50% 100%', filter: me ? 'none' : 'brightness(0.84)',
-      transform: `translate(${dx + shake}px, ${bob}px) scale(${me ? 0.84 : 0.8})`}} />;
+      transform: `translate(${dx + shake}px, ${-80 + bob}px) scale(${me ? 0.66 : 0.63})`}} />;
   };
   const parts = sticker ? sticker.split('|') : [];
-  return (<><Img src={A('office')} style={px} />{bust('lan', lf, -262)}{bust('hung', hf, 262)}<Img src={A('desk')} style={px} />
-    <Tag text="LAN · HR" x={278} y={1500} color="#3fe08f" /><Tag text="SẾP HÙNG" x={802} y={1500} color="#4aa9ff" />
+  return (<><Img src={A('office')} style={px} />{bust('lan', lf, -250)}{bust('hung', hf, 250)}<Img src={A('desk')} style={px} />
+    <Tag text="LAN · HR" x={290} y={1500} color="#3fe08f" /><Tag text="SẾP HÙNG" x={790} y={1500} color="#4aa9ff" />
     {parts.map((s, i) => <Sticker key={i} t={lt - i * 0.5} text={s} x={540} y={470 + i * 110} rot={i % 2 ? 3 : -4} />)}</>);
 };
-const Factory: React.FC<{t: number; who?: string; e?: string}> = ({t, who, e = 'smug'}) => (<><Img src={A('factory')} style={px} />{who && <Bust who={who} e={e} open={false} ty={300} sc={1.15} t={t} />}</>);
+const Factory: React.FC<{t: number; who?: string; e?: string}> = ({t, who, e = 'smug'}) => (<><Img src={A('factory')} style={px} />{who && <Bust who={who} e={e} open={false} ty={60} sc={0.85} t={t} />}</>);
 const Board: React.FC<{t: number; text: string; sub?: string; color?: string}> = ({t, text, sub, color = ORANGE}) => {
   const s = interpolate(t, [0, 0.15, 0.25], [0.4, 1.08, 1], clamp);
   return <div style={{position: 'absolute', left: 0, right: 0, top: 330, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${s})`}}>
@@ -104,17 +104,17 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
   const talk = t < d - 0.25 && Math.floor(t * 8) % 2 === 1; const lt = t - st;
   switch (shot) {
     case 'two': return <Two k={k} t={t} d={d} sticker={sticker} lt={lt} />;
-    case 'HA': return (<><Sunburst t={t} /><Bust who="hung" e="angry" open={talk} ty={450} sc={interpolate(lt, [0, 0.2], [1.55, 1.7], clamp)} t={t * 3} />
+    case 'HA': return (<><Sunburst t={t} /><Bust who="hung" e="angry" open={talk} ty={-40} sc={interpolate(lt, [0, 0.2], [0.9, 0.97], clamp)} t={t * 3} />
       {sticker && <Board t={lt} text={sticker} color={RED} />}</>);
     case 'nam': {const got = interpolate(lt, [0.3, 2], [0, 21], clamp);
       return (<><Img src={A('office')} style={px} /><div style={{position: 'absolute', inset: 0, background: 'rgba(8,10,24,.5)'}} />
-        <Bust who="nam" e="nervous" open={false} ty={300} sc={1.15} t={t} />
+        <Bust who="nam" e="nervous" open={false} ty={60} sc={0.85} t={t} />
         <Paper t={lt} w={520}><div style={{fontSize: 40, fontWeight: 900, color: RED}}>Khiếu nại: 17</div>
           <div style={{fontSize: 34, marginTop: 12}}>Đòi về</div>
           <div style={{height: 40, border: `5px solid ${INK}`, marginTop: 8}}><div style={{height: '100%', width: `${got / 28 * 100}%`, background: GREEN}} /></div>
           <div style={{fontSize: 52, fontWeight: 900, textAlign: 'center', marginTop: 10}}>{Math.round(got)} / 28 tỷ</div></Paper>
-        <Tag text="ANH NAM · THU HỒI CÔNG NỢ" x={540} y={1440} color="#ffd34d" /></>);}
-    case 'award': return (<><Sunburst t={t} a="#d8324a" b="#f0566a" /><Bust who="lan" e="shocked" open={false} ty={450} sc={1.5} t={t} />
+        <Tag text="ANH NAM · THU HỒI CÔNG NỢ" x={540} y={1560} color="#ffd34d" /></>);}
+    case 'award': return (<><Sunburst t={t} a="#d8324a" b="#f0566a" /><Bust who="lan" e="shocked" open={false} ty={-40} sc={0.95} t={t} />
       <Board t={lt} text="Con nợ tặng bằng khen" sub="Trân trọng trao tặng PHÒNG HR" color={ORANGE} /></>);
     case 'old': return (<><Factory t={t} who="binh" e="smug" /><Board t={lt} text="PHƠI NẮNG CẢ NGÀY" sub="BÁC BÌNH · 60+ · 20 TRIỆU" /></>);
     case 'young': return (<><Factory t={t} who="tre" e="smug" /><Board t={lt} text="TIẾT KIỆM 12 TRIỆU" sub="CẬU TRẺ ĐẸP TRAI · 8 TRIỆU" color={GREEN} /></>);
@@ -137,9 +137,9 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; st: 
       <div style={{display: 'flex', gap: 30, alignItems: 'center'}}><Head who="lan" /><div><div style={{fontSize: 60, fontWeight: 900}}>LINH</div><div style={{fontSize: 30}}>Vào tuần trước</div></div></div>
       <div style={{fontSize: 52, fontWeight: 900, marginTop: 24}}>Excel: <span style={{color: RED}}>✗</span></div>
       {lt > (d - st) * 0.7 && <div style={{position: 'absolute', right: 20, top: 20, transform: 'rotate(12deg)', border: `8px solid ${RED}`, color: RED, fontWeight: 900, fontSize: 72, padding: '6px 24px'}}>CHO NGHỈ</div>}</Paper></>);
-    case 'invest': return (<><Sunburst t={t} a="#e8a22a" b="#ffc84a" /><Bust who="hung" e="shocked" open={talk} ty={450} sc={1.5} t={t * 2} />
+    case 'invest': return (<><Sunburst t={t} a="#e8a22a" b="#ffc84a" /><Bust who="hung" e="shocked" open={talk} ty={-40} sc={0.95} t={t * 2} />
       <Board t={lt} text="BỐ LINH RÓT 100 TỶ" color={RED} />
-      <div style={{position: 'absolute', left: 720, top: 700, width: 250, height: 260, background: '#c9935a', border: `10px solid ${INK}`, borderRadius: '40% 40% 48% 48%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: T.sans, fontWeight: 900, fontSize: 56, color: INK}}>100 TỶ</div></>);
+      <div style={{position: 'absolute', left: 760, top: 900, width: 220, height: 230, background: '#c9935a', border: `10px solid ${INK}`, borderRadius: '40% 40% 48% 48%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: T.sans, fontWeight: 900, fontSize: 56, color: INK}}>100 TỶ</div></>);
     default: return <Img src={A('office')} style={px} />;
   }
 };
@@ -162,8 +162,8 @@ export const BossHrClip2: React.FC<ExProps> = (p) => {
   return (
     <AbsoluteFill style={{background: '#050a1c'}}>
       {!inEnd && <Shot k={k} shot={seq[si][1]} sticker={seq[si][2]} t={local} st={seq[si][0] * d} d={d} />}
-      {inEnd && (<><Sunburst t={et} /><Bust who="hung" e="smug" open={false} ty={450} sc={1.7} t={et} />
-        <Txt t={et} at={0.2} y={1320} size={96} color="#ffffff">THỰC TẬP</Txt><Txt t={et} at={0.5} y={1450} size={110} color="#ffe27a">LÀM SẾP!</Txt></>)}
+      {inEnd && (<><Sunburst t={et} /><Bust who="hung" e="smug" open={false} ty={-40} sc={0.97} t={et} />
+        <Txt t={et} at={0.2} y={200} size={96} color="#ffffff">THỰC TẬP</Txt><Txt t={et} at={0.5} y={320} size={110} color="#ffe27a">LÀM SẾP!</Txt></>)}
       <div style={{position: 'absolute', left: 40, top: 60, background: '#e0303f', color: '#fff', border: `6px solid ${INK}`, fontFamily: T.sans, fontWeight: 900, fontSize: 44, padding: '6px 24px', transform: 'rotate(-2deg)'}}>CẮT GIẢM NHÂN SỰ</div>
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 300, background: 'linear-gradient(180deg, rgba(5,10,28,0) 0%, rgba(5,10,28,.9) 35%, rgba(5,10,28,.95) 100%)'}} />
       {!inEnd && <Caption k={k} t={local} d={d} />}
