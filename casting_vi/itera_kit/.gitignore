@@ -48,3 +48,7 @@ public/itera_tools/
 assets/itera_tools/*.mp3
 assets/itera_tools/*.srt
 assets/itera_tools/*.words.json
+public/itera_claude/
+assets/itera_claude/*.mp3
+assets/itera_claude/*.srt
+assets/itera_claude/*.words.json

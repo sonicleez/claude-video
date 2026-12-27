@@ -11,6 +11,7 @@ import {IteraEmotion, ITERAEMOTION_DURATION} from './IteraEmotion';
 import {GetItShort, GETITSHORT_DURATION} from './GetItShort';
 import {IteraGuide, ITERAGUIDE_DURATION} from './IteraGuide';
 import {IteraTools, ITERATOOLS_DURATION} from './IteraTools';
+import {IteraClaude, ITERACLAUDE_DURATION} from './IteraClaude';
 import {IteraIntro, ITERAINTRO_DURATION} from './IteraIntro';
 import {IteraNight, ITERANIGHT_DURATION} from './IteraNight';
 import {LinkWorld, LINKWORLD_DURATION} from './LinkWorld';
@@ -31,6 +32,7 @@ export const RemotionRoot = () => (
     <Composition id="GetItShort" component={GetItShort} durationInFrames={GETITSHORT_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="IteraGuide" component={IteraGuide} durationInFrames={ITERAGUIDE_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="IteraTools" component={IteraTools} durationInFrames={ITERATOOLS_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="IteraClaude" component={IteraClaude} durationInFrames={ITERACLAUDE_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="Short" component={Short as any} durationInFrames={300} fps={FPS} width={W} height={H} defaultProps={SAMPLE as any}
       calculateMetadata={({props}) => ({durationInFrames: shortDuration(props as any)})} />
     <Composition id="Reel" component={Reel as any} durationInFrames={300} fps={FPS} width={W} height={H}

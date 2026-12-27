@@ -1,0 +1,82 @@
+[
+{
+"name": "h0",
+"preset": "podcast_nu",
+"text": "Muốn Claude tự tạo giọng đọc cho bạn? Nối với Itera, chỉ bốn bước thôi."
+},
+{
+"name": "h1",
+"preset": "podcast_nu",
+"text": "Không cần biết lập trình, cũng không cần cài gì thêm."
+},
+{
+"name": "a0",
+"preset": "podcast_nu",
+"text": "Bước một, sao chép địa chỉ. Trong Itera, mở menu, bấm tài liệu ây pi ai."
+},
+{
+"name": "a1",
+"preset": "podcast_nu",
+"text": "Tìm phần kết nối trợ lý ây ai, chọn thẻ Claude, rồi bấm nút sao chép."
+},
+{
+"name": "b0",
+"preset": "podcast_nu",
+"text": "Bước hai, thêm vào Claude. Mở Claude trên trình duyệt, vào trang kết nối."
+},
+{
+"name": "b1",
+"preset": "podcast_nu",
+"text": "Bấm nút thêm, rồi chọn dòng, thêm kết nối tùy chỉnh."
+},
+{
+"name": "b2",
+"preset": "podcast_nu",
+"text": "Dán địa chỉ vừa chép vào, bấm tiếp tục, rồi bấm thêm lần nữa."
+},
+{
+"name": "c0",
+"preset": "podcast_nu",
+"text": "Bước ba, đăng nhập. Bấm kết nối, đăng nhập Itera, rồi bấm cho phép."
+},
+{
+"name": "c1",
+"preset": "podcast_nu",
+"text": "Không cần dán mã khóa nào hết. Muốn ngắt lúc nào cũng được."
+},
+{
+"name": "d0",
+"preset": "podcast_nu",
+"text": "Bước bốn, dùng thử. Mở cuộc trò chuyện, bấm dấu cộng, rồi bật Itera lên."
+},
+{
+"name": "d1",
+"preset": "podcast_nu",
+"text": "Xong thì cứ nhắn như nói chuyện bình thường. Ví dụ nè."
+},
+{
+"name": "e1",
+"preset": "podcast_nu",
+"text": "Claude có xin phép, thì đọc kỹ rồi hãy đồng ý. Mỗi lần tạo giọng, sẽ trừ credit Itera của bạn."
+},
+{
+"name": "e2",
+"preset": "podcast_nu",
+"text": "Còn gói Claude miễn phí, thì chỉ thêm được một kết nối tùy chỉnh thôi nha."
+},
+{
+"name": "z0",
+"preset": "podcast_nu",
+"text": "Vậy là xong rồi đó! Lưu video này lại, rồi làm theo từng bước nha."
+},
+{
+"name": "u1",
+"preset": "minhtri",
+"text": "Claude ơi, đọc giúp mình câu chào khách, giọng nữ vui vẻ nha!"
+},
+{
+"name": "r1",
+"preset": "an_human",
+"text": "[excited] Shop mở cửa rồi! Mời cả nhà ghé chơi nha!"
+}
+]
