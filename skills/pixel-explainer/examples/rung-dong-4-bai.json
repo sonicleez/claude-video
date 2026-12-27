@@ -56,7 +56,7 @@
    }
   },
   "duong": {
-   "name": "An Nhiên (Dương)",
+   "name": "An Nhiên (Trinh)",
    "voice_id": "8PEPqUGgvwN1Fk9KR8jV",
    "provider": "elevenlabs",
    "model_id": "eleven_v3",
@@ -69,7 +69,7 @@
    }
   },
   "oc": {
-   "name": "Vinh (Ốc)",
+   "name": "Vinh (Giang)",
    "voice_id": "pHMSzlSRiVLr5kB4DGOR",
    "provider": "elevenlabs",
    "model_id": "eleven_v3",
@@ -121,11 +121,11 @@
   },
   {
    "who": "narr",
-   "text": "Quay lại với Hùng. Ngày đầu tiên, phòng Hùng có đồng nghiệp mới tên Dương. Tối đó sếp giao một bản trình bày, sáng mai phải nộp."
+   "text": "Quay lại với Hùng. Ngày đầu tiên, phòng Hùng có đồng nghiệp mới tên Trinh. Tối đó sếp giao một bản trình bày, sáng mai phải nộp."
   },
   {
    "who": "narr",
-   "text": "Hùng ngồi sửa tới mười một giờ đêm. Cả phòng về hết, chỉ còn Dương ở lại làm giúp nửa phần số liệu, rồi đặt lên bàn một ly cà phê không đường, vì sáng nay thấy Hùng bỏ lại gói đường."
+   "text": "Hùng ngồi sửa tới mười một giờ đêm. Cả phòng về hết, chỉ còn Trinh ở lại làm giúp nửa phần số liệu, rồi đặt lên bàn một ly cà phê không đường, vì sáng nay thấy Hùng bỏ lại gói đường."
   },
   {
    "who": "duong",
@@ -165,11 +165,11 @@
   },
   {
    "who": "narr",
-   "text": "Ngày thứ bảy, Hùng bắt đầu so sánh. Nhắn gì Dương cũng trả lời sau mười giây, còn Lan thì hai tiếng. Dương khen áo đẹp, Lan bảo cái áo đó ba hôm rồi chưa giặt."
+   "text": "Ngày thứ bảy, Hùng bắt đầu so sánh. Nhắn gì Trinh cũng trả lời sau mười giây, còn Lan thì hai tiếng. Trinh khen áo đẹp, Lan bảo cái áo đó ba hôm rồi chưa giặt."
   },
   {
    "who": "hung",
-   "text": "Dương hiểu tao hơn."
+   "text": "Trinh hiểu tao hơn."
   },
   {
    "who": "oc",
@@ -197,7 +197,7 @@
   },
   {
    "who": "narr",
-   "text": "Ngày mười bốn. Mười một giờ đêm, Dương nhắn: anh ngủ chưa, em buồn quá. Lan đang ngồi ngay bên cạnh. Hùng úp điện thoại xuống, và Lan nhìn theo."
+   "text": "Ngày mười bốn. Mười một giờ đêm, Trinh nhắn: anh ngủ chưa, em buồn quá. Lan đang ngồi ngay bên cạnh. Hùng úp điện thoại xuống, và Lan nhìn theo."
   },
   {
    "who": "lan",
@@ -209,7 +209,7 @@
   },
   {
    "who": "narr",
-   "text": "Câu nói dối đầu tiên sau ba năm. Lan về rồi, Hùng nhắn với Dương tới hai giờ sáng, kể cả chuyện dạo này Lan hay cáu. Chưa nắm tay ai, nhưng cửa sổ đã mở sai hướng."
+   "text": "Câu nói dối đầu tiên sau ba năm. Lan về rồi, Hùng nhắn với Trinh tới hai giờ sáng, kể cả chuyện dạo này Lan hay cáu. Chưa nắm tay ai, nhưng cửa sổ đã mở sai hướng."
   },
   {
    "who": "narr",
@@ -233,7 +233,7 @@
   },
   {
    "who": "narr",
-   "text": "Ngày hai mươi mốt. Hùng định nhắn cho Dương rằng Lan lại cáu, thì nhớ tới câu hỏi của Ốc. Hùng xóa đi, và nhắn cho Lan một câu lâu lắm rồi không hỏi."
+   "text": "Ngày hai mươi mốt. Hùng định nhắn cho Trinh rằng Lan lại cáu, thì nhớ tới câu hỏi của Giang. Hùng xóa đi, và nhắn cho Lan một câu lâu lắm rồi không hỏi."
   },
   {
    "who": "hung",
@@ -249,7 +249,7 @@
   },
   {
    "who": "narr",
-   "text": "Ngày ba mươi, kỷ niệm ba năm. Hùng nhắn cho Dương: từ nay anh chỉ nhắn chuyện công việc. Tối đó Hùng không đặt nhà hàng, chỉ mang hai hộp cháo vào viện, ngồi ghế đá ngoài hành lang, và kể hết."
+   "text": "Ngày ba mươi, kỷ niệm ba năm. Hùng nhắn cho Trinh: từ nay anh chỉ nhắn chuyện công việc. Tối đó Hùng không đặt nhà hàng, chỉ mang hai hộp cháo vào viện, ngồi ghế đá ngoài hành lang, và kể hết."
   },
   {
    "who": "lan",
@@ -280,5 +280,5 @@
    "text": "Còn bạn, lần cuối bạn hỏi người yêu dạo này thế nào, là bao giờ?"
   }
  ],
- "notes": "Rebuild of a TikTok explainer (4 love lessons + a 30-day story). Mít->Hùng, Linh->Lan, Dương, Ốc. Own wording, condensed; no book or author references."
+ "notes": "Rebuild of a TikTok explainer (4 love lessons + a 30-day story). Mít->Hùng, Linh->Lan, Trinh, Giang. Own wording, condensed; no book or author references."
 }
