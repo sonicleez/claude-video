@@ -1,5 +1,5 @@
 """python3 assets/itera_capcut/build.py, from casting_vi/itera_kit after gen.py + prep.py -> public/itera_capcut/*.wav + src/itera_capcut.data.json
-demo = the user's own ITERA voice, cut from the earlier screen recording (public/itera_night/demo.wav). Also needed: public/itera_capcut/gym.mp4 (preview area of the CapCut recording, played forward and back)."""
+demo = the user's own ITERA voice, cut from the earlier screen recording (public/itera_night/demo.wav)."""
 import json, subprocess as sp
 A = "assets/itera_capcut/"
 P = {"h0": [("Quay video xong rồi,", .197, 1.358), ("mà ngại thu âm giọng mình hả?", 1.85, 3.299)],
