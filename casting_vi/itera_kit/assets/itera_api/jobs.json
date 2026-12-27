@@ -1,0 +1,77 @@
+[
+{
+"name": "h0",
+"preset": "podcast_nu",
+"text": "Chỉ vài tấm hình, là có ngay một video kể chuyện. Làm trên áp Claude luôn nha."
+},
+{
+"name": "h1",
+"preset": "podcast_nu",
+"text": "Trước hết, nối Itera với Claude bằng khóa ây pi ai."
+},
+{
+"name": "a0",
+"preset": "podcast_nu",
+"text": "Bước một, lấy khóa. Đăng nhập Itera, mở tài liệu ây pi ai, rồi bấm nút sao chép."
+},
+{
+"name": "a1",
+"preset": "podcast_nu",
+"text": "Khóa này giống chìa khóa nhà. Đừng gửi cho ai, cũng đừng dán vào khung chat."
+},
+{
+"name": "b0",
+"preset": "podcast_nu",
+"text": "Bước hai, cất khóa. Mở Claude Code trên trình duyệt, rồi vào phần sửa môi trường."
+},
+{
+"name": "b1",
+"preset": "podcast_nu",
+"text": "Chọn mục khóa bí mật, bấm thêm, rồi điền y như hình này."
+},
+{
+"name": "c0",
+"preset": "podcast_nu",
+"text": "Bước ba, mở áp Claude, bấm vào thẻ Code, rồi tạo phiên mới."
+},
+{
+"name": "c1",
+"preset": "podcast_nu",
+"text": "Bấm dấu cộng, gửi vài tấm hình, rồi nhắn một câu thôi."
+},
+{
+"name": "e1",
+"preset": "podcast_nu",
+"text": "Đó, có hình, có giọng, thành video rồi!"
+},
+{
+"name": "e2",
+"preset": "podcast_nu",
+"text": "Cách này cần gói Claude trả phí. Mỗi lần tạo giọng, sẽ trừ credit Itera của bạn."
+},
+{
+"name": "z0",
+"preset": "podcast_nu",
+"text": "Lưu video này lại, rồi thử với hình của bạn nha."
+},
+{
+"name": "u1",
+"preset": "minhtri",
+"text": "Dựng ba hình này thành chuyện vui, lồng tiếng Itera giúp mình nha!"
+},
+{
+"name": "s1",
+"preset": "an_human",
+"text": "[mischievously] Tối qua, mình chiên một con cá... thơm nức mũi!"
+},
+{
+"name": "s2",
+"preset": "an_human",
+"text": "[gasps] Vừa quay đi lấy chén... ủa, cá đâu rồi?"
+},
+{
+"name": "s3",
+"preset": "an_human",
+"text": "[suspicious] Còn con mèo hả? Nó ngủ ngoan lắm... [laughs] mà mép dính đầy mỡ!"
+}
+]

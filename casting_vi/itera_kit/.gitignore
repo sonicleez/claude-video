@@ -52,3 +52,7 @@ public/itera_claude/
 assets/itera_claude/*.mp3
 assets/itera_claude/*.srt
 assets/itera_claude/*.words.json
+public/itera_api/
+assets/itera_api/*.mp3
+assets/itera_api/*.srt
+assets/itera_api/*.words.json
