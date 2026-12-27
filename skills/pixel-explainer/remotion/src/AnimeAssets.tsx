@@ -23,6 +23,7 @@ SPRITES.push(['nam', 'nervous', 0], ['nam', 'nervous', 1], ['nam', 'smug', 0], [
 for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'cry'] as Expr[]) SPRITES.push(['bin', e, 0], ['bin', e, 1]);
 SPRITES.push(['lan', 'cry', 0], ['lan', 'cry', 1]);
 for (const w of LK) SPRITES.push([w as Who, 'neutral', 0]);
+SPRITES.push(['lk3', 'neutral', 1], ['nam', 'neutral', 0], ['nam', 'neutral', 1]);
 for (const e of ['neutral', 'angry', 'nervous', 'closed'] as Expr[]) SPRITES.push(['bo', e, 0], ['bo', e, 1]);
 for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'cry'] as Expr[]) SPRITES.push(['lanp', e, 0], ['lanp', e, 1]);
 SPRITES.push(['lanp', 'closed', 0]);

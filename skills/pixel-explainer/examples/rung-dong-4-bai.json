@@ -1,0 +1,284 @@
+{
+ "id": "rung-dong-4-bai",
+ "template": "FourLessons",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref22/build",
+ "voice": {
+  "name": "Hoàng Nhật (podcast nữ)",
+  "voice_id": "5jnkbQPqmyPooaHfN7ng",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v4",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "speed": 1.04
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Hoàng Nhật (podcast nữ)",
+   "voice_id": "5jnkbQPqmyPooaHfN7ng",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "speed": 1.04
+   }
+  },
+  "lan": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "speed": 1.02
+   }
+  },
+  "duong": {
+   "name": "An Nhiên (Dương)",
+   "voice_id": "8PEPqUGgvwN1Fk9KR8jV",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "oc": {
+   "name": "Vinh (Ốc)",
+   "voice_id": "pHMSzlSRiVLr5kB4DGOR",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.04
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Nếu đang có người yêu, rồi bất ngờ gặp một người dịu dàng hơn, hiểu bạn hơn, chiều bạn hơn, bạn có chắc mình không rung động?"
+  },
+  {
+   "who": "narr",
+   "text": "Ai cũng nghĩ, yêu thật lòng thì chắc chắn không. Nhưng trái tim không hứa chắc được như cái miệng."
+  },
+  {
+   "who": "narr",
+   "text": "Hùng yêu Lan ba năm. Còn ba mươi ngày nữa là kỷ niệm, thì Hùng gặp đúng một người như thế."
+  },
+  {
+   "who": "narr",
+   "text": "Bốn bài học từ cuốn Tâm lý học tình yêu. Và cuối video, hãy nghe Lan nói gì khi Hùng thú thật."
+  },
+  {
+   "who": "narr",
+   "text": "Bài một. Bạn đang yêu lại một điều cũ."
+  },
+  {
+   "who": "narr",
+   "text": "Tác giả cuốn sách, chuyên gia tâm lý Vũ Chí Hồng, cho rằng tình yêu là một vòng tuần hoàn. Cách ta yêu hôm nay thường lặp lại cách ta từng gắn bó với bố mẹ hồi nhỏ."
+  },
+  {
+   "who": "narr",
+   "text": "Đứa trẻ phải thật ngoan mới được khen, lớn lên dễ mê người khiến mình phải cố gắng. Đứa trẻ ít được hỏi han, lớn lên chỉ cần một câu ăn gì chưa là mềm lòng."
+  },
+  {
+   "who": "narr",
+   "text": "Nên khi tim đập mạnh vì một người lạ, đừng vội gọi đó là định mệnh. Có khi họ chỉ chạm đúng chỗ bạn đang thiếu."
+  },
+  {
+   "who": "narr",
+   "text": "Việc nhỏ cho hôm nay: viết ra một điều hồi bé bạn rất muốn được nghe."
+  },
+  {
+   "who": "narr",
+   "text": "Quay lại với Hùng. Ngày đầu tiên, phòng Hùng có đồng nghiệp mới tên Dương. Tối đó sếp giao một bản trình bày, sáng mai phải nộp."
+  },
+  {
+   "who": "narr",
+   "text": "Hùng ngồi sửa tới mười một giờ đêm. Cả phòng về hết, chỉ còn Dương ở lại làm giúp nửa phần số liệu, rồi đặt lên bàn một ly cà phê không đường, vì sáng nay thấy Hùng bỏ lại gói đường."
+  },
+  {
+   "who": "duong",
+   "text": "Anh làm kỹ thật đấy."
+  },
+  {
+   "who": "narr",
+   "text": "Hùng đứng hình. Từ bé tới lớn, mang điểm chín về, Hùng chỉ được hỏi sao không phải điểm mười."
+  },
+  {
+   "who": "narr",
+   "text": "Đêm đó, câu khen ấy cứ chạy mãi trong đầu. Còn tin nhắn của Lan hỏi anh về chưa, sáng hôm sau Hùng mới trả lời."
+  },
+  {
+   "who": "narr",
+   "text": "Bài hai. Người mới chưa phải trả tiền điện."
+  },
+  {
+   "who": "narr",
+   "text": "Theo một mô hình tâm lý nổi tiếng, bạn gắn bó tới đâu tùy vào ba thứ: bạn hài lòng bao nhiêu, bạn đã bỏ vào bao nhiêu, và lựa chọn bên ngoài hấp dẫn cỡ nào."
+  },
+  {
+   "who": "narr",
+   "text": "Khi niềm vui giảm, mà bên ngoài lại có người hấp dẫn, sự gắn bó rất dễ lung lay."
+  },
+  {
+   "who": "narr",
+   "text": "Nhưng đem người cũ so với người mới thì không công bằng. Người yêu đã cùng bạn qua lúc ốm, lúc hết tiền, lúc cáu gắt. Người mới thì chưa phải chia với bạn hóa đơn nào."
+  },
+  {
+   "who": "narr",
+   "text": "Bạn đang đem hậu trường của người này, so với đoạn quảng cáo của người kia."
+  },
+  {
+   "who": "narr",
+   "text": "Việc nhỏ cho hôm nay: viết ra ba việc người yêu đã làm cho bạn, mà lâu nay bạn coi là đương nhiên."
+  },
+  {
+   "who": "narr",
+   "text": "Ngày thứ bảy, Hùng bắt đầu so sánh. Nhắn gì Dương cũng trả lời sau mười giây, còn Lan thì hai tiếng. Dương khen áo đẹp, Lan bảo cái áo đó ba hôm rồi chưa giặt."
+  },
+  {
+   "who": "hung",
+   "text": "Dương hiểu tao hơn."
+  },
+  {
+   "who": "oc",
+   "text": "Thế lúc mày mổ ruột thừa, ai ngủ ngoài hành lang hai đêm? Mà trong hai tiếng không trả lời đó, Lan đang làm gì?"
+  },
+  {
+   "who": "narr",
+   "text": "Hùng không biết. Lâu rồi Hùng không hỏi."
+  },
+  {
+   "who": "narr",
+   "text": "Bài ba. Rung động khác với bước qua."
+  },
+  {
+   "who": "narr",
+   "text": "Có một hình ảnh rất dễ nhớ: cửa sổ và bức tường. Một mối quan hệ an toàn mở cửa sổ giữa hai người yêu nhau, và xây tường với người ngoài."
+  },
+  {
+   "who": "narr",
+   "text": "Nguy hiểm bắt đầu khi bạn mở cửa sổ cho người ngoài, rồi xây tường với người yêu. Bạn kể với người ấy những chuyện người yêu không được nghe. Bạn bắt đầu úp điện thoại xuống bàn."
+  },
+  {
+   "who": "narr",
+   "text": "Cảm xúc tự đến, nhưng úp điện thoại là do tay bạn. Thử tự hỏi: tin nhắn này, mình có dám để người yêu đọc không?"
+  },
+  {
+   "who": "narr",
+   "text": "Ngày mười bốn. Mười một giờ đêm, Dương nhắn: anh ngủ chưa, em buồn quá. Lan đang ngồi ngay bên cạnh. Hùng úp điện thoại xuống, và Lan nhìn theo."
+  },
+  {
+   "who": "lan",
+   "text": "Ai thế anh?"
+  },
+  {
+   "who": "hung",
+   "text": "Nhóm công ty ấy mà."
+  },
+  {
+   "who": "narr",
+   "text": "Câu nói dối đầu tiên sau ba năm. Lan về rồi, Hùng nhắn với Dương tới hai giờ sáng, kể cả chuyện dạo này Lan hay cáu. Chưa nắm tay ai, nhưng cửa sổ đã mở sai hướng."
+  },
+  {
+   "who": "narr",
+   "text": "Bài bốn. Đừng chỉ tìm đúng người."
+  },
+  {
+   "who": "narr",
+   "text": "Cuốn sách cho rằng, nếu chỗ thiếu trong lòng còn nguyên, đổi người thì một thời gian sau nó lại lên tiếng. Người mới cho cảm giác mãnh liệt, người cũ cho sự an toàn."
+  },
+  {
+   "who": "narr",
+   "text": "Nhưng mãnh liệt đâu chỉ có ở người mới. Những cặp đôi cùng làm việc mới lạ thường hài lòng về nhau hơn. Cái bạn chán, nhiều khi là những buổi tối giống hệt nhau."
+  },
+  {
+   "who": "narr",
+   "text": "Còn nếu bạn bị coi thường, bị kiểm soát, bị làm đau, thì đó là chuyện khác. Bạn có quyền rời đi, giữ an toàn cho mình trước, và tìm người tin cậy giúp bạn."
+  },
+  {
+   "who": "narr",
+   "text": "Việc nhỏ cho hôm nay: rủ người yêu làm một việc mà cả hai chưa làm bao giờ."
+  },
+  {
+   "who": "narr",
+   "text": "Ngày hai mươi mốt. Hùng định nhắn cho Dương rằng Lan lại cáu, thì nhớ tới câu hỏi của Ốc. Hùng xóa đi, và nhắn cho Lan một câu lâu lắm rồi không hỏi."
+  },
+  {
+   "who": "hung",
+   "text": "Dạo này em sao thế?"
+  },
+  {
+   "who": "narr",
+   "text": "Lan nhìn màn hình rất lâu. Thì ra hai tháng nay mẹ Lan nằm viện, tối nào Lan cũng vào chăm. Hai tiếng không trả lời, là lúc Lan đang đút cháo cho mẹ. Lan từng kể, hôm đó Hùng chỉ ừ một tiếng."
+  },
+  {
+   "who": "narr",
+   "text": "Hóa ra, người vắng mặt trước, không phải Lan."
+  },
+  {
+   "who": "narr",
+   "text": "Ngày ba mươi, kỷ niệm ba năm. Hùng nhắn cho Dương: từ nay anh chỉ nhắn chuyện công việc. Tối đó Hùng không đặt nhà hàng, chỉ mang hai hộp cháo vào viện, ngồi ghế đá ngoài hành lang, và kể hết."
+  },
+  {
+   "who": "lan",
+   "text": "Em biết từ hôm anh úp điện thoại. Em hỏi rồi, anh bảo nhóm công ty, nên em chờ anh tự nói."
+  },
+  {
+   "who": "lan",
+   "text": "Em không bắt anh hứa sẽ không bao giờ rung động. Ở viện, em cũng từng mềm lòng trước một người hỏi em ăn gì chưa. Em cảm ơn người ta, rồi ra ngoài nhắn cho anh. Hôm đó, anh không trả lời."
+  },
+  {
+   "who": "lan",
+   "text": "Em không sợ anh rung động. Em chỉ sợ anh rung động rồi giấu, còn về nhà thì thấy em đáng chán."
+  },
+  {
+   "who": "narr",
+   "text": "Hùng cúi mặt rất lâu. Lan chưa nói tha thứ, chỉ bảo: tối mai anh trực thay em, em muốn ngủ một giấc. Tối hôm sau, chưa tới sáu giờ, Hùng đã đứng trước cửa phòng bệnh."
+  },
+  {
+   "who": "narr",
+   "text": "Không ai dám chắc mình không bao giờ rung động. Nhưng mở cửa sổ cho ai, là bạn chọn."
+  },
+  {
+   "who": "narr",
+   "text": "Tóm lại bốn bài. Một, hiểu chỗ mình đang thiếu. Hai, đừng so hậu trường với quảng cáo. Ba, rung động chưa phải là bước qua. Bốn, đừng chỉ tìm đúng người, hãy tập làm người yêu đúng."
+  },
+  {
+   "who": "narr",
+   "text": "Còn bạn, lần cuối bạn hỏi người yêu dạo này thế nào, là bao giờ?"
+  }
+ ],
+ "notes": "Rebuild of a TikTok explainer (4 lessons from the book 'Tâm lý học tình yêu' + a 30-day story). Mít->Hùng, Linh->Lan, Dương, Ốc. Own wording, condensed."
+}
