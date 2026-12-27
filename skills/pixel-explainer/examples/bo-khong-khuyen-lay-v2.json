@@ -1,0 +1,159 @@
+{
+ "id": "bo-khong-khuyen-lay-v2",
+ "template": "FatherSays2",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref21/build",
+ "voice": {
+  "name": "Ân (Lan kể)",
+  "voice_id": "zIusdI28yOZPwIBus0aI",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 1.04
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Ân (Lan kể)",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.04
+   }
+  },
+  "bo": {
+   "name": "Hùng Phạm (bố Lan)",
+   "voice_id": "M1eOJnaNVAbMVhDoXfRb",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "style": 0.2,
+    "speed": 0.94
+   },
+   "pitch": 0.96
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.4,
+    "speed": 1.02
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Bố mình chỉ gặp người yêu mình đúng một lần, rồi nói một câu làm mình mất ngủ cả đêm."
+  },
+  {
+   "who": "bo",
+   "text": "Con yêu thì bố không cấm. Nhưng lấy thì bố không khuyên."
+  },
+  {
+   "who": "narr",
+   "text": "Mình hai mươi bảy, anh Hùng ba mươi, yêu nhau gần hai năm. Anh không rượu chè, không cờ bạc, nói năng lịch sự."
+  },
+  {
+   "who": "narr",
+   "text": "Hôm ra mắt, anh mang quà, phụ dọn cơm, mẹ mình cười suốt. Mình nghĩ, vậy là qua vòng này rồi."
+  },
+  {
+   "who": "narr",
+   "text": "Vậy mà tối hôm sau, bố gọi mình ngồi xuống."
+  },
+  {
+   "who": "bo",
+   "text": "Cậu ấy không xấu. Vấn đề là cách cậu ấy nói về cuộc sống sau khi cưới."
+  },
+  {
+   "who": "narr",
+   "text": "Hôm đó bố hỏi, cưới xong hai đứa ở đâu. Anh trả lời rất tự nhiên."
+  },
+  {
+   "who": "hung",
+   "text": "Nhà cháu có sẵn bốn tầng, ở cùng bố mẹ ạ. Có con thì mẹ cháu chăm, vợ cháu đi làm về phụ mẹ cơm nước là được."
+  },
+  {
+   "who": "bo",
+   "text": "Vợ đi làm về thì phụ cơm nước. Vậy còn cậu ấy, đứng ở đâu trong câu chuyện đó?"
+  },
+  {
+   "who": "narr",
+   "text": "Mình khựng lại. Anh là con trai duy nhất. Cơm mẹ để phần, quần áo mẹ giặt, phòng mẹ dọn."
+  },
+  {
+   "who": "narr",
+   "text": "Có lần mình đùa, cưới xong bắt anh học nấu cơm. Mẹ anh cười, bảo đàn ông lo việc lớn, mấy việc này phụ nữ làm nhanh hơn."
+  },
+  {
+   "who": "bo",
+   "text": "Ba mươi tuổi vẫn mặc định mẹ lo cho mình, thì sau này rất dễ chuyển sự mặc định đó sang vợ."
+  },
+  {
+   "who": "narr",
+   "text": "Rồi đến chuyện con cái."
+  },
+  {
+   "who": "hung",
+   "text": "Chắc hai đứa. Cố có một thằng con trai cho ông bà vui."
+  },
+  {
+   "who": "narr",
+   "text": "Mình hỏi, nếu cả hai đều là con gái thì sao?"
+  },
+  {
+   "who": "hung",
+   "text": "Thì tính tiếp. Nhà anh có mỗi mình anh mà."
+  },
+  {
+   "who": "bo",
+   "text": "Bây giờ nói vui. Nhưng đến lúc con sinh hai đứa con gái rồi, chưa chắc còn vui đâu."
+  },
+  {
+   "who": "bo",
+   "text": "Bố không nói cậu ấy là người xấu. Cậu ấy có thể là một người yêu tốt, nhưng chưa chắc là người chồng hợp với con."
+  },
+  {
+   "who": "narr",
+   "text": "Từ nhỏ mình khá tự do, bố mẹ chưa bao giờ bắt con gái phải phục vụ chồng. Mình không muốn vừa đi làm, vừa chăm con, vừa mặc định phụ mẹ chồng, trong khi chồng nghĩ chỉ cần kiếm tiền là đủ."
+  },
+  {
+   "who": "narr",
+   "text": "Mình đem chuyện này hỏi anh. Anh bảo."
+  },
+  {
+   "who": "hung",
+   "text": "Em nghĩ xa quá. Nhà anh trước giờ vẫn sống vậy mà vui. Em về rồi từ từ sẽ quen."
+  },
+  {
+   "who": "narr",
+   "text": "Chính câu đó làm mình cấn nhất. Tại sao người phải quen lại chỉ là mình, mà không phải cả hai cùng xây một nếp sống mới?"
+  },
+  {
+   "who": "narr",
+   "text": "Mình vẫn yêu anh. Nhưng điều đáng sợ trong hôn nhân, là những khác biệt mình tưởng sẽ thay đổi, rồi mãi không thay đổi."
+  },
+  {
+   "who": "narr",
+   "text": "Theo bạn, bố mình đang quá khắt khe, hay người từng trải nhìn ra điều mà lúc đang yêu mình dễ bỏ qua?"
+  }
+ ],
+ "notes": "Rebuild of a TikTok story (father: love ok, marriage not advised) with Lan as the daughter-narrator, Hùng as the boyfriend and a new father character. Own wording; open ending poll."
+}

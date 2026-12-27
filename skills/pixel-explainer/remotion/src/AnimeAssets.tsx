@@ -28,7 +28,7 @@ for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'cry'] as Expr[]) SPR
 SPRITES.push(['lanp', 'closed', 0]);
 SPRITES.push(['na', 'angry', 0], ['na', 'angry', 1], ['na', 'cry', 0], ['na', 'cry', 1], ['na', 'shocked', 0], ['na', 'neutral', 0]);
 export const spriteName = (s: [Who, Expr, number]) => `${s[0]}_${s[1]}_${s[2]}`;
-export const BGS = ['office', 'desk', 'factory', 'machines_run', 'machines_stop', 'road', 'car', 'rays_red', 'rays_gold', 'rays_purple', 'party', 'home', 'dinner'] as const;
+export const BGS = ['office', 'desk', 'factory', 'machines_run', 'machines_stop', 'road', 'car', 'rays_red', 'rays_gold', 'rays_purple', 'party', 'home', 'dinner', 'peach'] as const;
 
 const HAIR: Record<Who, [string, string]> = {hung: ['#231c29', '#4a405c'], lan: ['#3a2726', '#6e4b45'], nam: ['#4d3427', '#7a5644'], binh: ['#b9b9c2', '#e2e2e8'], tre: ['#231c29', '#4a405c'], bin: ['#231c29', '#4a405c'], na: ['#4a2e26', '#7a5244'], lanp: ['#6a4232', '#9a6a52'],
   lk1: ['#2a1e22', '#5a4448'], lk2: ['#4a2e22', '#80563e'], lk3: ['#5a3a2a', '#94684c'], lk4: ['#1e1820', '#4a4050'], lk5: ['#3a2a22', '#6e5244'], lk6: ['#2a2230', '#6a5a80'], bo: ['#a8a8b2', '#d8d8e0']};
@@ -567,6 +567,26 @@ const Rays: React.FC<{a: string; b: string}> = ({a, b}) => (<g>
 </g>);
 
 
+const Peach: React.FC = () => (<g>
+  <defs><linearGradient id="pw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f6d2b4" /><stop offset="1" stopColor="#ecb994" /></linearGradient>
+    <linearGradient id="pf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#a8584a" /><stop offset="1" stopColor="#6e3430" /></linearGradient></defs>
+  <rect width={1080} height={1300} fill="url(#pw)" /><ellipse cx={540} cy={420} rx={520} ry={420} fill="#fde6cc" opacity={0.55} />
+  <rect x={0} y={1240} width={1080} height={70} fill="#d8a07c" /><rect x={0} y={1236} width={1080} height={8} fill="#b8805e" />
+  <rect x={0} y={1300} width={1080} height={620} fill="url(#pf)" />
+  {Array.from({length: 9}).map((_, i) => <line key={i} x1={540} y1={1300} x2={-1200 + i * 435} y2={1920} stroke="#5e2c28" strokeWidth={3} opacity={0.55} />)}
+  {[1330, 1380, 1450, 1540, 1660, 1820].map((y) => <line key={y} x1={0} y1={y} x2={1080} y2={y} stroke="#5e2c28" strokeWidth={3} opacity={0.55} />)}
+  <line x1={540} y1={0} x2={540} y2={170} stroke="#5a3a2c" strokeWidth={5} />
+  <path d="M 470 230 Q 540 150 610 230 Z" fill="#e2604a" stroke="#33232d" strokeWidth={5} /><ellipse cx={540} cy={234} rx={36} ry={10} fill="#ffe9a8" />
+  <path d="M 440 240 L 640 240 L 760 560 L 320 560 Z" fill="#fff1c8" opacity={0.18} />
+  <rect x={100} y={300} width={250} height={300} rx={6} fill="#1e2446" stroke="#5a3a2c" strokeWidth={12} />
+  {Array.from({length: 12}).map((_, i) => <rect key={i} x={112 + rnd(i + 31) * 226} y={312 + rnd(i + 51) * 140} width={4} height={4} fill="#d8dcf0" />)}
+  <circle cx={290} cy={360} r={22} fill="#e6e2cc" /><circle cx={300} cy={354} r={19} fill="#1e2446" />
+  {[0, 1, 2].map((i) => <g key={i}><rect x={112 + i * 78} y={600 - 80 - rnd(i + 2) * 90} width={70} height={160} fill={i % 2 ? '#262d55' : '#2e3762'} />{[0, 1, 2].map((r) => <rect key={r} x={124 + i * 78} y={600 - 64 - rnd(i + 2) * 90 + r * 36} width={14} height={16} fill="#e9c272" />)}</g>)}
+  <rect x={219} y={300} width={12} height={300} fill="#5a3a2c" /><rect x={100} y={444} width={250} height={12} fill="#5a3a2c" />
+  <rect x={800} y={330} width={150} height={120} rx={6} fill="#f6efe2" stroke="#5a3a2c" strokeWidth={10} />
+  <path d="M 830 420 L 860 380 L 880 400 L 900 370 L 924 420 Z" fill="#8fae9a" stroke="#33232d" strokeWidth={3} /><circle cx={908} cy={356} r={9} fill="#e2b04a" />
+  <rect x={0} y={0} width={1080} height={1920} fill="#2a1e3a" opacity={0.06} />
+</g>);
 const Home: React.FC<{table?: boolean}> = ({table}) => (<g>
   <rect width={1080} height={1920} fill="#d9c2a0" />{Array.from({length: 9}).map((_, i) => <rect key={i} x={i * 130 + 40} y={0} width={4} height={1420} fill="#cbb18c" />)}
   <ellipse cx={420} cy={600} rx={560} ry={620} fill="#f0d8a8" opacity={0.35} />
@@ -632,6 +652,6 @@ export const AnimeBg: React.FC = () => {
   return (<AbsoluteFill><svg width={720} height={1280} viewBox="0 0 1080 1920">
     {n === 'office' && <Office />}{n === 'desk' && <Desk />}{n === 'factory' && <Factory />}
     {n === 'machines_run' && <Machines stop={false} />}{n === 'machines_stop' && <Machines stop />}{n === 'road' && <Road />}{n === 'car' && <Car />}
-    {n === 'rays_red' && <Rays a="#8a3a45" b="#a24c57" />}{n === 'rays_gold' && <Rays a="#9a7038" b="#b48648" />}{n === 'rays_purple' && <Rays a="#44427a" b="#5a5794" />}{n === 'party' && <Party />}{n === 'home' && <Home />}{n === 'dinner' && <Home table />}
+    {n === 'rays_red' && <Rays a="#8a3a45" b="#a24c57" />}{n === 'rays_gold' && <Rays a="#9a7038" b="#b48648" />}{n === 'rays_purple' && <Rays a="#44427a" b="#5a5794" />}{n === 'party' && <Party />}{n === 'home' && <Home />}{n === 'dinner' && <Home table />}{n === 'peach' && <Peach />}
   </svg></AbsoluteFill>);
 };

@@ -9,4 +9,4 @@ for(const e of ['neutral','angry','nervous','closed'])s.push(`bo_${e}_0`,`bo_${e
 for(const e of ['neutral','angry','shocked','nervous','cry'])s.push(`lanp_${e}_0`,`lanp_${e}_1`);
 s.push('lanp_closed_0');
 s.push('na_angry_0','na_angry_1','na_cry_0','na_cry_1','na_shocked_0','na_neutral_0');
-console.log(JSON.stringify({sprites:s,bgs:['office','desk','factory','machines_run','machines_stop','road','car','rays_red','rays_gold','rays_purple','party','home','dinner']}));
+console.log(JSON.stringify({sprites:s,bgs:['office','desk','factory','machines_run','machines_stop','road','car','rays_red','rays_gold','rays_purple','party','home','dinner','peach']}));
