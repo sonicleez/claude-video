@@ -1,12 +1,12 @@
 /** Short guide: connect ITERA to the Claude app with an API key, then turn three pictures into a narrated story.
- *  The key is pasted into the chat of a Code session; Claude then asks to reach the ITERA host. ITERA + phone screens are real; the chat is a drawing. */
+ *  The key is pasted into the chat of a Code session; the session's network must allow the ITERA host. ITERA + phone screens are real; the chat is a drawing. */
 import React from 'react';
 import {AbsoluteFill, Audio, Easing, interpolate, staticFile} from 'remotion';
 import {FPS, T, sec} from './brand';
 import {Data, timeline} from './timeline';
 import {Sfx, cl, ease, pop, useT} from './LinkWorld';
 import {Head, List, Scene, Shot, YEL} from './IteraGuide';
-import {At, Big, Btn, Tap, Taps, Win, typed} from './IteraClaude';
+import {At, Big, Tap, Taps, Win, typed} from './IteraClaude';
 import raw from './itera_api.data.json';
 
 const D = raw as unknown as Data; const {order, start: S, at, total} = timeline(D, 0.6, 1.7);
@@ -31,16 +31,16 @@ const Nap = () => { const t = useT(); const b = 1 + 0.025 * Math.sin(t * 3); ret
   <g transform="translate(262 352)" stroke="#fff" strokeWidth={7} strokeLinecap="round"><path d="M0 0 H70 M16 -14 V14 M34 -12 V12 M52 -9 V9 M70 0 l16 -13 v26 Z" fill="none" /></g>{[0, 1, 2].map((i) => { const k = (t * 0.6 + i / 3) % 1; return <text key={i} x={210 + k * 60} y={130 - k * 70} fontSize={34 + k * 30} fontWeight={800} fill="#fff" opacity={1 - k}>Z</text>; })}</>; };
 const PICS = [<Pan fish />, <Pan />, <Nap />];
 const Pic: React.FC<{i: number; w: number; r?: number}> = ({i, w, r = 28}) => <svg width={w} height={w} viewBox="0 0 400 400" style={{borderRadius: r, display: 'block', fontFamily: T.sans}}>{PICS[i]}</svg>;
-const TAPS: Tap[] = [{q: [728, 698, 112, 112], at: at('b1', 'bấm gửi'), until: S.b2 - 0.2}, {q: [70, 560, 760, 130], at: at('b2', 'đồng ý'), until: at('b2', 'rồi xài') - 0.1}];
-const Draws = () => { const t = useT(); const paste = t > at('b1', 'dán vào') + 0.2, ok = at('b2', 'rồi xài') - 0.05; return <>
+const TAPS: Tap[] = [{q: [728, 698, 112, 112], at: at('b1', 'bấm gửi'), until: S.b2 - 0.2}];
+const Draws = () => { const t = useT(); const paste = t > at('b1', 'dán vào') + 0.2; return <>
   <Win a={S.a1 - 0.15} b={S.b0 - 0.2}><Big y={130} a={S.a1} e="🔑" t1="Như chìa khóa nhà" t2="Lộ API là mất credit" /><Big y={450} a={at('a1', 'đừng gửi')} e="🙅" t1="Đừng gửi cho ai" t2="Kể cả khi quay màn hình" /></Win>
   <Win a={S.b0 - 0.2} b={S.c0 - 0.2}><Big y={130} a={at('b0', 'dán api')} e="📲" t1="Dán thẳng vào app" t2="Không cần vào cài đặt" /><Big y={450} a={at('b0', 'dán xong')} e="⚡" t1="Dán xong dùng ngay" t2="Nhắn như trò chuyện" /></Win>
   <Win a={S.b1 - 0.15} b={S.b2 - 0.15}><At q={[40, 50, 820, 780]} s={{borderRadius: 48, background: '#fff', border: '4px solid #D9D4C7'}} />
     <At q={[80, 90, 740, 580]} s={{fontSize: 56, fontWeight: 700, letterSpacing: -1.6, lineHeight: 1.3}}>{typed('Đây là API ITERA của mình, trang api.itera102.space, header xi-api-key:', t, at('b1', 'đây là'), 1.9)}{paste && <div style={{marginTop: 24, padding: '12px 30px 18px', borderRadius: 28, background: YEL, transform: `scale(${pop(t, at('b1', 'dán vào') + 0.2, 10)})`}}>••••••••••••••••</div>}</At>
     <At q={[728, 698, 112, 112]} s={{borderRadius: 56, background: paste ? ORG : '#DDD8CB', color: '#fff', display: 'grid', placeItems: 'center', paddingBottom: 8, fontSize: 70, fontWeight: 800}}>↑</At></Win>
   <Win a={S.b2 - 0.15} b={S.c9 - 0.2}><At q={[40, 50, 820, 780]} s={{borderRadius: 48, background: '#fff', border: `5px solid ${ORG}`}} />
-    <At q={[0, 100, 900, 130]} s={{textAlign: 'center', fontSize: 110, lineHeight: 1}}>{t > ok ? '✅' : '✋'}</At><At q={[50, 260, 800, 200]} s={{textAlign: 'center', fontSize: 62, fontWeight: 800, letterSpacing: -2.2, lineHeight: 1.2}}>{t > ok ? 'Dùng được rồi!' : <>Cho Claude truy cập<br />api.itera102.space?</>}</At>
-    {t < ok ? <Btn q={[70, 560, 760, 130]} en="Đồng ý" c={ORG} /> : <At q={[70, 440, 760, 260]} s={{textAlign: 'center', fontSize: 50, fontWeight: 600, color: GREY, lineHeight: 1.35}}>Đừng chia sẻ đoạn chat này.<br />Lỡ lộ API thì đổi API mới.</At>}</Win>
+    <At q={[0, 100, 900, 130]} s={{textAlign: 'center', fontSize: 110, lineHeight: 1}}>✅</At><At q={[50, 260, 800, 200]} s={{textAlign: 'center', fontSize: 62, fontWeight: 800, letterSpacing: -2.2, lineHeight: 1.2}}>Dùng được rồi!</At>
+    <At q={[70, 440, 760, 260]} s={{textAlign: 'center', fontSize: 50, fontWeight: 600, color: GREY, lineHeight: 1.35}}>Đừng chia sẻ đoạn chat này.<br />Lỡ lộ API thì đổi API mới.</At></Win>
   <Win a={S.u1 - 0.2} b={PLAY - 0.15}><At q={[40, 50, 820, 262]} s={{display: 'flex', gap: 17}}>{[0, 1, 2].map((i) => <div key={i} style={{transform: `scale(${pop(t, S.u1 - 0.1 + i * 0.14, 10)})`}}><Pic i={i} w={262} /></div>)}</At>
     <At q={[90, 350, 770, 230]} s={{borderRadius: 44, background: '#E4EEFA', padding: '22px 36px', fontSize: 56, fontWeight: 700, letterSpacing: -1.5, lineHeight: 1.2}}>{D.u1.words.map((w, i) => <span key={i} style={{color: t >= S.u1 + w.s ? INK : '#A3B2C4'}}>{w.t} </span>)}</At>
     {t > S.s1 - 0.4 && <At q={[40, 630, 820, 200]} s={{fontSize: 46, fontWeight: 600, color: GREY, lineHeight: 1.35}}><span style={{color: ORG, fontWeight: 800}}>Claude</span> đang lồng tiếng và dựng video{'.'.repeat(1 + Math.floor(t * 4) % 3)}<br /><span style={{fontSize: 38}}>⏩ Đoạn chờ đã tua nhanh</span></At>}</Win>
