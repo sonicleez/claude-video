@@ -9,7 +9,9 @@ import {AbsoluteFill, useCurrentFrame} from 'remotion';
 const OUT = '#33232d', SKIN = '#f6d4ba', SKIN_SH = '#e3ab8f', SKIN_HL = '#fde6d4', BLUSH = '#f19a9a', WHITE = '#fbfaf7';
 const SW = 5;
 
-type Who = 'hung' | 'lan' | 'nam' | 'binh' | 'tre' | 'bin' | 'na' | 'lanp';
+type Who = 'hung' | 'lan' | 'nam' | 'binh' | 'tre' | 'bin' | 'na' | 'lanp' | 'lk1' | 'lk2' | 'lk3' | 'lk4' | 'lk5' | 'lk6';
+const LK = ['lk1', 'lk2', 'lk3', 'lk4', 'lk5', 'lk6'];
+const isLan = (w: string) => w === 'lan' || w === 'lanp' || LK.includes(w);
 type Expr = 'neutral' | 'angry' | 'shocked' | 'nervous' | 'smug' | 'closed' | 'cry';
 
 export const SPRITES: [Who, Expr, 0 | 1][] = [];
@@ -20,14 +22,16 @@ SPRITES.push(['nam', 'nervous', 0], ['nam', 'nervous', 1], ['nam', 'smug', 0], [
   ['tre', 'smug', 0], ['tre', 'smug', 1], ['tre', 'neutral', 0]);
 for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'cry'] as Expr[]) SPRITES.push(['bin', e, 0], ['bin', e, 1]);
 SPRITES.push(['lan', 'cry', 0], ['lan', 'cry', 1]);
+for (const w of LK) SPRITES.push([w as Who, 'neutral', 0]);
 for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'cry'] as Expr[]) SPRITES.push(['lanp', e, 0], ['lanp', e, 1]);
 SPRITES.push(['lanp', 'closed', 0]);
 SPRITES.push(['na', 'angry', 0], ['na', 'angry', 1], ['na', 'cry', 0], ['na', 'cry', 1], ['na', 'shocked', 0], ['na', 'neutral', 0]);
 export const spriteName = (s: [Who, Expr, number]) => `${s[0]}_${s[1]}_${s[2]}`;
 export const BGS = ['office', 'desk', 'factory', 'machines_run', 'machines_stop', 'road', 'car', 'rays_red', 'rays_gold', 'rays_purple', 'party'] as const;
 
-const HAIR: Record<Who, [string, string]> = {hung: ['#231c29', '#4a405c'], lan: ['#3a2726', '#6e4b45'], nam: ['#4d3427', '#7a5644'], binh: ['#b9b9c2', '#e2e2e8'], tre: ['#231c29', '#4a405c'], bin: ['#231c29', '#4a405c'], na: ['#4a2e26', '#7a5244'], lanp: ['#3a2726', '#6e4b45']};
-const IRIS: Record<Who, [string, string]> = {hung: ['#3a2c26', '#7a5a44'], lan: ['#5a2c2c', '#b0644e'], nam: ['#3a3026', '#7a6444'], binh: ['#3a3026', '#7a6444'], tre: ['#26303a', '#4a6a8a'], bin: ['#3a2c26', '#7a5a44'], na: ['#4a2c3a', '#a0608a'], lanp: ['#5a2c2c', '#b0644e']};
+const HAIR: Record<Who, [string, string]> = {hung: ['#231c29', '#4a405c'], lan: ['#3a2726', '#6e4b45'], nam: ['#4d3427', '#7a5644'], binh: ['#b9b9c2', '#e2e2e8'], tre: ['#231c29', '#4a405c'], bin: ['#231c29', '#4a405c'], na: ['#4a2e26', '#7a5244'], lanp: ['#3a2726', '#6e4b45'],
+  lk1: ['#2a1e22', '#5a4448'], lk2: ['#4a2e22', '#80563e'], lk3: ['#5a3a2a', '#94684c'], lk4: ['#1e1820', '#4a4050'], lk5: ['#3a2a22', '#6e5244'], lk6: ['#2a2230', '#6a5a80']};
+const IRIS: Record<Who, [string, string]> = {hung: ['#3a2c26', '#7a5a44'], lan: ['#5a2c2c', '#b0644e'], nam: ['#3a3026', '#7a6444'], binh: ['#3a3026', '#7a6444'], tre: ['#26303a', '#4a6a8a'], bin: ['#3a2c26', '#7a5a44'], na: ['#4a2c3a', '#a0608a'], lanp: ['#5a2c2c', '#b0644e'], lk1: ['#5a2c2c', '#b0644e'], lk2: ['#5a2c2c', '#b0644e'], lk3: ['#5a2c2c', '#b0644e'], lk4: ['#5a2c2c', '#b0644e'], lk5: ['#5a2c2c', '#b0644e'], lk6: ['#5a2c2c', '#b0644e']};
 
 const P: React.FC<{d: string; f: string; s?: boolean; w?: number; o?: number}> = ({d, f, s = true, w = SW, o}) =>
   <path d={d} fill={f} stroke={s ? OUT : 'none'} strokeWidth={w} strokeLinejoin="round" opacity={o} />;
@@ -62,7 +66,7 @@ const Eye: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
       : e === 'smug' ? <L d={`M ${cx - 34} ${cy - 6} Q ${cx} ${cy - 12} ${cx + 34} ${cy - 6}`} w={5.6} />
       : <L d={side < 0 ? `M ${cx - 34} ${cy + 2} C ${cx - 28} ${cy - 26} ${cx + 18} ${cy - 28} ${cx + 26} ${cy - 12}` : `M ${cx + 34} ${cy + 2} C ${cx + 28} ${cy - 26} ${cx - 18} ${cy - 28} ${cx - 26} ${cy - 12}`} w={5.6} />}
     <L d={`M ${cx + side * 30} ${cy - 10} L ${cx + side * 42} ${cy - 18}`} w={3.7} />
-    {(who === 'lan' || who === 'lanp') && e !== 'smug' && e !== 'angry' && <><L d={`M ${cx + side * 22} ${cy - 22} L ${cx + side * 30} ${cy - 34}`} w={2.5} /><L d={`M ${cx + side * 10} ${cy - 26} L ${cx + side * 14} ${cy - 36}`} w={2.5} /></>}
+    {isLan(who) && e !== 'smug' && e !== 'angry' && <><L d={`M ${cx + side * 22} ${cy - 22} L ${cx + side * 30} ${cy - 34}`} w={2.5} /><L d={`M ${cx + side * 10} ${cy - 26} L ${cx + side * 14} ${cy - 36}`} w={2.5} /></>}
     <L d={`M ${cx - 22} ${cy + 20} Q ${cx} ${cy + 26} ${cx + 22} ${cy + 18}`} w={1.9} />
   </g>);
 };
@@ -94,7 +98,16 @@ const Mouth: React.FC<{e: Expr; open: boolean}> = ({e, open}) => {
 
 // ---------- hair
 const HairBack: React.FC<{who: Who}> = ({who}) => {
-  const [c] = HAIR[who];
+  const [c, hl] = HAIR[who];
+  if (who === 'lk1') return <P d="M 218 214 C 200 96 256 50 320 50 C 384 50 440 96 422 214 L 430 300 Q 420 318 398 314 L 242 314 Q 220 318 210 300 Z" f={c} />;
+  if (who === 'lk2') return (<g><P d="M 222 214 C 206 100 258 54 320 54 C 382 54 434 100 418 214 Z" f={c} />
+    <P d="M 382 74 C 450 60 486 120 470 210 C 460 270 432 330 446 400 C 404 360 400 290 416 220 C 426 170 414 120 380 100 Z" f={c} /><path d="M 452 120 Q 466 200 444 290" fill="none" stroke={hl} strokeWidth={6} strokeLinecap="round" /></g>);
+  if (who === 'lk3') return (<g><P d="M 220 214 C 198 100 256 50 320 50 C 384 50 442 100 420 214 C 446 280 420 330 446 390 C 466 440 430 500 404 520 C 410 470 380 440 392 400 L 248 400 C 260 440 230 470 236 520 C 210 500 174 440 194 390 C 220 330 194 280 220 214 Z" f={c} />
+    <path d="M 420 260 Q 446 320 420 380 Q 444 430 420 480" fill="none" stroke={hl} strokeWidth={6} strokeLinecap="round" /><path d="M 220 260 Q 194 320 220 380 Q 196 430 220 480" fill="none" stroke={hl} strokeWidth={6} strokeLinecap="round" /></g>);
+  if (who === 'lk4') return (<g><P d="M 222 214 C 200 100 256 52 320 52 C 384 52 440 100 418 214 L 430 520 Q 380 560 320 556 Q 260 560 210 520 Z" f={c} />
+    <path d="M 404 300 L 412 520" fill="none" stroke={hl} strokeWidth={6} strokeLinecap="round" /></g>);
+  if (who === 'lk5') return <P d="M 222 214 C 206 100 258 54 320 54 C 382 54 434 100 418 214 L 410 270 L 230 270 Z" f={c} />;
+  if (who === 'lk6') return <P d="M 226 200 C 214 96 262 58 322 58 C 384 58 428 96 416 200 L 410 236 L 232 236 Z" f={c} />;
   if (who === 'lanp') return (<g>
     <P d="M 222 214 C 200 100 256 52 320 52 C 384 52 440 100 418 214 L 432 420 Q 440 500 404 540 Q 380 470 384 400 L 256 400 Q 260 470 236 540 Q 200 500 208 420 Z" f={c} />
     <path d="M 404 300 Q 426 410 404 520" fill="none" stroke={HAIR.lan[1]} strokeWidth={6} strokeLinecap="round" /><path d="M 236 300 Q 214 410 236 520" fill="none" stroke={HAIR.lan[1]} strokeWidth={6} strokeLinecap="round" /></g>);
@@ -108,6 +121,23 @@ const HairBack: React.FC<{who: Who}> = ({who}) => {
 };
 const HairFront: React.FC<{who: Who}> = ({who}) => {
   const [c, hl] = HAIR[who];
+  if (who === 'lk1') return (<g><P d="M 224 220 C 214 110 262 62 320 62 C 380 62 428 110 416 220 L 418 300 Q 404 270 400 200 Q 400 168 392 156 Q 320 170 248 156 Q 240 168 240 200 Q 236 270 222 300 Z" f={c} />
+    <path d="M 266 96 Q 320 80 374 96 L 370 108 Q 320 94 270 110 Z" fill={hl} /><path d="M 300 158 L 304 120 M 340 158 L 336 120" fill="none" stroke={OUT} strokeWidth={2.5} /></g>);
+  if (who === 'lk2') return (<g><P d="M 228 214 C 218 116 262 64 320 62 C 380 64 424 116 412 214 L 402 190 C 396 160 380 136 356 122 C 330 150 290 168 244 172 C 238 186 234 200 232 216 Z" f={c} />
+    <path d="M 270 98 Q 320 80 370 98 L 366 110 Q 320 94 274 112 Z" fill={hl} /><P d="M 372 82 L 396 70 L 404 92 L 382 104 Z" f="#f06a96" w={3} /></g>);
+  if (who === 'lk3') return (<g><P d="M 226 214 C 216 116 262 62 320 60 C 380 62 426 116 414 214 L 404 252 C 400 190 372 140 320 128 C 268 140 240 190 236 252 Z" f={c} />
+    <P d="M 238 132 Q 320 92 402 132 L 398 148 Q 320 110 242 148 Z" f="#ffffff" w={3} /><circle cx={392} cy={132} r={14} fill="#f4c2d8" stroke={OUT} strokeWidth={3} />
+    <path d="M 270 100 Q 320 84 370 100" fill="none" stroke={hl} strokeWidth={8} strokeLinecap="round" /></g>);
+  if (who === 'lk4') return (<g><P d="M 226 214 C 216 116 262 62 320 60 C 380 62 426 116 414 214 L 406 300 C 402 220 380 150 324 128 L 320 120 L 316 128 C 260 150 238 220 234 300 Z" f={c} />
+    <path d="M 270 100 Q 320 84 370 100" fill="none" stroke={hl} strokeWidth={8} strokeLinecap="round" />
+    {[0, 1, 2, 3, 4].map((i) => <ellipse key={i} cx={404 + Math.cos(i * 1.256) * 12} cy={150 + Math.sin(i * 1.256) * 12} rx={10} ry={7} fill="#f6f0e2" stroke={OUT} strokeWidth={2} transform={`rotate(${i * 72} ${404 + Math.cos(i * 1.256) * 12} ${150 + Math.sin(i * 1.256) * 12})`} />)}<circle cx={404} cy={150} r={6} fill="#e8c24a" stroke={OUT} strokeWidth={2} /></g>);
+  if (who === 'lk5') return (<g><P d="M 228 214 C 218 116 262 64 320 62 C 380 64 424 116 412 214 L 402 200 C 396 160 370 132 330 124 C 300 150 270 166 240 170 C 236 186 234 200 232 216 Z" f={c} />
+    <path d="M 270 98 Q 320 80 370 98 L 366 110 Q 320 94 274 112 Z" fill={hl} />
+    {[0, 1, 2, 3, 4, 5].map((i) => <ellipse key={i} cx={404 + (i % 2 ? 8 : -6)} cy={250 + i * 42} rx={26} ry={26} fill={c} stroke={OUT} strokeWidth={4} />)}
+    <P d="M 396 500 L 420 500 L 416 520 L 400 520 Z" f="#e9a98e" w={3} /><P d="M 398 520 Q 408 560 392 580 Q 412 570 422 520 Z" f={c} w={3} /></g>);
+  if (who === 'lk6') return (<g><P d="M 228 200 C 220 108 264 64 322 62 C 384 64 426 108 414 200 L 404 176 C 380 140 340 126 290 130 C 270 150 250 170 236 200 Z" f={c} />
+    <P d="M 300 70 C 330 40 400 50 420 110 C 390 96 350 100 312 120 Z" f={c} w={3.7} /><path d="M 330 72 Q 380 66 408 100" fill="none" stroke={hl} strokeWidth={7} strokeLinecap="round" />
+    <circle cx={232} cy={262} r={6} fill="#d0d4de" stroke={OUT} strokeWidth={2} /><circle cx={408} cy={262} r={6} fill="#d0d4de" stroke={OUT} strokeWidth={2} /></g>);
   if (who === 'hung') return (<g>
     <P d="M 228 196 C 220 112 262 62 322 60 C 386 60 428 106 416 196 L 404 156 C 398 136 384 122 364 114 L 374 156 L 346 120 L 332 150 L 312 116 L 288 152 L 292 118 C 262 130 246 150 238 178 Z" f={c} />
     <P d="M 330 62 C 338 30 372 22 388 36 C 368 36 352 44 344 64 Z" f={c} w={3.7} />
@@ -164,6 +194,12 @@ const FIT: Record<Who, Fit> = {
   bin: {top: '#e2b04a', topSh: '#c3912e', sleeve: '#e2b04a', sleeveSh: '#c3912e', cuff: '#c3912e', pants: '#3e6aa8', shoe: '#c8464f', shorts: true, shortSleeve: true},
   na: {top: '#f6f3ec', topSh: '#d9d2c4', sleeve: '#f6f3ec', sleeveSh: '#d9d2c4', cuff: '#d9d2c4', pants: '#f6f3ec', shoe: '#c8464f', skirt: '#f6f3ec', shortSleeve: true},
   lanp: {top: '#f59cbc', topSh: '#de7ea0', sleeve: '#f59cbc', sleeveSh: '#de7ea0', cuff: '#de7ea0', pants: '#f59cbc', shoe: '#e86a92', skirt: '#f59cbc', shortSleeve: true},
+  lk1: {top: '#efe6d6', topSh: '#d3c6ae', sleeve: '#efe6d6', sleeveSh: '#d3c6ae', cuff: '#ffffff', pants: '#2f3a56', shoe: '#2a2230'},
+  lk2: {top: '#ffffff', topSh: '#dcd8d0', sleeve: '#ffffff', sleeveSh: '#dcd8d0', cuff: '#dcd8d0', pants: '#5a86c0', shoe: '#f2efe8', shorts: true, shortSleeve: true},
+  lk3: {top: '#c7b2ee', topSh: '#a990d6', sleeve: '#c7b2ee', sleeveSh: '#a990d6', cuff: '#a990d6', pants: '#c7b2ee', shoe: '#ffffff', skirt: '#c7b2ee', shortSleeve: true},
+  lk4: {top: '#9cc8ec', topSh: '#7aa8d2', sleeve: '#9cc8ec', sleeveSh: '#7aa8d2', cuff: '#7aa8d2', pants: '#ffffff', shoe: '#e8c9a8'},
+  lk5: {top: '#f3e2c8', topSh: '#d9c2a2', sleeve: '#e9a98e', sleeveSh: '#cc8a70', cuff: '#cc8a70', pants: '#8fae9a', shoe: '#b48a6a', skirt: '#8fae9a'},
+  lk6: {top: '#2c2a34', topSh: '#1a1820', sleeve: '#2c2a34', sleeveSh: '#1a1820', cuff: '#1a1820', pants: '#1e2232', shoe: '#14101a'},
   tre: {top: '#3f5c8c', topSh: '#314a74', sleeve: '#3f5c8c', sleeveSh: '#314a74', cuff: '#314a74', pants: '#1f2a44', shoe: '#1a1a22'},
 };
 const TORSO = 'M 204 362 C 232 342 282 336 320 336 C 358 336 408 342 436 362 C 466 374 472 402 468 440 C 462 520 452 580 446 620 C 440 680 438 720 434 752 Q 320 774 206 752 C 202 720 200 680 194 620 C 188 580 178 520 172 440 C 168 402 174 374 204 362 Z';
@@ -190,6 +226,28 @@ const Arm: React.FC<{f: Fit; side: -1 | 1; who: Who}> = ({f, side, who}) => {
 const Legs: React.FC<{f: Fit; who: Who}> = (pp) => <g transform="translate(320 740) scale(1.2 0.6) translate(-320 -740)"><LegsRaw {...pp} /></g>;
 const LegsRaw: React.FC<{f: Fit; who: Who}> = ({f, who}) => {
   const shoeL = 'M 238 1478 L 304 1478 L 306 1540 L 214 1544 C 204 1544 204 1520 222 1512 Z';
+  if (who === 'lk3') return <LegsRaw f={f} who="lanp" />;
+  if (who === 'lk4') return (<g>
+    <P d="M 222 740 Q 272 730 318 740 Q 318 1100 314 1480 Q 270 1488 226 1480 Q 214 1100 222 740 Z" f={f.pants} /><P d={mx('M 222 740 Q 272 730 318 740 Q 318 1100 314 1480 Q 270 1488 226 1480 Q 214 1100 222 740 Z')} f={f.pants} />
+    <P d={shoeL} f={f.shoe} /><P d={mx(shoeL)} f={f.shoe} />
+    <P d="M 236 740 Q 320 752 404 740 Q 420 1100 428 1420 Q 320 1440 212 1420 Q 220 1100 236 740 Z" f={f.top} />
+    <path d="M 370 750 Q 404 1000 408 1424 Q 386 1430 364 1432 Q 372 1100 370 750 Z" fill={f.topSh} />
+    <path d="M 270 800 Q 260 1100 248 1400" fill="none" stroke="#c4e0f6" strokeWidth={9} strokeLinecap="round" />
+    {[0, 1].map((i) => <g key={i} transform={`translate(${300 + i * 50} ${1000 + i * 200})`}><circle r={18} fill="#f6f0e2" stroke={OUT} strokeWidth={2.5} /><circle r={7} fill="#e8c24a" /></g>)}
+  </g>);
+  if (who === 'lk5') return (<g>
+    <P d="M 246 1250 Q 276 1246 306 1250 Q 300 1370 296 1486 Q 277 1490 258 1486 Q 254 1370 246 1250 Z" f={SKIN} /><P d={mx('M 246 1250 Q 276 1246 306 1250 Q 300 1370 296 1486 Q 277 1490 258 1486 Q 254 1370 246 1250 Z')} f={SKIN} />
+    <P d="M 252 1476 L 300 1476 L 304 1520 L 222 1540 C 210 1540 214 1518 232 1510 Z" f={f.shoe} /><P d={mx('M 252 1476 L 300 1476 L 304 1520 L 222 1540 C 210 1540 214 1518 232 1510 Z')} f={f.shoe} />
+    <P d="M 210 700 Q 320 690 430 700 Q 456 1000 470 1290 Q 320 1316 170 1290 Q 184 1000 210 700 Z" f={f.skirt!} />
+    <path d="M 380 712 Q 430 900 446 1296 Q 420 1302 396 1304 Q 394 1000 380 712 Z" fill="rgba(0,0,0,.15)" />
+    {[0, 1, 2, 3].map((i) => <path key={i} d={`M ${250 + i * 46} 760 Q ${236 + i * 54} 1000 ${214 + i * 66} 1296`} fill="none" stroke="rgba(0,0,0,.12)" strokeWidth={3} />)}
+  </g>);
+  if (who === 'lk6') return (<g>
+    <P d="M 230 744 Q 272 734 316 740 Q 312 1000 306 1300 Q 300 1400 300 1440 L 250 1440 Q 244 1300 238 1100 Q 228 950 230 744 Z" f={f.pants} /><P d={mx('M 230 744 Q 272 734 316 740 Q 312 1000 306 1300 Q 300 1400 300 1440 L 250 1440 Q 244 1300 238 1100 Q 228 950 230 744 Z')} f={f.pants} />
+    <path d="M 252 900 L 300 910 M 248 1120 L 296 1128" fill="none" stroke="#3a4260" strokeWidth={4} /><path d={mx('M 252 900 L 300 910 M 248 1120 L 296 1128')} fill="none" stroke="#3a4260" strokeWidth={4} />
+    <P d="M 240 1380 L 308 1380 L 310 1540 L 210 1546 C 200 1546 200 1516 220 1508 Q 236 1460 240 1380 Z" f={f.shoe} /><P d={mx('M 240 1380 L 308 1380 L 310 1540 L 210 1546 C 200 1546 200 1516 220 1508 Q 236 1460 240 1380 Z')} f={f.shoe} />
+    <L d="M 206 1536 L 310 1532" c="#5a5468" w={6} /><L d={mx('M 206 1536 L 310 1532')} c="#5a5468" w={6} />
+  </g>);
   if (f.shorts) return (<g>
     <P d="M 246 1000 Q 276 996 306 1000 Q 306 1150 300 1250 Q 296 1370 296 1486 Q 277 1490 258 1486 Q 256 1370 250 1250 Q 242 1150 246 1000 Z" f={SKIN} /><P d={mx('M 246 1000 Q 276 996 306 1000 Q 306 1150 300 1250 Q 296 1370 296 1486 Q 277 1490 258 1486 Q 256 1370 250 1250 Q 242 1150 246 1000 Z')} f={SKIN} />
     <P d="M 254 1420 L 300 1420 L 298 1466 L 256 1466 Z" f="#f2efe8" w={3} /><P d={mx('M 254 1420 L 300 1420 L 298 1466 L 256 1466 Z')} f="#f2efe8" w={3} />
@@ -237,6 +295,26 @@ const LegsRaw: React.FC<{f: Fit; who: Who}> = ({f, who}) => {
 };
 const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
   const shade = <path d="M 400 372 C 440 380 458 400 456 440 C 450 520 442 580 436 620 C 430 680 428 720 424 750 Q 400 758 380 760 C 386 640 396 500 400 372 Z" fill={f.topSh} />;
+  if (who === 'lk1') return <Torso who="lan" f={f} />;
+  if (who === 'lk3') return <Torso who="lanp" f={f} />;
+  if (who === 'lk2') return (<g><P d={TORSO} f={f.top} />{shade}
+    {[460, 540, 620, 700].map((y) => <path key={y} d={`M 178 ${y} Q 320 ${y + 16} 462 ${y}`} fill="none" stroke="#3e6aa8" strokeWidth={14} />)}
+    <path d="M 278 340 Q 320 384 362 340" fill="none" stroke={f.topSh} strokeWidth={14} /><path d="M 278 340 Q 320 384 362 340" fill="none" stroke={OUT} strokeWidth={3} /></g>);
+  if (who === 'lk4') return (<g><P d="M 204 362 C 232 342 282 336 320 336 C 358 336 408 342 436 362 C 466 374 472 402 468 440 C 456 520 444 580 440 640 C 438 690 436 730 434 760 L 206 760 C 204 730 202 690 200 640 C 196 580 184 520 172 440 C 168 402 174 374 204 362 Z" f={f.top} />{shade}
+    <P d="M 284 318 L 356 318 L 360 352 Q 320 362 280 352 Z" f={f.top} w={3.7} /><L d="M 320 352 L 320 362" w={3} />
+    <path d="M 320 362 Q 372 380 420 372" fill="none" stroke={f.topSh} strokeWidth={4} />{[384, 400, 416].map((x) => <circle key={x} cx={x} cy={376} r={4} fill="#ffffff" stroke={OUT} strokeWidth={1.6} />)}
+    {[0, 1, 2].map((i) => <g key={i} transform={`translate(${250 + i * 60} ${560 + (i % 2) * 70})`}><circle r={16} fill="#f6f0e2" stroke={OUT} strokeWidth={2.5} /><circle r={6} fill="#e8c24a" /></g>)}</g>);
+  if (who === 'lk5') return (<g><P d={TORSO} f={f.top} />
+    <P d="M 280 338 Q 302 344 320 362 Q 338 344 360 338 Q 372 352 368 366 Q 344 360 320 386 Q 296 360 272 366 Q 268 352 280 338 Z" f="#ffffff" w={3} />
+    <P d="M 204 362 C 232 342 270 338 288 340 Q 300 500 292 760 L 206 752 C 200 680 194 600 186 520 C 178 440 176 392 204 362 Z" f={f.sleeve} /><P d={mx('M 204 362 C 232 342 270 338 288 340 Q 300 500 292 760 L 206 752 C 200 680 194 600 186 520 C 178 440 176 392 204 362 Z')} f={f.sleeve} />
+    <path d="M 392 380 C 436 400 452 460 446 540 C 442 640 438 710 434 750 L 406 754 C 410 620 404 480 392 380 Z" fill={f.sleeveSh} />
+    {[440, 520, 600, 680].map((y) => <circle key={y} cx={300} cy={y} r={6} fill="#f3e2c8" stroke={OUT} strokeWidth={1.9} />)}
+    {[0, 1, 2, 3].map((i) => <L key={i} d={`M 214 ${470 + i * 70} L 276 ${470 + i * 70}`} c={f.sleeveSh} w={2.5} />)}</g>);
+  if (who === 'lk6') return (<g><P d={TORSO} f="#f2efe8" />
+    <P d="M 204 362 C 232 342 270 338 286 340 Q 300 470 290 760 L 206 752 C 200 680 194 600 186 520 C 178 440 176 392 204 362 Z" f={f.top} /><P d={mx('M 204 362 C 232 342 270 338 286 340 Q 300 470 290 760 L 206 752 C 200 680 194 600 186 520 C 178 440 176 392 204 362 Z')} f={f.top} />
+    <P d="M 286 340 L 250 380 L 270 420 L 246 450 L 290 520 Z" f={f.topSh} w={3} /><P d={mx('M 286 340 L 250 380 L 270 420 L 246 450 L 290 520 Z')} f={f.topSh} w={3} />
+    <L d="M 300 420 L 300 740" c="#b8bcc8" w={4} />{[480, 560].map((y) => <rect key={y} x={214} y={y} width={44} height={8} rx={3} fill="#b8bcc8" />)}
+    <path d="M 300 380 Q 320 420 340 380" fill="none" stroke="#c8464f" strokeWidth={6} /></g>);
   if (who === 'hung') return (<g>
     <P d={TORSO} f={f.top} />{shade}
     <P d="M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z" f="#d6e7f8" w={3.7} /><P d={mx('M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z')} f="#d6e7f8" w={3.7} />
