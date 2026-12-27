@@ -41,7 +41,7 @@ const sprite = (who: string, e: string, open: boolean, t: number, seed: number) 
 };
 const Ch: React.FC<{who: string; e: string; open?: boolean; x: number; y: number; k: number; t: number; dim?: boolean; seed?: number; rot?: number; ox?: number}> = ({who, e, open = false, x, y, k, t, dim, seed = 0, rot = 0, ox = 0.5}) => {
   const bob = Math.round(Math.sin(t * 2.4 + seed) * 1.2) * k; const shake = 0;
-  return <Img src={A(sprite(who, e, open, t, seed))} style={{...PX, left: x + shake, top: y + bob, width: 160 * k, height: 400 * k, transform: rot ? `rotate(${rot}deg)` : undefined, transformOrigin: `${ox * 100}% 89%`, filter: dim ? 'brightness(0.86)' : undefined}} />;
+  return <Img src={A(sprite(who, e, open, t, seed))} style={{...PX, left: x + shake, top: y + bob, width: 160 * k, height: 400 * k, transform: rot ? `rotate(${rot}deg)` : undefined, transformOrigin: `${ox * 100}% 89%`, filter: undefined}} />;
 };
 const svg = (c: React.ReactNode) => <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{position: 'absolute', inset: 0}}>{c}</svg>;
 const ToyCar: React.FC<{x: number; y: number; s?: number; r?: number}> = ({x, y, s = 1, r = 0}) => (<g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
