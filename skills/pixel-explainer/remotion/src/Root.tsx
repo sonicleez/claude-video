@@ -24,6 +24,7 @@ import {BossHrClip} from './BossHrClip';
 import {BossHrClip2} from './BossHrClip2';
 import {BossHrToon} from './BossHrToon';
 import {BossHrAnime} from './BossHrAnime';
+import {FatherSays} from './FatherSays';
 import {ParentFight} from './ParentFight';
 import {AnimeSprite, AnimeBg, SPRITES, BGS} from './AnimeAssets';
 import {PixelfxSkit, fxSkitDuration} from './PixelfxSkit';
@@ -79,6 +80,8 @@ export const RemotionRoot = () => (
     <Composition id="BossHrAnime" component={BossHrAnime as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="ParentFight" component={ParentFight as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+      <Composition id="FatherSays" component={FatherSays as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="AnimeSprite" component={AnimeSprite} durationInFrames={SPRITES.length} fps={30} width={320} height={800} />
     <Composition id="AnimeBg" component={AnimeBg} durationInFrames={BGS.length} fps={30} width={720} height={1280} />

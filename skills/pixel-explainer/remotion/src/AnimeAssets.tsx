@@ -9,7 +9,7 @@ import {AbsoluteFill, useCurrentFrame} from 'remotion';
 const OUT = '#33232d', SKIN = '#f6d4ba', SKIN_SH = '#e3ab8f', SKIN_HL = '#fde6d4', BLUSH = '#f19a9a', WHITE = '#fbfaf7';
 const SW = 5;
 
-type Who = 'hung' | 'lan' | 'nam' | 'binh' | 'tre' | 'bin' | 'na' | 'lanp' | 'lk1' | 'lk2' | 'lk3' | 'lk4' | 'lk5' | 'lk6';
+type Who = 'hung' | 'lan' | 'nam' | 'binh' | 'tre' | 'bin' | 'na' | 'lanp' | 'lk1' | 'lk2' | 'lk3' | 'lk4' | 'lk5' | 'lk6' | 'bo';
 const LK = ['lk1', 'lk2', 'lk3', 'lk4', 'lk5', 'lk6'];
 const isLan = (w: string) => w === 'lan' || w === 'lanp' || LK.includes(w);
 type Expr = 'neutral' | 'angry' | 'shocked' | 'nervous' | 'smug' | 'closed' | 'cry';
@@ -23,15 +23,16 @@ SPRITES.push(['nam', 'nervous', 0], ['nam', 'nervous', 1], ['nam', 'smug', 0], [
 for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'cry'] as Expr[]) SPRITES.push(['bin', e, 0], ['bin', e, 1]);
 SPRITES.push(['lan', 'cry', 0], ['lan', 'cry', 1]);
 for (const w of LK) SPRITES.push([w as Who, 'neutral', 0]);
+for (const e of ['neutral', 'angry', 'nervous', 'closed'] as Expr[]) SPRITES.push(['bo', e, 0], ['bo', e, 1]);
 for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'cry'] as Expr[]) SPRITES.push(['lanp', e, 0], ['lanp', e, 1]);
 SPRITES.push(['lanp', 'closed', 0]);
 SPRITES.push(['na', 'angry', 0], ['na', 'angry', 1], ['na', 'cry', 0], ['na', 'cry', 1], ['na', 'shocked', 0], ['na', 'neutral', 0]);
 export const spriteName = (s: [Who, Expr, number]) => `${s[0]}_${s[1]}_${s[2]}`;
-export const BGS = ['office', 'desk', 'factory', 'machines_run', 'machines_stop', 'road', 'car', 'rays_red', 'rays_gold', 'rays_purple', 'party'] as const;
+export const BGS = ['office', 'desk', 'factory', 'machines_run', 'machines_stop', 'road', 'car', 'rays_red', 'rays_gold', 'rays_purple', 'party', 'home', 'dinner'] as const;
 
 const HAIR: Record<Who, [string, string]> = {hung: ['#231c29', '#4a405c'], lan: ['#3a2726', '#6e4b45'], nam: ['#4d3427', '#7a5644'], binh: ['#b9b9c2', '#e2e2e8'], tre: ['#231c29', '#4a405c'], bin: ['#231c29', '#4a405c'], na: ['#4a2e26', '#7a5244'], lanp: ['#6a4232', '#9a6a52'],
-  lk1: ['#2a1e22', '#5a4448'], lk2: ['#4a2e22', '#80563e'], lk3: ['#5a3a2a', '#94684c'], lk4: ['#1e1820', '#4a4050'], lk5: ['#3a2a22', '#6e5244'], lk6: ['#2a2230', '#6a5a80']};
-const IRIS: Record<Who, [string, string]> = {hung: ['#3a2c26', '#7a5a44'], lan: ['#5a2c2c', '#b0644e'], nam: ['#3a3026', '#7a6444'], binh: ['#3a3026', '#7a6444'], tre: ['#26303a', '#4a6a8a'], bin: ['#3a2c26', '#7a5a44'], na: ['#4a2c3a', '#a0608a'], lanp: ['#5a2c2c', '#b0644e'], lk1: ['#5a2c2c', '#b0644e'], lk2: ['#5a2c2c', '#b0644e'], lk3: ['#5a2c2c', '#b0644e'], lk4: ['#5a2c2c', '#b0644e'], lk5: ['#5a2c2c', '#b0644e'], lk6: ['#5a2c2c', '#b0644e']};
+  lk1: ['#2a1e22', '#5a4448'], lk2: ['#4a2e22', '#80563e'], lk3: ['#5a3a2a', '#94684c'], lk4: ['#1e1820', '#4a4050'], lk5: ['#3a2a22', '#6e5244'], lk6: ['#2a2230', '#6a5a80'], bo: ['#a8a8b2', '#d8d8e0']};
+const IRIS: Record<Who, [string, string]> = {hung: ['#3a2c26', '#7a5a44'], lan: ['#5a2c2c', '#b0644e'], nam: ['#3a3026', '#7a6444'], binh: ['#3a3026', '#7a6444'], tre: ['#26303a', '#4a6a8a'], bin: ['#3a2c26', '#7a5a44'], na: ['#4a2c3a', '#a0608a'], lanp: ['#5a2c2c', '#b0644e'], lk1: ['#5a2c2c', '#b0644e'], lk2: ['#5a2c2c', '#b0644e'], lk3: ['#5a2c2c', '#b0644e'], lk4: ['#5a2c2c', '#b0644e'], lk5: ['#5a2c2c', '#b0644e'], lk6: ['#5a2c2c', '#b0644e'], bo: ['#3a3026', '#7a6444']};
 
 const P: React.FC<{d: string; f: string; s?: boolean; w?: number; o?: number}> = ({d, f, s = true, w = SW, o}) =>
   <path d={d} fill={f} stroke={s ? OUT : 'none'} strokeWidth={w} strokeLinejoin="round" opacity={o} />;
@@ -73,14 +74,14 @@ const Eye: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
   </g>);
 };
 const Brow: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
-  const cx = 320 + side * 40, cy = 206, c = who === 'binh' ? '#8e8e98' : HAIR[who][0];
+  const cx = 320 + side * 40, cy = 206, c = who === 'binh' || who === 'bo' ? '#8e8e98' : HAIR[who][0];
   const inner = side < 0 ? 1 : -1; // inner end direction
   let d = `M ${cx - 26} ${cy - 42} Q ${cx} ${cy - 52} ${cx + 26} ${cy - 44}`;
   if (e === 'angry') d = `M ${cx - inner * 26} ${cy - 54} L ${cx + inner * 24} ${cy - 36}`;
   if (e === 'nervous' || e === 'cry') d = `M ${cx - inner * 26} ${cy - 40} L ${cx + inner * 22} ${cy - 54}`;
   if (e === 'shocked') d = `M ${cx - 24} ${cy - 58} Q ${cx} ${cy - 70} ${cx + 24} ${cy - 58}`;
   if (e === 'smug') d = side < 0 ? `M ${cx - 26} ${cy - 44} Q ${cx} ${cy - 50} ${cx + 26} ${cy - 44}` : `M ${cx - 26} ${cy - 52} Q ${cx} ${cy - 62} ${cx + 26} ${cy - 50}`;
-  return <L d={d} c={c} w={who === 'binh' ? 10 : 8} />;
+  return <L d={d} c={c} w={who === 'binh' || who === 'bo' ? 10 : 8} />;
 };
 const Mouth: React.FC<{e: Expr; open: boolean}> = ({e, open}) => {
   if (e === 'cry') return <g><path d={open ? 'M 290 258 Q 320 250 350 258 Q 352 306 320 310 Q 288 306 290 258 Z' : 'M 296 262 Q 320 256 344 262 Q 344 290 320 292 Q 296 290 296 262 Z'} fill="#6e2632" stroke={OUT} strokeWidth={3} strokeLinejoin="round" /><ellipse cx={320} cy={open ? 296 : 282} rx={12} ry={6} fill="#e46a78" /></g>;
@@ -101,6 +102,7 @@ const Mouth: React.FC<{e: Expr; open: boolean}> = ({e, open}) => {
 // ---------- hair
 const HairBack: React.FC<{who: Who}> = ({who}) => {
   const [c, hl] = HAIR[who];
+  if (who === 'bo') return <P d="M 226 210 C 214 112 262 70 322 70 C 384 70 428 112 416 210 Z" f={c} />;
   if (who === 'lk1') return <P d="M 218 214 C 200 96 256 50 320 50 C 384 50 440 96 422 214 L 430 300 Q 420 318 398 314 L 242 314 Q 220 318 210 300 Z" f={c} />;
   if (who === 'lk2') return (<g><P d="M 222 214 C 206 100 258 54 320 54 C 382 54 434 100 418 214 Z" f={c} />
     <P d="M 382 74 C 450 60 486 120 470 210 C 460 270 432 330 446 400 C 404 360 400 290 416 220 C 426 170 414 120 380 100 Z" f={c} /><path d="M 452 120 Q 466 200 444 290" fill="none" stroke={hl} strokeWidth={6} strokeLinecap="round" /></g>);
@@ -123,6 +125,8 @@ const HairBack: React.FC<{who: Who}> = ({who}) => {
 };
 const HairFront: React.FC<{who: Who}> = ({who}) => {
   const [c, hl] = HAIR[who];
+  if (who === 'bo') return (<g><P d="M 230 206 C 222 118 266 76 322 74 C 382 76 422 118 412 206 L 402 170 C 392 142 372 126 346 120 C 316 132 282 140 252 150 C 242 166 236 184 234 206 Z" f={c} />
+    <path d="M 270 108 Q 320 90 370 104" fill="none" stroke={hl} strokeWidth={8} strokeLinecap="round" /><path d="M 300 120 L 296 146" fill="none" stroke={OUT} strokeWidth={2.5} /></g>);
   if (who === 'lk1') return (<g><P d="M 224 220 C 214 110 262 62 320 62 C 380 62 428 110 416 220 L 418 300 Q 404 270 400 200 Q 400 168 392 156 Q 320 170 248 156 Q 240 168 240 200 Q 236 270 222 300 Z" f={c} />
     <path d="M 266 96 Q 320 80 374 96 L 370 108 Q 320 94 270 110 Z" fill={hl} /><path d="M 300 158 L 304 120 M 340 158 L 336 120" fill="none" stroke={OUT} strokeWidth={2.5} /></g>);
   if (who === 'lk2') return (<g><P d="M 228 214 C 218 116 262 64 320 62 C 380 64 424 116 412 214 L 402 190 C 396 160 380 136 356 122 C 330 150 290 168 244 172 C 238 186 234 200 232 216 Z" f={c} />
@@ -202,6 +206,7 @@ const FIT: Record<Who, Fit> = {
   lk4: {top: '#9cc8ec', topSh: '#7aa8d2', sleeve: '#9cc8ec', sleeveSh: '#7aa8d2', cuff: '#7aa8d2', pants: '#ffffff', shoe: '#e8c9a8'},
   lk5: {top: '#f3e2c8', topSh: '#d9c2a2', sleeve: '#e9a98e', sleeveSh: '#cc8a70', cuff: '#cc8a70', pants: '#8fae9a', shoe: '#b48a6a', skirt: '#8fae9a'},
   lk6: {top: '#2c2a34', topSh: '#1a1820', sleeve: '#2c2a34', sleeveSh: '#1a1820', cuff: '#1a1820', pants: '#1e2232', shoe: '#14101a'},
+  bo: {top: '#eef0f2', topSh: '#eef0f2', sleeve: '#8a6a50', sleeveSh: '#8a6a50', cuff: '#76583f', pants: '#4a4a52', shoe: '#3a2a22'},
   tre: {top: '#3f5c8c', topSh: '#314a74', sleeve: '#3f5c8c', sleeveSh: '#314a74', cuff: '#314a74', pants: '#1f2a44', shoe: '#1a1a22'},
 };
 const TORSO = 'M 204 362 C 232 342 282 336 320 336 C 358 336 408 342 436 362 C 466 374 472 402 468 440 C 462 520 452 580 446 620 C 440 680 438 720 434 752 Q 320 774 206 752 C 202 720 200 680 194 620 C 188 580 178 520 172 440 C 168 402 174 374 204 362 Z';
@@ -287,6 +292,7 @@ const LegsRaw: React.FC<{f: Fit; who: Who}> = ({f, who}) => {
 };
 const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
   const shade = <path d="M 400 372 C 440 380 458 400 456 440 C 450 520 442 580 436 620 C 430 680 428 720 424 750 Q 400 758 380 760 C 386 640 396 500 400 372 Z" fill={f.topSh} />;
+  if (who === 'bo') return <Torso who="lk5" f={f} />;
   if (who === 'lk1') return <Torso who="lan" f={f} />;
   if (who === 'lk3') return <Torso who="lanp" f={f} />;
   if (who === 'lk2') return (<g><P d={TORSO} f={f.top} />{shade}
@@ -380,7 +386,7 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e,
     <P d="M 232 170 C 232 110 270 80 320 80 C 370 80 408 110 408 170 L 406 224 C 402 270 364 302 320 306 C 276 302 238 270 234 224 Z" f={SKIN} />
     {who !== 'lanp' && who !== 'hung' && <path d="M 400 214 C 396 256 362 292 320 302 C 352 286 382 256 390 216 Z" fill={SKIN_SH} />}
     <path d="M 252 236 L 262 230 L 262 244 Z" fill={SKIN_HL} />
-    {who === 'binh' && <><L d="M 286 128 Q 320 120 354 128" c={SKIN_SH} w={2.5} /><L d="M 292 140 Q 320 134 348 140" c={SKIN_SH} w={2.5} />
+    {(who === 'binh' || who === 'bo') && <><L d="M 286 128 Q 320 120 354 128" c={SKIN_SH} w={2.5} /><L d="M 292 140 Q 320 134 348 140" c={SKIN_SH} w={2.5} />
       <L d="M 236 214 L 246 220" c={SKIN_SH} w={2.5} /><L d="M 404 214 L 394 220" c={SKIN_SH} w={2.5} /></>}
     {who === 'lanp' || who === 'hung' ? <><ellipse cx={266} cy={250} rx={24} ry={11} fill="#f7a3ad" opacity={0.8} /><ellipse cx={374} cy={250} rx={24} ry={11} fill="#f7a3ad" opacity={0.8} /></>
       : <><ellipse cx={272} cy={246} rx={18} ry={7} fill={BLUSH} opacity={0.75} /><ellipse cx={368} cy={246} rx={18} ry={7} fill={BLUSH} opacity={0.75} /></>}
@@ -389,7 +395,7 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e,
     <Eye who={who} e={e} side={-1} /><Eye who={who} e={e} side={1} />
     <Brow who={who} e={e} side={-1} /><Brow who={who} e={e} side={1} />
     {who === 'lanp' || who === 'hung' ? <L d="M 318 248 L 322 250" c="#d99a80" w={3} /> : <L d="M 324 236 L 318 252 L 327 254" c={SKIN_SH} w={2.5} />}
-    {who === 'binh' && <P d="M 288 262 C 300 248 316 252 320 258 C 324 252 340 248 352 262 C 340 266 330 264 320 266 C 310 264 300 266 288 262 Z" f="#d8d8de" w={2.5} />}
+    {(who === 'binh' || who === 'bo') && <P d="M 288 262 C 300 248 316 252 320 258 C 324 252 340 248 352 262 C 340 266 330 264 320 266 C 310 264 300 266 288 262 Z" f="#d8d8de" w={2.5} />}
     <Mouth e={e} open={open} />
     <HairFront who={who} />
     {who === 'hung' && <g fill="rgba(255,255,255,.12)" stroke="#2a2030" strokeWidth={3.7}>
@@ -561,6 +567,34 @@ const Rays: React.FC<{a: string; b: string}> = ({a, b}) => (<g>
 </g>);
 
 
+const Home: React.FC<{table?: boolean}> = ({table}) => (<g>
+  <rect width={1080} height={1920} fill="#d9c2a0" />{Array.from({length: 9}).map((_, i) => <rect key={i} x={i * 130 + 40} y={0} width={4} height={1420} fill="#cbb18c" />)}
+  <ellipse cx={420} cy={600} rx={560} ry={620} fill="#f0d8a8" opacity={0.35} />
+  <rect x={0} y={1180} width={1080} height={240} fill="#b8916a" /><rect x={0} y={1176} width={1080} height={10} fill="#9a7552" />
+  <rect x={0} y={1420} width={1080} height={500} fill="#8a6446" />{Array.from({length: 7}).map((_, i) => <rect key={i} x={0} y={1440 + i * 70} width={1080} height={3} fill="#734f36" />)}
+  <rect x={600} y={250} width={400} height={500} fill="#1a2244" stroke="#4a3428" strokeWidth={12} />
+  {Array.from({length: 16}).map((_, i) => <rect key={i} x={612 + rnd(i + 40) * 376} y={262 + rnd(i + 60) * 200} width={4} height={4} fill="#d8dcf0" />)}
+  <circle cx={920} cy={330} r={30} fill="#e6e2cc" /><circle cx={934} cy={322} r={26} fill="#1a2244" />
+  {[0, 1, 2, 3, 4].map((i) => <g key={i}><rect x={612 + i * 78} y={750 - 90 - rnd(i + 8) * 150} width={70} height={250} fill={i % 2 ? '#242d52' : '#2c3660'} />{[0, 1, 2, 3].map((r) => [0, 1].map((c) => rnd(i * 7 + r * 3 + c) > 0.45 && <rect key={`${r}${c}`} x={622 + i * 78 + c * 30} y={750 - 70 - rnd(i + 8) * 150 + r * 42} width={14} height={18} fill="#e9c272" />))}</g>)}
+  <rect x={794} y={250} width={12} height={500} fill="#4a3428" /><rect x={600} y={494} width={400} height={12} fill="#4a3428" />
+  <path d="M 580 230 L 640 230 Q 610 500 640 780 L 580 780 Z" fill="#7a5a8a" stroke="#33232d" strokeWidth={4} /><path d="M 1020 230 L 960 230 Q 990 500 960 780 L 1020 780 Z" fill="#7a5a8a" stroke="#33232d" strokeWidth={4} />
+  <rect x={120} y={300} width={260} height={190} rx={8} fill="#f2e6cc" stroke="#5a3e2c" strokeWidth={12} />
+  {[[180, 410, '#c8464f'], [250, 400, '#3e6aa8'], [320, 410, '#e2b04a']].map(([x, y, c], i) => <g key={i}><circle cx={x as number} cy={(y as number) - 40} r={20} fill="#f6d4ba" stroke="#33232d" strokeWidth={3} /><path d={`M ${(x as number) - 26} ${(y as number) + 40} Q ${x} ${(y as number) - 20} ${(x as number) + 26} ${(y as number) + 40} Z`} fill={c as string} stroke="#33232d" strokeWidth={3} /></g>)}
+  <circle cx={250} cy={620} r={56} fill="#f6f0e2" stroke="#5a3e2c" strokeWidth={10} /><path d="M 250 620 L 250 584 M 250 620 L 276 632" stroke="#33232d" strokeWidth={6} strokeLinecap="round" />
+  <rect x={70} y={980} width={300} height={200} rx={10} fill="#6e4b36" stroke="#33232d" strokeWidth={5} /><rect x={92} y={1000} width={120} height={160} rx={6} fill="#5a3c2a" /><rect x={228} y={1000} width={120} height={160} rx={6} fill="#5a3c2a" />
+  <path d="M 150 980 L 160 900 L 140 880 L 190 870 L 210 900 L 200 980 Z" fill="#4d7a54" stroke="#33232d" strokeWidth={4} /><rect x={140} y={950} width={80} height={34} rx={6} fill="#c8a272" stroke="#33232d" strokeWidth={4} />
+  <rect x={880} y={960} width={14} height={220} fill="#4a3428" /><path d="M 836 960 L 938 960 L 916 890 L 858 890 Z" fill="#f0d090" stroke="#33232d" strokeWidth={4} /><ellipse cx={887} cy={980} rx={190} ry={130} fill="#ffe0a0" opacity={0.2} />
+  {table && <g>
+    <ellipse cx={540} cy={1560} rx={470} ry={70} fill="#00000022" />
+    <rect x={90} y={1380} width={900} height={60} rx={14} fill="#a8764e" stroke="#33232d" strokeWidth={6} /><rect x={90} y={1430} width={900} height={20} fill="#8a5e3c" />
+    <rect x={140} y={1450} width={34} height={300} fill="#8a5e3c" stroke="#33232d" strokeWidth={5} /><rect x={906} y={1450} width={34} height={300} fill="#8a5e3c" stroke="#33232d" strokeWidth={5} />
+    <ellipse cx={540} cy={1376} rx={110} ry={26} fill="#f6f0e2" stroke="#33232d" strokeWidth={4} /><path d="M 470 1370 Q 540 1330 610 1370" fill="#e8963a" stroke="#33232d" strokeWidth={4} />
+    {[[300, '#f6f0e2'], [780, '#f6f0e2']].map(([x], i) => <g key={i}><path d={`M ${(x as number) - 46} 1360 Q ${x} 1410 ${(x as number) + 46} 1360 Z`} fill="#eef4f8" stroke="#33232d" strokeWidth={4} /><ellipse cx={x as number} cy={1360} rx={46} ry={12} fill="#fbfaf7" stroke="#33232d" strokeWidth={3} /></g>)}
+    <ellipse cx={400} cy={1372} rx={60} ry={16} fill="#5a9a5e" stroke="#33232d" strokeWidth={4} /><ellipse cx={680} cy={1372} rx={60} ry={16} fill="#c8643a" stroke="#33232d" strokeWidth={4} />
+    <path d="M 230 1340 L 330 1320 M 236 1350 L 336 1330" stroke="#c8a272" strokeWidth={5} strokeLinecap="round" />
+  </g>}
+  <rect x={0} y={0} width={1080} height={1920} fill="#2a1e3a" opacity={0.1} />
+</g>);
 const Party: React.FC = () => (<g>
   <rect width={1080} height={1920} fill="#b89a74" />{Array.from({length: 14}).map((_, i) => <rect key={i} x={i * 80 + 20} y={0} width={28} height={1420} fill="#ad8f6a" />)}
   <ellipse cx={300} cy={700} rx={520} ry={600} fill="#d8b888" opacity={0.35} />
@@ -598,6 +632,6 @@ export const AnimeBg: React.FC = () => {
   return (<AbsoluteFill><svg width={720} height={1280} viewBox="0 0 1080 1920">
     {n === 'office' && <Office />}{n === 'desk' && <Desk />}{n === 'factory' && <Factory />}
     {n === 'machines_run' && <Machines stop={false} />}{n === 'machines_stop' && <Machines stop />}{n === 'road' && <Road />}{n === 'car' && <Car />}
-    {n === 'rays_red' && <Rays a="#8a3a45" b="#a24c57" />}{n === 'rays_gold' && <Rays a="#9a7038" b="#b48648" />}{n === 'rays_purple' && <Rays a="#44427a" b="#5a5794" />}{n === 'party' && <Party />}
+    {n === 'rays_red' && <Rays a="#8a3a45" b="#a24c57" />}{n === 'rays_gold' && <Rays a="#9a7038" b="#b48648" />}{n === 'rays_purple' && <Rays a="#44427a" b="#5a5794" />}{n === 'party' && <Party />}{n === 'home' && <Home />}{n === 'dinner' && <Home table />}
   </svg></AbsoluteFill>);
 };
