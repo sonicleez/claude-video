@@ -22,12 +22,17 @@
 {
 "name": "b0",
 "preset": "podcast_nu",
-"text": "Bước hai, cất khóa. Mở Claude Code trên trình duyệt, rồi vào phần sửa môi trường."
+"text": "Bước hai, dán khóa thẳng vào áp Claude luôn. Khỏi cần vào cài đặt!"
 },
 {
 "name": "b1",
 "preset": "podcast_nu",
-"text": "Chọn mục khóa bí mật, bấm thêm, rồi điền y như hình này."
+"text": "Nhắn Claude nối Itera giúp mình. Claude sẽ hiện ra một ô để dán khóa."
+},
+{
+"name": "b2",
+"preset": "podcast_nu",
+"text": "Dán khóa vào ô đó, bấm lưu, là xong!"
 },
 {
 "name": "c0",
