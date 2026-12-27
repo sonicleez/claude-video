@@ -56,3 +56,7 @@ public/itera_api/
 assets/itera_api/*.mp3
 assets/itera_api/*.srt
 assets/itera_api/*.words.json
+public/itera_capcut/
+assets/itera_capcut/*.mp3
+assets/itera_capcut/*.srt
+assets/itera_capcut/*.words.json

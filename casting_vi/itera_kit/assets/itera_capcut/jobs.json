@@ -1,0 +1,62 @@
+[
+{
+"name": "h0",
+"preset": "podcast_nu",
+"text": "Quay video xong rồi, mà ngại thu âm giọng mình hả?"
+},
+{
+"name": "h1",
+"preset": "podcast_nu",
+"text": "Để Itera đọc cho, rồi gắn thẳng vào Cáp Cắt."
+},
+{
+"name": "f0",
+"preset": "podcast_nu",
+"text": "Tài khoản mới được tặng credit dùng thử, nên làm thử khỏi tốn phí."
+},
+{
+"name": "a0",
+"preset": "podcast_nu",
+"text": "Bước một, tạo giọng. Trong Itera, mở menu, chọn chuyển văn bản thành giọng nói."
+},
+{
+"name": "a1",
+"preset": "podcast_nu",
+"text": "Dán lời của bạn vào, rồi bấm tạo giọng nói."
+},
+{
+"name": "b0",
+"preset": "podcast_nu",
+"text": "Bước hai, tải về. Mở lịch sử, bấm nút tải, chọn tải xuống âm thanh."
+},
+{
+"name": "b1",
+"preset": "podcast_nu",
+"text": "Máy hỏi thì bấm tải về. Nhớ tải liền, vì file tự xóa sau hai mươi bốn giờ."
+},
+{
+"name": "c0",
+"preset": "podcast_nu",
+"text": "Bước ba, gắn vào video. Mở Cáp Cắt, bấm âm thanh."
+},
+{
+"name": "c1",
+"preset": "podcast_nu",
+"text": "Vào hình thư mục, chọn thiết bị, rồi chọn file vừa tải."
+},
+{
+"name": "c2",
+"preset": "podcast_nu",
+"text": "Bấm dấu cộng. Vậy là giọng nằm ngay dưới video."
+},
+{
+"name": "d0",
+"preset": "podcast_nu",
+"text": "Giờ nghe thử nè!"
+},
+{
+"name": "z0",
+"preset": "podcast_nu",
+"text": "Khỏi thu âm, khỏi ngại giọng. Lưu lại, rồi làm thử nha!"
+}
+]
