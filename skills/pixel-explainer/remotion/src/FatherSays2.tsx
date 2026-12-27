@@ -160,7 +160,6 @@ export const FatherSays2: React.FC<ExProps> = (p) => {
     <AbsoluteFill style={{background: '#2a1e1a'}}>
       {!inEnd && <Shot k={k} shot={seq[si][1]} sticker={seq[si][2]} t={local} lt={local - seq[si][0] * d} d={d} />}
       {inEnd && <Poll t={et + 2} />}
-      <div style={{position: 'absolute', left: 0, right: 0, top: 70, display: 'flex', justifyContent: 'center'}}><div style={{background: '#fff8ee', color: INK, border: `4px solid ${INK}`, borderRadius: 14, fontFamily: T.sans, fontWeight: 800, fontSize: 28, padding: '4px 22px'}}>Câu chuyện hư cấu</div></div>
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 460, background: 'linear-gradient(180deg, rgba(30,16,14,0) 0%, rgba(30,16,14,.5) 40%, rgba(30,16,14,.78) 100%)'}} />
       {!inEnd && <Caption k={k} t={local} d={d} />}
       <div style={{position: 'absolute', left: 0, right: 0, bottom: 44, textAlign: 'center', fontFamily: T.sans, fontWeight: 700, fontSize: 26, color: '#f0e4dc'}}>Câu chuyện minh hoạ · Voice by ITERA · giọng đọc tạo bằng AI</div>
