@@ -3,13 +3,13 @@ demo = the user's own ITERA voice, cut from the earlier screen recording (public
 import json, subprocess as sp
 A = "assets/itera_capcut/"
 P = {"h0": [("Quay video xong rồi,", .197, 1.358), ("mà ngại thu âm giọng mình hả?", 1.85, 3.299)],
-     "h1": [("Để ITERA đọc cho,", .153, 1.319), ("rồi gắn thẳng vào CapCut!", 1.767, 3.025)],
+     "h1": [("Để ITERA đọc cho,", .155, 1.364), ("rồi gắn thẳng vào CapCut!", 1.852, 3.355)],
      "f0": [("Tài khoản mới được tặng credit dùng thử,", .162, 2.272), ("nên làm thử khỏi tốn phí.", 2.76, 4.265)],
      "a0": [("Bước một,", .164, .611), ("tạo giọng.", 1.037, 1.554), ("Trong ITERA, mở menu,", 2.132, 3.925), ("chọn Chuyển văn bản thành giọng nói.", 4.124, 5.773)],
      "a1": [("Dán lời của bạn vào,", .158, 1.37), ("rồi bấm Tạo giọng nói.", 1.866, 3.157)],
      "b0": [("Bước hai,", .154, .685), ("tải về.", 1.098, 1.645), ("Mở Lịch sử,", 2.406, 3.127), ("bấm nút tải,", 3.462, 4.231), ("chọn Tải xuống âm thanh.", 4.625, 5.686)],
      "b1": [("Máy hỏi thì bấm Tải về.", .166, 1.592), ("Nhớ tải liền,", 2.322, 3.031), ("vì file tự xóa sau 24 giờ.", 3.529, 5.539)],
-     "c0": [("Bước ba,", .155, .703), ("gắn vào video.", .993, 1.959), ("Mở CapCut,", 2.666, 3.311), ("bấm Âm thanh.", 3.774, 4.415)],
+     "c0": [("Bước ba,", .139, .664), ("gắn vào video.", 1.019, 2.031), ("Mở CapCut,", 2.823, 3.475), ("bấm Âm thanh.", 4.004, 4.648)],
      "c1": [("Vào hình thư mục,", .163, .946), ("chọn Thiết bị,", 1.417, 2.19), ("rồi chọn file vừa tải.", 2.575, 3.869)],
      "c2": [("Bấm dấu cộng.", .157, .94), ("Vậy là giọng nằm ngay dưới video.", 1.632, 3.575)],
      "d0": [("Giờ nghe thử nè!", .05, .9)], "demo": None,
