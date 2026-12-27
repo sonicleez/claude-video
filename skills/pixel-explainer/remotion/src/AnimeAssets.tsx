@@ -50,7 +50,7 @@ const Eye: React.FC<{who: Who; e: Expr; side: -1 | 1}> = ({who, e, side}) => {
   let lid: string | null = null;
   if (e === 'angry') lid = side < 0 ? `M ${cx - 40} ${cy - 40} L ${cx + 40} ${cy - 40} L ${cx + 40} ${cy - 2} L ${cx - 40} ${cy - 22} Z` : `M ${cx - 40} ${cy - 40} L ${cx + 40} ${cy - 40} L ${cx + 40} ${cy - 22} L ${cx - 40} ${cy - 2} Z`;
   if (e === 'smug') lid = `M ${cx - 40} ${cy - 40} L ${cx + 40} ${cy - 40} L ${cx + 40} ${cy - 6} L ${cx - 40} ${cy - 6} Z`;
-  const cute = who === 'lanp';
+  const cute = who === 'lanp' || who === 'hung';
   return (<g transform={`translate(${cx} ${cy + (cute ? 4 : 0)}) scale(${cute ? 1.3 : 1.16} ${cute ? 1.36 : 1.16}) translate(${-cx} ${-cy})`}>
     <defs><clipPath id={id}><path d={white} /></clipPath></defs>
     <path d={white} fill={WHITE} />
@@ -370,7 +370,7 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e,
     <g transform="translate(320 390) scale(1.04 0.8) translate(-320 -390)"><Arm f={f} side={-1} who={who} /><Arm f={f} side={1} who={who} /></g>
     <Torso who={who} f={f} />
     <P d="M 292 280 L 348 280 L 350 350 L 290 350 Z" f={SKIN} />
-    <path d="M 292 296 Q 320 336 348 296 L 348 324 Q 320 350 292 324 Z" fill={who === 'lanp' ? '#efc4a8' : SKIN_SH} />
+    <path d="M 292 296 Q 320 336 348 296 L 348 324 Q 320 350 292 324 Z" fill={who === 'lanp' || who === 'hung' ? '#efc4a8' : SKIN_SH} />
     {who === 'hung' && <><P d="M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z" f="#d6e7f8" w={3.7} /><P d={mx('M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z')} f="#d6e7f8" w={3.7} /><P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={3.7} /></>}
     {who === 'lan' && <P d="M 282 336 Q 256 366 244 400 Q 262 418 274 436 Q 262 446 256 456 Q 288 512 316 566 Q 296 452 282 336 Z" f={f.topSh} w={3.7} />}
     {who === 'lan' && <P d={mx('M 282 336 Q 256 366 244 400 Q 262 418 274 436 Q 262 446 256 456 Q 288 512 316 566 Q 296 452 282 336 Z')} f={f.topSh} w={3.7} />}
@@ -378,23 +378,23 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e,
     <g transform="translate(320 300) scale(1.42) translate(-320 -300)">
     <P d="M 234 196 C 218 190 214 222 230 232 C 236 236 240 232 240 226 Z" f={SKIN} w={3.7} /><P d={mx('M 234 196 C 218 190 214 222 230 232 C 236 236 240 232 240 226 Z')} f={SKIN} w={3.7} />
     <P d="M 232 170 C 232 110 270 80 320 80 C 370 80 408 110 408 170 L 406 224 C 402 270 364 302 320 306 C 276 302 238 270 234 224 Z" f={SKIN} />
-    {who !== 'lanp' && <path d="M 400 214 C 396 256 362 292 320 302 C 352 286 382 256 390 216 Z" fill={SKIN_SH} />}
+    {who !== 'lanp' && who !== 'hung' && <path d="M 400 214 C 396 256 362 292 320 302 C 352 286 382 256 390 216 Z" fill={SKIN_SH} />}
     <path d="M 252 236 L 262 230 L 262 244 Z" fill={SKIN_HL} />
     {who === 'binh' && <><L d="M 286 128 Q 320 120 354 128" c={SKIN_SH} w={2.5} /><L d="M 292 140 Q 320 134 348 140" c={SKIN_SH} w={2.5} />
       <L d="M 236 214 L 246 220" c={SKIN_SH} w={2.5} /><L d="M 404 214 L 394 220" c={SKIN_SH} w={2.5} /></>}
-    {who === 'lanp' ? <><ellipse cx={266} cy={250} rx={24} ry={11} fill="#f7a3ad" opacity={0.8} /><ellipse cx={374} cy={250} rx={24} ry={11} fill="#f7a3ad" opacity={0.8} /></>
+    {who === 'lanp' || who === 'hung' ? <><ellipse cx={266} cy={250} rx={24} ry={11} fill="#f7a3ad" opacity={0.8} /><ellipse cx={374} cy={250} rx={24} ry={11} fill="#f7a3ad" opacity={0.8} /></>
       : <><ellipse cx={272} cy={246} rx={18} ry={7} fill={BLUSH} opacity={0.75} /><ellipse cx={368} cy={246} rx={18} ry={7} fill={BLUSH} opacity={0.75} /></>}
     {[262, 270, 278].map((x) => <L key={x} d={`M ${x} 242 L ${x - 4} 250`} c="#e07a80" w={1.2} />)}
     {[362, 370, 378].map((x) => <L key={x} d={`M ${x} 242 L ${x - 4} 250`} c="#e07a80" w={1.2} />)}
     <Eye who={who} e={e} side={-1} /><Eye who={who} e={e} side={1} />
     <Brow who={who} e={e} side={-1} /><Brow who={who} e={e} side={1} />
-    {who === 'lanp' ? <L d="M 318 248 L 322 250" c="#d99a80" w={3} /> : <L d="M 324 236 L 318 252 L 327 254" c={SKIN_SH} w={2.5} />}
+    {who === 'lanp' || who === 'hung' ? <L d="M 318 248 L 322 250" c="#d99a80" w={3} /> : <L d="M 324 236 L 318 252 L 327 254" c={SKIN_SH} w={2.5} />}
     {who === 'binh' && <P d="M 288 262 C 300 248 316 252 320 258 C 324 252 340 248 352 262 C 340 266 330 264 320 266 C 310 264 300 266 288 262 Z" f="#d8d8de" w={2.5} />}
     <Mouth e={e} open={open} />
     <HairFront who={who} />
     {who === 'hung' && <g fill="rgba(255,255,255,.12)" stroke="#2a2030" strokeWidth={3.7}>
-      <rect x={240} y={176} width={76} height={58} rx={14} /><rect x={324} y={176} width={76} height={58} rx={14} />
-      <path d="M 316 198 Q 320 192 324 198" fill="none" /><path d="M 240 196 L 226 190" fill="none" /><path d="M 400 196 L 414 190" fill="none" />
+      <rect x={234} y={170} width={84} height={72} rx={30} /><rect x={322} y={170} width={84} height={72} rx={30} />
+      <path d="M 318 196 Q 320 190 322 196" fill="none" /><path d="M 234 196 L 222 190" fill="none" /><path d="M 406 196 L 418 190" fill="none" />
       <path d="M 252 186 L 266 186" stroke="#fff" strokeWidth={2.5} fill="none" /><path d="M 336 186 L 350 186" stroke="#fff" strokeWidth={2.5} fill="none" /></g>}
     {(e === 'nervous' || e === 'shocked') && <P d="M 414 120 C 426 140 430 156 418 162 C 406 156 408 140 414 120 Z" f="#8fd4f4" w={3.1} />}
     {e === 'angry' && <g stroke="#c8464f" strokeWidth={5.0} strokeLinecap="round"><path d="M 392 88 L 404 100" /><path d="M 418 88 L 406 100" /><path d="M 392 114 L 404 102" /><path d="M 418 114 L 406 102" /></g>}
