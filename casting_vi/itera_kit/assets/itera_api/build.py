@@ -2,15 +2,15 @@
 Needs public/itera_api/{menu,chat,docs,home}.jpg (923x2000; menu + chat come from itera_claude/prep.py, docs = top of the public ITERA docs page).
 PAD = silence before a clip, TAIL = silence after it (time to read the screen). SRC = clip cut from another recording."""
 import json, subprocess as sp
-A = "assets/itera_api/"; PAD = {"s1": 1.7}; TAIL = {"b1": 2.4, "b2": 1, "s3": .5}; SRC = {"c9": "c0"}
+A = "assets/itera_api/"; PAD = {"s1": 1.7}; TAIL = {"b1": .5, "b2": 2.2, "s3": .5}; SRC = {"c9": "c0"}
 P = {"h0": [("Chỉ vài tấm hình,", .164, .966), ("là có ngay một video kể chuyện.", 1.344, 3.11), ("Làm trên app Claude luôn nha!", 3.869, 5.03)],
      "h1": [("Trước hết,", .199, .534), ("nối ITERA với Claude bằng khóa API.", .764, 3.56)],
      "a0": [("Bước một,", .148, .552), ("lấy khóa.", .921, 1.514), ("Đăng nhập ITERA,", 2.16, 3.133), ("mở Tài liệu API,", 3.434, 4.613), ("rồi bấm nút sao chép.", 5.052, 6.027)],
-     "a1": [("Khóa này giống chìa khóa nhà.", .167, 1.78), ("Đừng gửi cho ai,", 2.518, 3.419), ("cũng đừng dán vào khung chat.", 3.902, 5.236)],
-     "b0": [("Bước hai,", .146, .598), ("dán khóa thẳng vào app Claude luôn.", 1.047, 2.667), ("Khỏi cần vào cài đặt!", 3.041, 4.023)],
+     "a1": [("Khóa này giống chìa khóa nhà.", .167, 1.78), ("Đừng gửi cho ai!", 2.518, 3.4)],
+     "b0": [("Bước hai,", .16, .606), ("dán API thẳng vào app Claude.", .961, 2.795), ("Dán xong là dùng ngay!", 3.355, 4.454)],
      "c0": [("Mở app Claude,", 1.016, 1.854), ("bấm vào thẻ Code,", 2.16, 3.01), ("rồi tạo phiên mới.", 3.406, 4.296)],
-     "b1": [("Nhắn Claude nối ITERA giúp mình.", .163, 2.038), ("Claude sẽ hiện ra một ô để dán khóa.", 2.812, 4.947)],
-     "b2": [("Dán khóa vào ô đó,", .172, 1.249), ("bấm lưu,", 1.597, 2.033), ("là xong!", 2.283, 2.705)],
+     "b1": [("Nhắn Claude,", .149, .766), ("đây là API ITERA của mình.", 1.337, 3.145), ("Dán vào,", 3.849, 4.439), ("rồi bấm gửi.", 4.695, 5.403)],
+     "b2": [("Claude hỏi quyền thì bấm đồng ý,", .173, 2.059), ("rồi xài thôi!", 2.72, 3.394)],
      "c9": [("Bước ba,", .139, .706)],
      "c1": [("Bấm dấu cộng,", .162, .953), ("gửi vài tấm hình,", 1.225, 2.199), ("rồi nhắn một câu thôi.", 2.581, 3.629)],
      "u1": [("Dựng ba hình này thành chuyện vui,", .05, 1.7), ("lồng tiếng ITERA giúp mình nha!", 1.858, 3.389)],

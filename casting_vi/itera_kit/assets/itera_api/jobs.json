@@ -22,17 +22,17 @@
 {
 "name": "b0",
 "preset": "podcast_nu",
-"text": "Bước hai, dán khóa thẳng vào áp Claude luôn. Khỏi cần vào cài đặt!"
+"text": "Bước hai, dán ây pi ai thẳng vào áp Claude. Dán xong là dùng ngay!"
 },
 {
 "name": "b1",
 "preset": "podcast_nu",
-"text": "Nhắn Claude nối Itera giúp mình. Claude sẽ hiện ra một ô để dán khóa."
+"text": "Nhắn Claude, đây là ây pi ai Itera của mình. Dán vào, rồi bấm gửi."
 },
 {
 "name": "b2",
 "preset": "podcast_nu",
-"text": "Dán khóa vào ô đó, bấm lưu, là xong!"
+"text": "Claude hỏi quyền thì bấm đồng ý, rồi xài thôi!"
 },
 {
 "name": "c0",
