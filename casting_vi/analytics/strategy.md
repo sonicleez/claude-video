@@ -1,5 +1,8 @@
 # Strategy log (newest first)
 
+## 2026-12-28 15:20 VN — daily run 47 (still blocked)
+- Refresh_token still invalid_grant; brand kit still missing. 39th day without new videos.
+
 ## 2026-12-27 15:20 VN — daily run 46 (still blocked)
 - Refresh_token still invalid_grant; brand kit still missing. 38th day without new videos.
 
