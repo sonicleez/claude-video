@@ -1,0 +1,182 @@
+{
+ "id": "me-chong-o-nho",
+ "template": "MotherInLaw",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref23/build",
+ "voice": {
+  "name": "Ân",
+  "voice_id": "zIusdI28yOZPwIBus0aI",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "lan": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.02
+   }
+  },
+  "mc": {
+   "name": "Nắng Xuân (mẹ chồng)",
+   "voice_id": "rEvzjbRl5jRhZdVEX9vl",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.85,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Căn hộ đứng tên cả hai vợ chồng. Vậy mà mẹ chồng chỉ thẳng vào mặt tôi."
+  },
+  {
+   "who": "mc",
+   "text": "Cô chỉ là đứa đến ở nhờ thôi. Biết thân biết phận đi!"
+  },
+  {
+   "who": "narr",
+   "text": "Năm năm, vợ chồng tôi nhịn ăn nhịn mặc, vay thêm ngân hàng, mới mua được căn hộ này. Ngày dọn về, mùi sơn còn chưa bay hết, mẹ chồng đã lên."
+  },
+  {
+   "who": "narr",
+   "text": "Bà không chúc một câu. Bà miết ngón tay lên kệ tủ, rồi giơ ngay trước mặt tôi."
+  },
+  {
+   "who": "mc",
+   "text": "Bụi thế này mà cũng gọi là nhà à? Con gái nhà ai mà vụng thế không biết."
+  },
+  {
+   "who": "narr",
+   "text": "Tôi cười trừ. Bà đi soi từng góc, rồi dừng lại trước cửa phòng phụ."
+  },
+  {
+   "who": "mc",
+   "text": "Phòng này rộng đấy. Tuần sau thằng út lên ở, cho tiện đi học. Tôi quyết rồi."
+  },
+  {
+   "who": "narr",
+   "text": "Tôi sững người, cố nói thật nhỏ nhẹ."
+  },
+  {
+   "who": "lan",
+   "text": "Mẹ ơi, tụi con mới cưới, lại làm việc ở nhà, nên cần chút không gian riêng. Em lên học, vợ chồng con xin phụ tiền thuê trọ gần trường cho em ạ."
+  },
+  {
+   "who": "narr",
+   "text": "Vừa dứt câu, bà đập mạnh tay xuống bàn. Chén trà đổ tràn ra mặt kính."
+  },
+  {
+   "who": "mc",
+   "text": "Cô đừng có ích kỷ! Tiền mua cái nhà này là mồ hôi con trai tôi. Cô chỉ là đứa đến ở nhờ, mà dám ra lệnh trong nhà con tôi à?"
+  },
+  {
+   "who": "mc",
+   "text": "Ngày xưa tôi về làm dâu, mẹ chồng bảo gì tôi làm nấy. Còn cô, mới bước chân vào đã đòi làm chủ!"
+  },
+  {
+   "who": "narr",
+   "text": "Tai tôi ù đi. Tôi quay sang chồng, chỉ mong anh nói đúng một câu sự thật. Tiền cọc, tiền góp mỗi tháng, tôi đóng đúng một nửa. Sổ hồng đứng tên cả hai đứa."
+  },
+  {
+   "who": "narr",
+   "text": "Nhưng anh không nhìn tôi. Anh cúi gầm mặt, kéo nhẹ tay áo tôi."
+  },
+  {
+   "who": "hung",
+   "text": "Thôi em, mẹ nói cũng có lý. Nhà còn phòng trống, cho em nó ở vài năm thì có sao. Em làm căng, người ngoài lại cười cho."
+  },
+  {
+   "who": "mc",
+   "text": "Đấy, chồng cô còn hiểu chuyện hơn cô. Đưa chìa khóa đây, mai tôi đánh thêm một chùm cho thằng út."
+  },
+  {
+   "who": "narr",
+   "text": "Bà chìa tay ra, đòi lấy chùm chìa khóa của tôi, như thể tôi mới là khách trong chính căn nhà mình."
+  },
+  {
+   "who": "narr",
+   "text": "Khoảnh khắc đó, năm năm công sức sụp đổ ngay trước mắt. Thứ làm tôi đau nhất không phải lời mẹ chồng, mà là sự im lặng của người nằm cạnh mình mỗi tối."
+  },
+  {
+   "who": "narr",
+   "text": "Tôi không cãi thêm. Tôi vào phòng, kéo chiếc vali ra, đặt trước mặt hai mẹ con, cùng bản sao kê ngân hàng ghi rõ từng khoản tôi đã chuyển."
+  },
+  {
+   "who": "lan",
+   "text": "Em nhường căn nhà này cho hai mẹ con anh. Anh chỉ cần trả lại đúng phần tiền em đã đóng. Mai em ký giấy sang tên. Sau đó, muốn cho ai ở, em không có ý kiến."
+  },
+  {
+   "who": "narr",
+   "text": "Mẹ chồng tái mặt. Còn chồng tôi bật dậy, quát lớn."
+  },
+  {
+   "who": "hung",
+   "text": "Em hỗn vừa thôi! Có chuyện chỗ ở mà cũng tính từng đồng với người nhà, lôi cả chuyện chia nhà ra dọa!"
+  },
+  {
+   "who": "mc",
+   "text": "Thấy chưa? Tôi nói rồi mà. Loại con dâu này, sớm muộn gì cũng chia chác!"
+  },
+  {
+   "who": "narr",
+   "text": "Tôi kéo vali ra cửa, bỏ lại căn nhà mình từng thức trắng bao đêm để trả góp."
+  },
+  {
+   "who": "narr",
+   "text": "Đêm đó, điện thoại rung liên tục. Toàn tin nhắn trách móc từ họ hàng nhà chồng. Tôi không trả lời ai."
+  },
+  {
+   "who": "narr",
+   "text": "Vì tôi hiểu: nếu ngay ngày đầu bước vào căn nhà đứng tên mình mà đã phải cúi đầu làm người ở nhờ, thì căn nhà đó chưa bao giờ thuộc về tôi."
+  },
+  {
+   "who": "narr",
+   "text": "Mọi người thấy tôi làm vậy, đúng hay sai? Có quá gắt không?"
+  }
+ ],
+ "notes": "Rebuild of a TikTok story (căn hộ đứng tên hai vợ chồng, mẹ chồng bảo con dâu 'ở nhờ'), harsher mother-in-law. Lan narrates, Hùng, mẹ Hùng (mc). Own wording."
+}

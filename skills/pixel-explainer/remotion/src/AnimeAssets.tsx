@@ -9,7 +9,7 @@ import {AbsoluteFill, useCurrentFrame} from 'remotion';
 const OUT = '#33232d', SKIN = '#f6d4ba', SKIN_SH = '#e3ab8f', SKIN_HL = '#fde6d4', BLUSH = '#f19a9a', WHITE = '#fbfaf7';
 const SW = 5;
 
-type Who = 'hung' | 'lan' | 'nam' | 'binh' | 'tre' | 'bin' | 'na' | 'lanp' | 'lk1' | 'lk2' | 'lk3' | 'lk4' | 'lk5' | 'lk6' | 'bo';
+type Who = 'hung' | 'lan' | 'nam' | 'binh' | 'tre' | 'bin' | 'na' | 'lanp' | 'lk1' | 'lk2' | 'lk3' | 'lk4' | 'lk5' | 'lk6' | 'bo' | 'mc';
 const LK = ['lk1', 'lk2', 'lk3', 'lk4', 'lk5', 'lk6'];
 const isLan = (w: string) => w === 'lan' || w === 'lanp' || LK.includes(w);
 type Expr = 'neutral' | 'angry' | 'shocked' | 'nervous' | 'smug' | 'closed' | 'cry';
@@ -25,6 +25,7 @@ SPRITES.push(['lan', 'cry', 0], ['lan', 'cry', 1]);
 for (const w of LK) SPRITES.push([w as Who, 'neutral', 0]);
 SPRITES.push(['lk3', 'neutral', 1], ['nam', 'neutral', 0], ['nam', 'neutral', 1]);
 for (const e of ['neutral', 'angry', 'nervous', 'closed'] as Expr[]) SPRITES.push(['bo', e, 0], ['bo', e, 1]);
+for (const e of ['neutral', 'angry', 'smug', 'shocked', 'closed'] as Expr[]) SPRITES.push(['mc', e, 0], ['mc', e, 1]);
 for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'cry'] as Expr[]) SPRITES.push(['lanp', e, 0], ['lanp', e, 1]);
 SPRITES.push(['lanp', 'closed', 0]);
 SPRITES.push(['na', 'angry', 0], ['na', 'angry', 1], ['na', 'cry', 0], ['na', 'cry', 1], ['na', 'shocked', 0], ['na', 'neutral', 0]);
@@ -32,8 +33,8 @@ export const spriteName = (s: [Who, Expr, number]) => `${s[0]}_${s[1]}_${s[2]}`;
 export const BGS = ['office', 'desk', 'factory', 'machines_run', 'machines_stop', 'road', 'car', 'rays_red', 'rays_gold', 'rays_purple', 'party', 'home', 'dinner', 'peach'] as const;
 
 const HAIR: Record<Who, [string, string]> = {hung: ['#231c29', '#4a405c'], lan: ['#3a2726', '#6e4b45'], nam: ['#4d3427', '#7a5644'], binh: ['#b9b9c2', '#e2e2e8'], tre: ['#231c29', '#4a405c'], bin: ['#231c29', '#4a405c'], na: ['#4a2e26', '#7a5244'], lanp: ['#6a4232', '#9a6a52'],
-  lk1: ['#2a1e22', '#5a4448'], lk2: ['#4a2e22', '#80563e'], lk3: ['#5a3a2a', '#94684c'], lk4: ['#1e1820', '#4a4050'], lk5: ['#3a2a22', '#6e5244'], lk6: ['#2a2230', '#6a5a80'], bo: ['#a8a8b2', '#d8d8e0']};
-const IRIS: Record<Who, [string, string]> = {hung: ['#3a2c26', '#7a5a44'], lan: ['#5a2c2c', '#b0644e'], nam: ['#3a3026', '#7a6444'], binh: ['#3a3026', '#7a6444'], tre: ['#26303a', '#4a6a8a'], bin: ['#3a2c26', '#7a5a44'], na: ['#4a2c3a', '#a0608a'], lanp: ['#5a2c2c', '#b0644e'], lk1: ['#5a2c2c', '#b0644e'], lk2: ['#5a2c2c', '#b0644e'], lk3: ['#5a2c2c', '#b0644e'], lk4: ['#5a2c2c', '#b0644e'], lk5: ['#5a2c2c', '#b0644e'], lk6: ['#5a2c2c', '#b0644e'], bo: ['#3a3026', '#7a6444']};
+  lk1: ['#2a1e22', '#5a4448'], lk2: ['#4a2e22', '#80563e'], lk3: ['#5a3a2a', '#94684c'], lk4: ['#1e1820', '#4a4050'], lk5: ['#3a2a22', '#6e5244'], lk6: ['#2a2230', '#6a5a80'], bo: ['#a8a8b2', '#d8d8e0'], mc: ['#77717f', '#bdb7c4']};
+const IRIS: Record<Who, [string, string]> = {hung: ['#3a2c26', '#7a5a44'], lan: ['#5a2c2c', '#b0644e'], nam: ['#3a3026', '#7a6444'], binh: ['#3a3026', '#7a6444'], tre: ['#26303a', '#4a6a8a'], bin: ['#3a2c26', '#7a5a44'], na: ['#4a2c3a', '#a0608a'], lanp: ['#5a2c2c', '#b0644e'], lk1: ['#5a2c2c', '#b0644e'], lk2: ['#5a2c2c', '#b0644e'], lk3: ['#5a2c2c', '#b0644e'], lk4: ['#5a2c2c', '#b0644e'], lk5: ['#5a2c2c', '#b0644e'], lk6: ['#5a2c2c', '#b0644e'], bo: ['#3a3026', '#7a6444'], mc: ['#3a2c26', '#7a5a44']};
 
 const P: React.FC<{d: string; f: string; s?: boolean; w?: number; o?: number}> = ({d, f, s = true, w = SW, o}) =>
   <path d={d} fill={f} stroke={s ? OUT : 'none'} strokeWidth={w} strokeLinejoin="round" opacity={o} />;
@@ -116,7 +117,7 @@ const HairBack: React.FC<{who: Who}> = ({who}) => {
   if (who === 'lanp') return (<g>
     <P d="M 216 214 C 194 96 254 46 322 46 C 390 46 448 96 426 214 C 452 260 438 300 456 340 C 470 376 446 410 422 420 C 430 392 410 372 414 350 L 228 350 C 232 372 212 392 220 420 C 196 410 172 376 186 340 C 204 300 190 260 216 214 Z" f={c} />
     <path d="M 428 250 Q 448 290 432 330 Q 446 360 430 396" fill="none" stroke={hl} strokeWidth={6} strokeLinecap="round" /><path d="M 212 250 Q 192 290 208 330 Q 194 360 210 396" fill="none" stroke={hl} strokeWidth={6} strokeLinecap="round" /></g>);
-  if (who === 'lan' || who === 'lanp') return (<g><circle cx={320} cy={58} r={52} fill={c} stroke={OUT} strokeWidth={SW} /><L d="M 290 40 Q 320 22 350 40" c={HAIR.lan[1]} w={4.3} />
+  if (who === 'lan' || who === 'lanp' || who === 'mc') return (<g><circle cx={320} cy={58} r={52} fill={c} stroke={OUT} strokeWidth={SW} /><L d="M 290 40 Q 320 22 350 40" c={HAIR.lan[1]} w={4.3} />
     <path d="M 226 214 C 208 104 258 58 320 58 C 382 58 432 104 414 214 Z" fill={c} stroke={OUT} strokeWidth={SW} />
     <path d="M 282 100 L 358 100 L 352 116 L 288 116 Z" fill="#e8869e" stroke={OUT} strokeWidth={3.1} /></g>);
   if (who === 'na') return (<g><ellipse cx={206} cy={250} rx={40} ry={70} fill={c} stroke={OUT} strokeWidth={5} transform="rotate(18 206 250)" /><ellipse cx={434} cy={250} rx={40} ry={70} fill={c} stroke={OUT} strokeWidth={5} transform="rotate(-18 434 250)" />
@@ -158,7 +159,7 @@ const HairFront: React.FC<{who: Who}> = ({who}) => {
     <path d="M 276 96 Q 320 78 366 92" fill="none" stroke={hl} strokeWidth={9} strokeLinecap="round" />
     <path d="M 262 170 Q 300 126 352 100" fill="none" stroke={hl} strokeWidth={5} strokeLinecap="round" />
   </g>);
-  if (who === 'lan' || who === 'lanp') return (<g>
+  if (who === 'lan' || who === 'lanp' || who === 'mc') return (<g>
     <P d="M 228 214 C 218 118 262 66 320 64 C 380 66 424 118 412 214 L 400 262 C 398 210 390 160 366 128 C 356 160 336 176 310 186 C 324 160 326 136 320 118 C 300 150 276 170 246 180 C 240 204 238 234 242 264 Z" f={c} />
     <P d="M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z" f={c} w={3.7} />
     <P d={mx('M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z')} f={c} w={3.7} />
@@ -208,6 +209,7 @@ const FIT: Record<Who, Fit> = {
   lk5: {top: '#f3e2c8', topSh: '#d9c2a2', sleeve: '#e9a98e', sleeveSh: '#cc8a70', cuff: '#cc8a70', pants: '#8fae9a', shoe: '#b48a6a', skirt: '#8fae9a'},
   lk6: {top: '#2c2a34', topSh: '#1a1820', sleeve: '#2c2a34', sleeveSh: '#1a1820', cuff: '#1a1820', pants: '#1e2232', shoe: '#14101a'},
   bo: {top: '#eef0f2', topSh: '#eef0f2', sleeve: '#8a6a50', sleeveSh: '#8a6a50', cuff: '#76583f', pants: '#4a4a52', shoe: '#3a2a22'},
+  mc: {top: '#f1e6f2', topSh: '#d8c6dc', sleeve: '#7e4f9c', sleeveSh: '#653d82', cuff: '#653d82', pants: '#3a2f46', shoe: '#2a2230', skirt: '#3a2f46'},
   tre: {top: '#3f5c8c', topSh: '#314a74', sleeve: '#3f5c8c', sleeveSh: '#314a74', cuff: '#314a74', pants: '#1f2a44', shoe: '#1a1a22'},
 };
 const TORSO = 'M 204 362 C 232 342 282 336 320 336 C 358 336 408 342 436 362 C 466 374 472 402 468 440 C 462 520 452 580 446 620 C 440 680 438 720 434 752 Q 320 774 206 752 C 202 720 200 680 194 620 C 188 580 178 520 172 440 C 168 402 174 374 204 362 Z';
@@ -293,7 +295,7 @@ const LegsRaw: React.FC<{f: Fit; who: Who}> = ({f, who}) => {
 };
 const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
   const shade = <path d="M 400 372 C 440 380 458 400 456 440 C 450 520 442 580 436 620 C 430 680 428 720 424 750 Q 400 758 380 760 C 386 640 396 500 400 372 Z" fill={f.topSh} />;
-  if (who === 'bo') return <Torso who="lk5" f={f} />;
+  if (who === 'bo' || who === 'mc') return <Torso who="lk5" f={f} />;
   if (who === 'lk1') return <Torso who="lan" f={f} />;
   if (who === 'lk3') return <Torso who="lanp" f={f} />;
   if (who === 'lk2') return (<g><P d={TORSO} f={f.top} />{shade}
@@ -387,7 +389,7 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e,
     <P d="M 232 170 C 232 110 270 80 320 80 C 370 80 408 110 408 170 L 406 224 C 402 270 364 302 320 306 C 276 302 238 270 234 224 Z" f={SKIN} />
     {who !== 'lanp' && who !== 'hung' && <path d="M 400 214 C 396 256 362 292 320 302 C 352 286 382 256 390 216 Z" fill={SKIN_SH} />}
     <path d="M 252 236 L 262 230 L 262 244 Z" fill={SKIN_HL} />
-    {(who === 'binh' || who === 'bo') && <><L d="M 286 128 Q 320 120 354 128" c={SKIN_SH} w={2.5} /><L d="M 292 140 Q 320 134 348 140" c={SKIN_SH} w={2.5} />
+    {(who === 'binh' || who === 'bo' || who === 'mc') && <><L d="M 286 128 Q 320 120 354 128" c={SKIN_SH} w={2.5} /><L d="M 292 140 Q 320 134 348 140" c={SKIN_SH} w={2.5} />
       <L d="M 236 214 L 246 220" c={SKIN_SH} w={2.5} /><L d="M 404 214 L 394 220" c={SKIN_SH} w={2.5} /></>}
     {who === 'lanp' || who === 'hung' ? <><ellipse cx={266} cy={250} rx={24} ry={11} fill="#f7a3ad" opacity={0.8} /><ellipse cx={374} cy={250} rx={24} ry={11} fill="#f7a3ad" opacity={0.8} /></>
       : <><ellipse cx={272} cy={246} rx={18} ry={7} fill={BLUSH} opacity={0.75} /><ellipse cx={368} cy={246} rx={18} ry={7} fill={BLUSH} opacity={0.75} /></>}
