@@ -14,3 +14,8 @@ htmlcov/
 
 # local Claude Code settings
 .claude/settings.local.json
+
+# local API keys, never commit
+.env
+.env.*
+!.env.example
