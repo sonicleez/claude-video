@@ -1,0 +1,170 @@
+{
+ "id": "tien-mung-cuoi",
+ "template": "WeddingMoney",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref24/build",
+ "voice": {
+  "name": "Ân",
+  "voice_id": "zIusdI28yOZPwIBus0aI",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "lan": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.02
+   }
+  },
+  "mc": {
+   "name": "Nắng Xuân (mẹ chồng)",
+   "voice_id": "rEvzjbRl5jRhZdVEX9vl",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.85,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Cưới xong đúng hai ngày, mẹ chồng bưng ra một cái khay trống trơn, đặt ngay trước mặt tôi."
+  },
+  {
+   "who": "mc",
+   "text": "Vàng cưới với tiền mừng, đưa hết đây mẹ giữ cho. Vợ chồng trẻ cầm tiền trong tay, chỉ tổ tiêu hoang."
+  },
+  {
+   "who": "narr",
+   "text": "Tôi khựng lại. Gần một nửa số phong bì là của họ hàng, bạn bè bên tôi, những người tôi đã tự tay đi mừng suốt mấy năm đi làm."
+  },
+  {
+   "who": "lan",
+   "text": "Mẹ ơi, tiền mừng tụi con xin giữ, để lo nốt tiền cỗ và dành cho lúc sinh con. Còn vàng bố mẹ cho, con vẫn để nguyên trong két ạ."
+  },
+  {
+   "who": "narr",
+   "text": "Phòng khách chùng hẳn xuống. Mẹ chồng không quát. Bà chỉ cười nhạt."
+  },
+  {
+   "who": "mc",
+   "text": "Cô chưa hiểu phép tắc nhà này rồi. Về làm dâu thì mọi thứ phải gom về một mối."
+  },
+  {
+   "who": "mc",
+   "text": "Nói thẳng luôn. Tháng trước nhà mượn anh chị họ một khoản để sửa lại mặt tiền đón dâu. Giờ lấy tiền mừng ra trả là vừa đẹp."
+  },
+  {
+   "who": "narr",
+   "text": "Tôi quay sang nhìn chồng. Trước cưới, hai đứa đã thỏa thuận: không vay nợ ai, cỗ bàn tự lo bằng tiền tiết kiệm riêng."
+  },
+  {
+   "who": "narr",
+   "text": "Tôi chờ anh lên tiếng. Nhưng anh chỉ cúi mặt, uống một ngụm trà, rồi nói khẽ."
+  },
+  {
+   "who": "hung",
+   "text": "Thôi em, mẹ lo đám cưới cũng vất vả rồi. Cứ đưa trước một nửa cho xong chuyện. Sau này hai đứa làm lại mấy hồi."
+  },
+  {
+   "who": "mc",
+   "text": "Đấy, chồng cô còn biết điều. Nhà này, đàn ông nói là xong."
+  },
+  {
+   "who": "narr",
+   "text": "Khoảnh khắc đó, tôi lạnh sống lưng. Không phải vì tiếc mấy chục triệu."
+  },
+  {
+   "who": "narr",
+   "text": "Mà vì tôi nhận ra, khoản nợ ấy có từ trước khi tôi bước chân vào nhà. Cả nhà chồng đều biết, chỉ mình tôi là không."
+  },
+  {
+   "who": "narr",
+   "text": "Tôi không cãi to. Tôi đứng dậy, mở tủ, lấy đúng xấp phong bì bên nhà tôi, đặt riêng sang một bên. Phần phong bì bên nhà chồng, tôi đẩy hết về phía mẹ anh."
+  },
+  {
+   "who": "lan",
+   "text": "Tiền mừng bên nhà anh, con gửi mẹ lo việc nhà. Còn tiền bên nhà con và bạn bè con, con xin phép giữ lại."
+  },
+  {
+   "who": "lan",
+   "text": "Nếu ngày đầu về làm dâu, con đã phải trả một khoản nợ con chưa từng được biết, thì cả cuộc hôn nhân này, con thật không dám tính tiếp."
+  },
+  {
+   "who": "mc",
+   "text": "Trời ơi, cô định chia phe ngay trong nhà tôi à? Mới cưới hai ngày đã phân rõ tiền nhà cô, tiền nhà tôi!"
+  },
+  {
+   "who": "narr",
+   "text": "Chồng tôi đứng bật dậy."
+  },
+  {
+   "who": "hung",
+   "text": "Em nhỏ nhen vừa thôi! Bố mẹ lo cho mình cả cái đám cưới, giờ em lại tính toán với bố mẹ chồng ngay sau ngày cưới?"
+  },
+  {
+   "who": "narr",
+   "text": "Tối hôm đó, hai vợ chồng ngồi im lặng trong căn phòng cưới vẫn còn thơm mùi hoa mới. Không ai nói với ai câu nào."
+  },
+  {
+   "who": "narr",
+   "text": "Có người sẽ bảo tôi sai: tiền mừng là của chung, nhà chồng cũng vì lo cưới cho mình."
+  },
+  {
+   "who": "narr",
+   "text": "Có người sẽ bảo tôi đúng: khoản nợ không ai hỏi ý mình, thì không thể bắt mình trả."
+  },
+  {
+   "who": "narr",
+   "text": "Còn tôi chỉ hiểu một điều. Chiếc nhẫn trên tay nặng bao nhiêu không quan trọng. Quan trọng là người đeo nó cho mình, có dám đứng cùng phía với mình hay không."
+  },
+  {
+   "who": "narr",
+   "text": "Nếu là bạn, bạn sẽ đưa tiền mừng cho mẹ chồng, hay giữ lại như tôi?"
+  }
+ ],
+ "notes": "Rebuild of a TikTok story (mẹ chồng đòi giữ tiền mừng cưới để trả nợ), told for Lan, Hùng and mẹ chồng (mc), with both sides argued for debate. Own wording."
+}
