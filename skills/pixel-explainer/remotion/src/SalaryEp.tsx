@@ -1,6 +1,7 @@
 /**
  * SalaryEp — Chuyện nhà Lan & Hùng: "Lương con dâu, mẹ giữ hộ?" Phần 1 (SalaryP1) and Phần 2 (SalaryP2), told by Lan. No episode numbers.
  */
+import {LivelyRoom} from './LivelyRoom';
 import React from 'react';
 import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {FPS, W, H, T} from './brand';
@@ -15,7 +16,7 @@ const NAME: Record<string, [string, string]> = {narr: ['LAN KỂ', '#ffc8d6'], l
 const INK = '#2a1f2e', YEL = '#e2bb4e', RED = '#c8464f', GREEN = '#3e9468';
 const A = (n: string) => staticFile(`cast/anime/${n}.png`);
 const PX: React.CSSProperties = {position: 'absolute'};
-const BG: React.FC<{n?: string; dark?: number}> = ({n = 'peach', dark}) => <Img src={A(n)} style={{...PX, left: 0, top: 0, width: W, height: H, filter: dark ? `brightness(${dark})` : undefined}} />;
+const BG: React.FC<{n?: string; dark?: number}> = ({n = 'peach', dark}) => (n === 'peach' || n === 'kitchen' || n === 'bedroom') ? <LivelyRoom kind={n === 'peach' ? 'living' : n as 'kitchen' | 'bedroom'} dark={dark} /> : <Img src={A(n)} style={{...PX, left: 0, top: 0, width: W, height: H, filter: dark ? `brightness(${dark})` : undefined}} />;
 const OK: Record<string, string[]> = {lan: ['neutral', 'angry', 'shocked', 'nervous', 'cry'], hung: ['neutral', 'angry', 'shocked', 'nervous', 'smug', 'closed'], mc: ['neutral', 'angry', 'smug', 'shocked', 'closed'], bo: ['neutral', 'angry', 'nervous', 'closed']};
 const sprite = (who: string, e: string, open: boolean, t: number, seed: number) => {
   if (!OK[who]) return who === 'na' ? 'na_neutral_0' : who === 'bin' ? 'bin_neutral_0' : `${who}_neutral_0`;
@@ -91,7 +92,7 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; lt: 
     case 'rays': return (<><BG n="rays_red" />{mc(220, 440, 4, 'angry')}<Stk /></>);
     case 'hungScratch': return (<><BG />{lan(40)}{hung(560, 520, 3, 'nervous')}<Pill t={lt} text="CƯỜI TRỪ…" x={540} y={420} bg="#fff" fg={INK} /></>);
     case 'hungClose': return (<><BG />{hung(220, 440, 4, 'nervous')}<Stk /></>);
-    case 'lanShock': return (<><BG dark={0.5} />{lan(220, 440, 4, 'shocked')}<Pill t={lt} text="SÁU NĂM?" x={540} y={400} bg={RED} size={56} /></>);
+    case 'lanShock': return (<><BG n="bedroom" dark={0.6} />{lan(220, 440, 4, 'shocked')}<Pill t={lt} text="SÁU NĂM?" x={540} y={400} bg={RED} size={56} /></>);
     case 'balance': return (<><BG dark={0.7} />{lan(20, 640, 2.6, 'shocked')}<Phone t={lt} x={600} y={560}><div style={{paddingTop: 90, fontWeight: 900, fontSize: 32, color: INK}}>TÀI KHOẢN CHUNG</div><div style={{marginTop: 40, fontWeight: 900, fontSize: 64, color: RED}}>320.000đ</div></Phone></>);
     case 'lanAsk': return (<><BG />{lan(80)}{hung(560)}<Pill t={lt} text="Ở CHỖ MẸ HẾT À?" x={540} y={420} bg="#fff" fg={INK} /></>);
     case 'boSilent': return (<>{<BG />}{four()}<Table /><Pill t={lt} text="BỐ CHỒNG IM LẶNG" x={540} y={420} bg="#fff" fg={INK} /></>);
@@ -101,7 +102,7 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; lt: 
     case 'phonePush': {const p = interpolate(lt, [0.2, 1], [0, 1], clamp); return (<><BG />{mc(40)}{lan(600)}<Table /><div style={{position: 'absolute', left: 260 + 260 * p, top: 1170, width: 150, height: 80, borderRadius: 14, background: '#1a1a22', border: `6px solid ${INK}`, transform: 'rotate(-8deg)'}} /><Pill t={lt} text="ĐẨY ĐIỆN THOẠI SANG" x={540} y={420} bg={RED} /></>);}
     case 'finger': return (<><BG dark={0.35} /><Phone t={lt} x={350} y={480} s={1.1}><div style={{paddingTop: 120, fontWeight: 900, fontSize: 34, color: INK}}>CHUYỂN TIỀN</div><div style={{marginTop: 30, fontWeight: 900, fontSize: 44, color: INK}}>12.000.000đ</div><div style={{margin: '60px auto 0', width: 220, background: RED, color: '#fff', borderRadius: 18, padding: 14, fontWeight: 900, fontSize: 36}}>XÁC NHẬN</div></Phone>
       <Svg><g transform={`translate(560 ${1010 - 30 * Math.abs(Math.sin(t * 2))})`}><ellipse rx={40} ry={56} fill="#f2c9a8" stroke={INK} strokeWidth={6} /></g></Svg></>);
-    case 'cliff': return (<><BG dark={0.5} />{lan(220, 440, 4, 'nervous')}<Pill t={lt} text="BẠN CÓ CHUYỂN KHÔNG?" x={540} y={400} bg={RED} /></>);
+    case 'cliff': return (<><BG n="bedroom" dark={0.6} />{lan(220, 440, 4, 'nervous')}<Pill t={lt} text="BẠN CÓ CHUYỂN KHÔNG?" x={540} y={400} bg={RED} /></>);
     case 'phoneDown': return (<><BG />{mc(40)}{lan(600, 520, 3, 'neutral')}<Table /><div style={{position: 'absolute', left: 560, top: 1180, width: 150, height: 80, borderRadius: 14, background: '#2a2a34', border: `6px solid ${INK}`}} /><Pill t={lt} text="KHÔNG CHUYỂN" x={540} y={420} bg={GREEN} /></>);
     case 'propose': return (<><BG />{lan(40)}{mc(600, 560, 2.8)}<Box t={lt} x={560} y={420} w={460} h={170} bg="#eef8ee"><div style={{padding: 20, fontFamily: T.sans, fontWeight: 900, fontSize: 40, color: INK, textAlign: 'center'}}>GÓP MẸ<br /><span style={{color: GREEN}}>3 TRIỆU / THÁNG</span></div></Box></>);
     case 'paper': return (<><BG />{lan(40)}<Box t={lt} x={560} y={620} w={420} h={540} rot={3}><div /></Box><Pill t={lt} text="BA DÒNG" x={540} y={420} bg="#fff" fg={INK} /></>);
@@ -116,8 +117,8 @@ const Shot: React.FC<{k: number; shot: string; sticker?: string; t: number; lt: 
     case 'ledgerOpen': return (<><BG dark={0.85} /><Ledger t={lt} x={220} y={620} open /><Pill t={lt} text="KHÔNG SÓT MỘT ĐỒNG" x={540} y={420} bg="#fff" fg={INK} /></>);
     case 'bank': return (<><BG /><Svg><g transform="translate(540 1000)"><path d="M -300 -260 L 0 -400 L 300 -260 Z" fill="#c9b48a" stroke={INK} strokeWidth={8} /><rect x={-280} y={-260} width={560} height={520} fill="#efe6d2" stroke={INK} strokeWidth={8} />{[-200, -80, 40, 160].map((x) => <rect key={x} x={x} y={-220} width={50} height={440} fill="#d9ccb0" stroke={INK} strokeWidth={5} />)}<text y={-290} fontSize={50} fontWeight={900} textAnchor="middle" fill={INK} fontFamily={T.sans}>NGÂN HÀNG</text></g></Svg>
       {mc(60, 700, 2.4)}{hung(720, 700, 2.4)}<Pill t={lt} text="SANG TÊN SỔ CHO HÙNG" x={540} y={420} bg={GREEN} /></>);
-    case 'coldMeal': return (<><BG dark={0.75} />{four()}<Table /><div style={{position: 'absolute', inset: 0, background: 'rgba(80,120,200,.18)'}} /><Pill t={lt} text="CƠM LẠNH TANH" x={540} y={420} bg="#fff" fg={INK} /></>);
-    case 'mcSoft': return (<><BG />{mc(220, 520, 3, 'neutral')}<Ledger t={1} x={640} y={1080} s={0.6} /><Pill t={lt} text="TIỀN ĐIỆN TĂNG ĐẤY" x={540} y={420} bg="#fff" fg={INK} /></>);
+    case 'coldMeal': return (<><BG n="kitchen" dark={0.75} />{four()}<Table /><div style={{position: 'absolute', inset: 0, background: 'rgba(80,120,200,.18)'}} /><Pill t={lt} text="CƠM LẠNH TANH" x={540} y={420} bg="#fff" fg={INK} /></>);
+    case 'mcSoft': return (<><BG n="kitchen" />{mc(220, 520, 3, 'neutral')}<Ledger t={1} x={640} y={1080} s={0.6} /><Pill t={lt} text="TIỀN ĐIỆN TĂNG ĐẤY" x={540} y={420} bg="#fff" fg={INK} /></>);
     case 'warm': return (<><BG />{four()}<Table /><Svg>{[0, 1, 2].map((i) => <text key={i} x={300 + i * 220} y={700 - ((t * 50 + i * 40) % 120)} fontSize={60} fill={RED}>♥</text>)}</Svg><Pill t={lt} text="NGƯỜI CÙNG GIỮ NHÀ" x={540} y={420} bg={GREEN} /></>);
     case 'sides': return (<><BG />{mc(40)}{lan(600)}<Pill t={lt} text="TÍNH TOÁN?" x={280} y={420} bg="#e8a04a" fg={INK} /><Pill t={lt - d * 0.45} text="PHẢI ĐƯỢC BIẾT?" x={790} y={420} bg={RED} /></>);
     default: return (<><BG />{lan(220, 440, 4, 'neutral')}<Pill t={lt} text="GÓP CỐ ĐỊNH HAY ĐƯA HẾT?" x={540} y={400} bg={RED} size={44} /></>);

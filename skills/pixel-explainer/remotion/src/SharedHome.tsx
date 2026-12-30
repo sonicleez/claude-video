@@ -1,6 +1,7 @@
 /**
  * SharedHome — Chuyện nhà Lan & Hùng, tập 3: "Ở chung với bố mẹ, chồng có dám đứng ra?" told by Lan.
  */
+import {LivelyRoom} from './LivelyRoom';
 import React from 'react';
 import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {FPS, W, H, T} from './brand';
@@ -17,7 +18,7 @@ const NAME: Record<string, [string, string]> = {narr: ['LAN KỂ', '#ffc8d6'], l
 const INK = '#2a1f2e', YEL = '#e2bb4e', RED = '#c8464f', GREEN = '#3e9468';
 const A = (n: string) => staticFile(`cast/anime/${n}.png`);
 const PX: React.CSSProperties = {position: 'absolute'};
-const BG: React.FC<{n?: string; dark?: number}> = ({n = 'peach', dark}) => <Img src={A(n)} style={{...PX, left: 0, top: 0, width: W, height: H, filter: dark ? `brightness(${dark})` : undefined}} />;
+const BG: React.FC<{n?: string; dark?: number}> = ({n = 'peach', dark}) => (n === 'peach' || n === 'kitchen' || n === 'bedroom') ? <LivelyRoom kind={n === 'peach' ? 'living' : n as 'kitchen' | 'bedroom'} dark={dark} /> : <Img src={A(n)} style={{...PX, left: 0, top: 0, width: W, height: H, filter: dark ? `brightness(${dark})` : undefined}} />;
 const OK: Record<string, string[]> = {lan: ['neutral', 'angry', 'shocked', 'nervous', 'cry'], hung: ['neutral', 'angry', 'shocked', 'nervous', 'smug', 'closed'], mc: ['neutral', 'angry', 'smug', 'shocked', 'closed'], bo: ['neutral', 'angry', 'nervous', 'closed']};
 const sprite = (who: string, e: string, open: boolean, t: number, seed: number) => {
   if (!OK[who]) return who === 'na' ? 'na_neutral_0' : who === 'bin' ? 'bin_neutral_0' : `${who}_neutral_0`;
