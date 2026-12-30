@@ -1,0 +1,57 @@
+[
+ {
+  "name": "a",
+  "preset": "an_human",
+  "text": "[sighs] Tập ba ngày rồi, sao chưa thấy cơ bụng?",
+  "show": [
+   "Tập ba ngày rồi,",
+   "sao chưa thấy cơ bụng?"
+  ]
+ },
+ {
+  "name": "b",
+  "preset": "minhtri",
+  "text": "Tại em nâng ly trà sữa, nhiều hơn nâng anh.",
+  "show": [
+   "Tại em nâng ly trà sữa",
+   "nhiều hơn nâng anh."
+  ]
+ },
+ {
+  "name": "c",
+  "preset": "an_human",
+  "text": "[surprised] Ủa? Tạ biết nói hả?",
+  "show": [
+   "Ủa?",
+   "Tạ biết nói hả?"
+  ]
+ },
+ {
+  "name": "d",
+  "preset": "annhien",
+  "text": "[laughs] Ở đây cái gì cũng biết nói. Có mình em, là biết trốn tập!",
+  "show": [
+   "Ở đây cái gì cũng biết nói.",
+   "Có mình em là biết trốn tập!"
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "podcast_nu",
+  "text": "Ba nhân vật, ba giọng, một người làm.",
+  "show": [
+   "Ba nhân vật,",
+   "ba giọng,",
+   "một người làm."
+  ]
+ },
+ {
+  "name": "f",
+  "preset": "podcast_nu",
+  "text": "Dùng mục hội thoại, trong Itera nha!",
+  "show": [
+   "Dùng mục hội thoại",
+   "trong ITERA nha!"
+  ]
+ }
+]

@@ -19,6 +19,10 @@ import {IteraNight, ITERANIGHT_DURATION} from './IteraNight';
 import {D01, D01_DURATION} from './plan30/D01';
 import {D05, D05_DURATION} from './plan30/D05';
 import {D06, D06_DURATION} from './plan30/D06';
+import {D08, D08_DURATION} from './plan30/D08';
+import {D11, D11_DURATION} from './plan30/D11';
+import {D12, D12_DURATION} from './plan30/D12';
+import {D14, D14_DURATION} from './plan30/D14';
 import {LinkWorld, LINKWORLD_DURATION} from './LinkWorld';
 // Day01 = hand-built kit layout. Short = data-driven template for daily videos (props from assets/make_short.py).
 const SAMPLE: ShortProps = {id: 'sample', tag: 'MẪU', index: '00', hook: ['ITERA'], segs: [], endKit: false};
@@ -43,6 +47,10 @@ export const RemotionRoot = () => (
     <Composition id="D01" component={D01} durationInFrames={D01_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="D05" component={D05} durationInFrames={D05_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="D06" component={D06} durationInFrames={D06_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D08" component={D08} durationInFrames={D08_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D11" component={D11} durationInFrames={D11_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D12" component={D12} durationInFrames={D12_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D14" component={D14} durationInFrames={D14_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="Short" component={Short as any} durationInFrames={300} fps={FPS} width={W} height={H} defaultProps={SAMPLE as any}
       calculateMetadata={({props}) => ({durationInFrames: shortDuration(props as any)})} />
     <Composition id="Reel" component={Reel as any} durationInFrames={300} fps={FPS} width={W} height={H}

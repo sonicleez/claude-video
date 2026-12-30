@@ -2,7 +2,7 @@
  {
   "name": "a",
   "preset": "an_human",
-  "text": "[whispers] Nhà mình có ba người... [short pause] Mà đêm nào, trước cửa cũng có bốn đôi dép.",
+  "text": "[whispers] [scared] Nhà mình... có ba người... [long pause] [trembling] Mà đêm nào... trước cửa... cũng có bốn đôi dép.",
   "show": [
    "Nhà mình có ba người...",
    "Mà đêm nào, trước cửa cũng có bốn đôi dép."
@@ -11,7 +11,7 @@
  {
   "name": "b",
   "preset": "an_human",
-  "text": "[mysterious] Ba giờ sáng... [short pause] có tiếng gõ cửa.",
+  "text": "[whispers] [nervous] Ba giờ sáng... [long pause] [gasps] có tiếng gõ cửa!",
   "show": [
    "Ba giờ sáng...",
    "có tiếng gõ cửa."
@@ -20,7 +20,7 @@
  {
   "name": "c",
   "preset": "an_human",
-  "text": "[whispers] Mẹ nói vọng ra: đừng mở! [short pause] Cả nhà mình, đang ở đây hết rồi.",
+  "text": "[whispers] [terrified] Mẹ nói vọng ra: đừng mở! [long pause] [trembling] Cả nhà mình... đang ở đây hết rồi!",
   "show": [
    "Mẹ nói vọng ra: đừng mở!",
    "Cả nhà mình đang ở đây hết rồi."
@@ -29,7 +29,7 @@
  {
   "name": "d",
   "preset": "an_human",
-  "text": "[whispers] Mình quay lại nhìn... [long pause] Mẹ... đang ngủ, kế bên mình.",
+  "text": "[trembling] [whispers] Mình... quay lại nhìn... [long pause] [terrified] [voice breaking] Mẹ... đang ngủ, kế bên mình!",
   "show": [
    "Mình quay lại nhìn...",
    "Mẹ... đang ngủ kế bên mình."

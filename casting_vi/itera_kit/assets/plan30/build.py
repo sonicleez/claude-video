@@ -16,6 +16,7 @@ for day in sys.argv[1:]:
         if "from" in it:
             d0, n = it["from"].split("/"); src = f"public/{d0}/{n}.wav"; v = json.load(open(f"src/{d0}.data.json"))[n]; q = v["cues"]; i, j = it.get("cues", [0, len(q) - 1])
             c = [(x["t"], x["s"], max(w["e"] for w in v["words"] if w["s"] < x["e"] - .01)) for x in q[i:j + 1]]
+            if "times" in it: c = [(x[0], *y) for x, y in zip(c, it["times"])]  # hand-measured, when the older clip's cue times are loose
         else:
             src = f"{A}{k}.mp3"; dur, s = sil(src); show = J[k]["show"]
             st = next((b for a, b in s if a < .05), 0.0); en = next((a for a, b in s if b > dur - .06), dur)

@@ -1,0 +1,72 @@
+[
+ {
+  "name": "a",
+  "preset": "podcast_nu",
+  "text": "Cùng một câu: ừ, biết rồi! Đoán xem, câu nào đang giận?",
+  "show": [
+   "Cùng một câu:",
+   "“Ừ, biết rồi!”",
+   "Đoán xem, câu nào đang giận?"
+  ]
+ },
+ {
+  "name": "u1",
+  "preset": "an_human",
+  "text": "[excited] Ừ! Biết rồi!",
+  "show": [
+   "Ừ, biết rồi"
+  ]
+ },
+ {
+  "name": "u2",
+  "preset": "an_human",
+  "text": "[sad] [sighs] Ừ... biết rồi...",
+  "show": [
+   "Ừ, biết rồi"
+  ]
+ },
+ {
+  "name": "u3",
+  "preset": "an_human",
+  "text": "[angry] [cold] Ừ. Biết, rồi.",
+  "show": [
+   "Ừ, biết rồi"
+  ]
+ },
+ {
+  "name": "u4",
+  "preset": "an_human",
+  "text": "[playfully] [giggles] Ừaaa, biết rồi mà!",
+  "show": [
+   "Ừa, biết rồi mà"
+  ]
+ },
+ {
+  "name": "c",
+  "preset": "podcast_nu",
+  "text": "Câu số ba đó. Nghe vậy, là lo rửa chén liền đi nha!",
+  "show": [
+   "Câu số 3 đó.",
+   "Nghe vậy,",
+   "là lo rửa chén liền đi nha!"
+  ]
+ },
+ {
+  "name": "d",
+  "preset": "podcast_nu",
+  "text": "Trong Itera, đổi thẻ cảm xúc, là đổi cách đọc.",
+  "show": [
+   "Trong ITERA, đổi thẻ cảm xúc,",
+   "là đổi cách đọc."
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "podcast_nu",
+  "text": "Câu số mấy nguy hiểm nhất? Bình luận nha!",
+  "show": [
+   "Câu số mấy nguy hiểm nhất?",
+   "Bình luận nha!"
+  ]
+ }
+]

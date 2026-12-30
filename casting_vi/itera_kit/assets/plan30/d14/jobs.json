@@ -1,0 +1,53 @@
+[
+ {
+  "name": "a",
+  "preset": "podcast_nu",
+  "text": "Clip cũ của bạn, đang nằm không? Cho nó nói chuyện đi!",
+  "show": [
+   "Clip cũ của bạn đang nằm không?",
+   "Cho nó nói chuyện đi!"
+  ]
+ },
+ {
+  "name": "b",
+  "preset": "podcast_nu",
+  "text": "Một. Chép link clip của mình, dán vào Get It, rồi tải về.",
+  "show": [
+   "Một.",
+   "Chép link clip của mình,",
+   "dán vào GetIt,",
+   "rồi tải về."
+  ]
+ },
+ {
+  "name": "c",
+  "preset": "podcast_nu",
+  "text": "Hai. Dán lời vào Itera, tạo giọng nói, rồi tải về.",
+  "show": [
+   "Hai.",
+   "Dán lời vào ITERA,",
+   "tạo giọng nói,",
+   "rồi tải về."
+  ]
+ },
+ {
+  "name": "d",
+  "preset": "podcast_nu",
+  "text": "Ba. Mở cáp cất, bỏ clip vào, thêm giọng vào phần âm thanh.",
+  "show": [
+   "Ba.",
+   "Mở CapCut,",
+   "bỏ clip vào,",
+   "thêm giọng vào phần âm thanh."
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "podcast_nu",
+  "text": "Clip cũ, mà nghe như mới! Bạn thử với clip nào trước?",
+  "show": [
+   "Clip cũ, mà nghe như mới!",
+   "Bạn thử với clip nào trước?"
+  ]
+ }
+]

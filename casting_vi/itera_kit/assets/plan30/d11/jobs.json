@@ -1,0 +1,20 @@
+[
+ {
+  "name": "h",
+  "preset": "podcast_nu",
+  "text": "Giọng ây ai đó! Bí quyết là thẻ cảm xúc.",
+  "show": [
+   "Giọng AI đó!",
+   "Bí quyết là thẻ cảm xúc."
+  ]
+ },
+ {
+  "name": "z",
+  "preset": "podcast_nu",
+  "text": "Bạn có câu nào hay? Gửi mình, mình gợi ý thẻ cho.",
+  "show": [
+   "Bạn có câu nào hay?",
+   "Gửi mình, mình gợi ý thẻ cho."
+  ]
+ }
+]
