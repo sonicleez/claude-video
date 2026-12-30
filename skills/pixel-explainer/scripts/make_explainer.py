@@ -34,7 +34,8 @@ for k, line in enumerate(spec["lines"]):
         open(mp3, "wb").write(audio); credits += c
         if not os.environ.get("SKIP_STT"): print(f"[v{k}] STT: {itera.stt(mp3).get('text')}", flush=True)
     pf = vv.get("pitch")  # optional voice pitch factor (e.g. 1.15 for a child voice), duration kept
-    af = (f"asetrate=44100*{pf},aresample=44100,atempo={1/pf:.4f}," if pf else "") + TRIM
+    tp = vv.get("tempo", spec.get("tempo"))  # optional speed-up (e.g. 1.1), pitch kept; per voice or for the whole spec
+    af = (f"asetrate=44100*{pf},aresample=44100,atempo={1/pf:.4f}," if pf else "") + (f"atempo={tp}," if tp else "") + TRIM
     sh("ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", af, f"{work}/t{k}.wav")
 print("credits this run:", credits)
 
