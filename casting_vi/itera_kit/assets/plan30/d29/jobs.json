@@ -1,0 +1,48 @@
+[
+ {
+  "name": "a",
+  "preset": "podcast_nu",
+  "text": "Một lời chúc, ba giọng. Bạn ở miền nào?",
+  "show": [
+   "Một lời chúc,",
+   "ba giọng.",
+   "Bạn ở miền nào?"
+  ]
+ },
+ {
+  "name": "bac",
+  "preset": "hienanh",
+  "text": "[warmly] Năm mới, chúc cả nhà mạnh khỏe, bình an.",
+  "show": [
+   "Năm mới,",
+   "chúc cả nhà mạnh khỏe, bình an."
+  ]
+ },
+ {
+  "name": "trung",
+  "preset": "hoaian",
+  "text": "[warmly] Năm mới, chúc cả nhà mạnh khỏe, bình an nghe!",
+  "show": [
+   "Năm mới,",
+   "chúc cả nhà mạnh khỏe, bình an nghe!"
+  ]
+ },
+ {
+  "name": "nam",
+  "preset": "lily",
+  "text": "[cheerfully] Năm mới, chúc cả nhà mạnh khỏe, bình an nha!",
+  "show": [
+   "Năm mới,",
+   "chúc cả nhà mạnh khỏe, bình an nha!"
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "podcast_nu",
+  "text": "Gửi video này, cho người nhà ở xa nha!",
+  "show": [
+   "Gửi video này",
+   "cho người nhà ở xa nha!"
+  ]
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "name": "a",
+  "preset": "podcast_nu",
+  "text": "Ba mươi ngày, ba mươi video. Mà không cần cầm micro lần nào!",
+  "show": [
+   "30 ngày, 30 video.",
+   "Mà không cần cầm micro lần nào!"
+  ]
+ },
+ {
+  "name": "b",
+  "preset": "podcast_nu",
+  "text": "Có chuyện cười, có truyện ma, có cả mẹo cho shop.",
+  "show": [
+   "Có chuyện cười,",
+   "có truyện ma,",
+   "có cả mẹo cho shop."
+  ]
+ },
+ {
+  "name": "c",
+  "preset": "podcast_nu",
+  "text": "Bạn thích video nào nhất? Bình luận số ngày nha!",
+  "show": [
+   "Bạn thích video nào nhất?",
+   "Bình luận số ngày nha!"
+  ]
+ },
+ {
+  "name": "d",
+  "preset": "podcast_nu",
+  "text": "Tháng sau, bạn muốn mình làm chủ đề gì?",
+  "show": [
+   "Tháng sau,",
+   "bạn muốn mình làm chủ đề gì?"
+  ]
+ }
+]

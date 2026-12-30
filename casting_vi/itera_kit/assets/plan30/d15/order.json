@@ -1,0 +1,1 @@
+[{"name": "d1", "from": "itera_tools/d1"}, {"name": "d2", "from": "itera_tools/d2"}, {"name": "d3", "from": "itera_tools/d3"}, {"name": "d4", "from": "itera_tools/d4", "pad": 0.3}, {"name": "a0", "from": "itera_tools/a0", "cues": [2, 3]}, {"name": "a1", "from": "itera_tools/a1"}, {"name": "a2", "from": "itera_tools/a2", "cues": [0, 2]}, "z"]

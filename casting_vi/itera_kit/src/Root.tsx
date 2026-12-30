@@ -23,6 +23,18 @@ import {D08, D08_DURATION} from './plan30/D08';
 import {D11, D11_DURATION} from './plan30/D11';
 import {D12, D12_DURATION} from './plan30/D12';
 import {D14, D14_DURATION} from './plan30/D14';
+import {D15, D15_DURATION} from './plan30/D15';
+import {D16, D16_DURATION} from './plan30/D16';
+import {D18, D18_DURATION} from './plan30/D18';
+import {D19, D19_DURATION} from './plan30/D19';
+import {D20, D20_DURATION} from './plan30/D20';
+import {D21, D21_DURATION} from './plan30/D21';
+import {D23, D23_DURATION} from './plan30/D23';
+import {D25, D25_DURATION} from './plan30/D25';
+import {D26, D26_DURATION} from './plan30/D26';
+import {D28, D28_DURATION} from './plan30/D28';
+import {D29, D29_DURATION} from './plan30/D29';
+import {D30, D30_DURATION} from './plan30/D30';
 import {LinkWorld, LINKWORLD_DURATION} from './LinkWorld';
 // Day01 = hand-built kit layout. Short = data-driven template for daily videos (props from assets/make_short.py).
 const SAMPLE: ShortProps = {id: 'sample', tag: 'MẪU', index: '00', hook: ['ITERA'], segs: [], endKit: false};
@@ -51,6 +63,18 @@ export const RemotionRoot = () => (
     <Composition id="D11" component={D11} durationInFrames={D11_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="D12" component={D12} durationInFrames={D12_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="D14" component={D14} durationInFrames={D14_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D15" component={D15} durationInFrames={D15_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D16" component={D16} durationInFrames={D16_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D18" component={D18} durationInFrames={D18_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D19" component={D19} durationInFrames={D19_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D20" component={D20} durationInFrames={D20_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D21" component={D21} durationInFrames={D21_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D23" component={D23} durationInFrames={D23_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D25" component={D25} durationInFrames={D25_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D26" component={D26} durationInFrames={D26_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D28" component={D28} durationInFrames={D28_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D29" component={D29} durationInFrames={D29_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D30" component={D30} durationInFrames={D30_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="Short" component={Short as any} durationInFrames={300} fps={FPS} width={W} height={H} defaultProps={SAMPLE as any}
       calculateMetadata={({props}) => ({durationInFrames: shortDuration(props as any)})} />
     <Composition id="Reel" component={Reel as any} durationInFrames={300} fps={FPS} width={W} height={H}

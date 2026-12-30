@@ -1,0 +1,65 @@
+[
+ {
+  "name": "a",
+  "preset": "minhtri",
+  "text": "[proudly] Em ơi! Anh rửa chén rồi đó!",
+  "show": [
+   "Em ơi!",
+   "Anh rửa chén rồi đó!"
+  ]
+ },
+ {
+  "name": "b",
+  "preset": "an_human",
+  "text": "[curious] Thiệt hả? Rửa mấy cái?",
+  "show": [
+   "Thiệt hả?",
+   "Rửa mấy cái?"
+  ]
+ },
+ {
+  "name": "c",
+  "preset": "minhtri",
+  "text": "[proudly] Một cái!",
+  "show": [
+   "Một cái!"
+  ]
+ },
+ {
+  "name": "d",
+  "preset": "an_human",
+  "text": "[angry] Còn mười hai cái kia?!",
+  "show": [
+   "Còn mười hai cái kia?!"
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "minhtri",
+  "text": "[nervous] Anh để dành... cho em đỡ nhớ việc.",
+  "show": [
+   "Anh để dành...",
+   "cho em đỡ nhớ việc."
+  ]
+ },
+ {
+  "name": "f",
+  "preset": "an_human",
+  "text": "[laughs] Vậy tối nay, em cũng để dành cơm... cho anh đỡ nhớ đói!",
+  "show": [
+   "Vậy tối nay,",
+   "em cũng để dành cơm...",
+   "cho anh đỡ nhớ đói!"
+  ]
+ },
+ {
+  "name": "g",
+  "preset": "podcast_nu",
+  "text": "Viết trong Itera, mỗi dòng một giọng. Nhà bạn, ai rửa chén?",
+  "show": [
+   "Viết trong ITERA,",
+   "mỗi dòng một giọng.",
+   "Nhà bạn, ai rửa chén?"
+  ]
+ }
+]

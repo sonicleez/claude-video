@@ -1,0 +1,47 @@
+[
+ {
+  "name": "a",
+  "preset": "an_human",
+  "text": "[whispers] [scared] Đêm qua... [long pause] [trembling] mình đã nhìn, qua khe cửa.",
+  "show": [
+   "Đêm qua...",
+   "mình đã nhìn qua khe cửa."
+  ]
+ },
+ {
+  "name": "b",
+  "preset": "an_human",
+  "text": "[whispers] [nervous] Không có ai hết... [long pause] [terrified] Chỉ có đôi dép thứ tư, đang quay mũi, vào trong nhà!",
+  "show": [
+   "Không có ai hết...",
+   "Chỉ có đôi dép thứ tư, đang quay mũi vào trong nhà!"
+  ]
+ },
+ {
+  "name": "c",
+  "preset": "an_human",
+  "text": "[whispers] Sáng ra, mẹ hỏi: con cất dép của bà ngoại chưa?",
+  "show": [
+   "Sáng ra, mẹ hỏi:",
+   "con cất dép của bà ngoại chưa?"
+  ]
+ },
+ {
+  "name": "d",
+  "preset": "an_human",
+  "text": "[trembling] [whispers] Bà ngoại... [long pause] [terrified] [voice breaking] mất ba năm rồi!",
+  "show": [
+   "Bà ngoại...",
+   "mất ba năm rồi!"
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "podcast_nu",
+  "text": "Phần ba, do bạn viết. Đôi dép đó muốn nói gì?",
+  "show": [
+   "Phần 3 do bạn viết.",
+   "Đôi dép đó muốn nói gì?"
+  ]
+ }
+]

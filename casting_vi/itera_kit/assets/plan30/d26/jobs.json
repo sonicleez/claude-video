@@ -1,0 +1,50 @@
+[
+ {
+  "name": "a",
+  "preset": "an_human",
+  "text": "[surprised] Ủa! File đâu rồi? [gasps] Hôm qua còn mà!",
+  "show": [
+   "Ủa! File đâu rồi?",
+   "Hôm qua còn mà!"
+  ]
+ },
+ {
+  "name": "b",
+  "preset": "podcast_nu",
+  "text": "Get It giữ khoảng ba giờ. Itera giữ hai mươi bốn giờ. Sau đó, là tự xóa.",
+  "show": [
+   "GetIt giữ khoảng 3 giờ.",
+   "ITERA giữ 24 giờ.",
+   "Sau đó là tự xóa."
+  ]
+ },
+ {
+  "name": "c",
+  "preset": "podcast_nu",
+  "text": "Tải xong, nhớ mở mục tải về, coi có trong máy chưa.",
+  "show": [
+   "Tải xong,",
+   "nhớ mở mục tải về,",
+   "coi có trong máy chưa."
+  ]
+ },
+ {
+  "name": "d",
+  "preset": "podcast_nu",
+  "text": "Đặt tên dễ nhớ, bỏ chung một thư mục. Khỏi tìm luôn!",
+  "show": [
+   "Đặt tên dễ nhớ,",
+   "bỏ chung một thư mục.",
+   "Khỏi tìm luôn!"
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "podcast_nu",
+  "text": "Bạn từng mất file nào, mà tiếc nhất?",
+  "show": [
+   "Bạn từng mất file nào,",
+   "mà tiếc nhất?"
+  ]
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "name": "h",
+  "preset": "podcast_nu",
+  "text": "Video tiếng nước ngoài, muốn nghe tiếng Việt? Để Itera lồng tiếng cho!",
+  "show": [
+   "Video tiếng nước ngoài,",
+   "muốn nghe tiếng Việt?",
+   "Để ITERA lồng tiếng cho!"
+  ]
+ },
+ {
+  "name": "z",
+  "preset": "podcast_nu",
+  "text": "Nhớ nha, chỉ lồng tiếng video của mình, hoặc được phép dùng!",
+  "show": [
+   "Nhớ nha,",
+   "chỉ lồng tiếng video của mình,",
+   "hoặc được phép dùng!"
+  ]
+ }
+]

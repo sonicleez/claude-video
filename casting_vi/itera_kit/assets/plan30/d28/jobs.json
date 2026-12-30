@@ -1,0 +1,49 @@
+[
+ {
+  "name": "a",
+  "preset": "an_human",
+  "text": "[rushed] Shop ơi! Đặt giờ này kịp Tết không?",
+  "show": [
+   "Shop ơi!",
+   "Đặt giờ này kịp Tết không?"
+  ]
+ },
+ {
+  "name": "b",
+  "preset": "annhien",
+  "text": "[cheerfully] Dạ kịp chị! [short pause] [mischievously] Mà... Tết năm nay, hay năm sau chị?",
+  "show": [
+   "Dạ kịp chị!",
+   "Mà... Tết năm nay hay năm sau chị?"
+  ]
+ },
+ {
+  "name": "c",
+  "preset": "an_human",
+  "text": "[surprised] Trời! Vậy em có ship hỏa tốc không?",
+  "show": [
+   "Trời!",
+   "Vậy em có ship hỏa tốc không?"
+  ]
+ },
+ {
+  "name": "d",
+  "preset": "annhien",
+  "text": "[chuckles] Dạ có! [short pause] [panting] Em đang chạy bộ, ra tới đầu hẻm nhà chị nè!",
+  "show": [
+   "Dạ có!",
+   "Em đang chạy bộ ra tới đầu hẻm nhà chị nè!"
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "podcast_nu",
+  "text": "Viết chữ, là có giọng. Làm bằng Itera nha! Shop nào từng gặp khách này, điểm danh!",
+  "show": [
+   "Viết chữ là có giọng.",
+   "Làm bằng ITERA nha!",
+   "Shop nào từng gặp khách này,",
+   "điểm danh!"
+  ]
+ }
+]

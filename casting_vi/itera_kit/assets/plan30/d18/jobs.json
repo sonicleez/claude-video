@@ -1,0 +1,20 @@
+[
+ {
+  "name": "h",
+  "preset": "podcast_nu",
+  "text": "Có phụ đề, là có giọng đọc luôn!",
+  "show": [
+   "Có phụ đề,",
+   "là có giọng đọc luôn!"
+  ]
+ },
+ {
+  "name": "z",
+  "preset": "podcast_nu",
+  "text": "Có file phụ đề nào cũ, đem ra cho nó nói chuyện đi!",
+  "show": [
+   "Có file phụ đề nào cũ,",
+   "đem ra cho nó nói chuyện đi!"
+  ]
+ }
+]

@@ -25,6 +25,11 @@ PRESET={
  "podcast_nu":dict(provider="minimax",voice="56f7e4d6-d013-478e-851f-ca4ab5da70a0",model_id="speech-2.8-hd",language_code="Vietnamese",voice_settings={"speed":1.0,"pitch":0,"vol":1.0}),
  # Minh Tri: Southern male from the ElevenLabs library, used for dialogue partners
  "minhtri":dict(provider="elevenlabs",voice="DjY392W4TymVhSsT96jM",model_id="eleven_v3",language_code="vi",voice_settings={"stability":0.0,"speed":1.0}),
+ # library voices: Hien Anh (Northern female), Saigon Lily (Southern female)
+ "hienanh":dict(provider="elevenlabs",voice="hmFd9o2cAm591QXCRbgD",model_id="eleven_v3",language_code="vi",voice_settings={"stability":0.0,"speed":1.0}),
+ "lily":dict(provider="elevenlabs",voice="WFDoCi084FlAxSbpBEfC",model_id="eleven_v3",language_code="vi",voice_settings={"stability":0.0,"speed":1.0}),
+ # Hoai An: Central female (Da Nang - Quang Nam)
+ "hoaian":dict(provider="elevenlabs",voice="C4xUSMOXl50ZXgdM27PO",model_id="eleven_v3",language_code="vi",voice_settings={"stability":0.0,"speed":1.0}),
  "an_bubbly":dict(provider="elevenlabs",voice="zIusdI28yOZPwIBus0aI",model_id="eleven_v3",language_code="vi",voice_settings={"stability":0.5,"speed":1.0}),
  "camhong":dict(provider="elevenlabs",voice="x4KAhuXs2G8TfK9Zr7Q4",model_id="eleven_v3",language_code="vi",voice_settings={"stability":0.5,"speed":1.0}),
  "capcut_hanu":dict(provider="capcut",voice="7491607926562361857",model_id="capcut",language_code="vi",voice_settings={"speed":1.0,"pitch":0}),

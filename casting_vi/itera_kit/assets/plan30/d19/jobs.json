@@ -1,0 +1,47 @@
+[
+ {
+  "name": "a",
+  "preset": "podcast_nu",
+  "text": "Shop bán hàng Tết, nên chọn giọng nào?",
+  "show": [
+   "Shop bán hàng Tết,",
+   "nên chọn giọng nào?"
+  ]
+ },
+ {
+  "name": "v1",
+  "preset": "an_human",
+  "text": "[excited] Mứt dừa nhà làm, còn nóng hổi luôn chị ơi!",
+  "show": [
+   "Mứt dừa nhà làm,",
+   "còn nóng hổi luôn chị ơi!"
+  ]
+ },
+ {
+  "name": "v2",
+  "preset": "annhien",
+  "text": "[warmly] Mứt dừa nhà làm, mẹ em sên từ sáng sớm.",
+  "show": [
+   "Mứt dừa nhà làm,",
+   "mẹ em sên từ sáng sớm."
+  ]
+ },
+ {
+  "name": "v3",
+  "preset": "minhtri",
+  "text": "Mứt dừa nhà làm. Ăn một miếng, nhớ cả Tết.",
+  "show": [
+   "Mứt dừa nhà làm.",
+   "Ăn một miếng, nhớ cả Tết."
+  ]
+ },
+ {
+  "name": "q",
+  "preset": "podcast_nu",
+  "text": "Giọng nào làm bạn muốn mua liền? Bình luận số nha!",
+  "show": [
+   "Giọng nào làm bạn muốn mua liền?",
+   "Bình luận số nha!"
+  ]
+ }
+]
