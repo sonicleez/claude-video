@@ -39,6 +39,21 @@ const Bg: React.FC<{theme: string; starts: number[]}> = ({theme, starts}) => {
   );
 };
 
+// 4 đoạn chú dê cử động (Muse, đã tách nền bằng key_goat.py): 144 hình, 24 hình/giây, đầu và cuối trùng dáng nên lặp mượt
+const N = 144;
+const clipOf = (k: number, n: number, seed: string) => k === 0 ? (random(seed) < 0.5 ? 'chao' : 'ngacnhien') : k === n + 1 ? 'mung' : k % 2 ? 'noi' : (random(seed + k) < 0.5 ? 'ngacnhien' : 'chao');
+const GoatClip: React.FC<{p: P; w: number; style: React.CSSProperties}> = ({p, w, style}) => {
+  const t = useCurrentFrame() / FPS, n = p.items.length, k = Math.max(0, p.starts.filter((s) => t >= s).length - 1), x = t - p.starts[k];
+  const src = (j: number) => staticFile(`songni/goat/${clipOf(j, n, p.id)}/${String(Math.floor((t - p.starts[j]) * 24) % N).padStart(3, '0')}.webp`);
+  const W2 = w * 1.25, img: React.CSSProperties = {position: 'absolute', left: -w * 0.125, bottom: 0, width: W2};  // tượng chiếm 576/720 bề ngang khung
+  return (
+    <div style={{...style, height: W2 * 894 / 720}}>
+      {k > 0 && x < 0.2 ? <Img src={src(k - 1)} style={img} /> : null}
+      <Img src={src(k)} style={{...img, opacity: k > 0 ? Math.min(1, x / 0.2) : 1}} />
+    </div>
+  );
+};
+
 const Goat: React.FC<{p: P; end: number}> = ({p, end}) => {
   const f = useCurrentFrame(), t = f / FPS;
   const talk = p.words.some((w) => t >= w.s && t <= w.e + 0.06);
@@ -47,15 +62,15 @@ const Goat: React.FC<{p: P; end: number}> = ({p, end}) => {
   const intro = sp(f, -0.15, 12, 150), k = p.starts.filter((s) => t >= s).length - 1;
   const hookToItem = sp(f, p.starts[1], 15, 120), close = sp(f, p.starts[p.items.length + 1], 13, 130);
   const w = interpolate(hookToItem, [0, 1], [900, 690]) + close * 60;
-  const tilt = (k % 2 ? 1 : -1) * 1.6 * (k > 0 ? 1 : 0) + Math.sin(f / 19) * 1.1;
-  const sy = 1 + Math.sin(f / 9) * 0.008 + (talk ? Math.sin(f / 2.1) * 0.007 : 0) + hop * 0.04 - land * 0.05;
+  
+  const sy = 1 + hop * 0.03 - land * 0.035;
   return (
     <>
       <div style={{position: 'absolute', left: W / 2 - 520, top: 1330 - 520, width: 1040, height: 1040, background: 'radial-gradient(circle, rgba(255,214,120,.55) 0%, rgba(255,180,70,.18) 45%, transparent 68%)'}} />
-      <Img src={staticFile('songni/goat.png')} style={{position: 'absolute', left: (W - w) / 2, top: 1780 + hop * 50, width: w, transform: 'scaleY(-1)', opacity: 0.3 * intro, WebkitMaskImage: 'linear-gradient(0deg, black 0%, transparent 16%)'}} />
+      <GoatClip p={p} w={w} style={{position: 'absolute', left: (W - w) / 2, top: 1780 + hop * 50, width: w, transform: 'scaleY(-1)', opacity: 0.3 * intro, WebkitMaskImage: 'linear-gradient(0deg, black 0%, transparent 16%)'}} />
       <div style={{position: 'absolute', left: W / 2 - w * 0.44, top: 1748 + 0, width: w * 0.88, height: 70, borderRadius: '50%', background: 'rgba(0,0,0,.42)', filter: 'blur(16px)', transform: `scale(${1 - hop * 0.18})`}} />
-      <Img src={staticFile('songni/goat.png')} style={{position: 'absolute', left: (W - w) / 2, bottom: H - 1800, width: w, transformOrigin: '50% 100%',
-        transform: `translateY(${-hop * 64 + (1 - intro) * 500}px) rotate(${tilt}deg) scale(${1 / Math.sqrt(sy)}, ${sy})`}} />
+      <GoatClip p={p} w={w} style={{position: 'absolute', left: (W - w) / 2, bottom: H - 1800, width: w, transformOrigin: '50% 100%',
+        transform: `translateY(${-hop * 64 + (1 - intro) * 500}px) scale(${1 / Math.sqrt(sy)}, ${sy})`}} />
       {p.starts.map((s, i) => i ? Array.from({length: 9}, (_, j) => {
         const x = t - s - 0.1; if (x < 0 || x > 1.1) return null; const a = -Math.PI * (0.1 + 0.8 * (j / 8)), v = 620 + random(`c${i}${j}`) * 380;
         return <div key={`${i}${j}`} style={{position: 'absolute', left: W / 2 + Math.cos(a) * v * x - 24, top: 1400 + Math.sin(a) * v * x + 900 * x * x, fontSize: 50, opacity: interpolate(x, [0.7, 1.1], [1, 0], clamp), fontFamily: F, transform: `rotate(${x * 400 + j * 50}deg)`}}>🪙</div>;
