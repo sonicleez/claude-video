@@ -1,0 +1,174 @@
+{
+ "id": "luong-con-dau-p2",
+ "template": "SalaryP2",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ep4/p2",
+ "voice": {
+  "name": "Ân",
+  "voice_id": "zIusdI28yOZPwIBus0aI",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.02
+   }
+  },
+  "lan": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "mc": {
+   "name": "Nắng Xuân (mẹ chồng)",
+   "voice_id": "rEvzjbRl5jRhZdVEX9vl",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.85,
+    "speed": 1.0
+   }
+  },
+  "bo": {
+   "name": "Hùng Phạm (bố chồng)",
+   "voice_id": "M1eOJnaNVAbMVhDoXfRb",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.96
+  }
+ },
+ "sting": "remotion/public/fx/signature_sting.wav",
+ "series": {
+  "name": "CHUYỆN NHÀ LAN & HÙNG",
+  "part": 2,
+  "a": "GÓP CỐ ĐỊNH",
+  "b": "ĐƯA HẾT CHO MẸ"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Tối hôm đó, tôi không chuyển. Tôi úp điện thoại xuống, rồi xin cả nhà cho tôi nói năm phút."
+  },
+  {
+   "who": "lan",
+   "text": "Con không giấu tiền với nhà mình. Con xin mỗi tháng góp cho mẹ ba triệu tiền ăn, tiền điện nước, tiền giỗ chạp. Phần còn lại, vợ chồng con tự giữ, để dành mua nhà."
+  },
+  {
+   "who": "mc",
+   "text": "[angry] Ba triệu? Cô tưởng nhà này là nhà trọ à? Mẹ giữ hộ chứ có ăn của cô đồng nào đâu!"
+  },
+  {
+   "who": "mc",
+   "text": "[shouting] Nhà này chưa có ai giấu tiền với mẹ! Thằng Hùng sáu năm nay có bao giờ cãi mẹ nửa câu!"
+  },
+  {
+   "who": "narr",
+   "text": "Tôi không cãi lại. Tôi lấy ra một tờ giấy, viết ba dòng."
+  },
+  {
+   "who": "narr",
+   "text": "Một, mỗi tháng góp nhà ba triệu, ghi vào sổ của mẹ. Hai, tiền tiết kiệm chung, cả hai vợ chồng cùng xem được. Ba, khoản lớn trên năm triệu, cả nhà cùng bàn."
+  },
+  {
+   "who": "lan",
+   "text": "Con chỉ xin được biết tiền của mình đang ở đâu. Thế thôi mẹ ạ."
+  },
+  {
+   "who": "narr",
+   "text": "Mẹ chồng quay sang con trai, chờ anh lên tiếng, như sáu năm qua anh vẫn thế."
+  },
+  {
+   "who": "hung",
+   "text": "Mẹ ơi… con nghĩ vợ con nói đúng. Sáu năm nay, chính con cũng không biết mình có bao nhiêu tiền."
+  },
+  {
+   "who": "mc",
+   "text": "[angry] À, giờ lấy vợ rồi thì về phe vợ! Được, từ mai hai đứa tự lo, đừng có hỏi mẹ đồng nào!"
+  },
+  {
+   "who": "narr",
+   "text": "Bà đứng dậy, đóng sầm cửa phòng. Cả nhà ngồi lặng đi."
+  },
+  {
+   "who": "narr",
+   "text": "Bố chồng uống hết chén trà, rồi đẩy cuốn sổ cũ về phía hai vợ chồng tôi."
+  },
+  {
+   "who": "bo",
+   "text": "Sổ đây. Sáu năm, mẹ mày ghi không sót một đồng. Bà không tiêu của chúng mày đâu. Bà chỉ sợ mất quyền trong cái nhà này."
+  },
+  {
+   "who": "narr",
+   "text": "Tôi mở sổ. Từng tháng, từng khoản, mẹ ghi bằng nét chữ run run. Tiền của Hùng, mẹ gửi tiết kiệm đủ cả, đứng tên mẹ."
+  },
+  {
+   "who": "narr",
+   "text": "Hôm sau, mẹ chồng cùng Hùng ra ngân hàng, chuyển sổ tiết kiệm sang tên anh. Suốt đường về, bà không nói với tôi câu nào."
+  },
+  {
+   "who": "narr",
+   "text": "Cả tuần đó, bữa cơm lạnh tanh. Nhưng tháng sau, ngày tôi chuyển ba triệu, mẹ ghi vào sổ, rồi nói một câu."
+  },
+  {
+   "who": "mc",
+   "text": "Tháng này tiền điện tăng đấy. Liệu mà tắt bớt đèn."
+  },
+  {
+   "who": "narr",
+   "text": "Chỉ vậy thôi. Nhưng tôi biết, đó là lần đầu tiên mẹ coi tôi là người cùng giữ cái nhà này."
+  },
+  {
+   "who": "narr",
+   "text": "Có người sẽ bảo tôi tính toán: mới về làm dâu đã đòi chia tiền. Có người sẽ bảo tôi đúng: tiền của mình, ít nhất mình phải được biết nó ở đâu."
+  },
+  {
+   "who": "narr",
+   "text": "Còn bạn, bạn chọn góp cố định như tôi, hay đưa hết cho mẹ chồng giữ? Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau."
+  }
+ ],
+ "notes": "Chuyện nhà Lan & Hùng: Lương con dâu, mẹ giữ hộ? Phần 2. Original story from the 60-episode plan."
+}
