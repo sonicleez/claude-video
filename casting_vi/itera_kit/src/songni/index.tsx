@@ -1,6 +1,6 @@
 /** SongNi Tài Lộc: video phong thủy đếm ngược Tết. Entry riêng, không dính thương hiệu ITERA. Props: out/songni/ngayNN.json */
 import React from 'react';
-import {AbsoluteFill, Audio, Composition, Easing, Img, Sequence, continueRender, delayRender, interpolate, random, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Composition, Img, OffthreadVideo, Sequence, continueRender, delayRender, interpolate, random, registerRoot, spring, staticFile, useCurrentFrame} from 'remotion';
 
 const FPS = 30, W = 1080, H = 1920, TAIL = 1.6;
 const sec = (s: number) => Math.round(s * FPS);
@@ -79,7 +79,7 @@ const Goat: React.FC<{p: P; end: number}> = ({p, end}) => {
   );
 };
 
-const Captions: React.FC<{words: Word[]}> = ({words}) => {
+const Captions: React.FC<{words: Word[]; top?: number}> = ({words, top = 1490}) => {
   const f = useCurrentFrame(), t = f / FPS;
   const groups: Word[][] = [];
   words.forEach((w) => { const g = groups[groups.length - 1], last = g && g[g.length - 1];
@@ -87,7 +87,7 @@ const Captions: React.FC<{words: Word[]}> = ({words}) => {
   const i = groups.findIndex((g, j) => t >= g[0].s - 0.04 && t < (groups[j + 1] ? groups[j + 1][0].s - 0.04 : g[g.length - 1].e + 0.5));
   if (i < 0) return null; const g = groups[i], pop = sp(f, g[0].s - 0.04, 14, 260);
   return (
-    <div style={{position: 'absolute', left: 40, right: 40, top: 1490, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 64, lineHeight: 1.2, transform: `scale(${0.88 + 0.12 * pop})`}}>
+    <div style={{position: 'absolute', left: 40, right: 40, top, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 64, lineHeight: 1.2, transform: `scale(${0.88 + 0.12 * pop})`}}>
       {g.map((w, j) => { const on = t >= w.s - 0.04 && (j === g.length - 1 || t < g[j + 1].s - 0.04);
         return <span key={j} style={{display: 'inline-block', margin: '0 7px', color: on ? GOLD : '#fff', WebkitTextStroke: '10px rgba(40,4,4,.92)', paintOrder: 'stroke fill', transform: on ? 'scale(1.06)' : undefined}}>{w.t}</span>; })}
     </div>
@@ -147,5 +147,47 @@ const PhongThuy: React.FC<P> = (p) => {
     </AbsoluteFill>
   );
 };
-registerRoot(() => <Composition id="PhongThuy" component={PhongThuy as any} width={W} height={H} fps={FPS} durationInFrames={300} defaultProps={{} as any}
-  calculateMetadata={({props}: any) => ({durationInFrames: sec(props.dur + TAIL)})} />);
+// Người dẫn (Thầy Bình): mỗi câu một clip Muse đã nhép miệng theo giọng; chữ nằm trên đầu, phụ đề ngang ngực
+type H2 = P & {clips: {src: string; at: number; zoom: number}[]};
+const HTAIL = 0.55;
+const NguoiDan: React.FC<H2> = (p) => {
+  const f = useCurrentFrame(), t = f / FPS, s = p.starts, end = p.dur + HTAIL, n = p.items.length;
+  const k = Math.max(0, s.filter((x) => t >= x - 0.12).length - 1), it = p.items[k - 1];
+  return (
+    <AbsoluteFill style={{fontFamily: F, background: '#120805', overflow: 'hidden'}}>
+      {p.clips.map((c, i) => { const a = Math.round(c.at * FPS), b = i + 1 < p.clips.length ? Math.round(p.clips[i + 1].at * FPS) : Math.ceil(end * FPS);
+        return <Sequence key={i} from={a} durationInFrames={b - a}><AbsoluteFill style={{transform: `scale(${c.zoom + (f - a) * 0.00022})`, transformOrigin: '50% 42%'}}><OffthreadVideo src={staticFile(c.src)} muted style={{width: W, height: H, objectFit: 'cover'}} /></AbsoluteFill></Sequence>; })}
+      <AbsoluteFill style={{background: 'linear-gradient(180deg,rgba(20,6,2,.62) 0%,rgba(20,6,2,.28) 20%,transparent 32%,transparent 86%,rgba(20,6,2,.7) 100%)'}} />
+      <div style={{position: 'absolute', top: 92, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
+        <div style={{padding: '8px 28px', borderRadius: 60, background: 'rgba(30,2,2,.62)', border: `3px solid ${GOLD}`, color: GOLD, fontWeight: 800, fontSize: 32, whiteSpace: 'nowrap'}}>SongNi Tài Lộc · Phong thủy 2027</div>
+      </div>
+      {k === 0 && <div style={{position: 'absolute', top: 190, left: 0, right: 0, textAlign: 'center'}}>
+        {p.hook.map((l, i) => { const q = 0.55 + 0.45 * sp(f, i * 0.3 - 0.1, i ? 9 : 13, 180);
+          return <div key={i} style={{transform: `scale(${q}) rotate(${i ? -2 : 0}deg)`, width: i ? 'fit-content' : undefined, margin: i ? '10px auto 0' : 0, fontWeight: 800, lineHeight: 1.14, letterSpacing: -1, fontSize: fit(l, i ? 92 : 116, 860, 0.66), whiteSpace: 'nowrap',
+            ...(i ? {background: '#FFF6DA', color: '#B3140F', borderRadius: 30, padding: '8px 34px 16px', border: '5px solid #F2B632', boxShadow: '0 14px 40px rgba(0,0,0,.45)'} : {color: '#FFE08A', textShadow: '0 6px 0 #5A1B06, 0 12px 36px rgba(0,0,0,.8)'})}}>{l}</div>; })}
+      </div>}
+      {k >= 1 && k <= n && <div style={{position: 'absolute', left: 60, width: 960, top: 182, height: 212, boxSizing: 'border-box', ...card, borderWidth: 5, borderRadius: 40, display: 'flex', alignItems: 'center', gap: 26, padding: '0 34px', transform: `translateX(${(1 - sp(f, s[k] - 0.1, 14)) * (k % 2 ? 1100 : -1100)}px)`}}>
+        <div style={{fontSize: 118, width: 150, textAlign: 'center', transform: `scale(${sp(f, s[k] + 0.08, 8, 170)})`}}>{it.icon}</div>
+        <div style={{flex: 1}}>
+          <div style={{fontWeight: 800, ...goldText, fontSize: fit(it.title, 74, 700, 0.6), lineHeight: 1.2, whiteSpace: 'nowrap'}}>{it.title}</div>
+          <div style={{fontWeight: 700, color: '#fff', fontSize: fit(it.sub, 44, 700, 0.56), whiteSpace: 'nowrap', marginTop: 4}}>{it.sub}</div>
+        </div>
+      </div>}
+      {k === n + 1 && <div style={{position: 'absolute', left: 60, width: 960, top: 178, ...card, borderWidth: 5, borderRadius: 40, padding: '18px 40px 26px', boxSizing: 'border-box', transform: `scale(${sp(f, s[n + 1] - 0.1, 14)})`}}>
+        {p.items.map((x, i) => <div key={i} style={{display: 'flex', alignItems: 'center', gap: 20, height: n > 3 ? 56 : 72, fontWeight: 800, color: '#fff', whiteSpace: 'nowrap'}}><span style={{fontSize: 46, width: 64}}>{x.icon}</span><span style={{fontSize: fit(x.title + x.sub, 42, 760, 0.56)}}>{x.title}<span style={{color: GOLD, fontWeight: 700}}>{'  ' + x.sub}</span></span></div>)}
+        <div style={{margin: '12px auto 0', width: 'fit-content', padding: '8px 38px 12px', borderRadius: 60, background: '#C81E14', color: '#fff', fontWeight: 800, fontSize: 42, whiteSpace: 'nowrap', transform: `scale(${1 + 0.03 * Math.sin(f / 5)})`}}>{p.pill}</div>
+      </div>}
+      <Captions words={p.words} top={1140} />
+      <div style={{position: 'absolute', top: 1836, left: 0, right: 0, textAlign: 'center', color: 'rgba(255,244,214,.92)', fontWeight: 500, fontSize: 25}}>Quan niệm dân gian, để tham khảo · Nhân vật, giọng đọc và hình bằng AI</div>
+      <Audio src={staticFile(`shorts/songni/${p.id}.wav`)} />
+      <Audio src={staticFile('songni/bed.wav')} loop volume={(x) => interpolate(x / FPS, [0, 0.3, end - 0.6, end], [0.12, 0.1, 0.12, 0], clamp)} />
+      {s.slice(1).map((x, i) => <Sequence key={i} from={Math.max(0, sec(x) - 5)} durationInFrames={40}><Audio src={staticFile('fx/whoosh.wav')} volume={0.16} /></Sequence>)}
+    </AbsoluteFill>
+  );
+};
+registerRoot(() => <>
+  <Composition id="PhongThuy" component={PhongThuy as any} width={W} height={H} fps={FPS} durationInFrames={300} defaultProps={{} as any}
+    calculateMetadata={({props}: any) => ({durationInFrames: sec(props.dur + TAIL)})} />
+  <Composition id="NguoiDan" component={NguoiDan as any} width={W} height={H} fps={FPS} durationInFrames={300} defaultProps={{} as any}
+    calculateMetadata={({props}: any) => ({durationInFrames: sec(props.dur + HTAIL)})} />
+</>);
