@@ -15,7 +15,7 @@ A = [
   "Gửi ngay cho người lo sắm Tết trong nhà, kẻo chuẩn bị muộn nhé!"),
  b("do", ["TAM TAI 2027", "GỌI TÊN 3 TUỔI NÀY"], "Nhà bạn có ai không?", "Tam tai năm hai không hai bảy gọi tên ba tuổi: Hợi, Mão, Mùi.",
   [("🐷","Tuổi Hợi","1959 1971 1983 · 1995 2007","Tuổi Hợi, xem năm sinh trên màn hình nhé."),
-   ("🐱","Tuổi Mão","1963 1975 1987 · 1999 2011","Rồi tới tuổi Mão."),
+   ("🐱","Tuổi Mão","1963 1975 1987 · 1999 2011","Tuổi Mão cũng vậy, tìm xem có năm sinh của người nhà mình không."),
    ("🐐","Tuổi Mùi","1955 1967 1979 · 1991 2003","Và tuổi Mùi. Tin vui là đây đã là năm cuối của ba năm tam tai. Cứ giữ sức khỏe, bớt vay mượn, đừng quá lo.")],
   "Nhà bạn có ai trong ba tuổi này? Bình luận năm sinh nhé!"),
  b("do", ["SAO HẠN 2027", "AI GẶP 3 SAO NÀY?"], "Lưu lại để xem", "Ba sao hạn các cụ hay nhắc năm hai không hai bảy, xem có tên bạn không.",

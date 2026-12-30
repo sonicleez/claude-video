@@ -5,7 +5,8 @@ from concurrent.futures import ThreadPoolExecutor
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H); import muse
 ns = {"__name__": "songni_make", "__file__": os.path.join(H, "make.py")}; exec(open(os.path.join(H, "make.py")).read(), ns)
 P = {p["n"]: p for p in json.load(open(f"{H}/plan_binh.json", encoding="utf-8"))}
-VOICE = "sDrt8FFLqGOb0ptnVnpR"; KF = "ABABA"
+VOICE = "DCdt5iLtRpl9QTZD8I9F"  # Nguyễn Tuệ, người dùng chốt 30/12/2026
+KF = "ABABA"
 ACT = ["leans in slightly with a knowing smile, one hand gestures", "explains calmly, small nods, eyebrows lift", "nods and gestures with one open hand", "explains warmly, tilting his head a little", "smiles warmly and nods, hand opens toward the viewer"]
 D = lambda i: f"public/songni/binh/{i}"
 def voice(n):

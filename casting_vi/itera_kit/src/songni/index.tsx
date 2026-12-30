@@ -149,7 +149,7 @@ const PhongThuy: React.FC<P> = (p) => {
 };
 // Người dẫn (Thầy Bình): mỗi câu một clip Muse đã nhép miệng theo giọng; chữ nằm trên đầu, phụ đề ngang ngực
 type H2 = P & {clips: {src: string; at: number; zoom: number}[]; sig?: boolean};
-const HTAIL = 0.55, SIG = 3.7;
+const HTAIL = 0.55, SIG = 4.2;
 // Chữ ký kênh: cùng một clip, câu nói, chuông và khung chữ ở cuối MỌI video. Không đổi giữa các bài.
 const ChuKy: React.FC = () => {
   const f = useCurrentFrame();
@@ -161,12 +161,12 @@ const ChuKy: React.FC = () => {
         return <div key={i} style={{position: 'absolute', left: random(`x${i}`) * W, top: y, width: r, height: r, borderRadius: r, background: 'radial-gradient(circle at 35% 30%,#FFF3B8,#F6B92E 55%,#B8740E)', opacity: 0.85 * interpolate(f, [8, 22], [0, 1], clamp), transform: `scaleX(${Math.cos(f / 6 + i)})`}} />; })}
       <div style={{position: 'absolute', top: 120, left: 0, right: 0, textAlign: 'center', whiteSpace: 'nowrap', fontWeight: 800, lineHeight: 1.16}}>
         <div style={{fontSize: 104, color: '#FFF4D6', textShadow: '0 6px 0 #5A1B06, 0 12px 36px rgba(0,0,0,.8)', transform: `scale(${0.5 + 0.5 * sp(f, 0.08, 10, 200)})`}}>XOA ĐẦU DÊ</div>
-        <div style={{fontSize: 122, paddingTop: 34, marginTop: -26, ...goldText, filter: 'drop-shadow(0 6px 0 #5A1B06)', opacity: f >= sec(1.2) ? 1 : 0, transform: `scale(${0.4 + 0.6 * sp(f, 1.2, 9, 200)})`}}>LỘC THEO VỀ!</div>
-        <div style={{margin: '22px auto 0', width: 'fit-content', padding: '10px 44px 16px', borderRadius: 60, background: '#C81E14', border: `5px solid ${GOLD}`, color: '#fff', fontSize: 58, transform: `scale(${sp(f, 2.25, 11)})`}}>SongNi Tài Lộc</div>
+        <div style={{fontSize: 122, paddingTop: 34, marginTop: -26, ...goldText, filter: 'drop-shadow(0 6px 0 #5A1B06)', opacity: f >= sec(1.3) ? 1 : 0, transform: `scale(${0.4 + 0.6 * sp(f, 1.3, 9, 200)})`}}>LỘC THEO VỀ!</div>
+        <div style={{margin: '22px auto 0', width: 'fit-content', padding: '10px 44px 16px', borderRadius: 60, background: '#C81E14', border: `5px solid ${GOLD}`, color: '#fff', fontSize: 58, transform: `scale(${sp(f, 2.45, 11)})`}}>SongNi Tài Lộc</div>
       </div>
       <div style={{position: 'absolute', top: 1836, left: 0, right: 0, textAlign: 'center', color: 'rgba(255,244,214,.92)', fontWeight: 500, fontSize: 25}}>Quan niệm dân gian, để tham khảo · Nhân vật, giọng đọc và hình bằng AI</div>
       <Audio src={staticFile('shorts/songni/chuky.wav')} />
-      <Sequence from={sec(1.2)}><Audio src={staticFile('songni/chuong-ket.wav')} volume={0.32} /></Sequence>
+      <Sequence from={sec(1.3)}><Audio src={staticFile('songni/chuong-ket.wav')} volume={0.32} /></Sequence>
     </AbsoluteFill>
   );
 };
