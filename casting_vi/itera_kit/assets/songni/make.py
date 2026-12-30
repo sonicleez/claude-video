@@ -2,7 +2,7 @@
 voice: mỗi ngày một file giọng đọc -> STT lấy mốc từ -> props. render: Remotion -> out/songni/ngayNN.mp4 (-14 LUFS)."""
 import json, os, re, subprocess, sys, time, unicodedata, difflib, urllib.request, uuid
 from concurrent.futures import ThreadPoolExecutor
-B = "https://api.itera102.space"; UA = "tts-client/1.0"; VOICE = "zIusdI28yOZPwIBus0aI"
+B = "https://api.itera102.space"; UA = "tts-client/1.0"; VOICE = "56f7e4d6-d013-478e-851f-ca4ab5da70a0"  # MiniMax "Podcast nữ" (người dùng chọn 30/12/2026)
 PLAN = {p["day"]: p for p in json.load(open("assets/songni/plan.json", encoding="utf-8"))}
 SAY = [("SongNi", "Song Ni"), ("Tag ", "Tác ")]
 def http(m, u, data=None, h=None):
@@ -31,11 +31,20 @@ def voice(n):
     p = PLAN[n]; w = f"assets/shorts/songni"; os.makedirs(w, exist_ok=True); os.makedirs("public/shorts/songni", exist_ok=True); os.makedirs("out/songni", exist_ok=True)
     f = f"{w}/{p['id']}.mp3"; cost = 0
     if not os.path.exists(f):
-        r = json.loads(http("POST", f"{B}/v1/text-to-speech/{VOICE}", json.dumps({"text": say("\n\n".join(p["voice"])), "provider": "elevenlabs", "model_id": "eleven_v3", "language_code": "vi", "voice_settings": {"stability": 0.5, "speed": 1.0}}).encode(), {"Content-Type": "application/json"}))
+        r = json.loads(http("POST", f"{B}/v1/text-to-speech/{VOICE}", json.dumps({"text": say("\n\n".join(p["voice"])), "provider": "minimax", "model_id": "speech-2.8-hd", "language_code": "Vietnamese", "voice_settings": {"speed": 1.0, "pitch": 0, "vol": 1.0}}).encode(), {"Content-Type": "application/json"}))
         r = wait(f"/v1/history/{r['id']}")
         if r["status"] == "failed": return f"{n} TTS FAILED {r.get('error')}"
         open(f, "wb").write(http("GET", r["result"]["audio_url"])); cost = r.get("credits_deducted") or 0
-    res = stt(f); heard = [x for x in res["words"] if x["type"] == "word"]
+    want = sum(len(say(v).split()) for v in p["voice"])
+    for tr in range(4):  # STT đôi khi bịa câu "đăng ký kênh": nghe lại (đổi âm lượng) khi số từ hụt nhiều
+        src = f
+        if tr:
+            src = f"out/songni/{p['id']}_stt{tr}.mp3"
+            subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f,"-af",f"adelay={tr*150}:all=1,volume={1-0.15*tr}",src], check=True)
+        res = stt(src); heard = [x for x in res["words"] if x["type"] == "word"]
+        for x in heard: x["start"] = max(0, x["start"]-tr*.15); x["end"] = max(0, x["end"]-tr*.15)
+        if len(heard) > want*0.7: break
+    else: return f"{n:02d} STT FAILED, chưa ghi props"
     wav = f"public/shorts/songni/{p['id']}.wav"
     subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f,"-af","loudnorm=I=-16:TP=-1.5:LRA=11","-ar","48000",wav], check=True)
     dur = float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",wav]))
