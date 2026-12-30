@@ -73,9 +73,10 @@ def voice(n):
     json.dump({**{k: v for k, v in p.items() if k != "voice"}, "words": words, "starts": starts, "dur": round(dur,3)}, open(f"out/songni/{p['id']}.json","w",encoding="utf-8"), ensure_ascii=False)
     miss = " ".join(f"{'/'.join(A[a:b])}->{'/'.join(H[c:d])}" for tag,a,b,c,d in m.get_opcodes() if tag != "equal")
     return f"{n:02d} {dur:.1f}s credits={cost} match={ratio:.0%} starts={starts} | {miss}"
+BUNDLE = os.environ.get("SONGNI_BUNDLE", "src/songni/index.tsx")  # bundle dựng sẵn cho nhanh
 def render(n):
     i = PLAN[n]["id"]; o = f"out/songni/{i}"
-    subprocess.run(["npx","remotion","render","src/songni/index.tsx","PhongThuy",f"{o}.raw.mp4",f"--props={o}.json","--crf=20","--log=error"], check=True)
+    subprocess.run(["npx","remotion","render",BUNDLE,"PhongThuy",f"{o}.raw.mp4",f"--props={o}.json","--crf=23","--log=error"], check=True)
     subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f"{o}.raw.mp4","-c:v","copy","-af","loudnorm=I=-14:TP=-1.5:LRA=11","-ar","48000","-c:a","aac","-b:a","160k","-movflags","+faststart",f"{o}.mp4"], check=True)
     os.remove(f"{o}.raw.mp4"); return f"{i} rendered"
 if __name__ == "__main__":

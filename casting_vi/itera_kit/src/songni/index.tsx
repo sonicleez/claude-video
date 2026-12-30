@@ -13,36 +13,27 @@ if (typeof document !== 'undefined') {
 type Word = {t: string; s: number; e: number; k: number};
 type P = {id: string; day: number; date: string; weekday: string; lunar: string; left: number; theme: string; hook: string[]; pill: string;
   items: {icon: string; title: string; sub: string}[]; words: Word[]; starts: number[]; dur: number};
-// [giữa sáng, nền, tối]
-const THEME: Record<string, [string, string, string]> = {
-  do: ['#D8321F', '#A01313', '#4A0508'], vang: ['#E08A12', '#A8480A', '#4D1804'], ngoc: ['#12917C', '#0A5C54', '#032A2B'], tim: ['#8E3BAF', '#55206F', '#230A33'],
-  cam: ['#EA6A1C', '#AE360D', '#4C1105'], la: ['#4C9A35', '#246325', '#0B2C12'], lam: ['#2A7FC4', '#154B87', '#06203F'], nau: ['#B4763A', '#74421B', '#321808'], xam: ['#8C97A8', '#4C5870', '#1C2333'],
-};
 const GOLD = '#FFD66B', CREAM = '#FFF4D6', INK = '#4A0E08';
 const goldText: React.CSSProperties = {background: 'linear-gradient(180deg,#FFF6CF 8%,#FFD763 48%,#F0A422 92%)', WebkitBackgroundClip: 'text', color: 'transparent'};
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const sp = (f: number, at: number, damping = 11, stiffness = 170) => spring({frame: f - sec(at), fps: FPS, config: {damping, stiffness}});
 const fit = (s: string, max: number, width: number, k = 0.64) => Math.min(max, width / (s.length * k));
 
-const Bg: React.FC<{theme: string}> = ({theme}) => {
-  const f = useCurrentFrame(); const [a, b, c] = THEME[theme];
+const Bg: React.FC<{theme: string; starts: number[]}> = ({theme, starts}) => {
+  const f = useCurrentFrame(), t = f / FPS;
+  let pulse = 0; starts.forEach((x) => { const d = t - x; if (d > 0 && d < 1) pulse = Math.max(pulse, 1 - d); });
+  const z = 1.06 + Math.sin(f / 90) * 0.015;
   return (
-    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 66%, ${a} 0%, ${b} 42%, ${c} 100%)`, overflow: 'hidden'}}>
-      <div style={{position: 'absolute', left: W / 2 - 1500, top: 1270 - 1500, width: 3000, height: 3000, transform: `rotate(${f * 0.12}deg)`, opacity: 0.16,
-        background: `repeating-conic-gradient(${GOLD} 0deg 7deg, transparent 7deg 18deg)`, WebkitMaskImage: 'radial-gradient(circle, black 8%, transparent 58%)'}} />
-      {[0, 1].map((i) => (
-        <div key={i} style={{position: 'absolute', top: -30, left: i ? undefined : 26, right: i ? 26 : undefined, transformOrigin: '50% 0', transform: `rotate(${Math.sin(f / 26 + i * 2) * 4}deg)`, width: 110}}>
-          <div style={{width: 4, height: 80, background: GOLD, margin: '0 auto'}} />
-          <div style={{width: 60, height: 14, borderRadius: 5, background: '#E9A92C', margin: '0 auto'}} />
-          <div style={{width: 110, height: 92, borderRadius: '48%', background: 'repeating-linear-gradient(90deg,#E8301F 0 14px,#C21A12 14px 28px)', boxShadow: '0 0 40px rgba(255,120,50,.65)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F, fontWeight: 800, fontSize: 32, color: GOLD}}>{i ? 'LỘC' : 'TÀI'}</div>
-          <div style={{width: 60, height: 14, borderRadius: 5, background: '#E9A92C', margin: '0 auto'}} />
-          <div style={{width: 12, height: 56, borderRadius: 4, background: '#D3261A', margin: '0 auto'}} />
-        </div>
+    <AbsoluteFill style={{background: '#0E0704', overflow: 'hidden'}}>
+      <Img src={staticFile(`songni/bg-${theme}.jpg`)} style={{position: 'absolute', width: W, height: H, transform: `scale(${z})`}} />
+      <Img src={staticFile('songni/ring.png')} style={{position: 'absolute', left: W / 2 - 580, top: 960 - 580, width: 1160, height: 1160, opacity: 0.8 + pulse * 0.2, transform: `rotate(${f * 0.16}deg) scale(${1 + pulse * 0.035})`}} />
+      <Img src={staticFile('songni/clouds.png')} style={{position: 'absolute', width: W, height: H, transform: `scale(${1.03 + Math.sin(f / 70) * 0.012})`, transformOrigin: '50% 80%'}} />
+      {[[-46, -40, 0, 1], [866, -40, 1, 1], [122, -130, 2, 0.72], [770, -130, 3, 0.72]].map(([x, y, i, k]) => (
+        <Img key={i} src={staticFile(`songni/lantern-${i}.png`)} style={{position: 'absolute', left: x, top: y, width: 260 * k, transformOrigin: '50% 0', transform: `rotate(${Math.sin(f / 28 + i * 1.7) * 3.5}deg)`}} />
       ))}
-      {Array.from({length: 24}, (_, i) => {
-        const r = (k: string) => random(`${k}${i}`); const y = ((r('y') * 2100 + f * (1.6 + r('v') * 2.4)) % 2100) - 90; const z = 15 + r('z') * 18; const petal = i % 3 > 0;
-        return <div key={i} style={{position: 'absolute', left: r('x') * W + Math.sin(f / 30 + i) * 34, top: y, width: z, height: z * (petal ? 0.8 : 1), opacity: 0.55,
-          borderRadius: petal ? '80% 10% 80% 30%' : '50%', background: petal ? '#FFB3C1' : GOLD, transform: `rotate(${f * (1 + r('s') * 2) + i * 40}deg) scaleX(${0.4 + 0.6 * Math.abs(Math.cos(f / 14 + i))})`}} />;
+      {Array.from({length: 34}, (_, i) => {
+        const r = (k: string) => random(`${k}${i}`); const y = H - ((r('y') * 2000 + f * (0.8 + r('v') * 2)) % 2000); const z = 5 + r('z') * 13;
+        return <div key={i} style={{position: 'absolute', left: r('x') * W + Math.sin(f / 32 + i) * 26, top: y, width: z, height: z, borderRadius: '50%', opacity: 0.3 + 0.55 * Math.abs(Math.sin(f / 16 + i * 2)), background: 'radial-gradient(circle,#FFF6CF 0%,#FFC54D 45%,rgba(255,170,40,0) 72%)'}} />;
       })}
     </AbsoluteFill>
   );
@@ -60,6 +51,8 @@ const Goat: React.FC<{p: P; end: number}> = ({p, end}) => {
   const sy = 1 + Math.sin(f / 9) * 0.008 + (talk ? Math.sin(f / 2.1) * 0.007 : 0) + hop * 0.04 - land * 0.05;
   return (
     <>
+      <div style={{position: 'absolute', left: W / 2 - 520, top: 1330 - 520, width: 1040, height: 1040, background: 'radial-gradient(circle, rgba(255,214,120,.55) 0%, rgba(255,180,70,.18) 45%, transparent 68%)'}} />
+      <Img src={staticFile('songni/goat.png')} style={{position: 'absolute', left: (W - w) / 2, top: 1780 + hop * 50, width: w, transform: 'scaleY(-1)', opacity: 0.3 * intro, WebkitMaskImage: 'linear-gradient(0deg, black 0%, transparent 16%)'}} />
       <div style={{position: 'absolute', left: W / 2 - w * 0.44, top: 1748 + 0, width: w * 0.88, height: 70, borderRadius: '50%', background: 'rgba(0,0,0,.42)', filter: 'blur(16px)', transform: `scale(${1 - hop * 0.18})`}} />
       <Img src={staticFile('songni/goat.png')} style={{position: 'absolute', left: (W - w) / 2, bottom: H - 1800, width: w, transformOrigin: '50% 100%',
         transform: `translateY(${-hop * 64 + (1 - intro) * 500}px) rotate(${tilt}deg) scale(${1 / Math.sqrt(sy)}, ${sy})`}} />
@@ -86,13 +79,13 @@ const Captions: React.FC<{words: Word[]}> = ({words}) => {
   );
 };
 
-const card: React.CSSProperties = {background: 'linear-gradient(180deg,#FFFBEF,#FFEFC6)', border: `7px solid #F2B632`, boxShadow: '0 22px 60px rgba(0,0,0,.4), inset 0 0 0 4px #fff', borderRadius: 48};
+const card: React.CSSProperties = {background: 'linear-gradient(180deg,rgba(62,20,10,.95),rgba(28,9,5,.95))', border: '6px solid #F2B632', boxShadow: '0 22px 60px rgba(0,0,0,.55), 0 0 50px rgba(255,190,80,.35), inset 0 0 0 4px rgba(255,220,140,.25)', borderRadius: 48};
 const PhongThuy: React.FC<P> = (p) => {
   const f = useCurrentFrame(), t = f / FPS, s = p.starts, end = p.dur + TAIL;
   const k = Math.max(0, s.filter((x) => t >= x - 0.05).length - 1);
   return (
     <AbsoluteFill style={{fontFamily: F}}>
-      <Bg theme={p.theme} />
+      <Bg theme={p.theme} starts={s} />
       <div style={{position: 'absolute', top: 150, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
         <div style={{padding: '10px 30px', borderRadius: 60, background: 'rgba(30,2,2,.5)', border: `3px solid ${GOLD}`, color: CREAM, fontWeight: 700, fontSize: 33, whiteSpace: 'nowrap'}}>
           {p.left > 1 ? <>Còn <span style={{color: GOLD, fontWeight: 800}}>{p.left} ngày</span> đến Tết</> : <span style={{color: GOLD}}>Đêm giao thừa</span>}  ·  {p.lunar} âm lịch
@@ -102,7 +95,7 @@ const PhongThuy: React.FC<P> = (p) => {
         <div style={{position: 'absolute', top: 270, left: 0, right: 0, textAlign: 'center'}}>
           {p.hook.map((l, i) => { const q = 0.55 + 0.45 * sp(f, i * 0.3 - 0.1, i ? 9 : 13, 180); const size = fit(l, i ? 130 : 124, 880, 0.68);
             return <div key={i} style={{transform: `scale(${q}) rotate(${i ? -2 : 0}deg)`, margin: i ? '18px 50px 0' : '0 50px', fontWeight: 800, lineHeight: 1.14, letterSpacing: -1, fontSize: size, whiteSpace: 'nowrap',
-              ...(i ? {background: '#FFF6DA', color: '#B3140F', borderRadius: 34, padding: '14px 24px 22px', boxShadow: '0 18px 50px rgba(0,0,0,.4)', border: '6px solid #F2B632'} : {color: '#fff', textShadow: '0 8px 0 rgba(60,0,0,.55), 0 14px 40px rgba(0,0,0,.45)'})}}>{l}</div>; })}
+              ...(i ? {background: '#FFF6DA', color: '#B3140F', borderRadius: 34, padding: '14px 24px 22px', boxShadow: '0 18px 50px rgba(0,0,0,.4)', border: '6px solid #F2B632'} : {color: '#FFE08A', textShadow: '0 7px 0 #5A1B06, 0 14px 40px rgba(0,0,0,.7)'})}}>{l}</div>; })}
         </div>
       )}
       {k >= 1 && k <= 3 && (() => { const it = p.items[k - 1], q = sp(f, s[k] - 0.05), ic = sp(f, s[k] + 0.08, 8, 170), rows = it.sub.includes(' · ') ? it.sub.split(' · ') : [it.sub], table = rows.length > 1;
@@ -114,18 +107,18 @@ const PhongThuy: React.FC<P> = (p) => {
             <div style={{position: 'absolute', left: 80, width: 920, top: 372, height: 580, ...card, transform: `translateX(${(1 - q) * (k % 2 ? 900 : -900)}px) rotate(${(1 - q) * 9}deg)`, textAlign: 'center'}}>
               <div style={{position: 'absolute', left: 28, top: 24, width: 84, height: 84, borderRadius: 50, background: '#C81E14', color: '#fff', fontWeight: 800, fontSize: 50, lineHeight: '80px'}}>{k}</div>
               <div style={{fontSize: table ? 120 : 200, lineHeight: 1.15, marginTop: table ? 14 : 22, transform: `scale(${ic}) rotate(${Math.sin(f / 11) * 4}deg)`}}>{it.icon}</div>
-              <div style={{fontWeight: 800, color: '#B3140F', fontSize: fit(it.title, table ? 70 : 88, 840, 0.6), lineHeight: 1.2, whiteSpace: 'nowrap', marginTop: table ? 0 : 14}}>{it.title}</div>
+              <div style={{fontWeight: 800, ...goldText, fontSize: fit(it.title, table ? 70 : 88, 840, 0.6), lineHeight: 1.2, whiteSpace: 'nowrap', marginTop: table ? 0 : 14}}>{it.title}</div>
               {table
                 ? <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: 12, padding: '14px 24px'}}>{rows.map((r, i) => <div key={i} style={{background: '#FFE09A', color: INK, fontWeight: 700, fontSize: rows.length < 4 ? 46 : 42, padding: '6px 24px', borderRadius: 20, whiteSpace: 'nowrap'}}>{r}</div>)}</div>
-                : <div style={{fontWeight: 700, color: INK, fontSize: fit(it.sub, 50, 840, 0.58), whiteSpace: 'nowrap', marginTop: 18}}>{it.sub}</div>}
+                : <div style={{fontWeight: 700, color: '#fff', fontSize: fit(it.sub, 50, 840, 0.58), whiteSpace: 'nowrap', marginTop: 18}}>{it.sub}</div>}
             </div>
           </>
         ); })()}
       {k === 4 && (
         <div style={{position: 'absolute', left: 80, width: 920, top: 290, height: 640, ...card, transform: `scale(${sp(f, s[4] - 0.05, 13)})`, padding: '30px 44px', boxSizing: 'border-box'}}>
-          <div style={{fontWeight: 800, color: '#B3140F', fontSize: 50, textAlign: 'center', marginBottom: 12}}>Tóm lại nè</div>
+          <div style={{fontWeight: 800, ...goldText, fontSize: 50, textAlign: 'center', marginBottom: 12}}>Tóm lại nè</div>
           {p.items.map((it, i) => { const q = sp(f, s[4] + 0.15 + i * 0.15, 13);
-            return <div key={i} style={{display: 'flex', alignItems: 'center', gap: 24, height: 112, borderBottom: '3px dashed #E9C36A', opacity: q, transform: `translateX(${(1 - q) * 80}px)`}}><div style={{fontSize: 70, width: 90}}>{it.icon}</div><div style={{fontWeight: 800, color: INK, fontSize: fit(it.title, 54, 700, 0.6), whiteSpace: 'nowrap'}}>{it.title}</div></div>; })}
+            return <div key={i} style={{display: 'flex', alignItems: 'center', gap: 24, height: 112, borderBottom: '3px dashed rgba(242,182,50,.45)', opacity: q, transform: `translateX(${(1 - q) * 80}px)`}}><div style={{fontSize: 70, width: 90}}>{it.icon}</div><div style={{fontWeight: 800, color: '#fff', fontSize: fit(it.title + (it.sub.includes('dùng ít') ? ' (dùng ít)' : ''), 54, 700, 0.6), whiteSpace: 'nowrap'}}>{it.title}{it.sub.includes('dùng ít') ? ' (dùng ít)' : ''}</div></div>; })}
           <div style={{margin: '30px auto 0', width: 'fit-content', padding: '14px 44px', borderRadius: 60, background: '#C81E14', color: '#fff', fontWeight: 800, fontSize: fit(p.pill, 48, 720, 0.6), whiteSpace: 'nowrap', transform: `scale(${1 + 0.03 * Math.sin(f / 5)})`}}>{p.pill}</div>
         </div>
       )}
