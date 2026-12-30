@@ -1,0 +1,186 @@
+{
+ "id": "o-chung-bo-me",
+ "template": "SharedHome",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/ref25/build",
+ "voice": {
+  "name": "Ân",
+  "voice_id": "zIusdI28yOZPwIBus0aI",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.8,
+   "style": 0.3,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.3,
+    "similarity_boost": 0.8,
+    "style": 0.45,
+    "speed": 1.02
+   }
+  },
+  "lan": {
+   "name": "Ân",
+   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "speed": 1.0
+   }
+  },
+  "mc": {
+   "name": "Nắng Xuân (mẹ chồng)",
+   "voice_id": "rEvzjbRl5jRhZdVEX9vl",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.85,
+    "speed": 1.0
+   }
+  },
+  "bo": {
+   "name": "Hùng Phạm (bố chồng)",
+   "voice_id": "M1eOJnaNVAbMVhDoXfRb",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.96
+  }
+ },
+ "sting": "remotion/public/fx/signature_sting.wav",
+ "series": {
+  "name": "CHUYỆN NHÀ LAN & HÙNG",
+  "ep": 3,
+  "a": "ĐỨNG RA",
+  "b": "IM LẶNG"
+ },
+ "lines": [
+  {
+   "who": "mc",
+   "text": "[angry] Con dâu mới về nhà, sao lại để chồng ăn cơm hàng thế kia?"
+  },
+  {
+   "who": "narr",
+   "text": "Đêm đó, vợ chồng tôi vừa xách hộp cơm về tới cửa, mẹ chồng đứng ở đầu cầu thang nói vọng xuống. Chỉ một câu, không quát, nhưng hộp cơm trên tay tôi bỗng nặng trĩu."
+  },
+  {
+   "who": "narr",
+   "text": "Chúng tôi cưới gần một năm, vẫn ở chung với bố mẹ chồng vì tiền tiết kiệm chưa đủ ra riêng. Bố mẹ anh không xấu. Ông bà lo cho hai đứa từng bữa, chẳng bắt đóng góp bao nhiêu."
+  },
+  {
+   "who": "narr",
+   "text": "Cái khó nhất không phải tiền. Mà là những luật lệ không ai nói ra, có từ mấy chục năm trước."
+  },
+  {
+   "who": "narr",
+   "text": "Sáu giờ sáng, dù hôm trước tôi tăng ca tới mười một giờ đêm, mẹ vẫn mở cửa sổ thật mạnh, bật đài thật to. Không ai nhắc thẳng, nhưng tôi hiểu: làm dâu thì phải dậy sớm."
+  },
+  {
+   "who": "narr",
+   "text": "Tối không được giặt máy, vì tốn điện, vì ồn. Mua món gì về, tôi cũng phải nói bớt đi một nửa giá."
+  },
+  {
+   "who": "mc",
+   "text": "[angry] Lại mua linh tinh à? Tiền đâu mà tiêu hoang thế? Hồi xưa mẹ có cái gì đâu, mà vẫn nuôi được hai đứa!"
+  },
+  {
+   "who": "narr",
+   "text": "Tôi ngại va chạm, chuyện gì cũng nhịn. Có hôm đi làm về mệt rã rời, tôi vẫn đứng rửa cả chồng bát đầy bồn. Anh Hùng định xắn tay vào phụ, thì bố chồng liếc sang."
+  },
+  {
+   "who": "bo",
+   "text": "Cứ để nó làm. Đàn ông đứng rửa bát, hàng xóm người ta cười cho."
+  },
+  {
+   "who": "narr",
+   "text": "Anh đứng im. Còn tôi, không biết nên nhìn chồng thế nào."
+  },
+  {
+   "who": "narr",
+   "text": "Đỉnh điểm là một tối cuối tuần. Anh đi công tác về muộn, mở cửa ra thì thấy tôi ngồi một mình trên sofa, đèn tắt, bên cạnh là chiếc túi du lịch đã xếp gọn quần áo."
+  },
+  {
+   "who": "lan",
+   "text": "Hôm nay em đặt một cái nồi chiên không dầu. Mẹ mang ra trả lại shipper, bảo nhà có chảo rồi, bày vẽ tốn chỗ."
+  },
+  {
+   "who": "lan",
+   "text": "Em không tiếc cái nồi. Em chỉ thấy ở đây, đến cái quyền mua một món đồ nhỏ trong bếp, cũng không phải của em."
+  },
+  {
+   "who": "narr",
+   "text": "Anh ngồi xuống cạnh tôi rất lâu. Rồi anh nói khẽ, giọng nghẹn lại."
+  },
+  {
+   "who": "hung",
+   "text": "Gần một năm, anh cứ nghĩ mình đứng giữa hòa giải là đủ. Giờ anh mới hiểu, anh im lặng không giữ được hòa khí. Anh chỉ đẩy hết phần thiệt thòi sang cho em."
+  },
+  {
+   "who": "narr",
+   "text": "Sáng hôm sau, anh không cãi, cũng không đòi ra riêng, vì hai đứa chưa đủ tiền. Anh ngồi xuống nói thẳng với bố mẹ."
+  },
+  {
+   "who": "hung",
+   "text": "Bố mẹ ơi, từ tháng này vợ chồng con xin đóng tiền điện nước riêng. Hôm nào về muộn, tụi con tự nấu trên phòng. Và con mong bố mẹ cho hai đứa chút không gian riêng."
+  },
+  {
+   "who": "mc",
+   "text": "[angry] Giờ lấy vợ rồi thì quay sang dạy lại bố mẹ à? Nuôi con lớn từng này, giờ nó tính sòng phẳng với mẹ!"
+  },
+  {
+   "who": "bo",
+   "text": "Thôi bà. Để chúng nó tự lo."
+  },
+  {
+   "who": "narr",
+   "text": "Bố mẹ chồng không vui. Cả nhà lạnh nhạt suốt hai tuần."
+  },
+  {
+   "who": "narr",
+   "text": "Nhưng đó là lần đầu tiên, tôi không còn phải lén lút xách hộp cơm qua cầu thang như người có lỗi nữa."
+  },
+  {
+   "who": "narr",
+   "text": "Không phải đôi vợ chồng trẻ nào cũng đủ tiền ra ở riêng. Đôi khi, thay đổi không bắt đầu từ một căn nhà mới, mà từ lúc người chồng dám vạch lại ranh giới ngay trong căn nhà cũ."
+  },
+  {
+   "who": "narr",
+   "text": "Còn bạn, nếu là chồng tôi, bạn sẽ đứng ra như vậy, hay im lặng để giữ hòa khí? Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau."
+  }
+ ],
+ "notes": "Chuyện nhà Lan & Hùng, tập 3. Rebuild of a TikTok story (ở chung với bố mẹ, chồng phải dám đứng ra) told by Lan. Own wording."
+}

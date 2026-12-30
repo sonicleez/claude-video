@@ -1,0 +1,41 @@
+/**
+ * Signature — the channel's recurring brand pieces for "Chuyện nhà Lan & Hùng":
+ * SeriesBadge (top logo + episode, on screen all video) and Outro (logo, A/B comment poll, follow line).
+ * Pair with public/fx/signature_sting.wav (mixed at the outro by make_explainer.py when spec.sting is set).
+ */
+import React from 'react';
+import {Img, interpolate, staticFile} from 'remotion';
+import {W, H, T} from './brand';
+import {clamp} from './StickExplainer';
+
+export const SIG = {name1: 'CHUYỆN NHÀ', name2: 'LAN & HÙNG', ink: '#2a1f2e', red: '#c8464f', yel: '#e2bb4e', cream: '#fff6e8', peach: '#f3c9a8'};
+const pop = (t: number) => interpolate(t, [0, 0.15, 0.26], [0.4, 1.08, 1], clamp);
+const HouseMark: React.FC<{s?: number}> = ({s = 1}) => (
+  <svg width={70 * s} height={64 * s} viewBox="0 0 70 64"><path d="M 6 30 L 35 6 L 64 30 Z" fill={SIG.red} stroke={SIG.ink} strokeWidth={4} strokeLinejoin="round" />
+    <rect x={14} y={30} width={42} height={30} fill={SIG.cream} stroke={SIG.ink} strokeWidth={4} /><path d="M 35 40 c -6 -7 -15 -1 -8 7 l 8 7 l 8 -7 c 7 -8 -2 -14 -8 -7 Z" fill={SIG.red} /></svg>);
+
+export const SeriesBadge: React.FC<{ep: number; t: number}> = ({ep, t}) => {
+  const big = interpolate(t, [0, 0.3, 1.6, 2.0], [0, 1.25, 1.25, 1], clamp);
+  return (<div style={{position: 'absolute', left: 0, right: 0, top: 70, display: 'flex', justifyContent: 'center'}}>
+    <div style={{display: 'flex', alignItems: 'center', gap: 12, transform: `scale(${big})`, background: SIG.cream, border: `5px solid ${SIG.ink}`, borderRadius: 22, padding: '6px 18px 6px 10px', boxShadow: '0 6px 0 rgba(0,0,0,.25)'}}>
+      <HouseMark s={0.75} /><div style={{fontFamily: T.sans, fontWeight: 900, fontSize: 30, color: SIG.ink, lineHeight: 1}}>{SIG.name1}<br /><span style={{color: SIG.red}}>{SIG.name2}</span></div>
+      <div style={{marginLeft: 6, background: SIG.red, color: '#fff', borderRadius: 12, fontFamily: T.sans, fontWeight: 900, fontSize: 28, padding: '4px 12px'}}>TẬP {ep}</div></div></div>);
+};
+
+export const Outro: React.FC<{ep: number; t: number; a: string; b: string}> = ({ep, t, a, b}) => {
+  const card = (k: 'A' | 'B', txt: string, x: number, bg: string, d: number) => (
+    <div style={{position: 'absolute', left: x, top: 1060, width: 400, height: 260, transform: `scale(${pop(t - d)})`, background: bg, border: `7px solid ${SIG.ink}`, borderRadius: 30, textAlign: 'center', fontFamily: T.sans, boxShadow: '0 10px 0 rgba(0,0,0,.25)'}}>
+      <div style={{fontWeight: 900, fontSize: 110, color: '#fff', lineHeight: '140px', WebkitTextStroke: `4px ${SIG.ink}`}}>{k}</div><div style={{fontWeight: 900, fontSize: 46, color: SIG.ink}}>{txt}</div></div>);
+  return (<div style={{position: 'absolute', inset: 0, width: W, height: H, background: `radial-gradient(circle at 50% 40%, #fbe3cc 0%, ${SIG.peach} 55%, #d99a78 100%)`}}>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 220, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${pop(t)})`}}>
+      <HouseMark s={3} /><div style={{fontFamily: T.sans, fontWeight: 900, fontSize: 96, color: SIG.ink, lineHeight: 1, marginTop: 10}}>{SIG.name1}</div>
+      <div style={{fontFamily: T.sans, fontWeight: 900, fontSize: 110, color: SIG.red, lineHeight: 1.05, WebkitTextStroke: `3px ${SIG.ink}`}}>{SIG.name2}</div></div>
+    <Img src={staticFile('cast/anime/lanp_neutral_1.png')} style={{position: 'absolute', left: 90, top: 640, width: 180, height: 450}} />
+    <Img src={staticFile('cast/anime/hung_smug_1.png')} style={{position: 'absolute', left: 810, top: 640, width: 180, height: 450}} />
+    <div style={{position: 'absolute', left: 0, right: 0, top: 900, textAlign: 'center', fontFamily: T.sans, fontWeight: 900, fontSize: 54, color: SIG.ink, opacity: interpolate(t, [0.4, 0.7], [0, 1], clamp)}}>Bạn chọn bên nào?</div>
+    {card('A', a, 110, '#4f9a6a', 0.6)}{card('B', b, 570, SIG.red, 0.8)}
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1400, textAlign: 'center', fontFamily: T.sans, fontWeight: 900, fontSize: 48, color: SIG.ink, opacity: interpolate(t, [1.0, 1.3], [0, 1], clamp)}}>Bình luận A hoặc B 👇</div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 1490, display: 'flex', justifyContent: 'center', opacity: interpolate(t, [1.3, 1.6], [0, 1], clamp)}}>
+      <div style={{background: SIG.ink, color: '#fff', borderRadius: 20, fontFamily: T.sans, fontWeight: 900, fontSize: 40, padding: '12px 30px'}}>Theo dõi để xem <span style={{color: SIG.yel}}>Tập {ep + 1}</span></div></div>
+  </div>);
+};

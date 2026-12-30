@@ -67,6 +67,10 @@ fc = (";".join(fl) + ";" + "".join(f"[v{k}]" for k in range(n)) + f"amix=inputs=
       "[m][a2]sidechaincompress=threshold=0.03:ratio=5:attack=20:release=450[md];"
       f"[a1][md]amix=inputs=2:normalize=0,alimiter=limit=0.95,atrim=0:{total}[o]")
 sh("ffmpeg", "-y", "-loglevel", "error", "-i", music, *inp, "-filter_complex", fc, "-map", "[o]", "-ar", "48000", "-b:a", "192k", f"{work}/mix.m4a")
+if spec.get("sting"):  # channel sound logo at the outro
+    st = spec["sting"] if os.path.isabs(spec["sting"]) else os.path.join(SKILL, spec["sting"]); ms = int(end * 1000)
+    sh("ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/mix.m4a", "-i", st, "-filter_complex", f"[1:a]adelay={ms}|{ms},volume=0.9[s];[0:a][s]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.95[o]", "-map", "[o]", "-ar", "48000", "-b:a", "192k", f"{work}/mix2.m4a")
+    os.replace(f"{work}/mix2.m4a", f"{work}/mix.m4a")
 if "--skip-render" in sys.argv: print("props + mix ready:", work); sys.exit(0)
 
 rem = os.path.join(SKILL, "remotion")
