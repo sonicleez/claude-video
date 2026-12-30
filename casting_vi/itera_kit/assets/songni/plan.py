@@ -1,7 +1,7 @@
-"""SongNi Tài Lộc: 30 kịch bản đếm ngược Tết Đinh Mùi 2027 (07/01 -> 05/02/2027). python3 plan.py -> plan.json
+"""SongNi Tài Lộc: 15 ngày x 2 video (1 = mẹo tài lộc/nhà cửa, 2 = theo tuổi). Phần P đầu file là bộ 30 ngày cũ, còn dùng lại một số bài. python3 plan.py -> plan.json
 Lịch âm tính theo giờ Việt Nam: tháng Chạp 08/01-05/02 (29 ngày, không có 30 Tết); mùng 1 = 06/02/2027, ngày Bính Thìn.
 Mỗi mục: (chủ đề màu, hook 2 dòng, lời hook, 3 ý (icon, tiêu đề, phụ đề, lời), lời kết, chữ nút)."""
-import json, datetime as D, os
+import json, os
 P = [
 ("do", ["TẾT 2027", "KHÔNG CÓ NGÀY 30"], "Tết năm nay không có ngày ba mươi đâu nha, coi chừng chuẩn bị trễ!",
  [("🏮","29 tháng Chạp","Thứ Sáu, 5/2: giao thừa","Tháng Chạp này chỉ có hai mươi chín ngày. Giao thừa rơi vào tối thứ Sáu, mùng năm tháng hai."),
@@ -152,15 +152,92 @@ P = [
  [("👛","Ví có chút tiền","Đừng để ví trống","Một, để chút tiền trong ví, người xưa kiêng để ví trống lúc sang năm."),
   ("🏮","Bật đèn sáng nhà","Chào đón năm mới","Hai, bật đèn sáng nhà để chào năm mới."),
   ("🤗","Ôm người thân","Nói một lời chúc","Ba, ôm người thân và nói một lời chúc. Lộc lớn nhất là còn có nhau.")],
- "SongNi chúc bạn năm Đinh Mùi an vui, tài lộc đầy nhà!", "Chúc mừng năm mới!"),
+ "SongNi chúc bạn năm Đinh Mùi an vui, phúc lộc đầy nhà!", "Chúc mừng năm mới!"),
 ]
-start = D.date(2027, 1, 7); WD = ["Thứ Hai","Thứ Ba","Thứ Tư","Thứ Năm","Thứ Sáu","Thứ Bảy","Chủ Nhật"]
+# 12 con giáp: (chi, icon, năm sinh, màu, hook, lời hook, quan hệ với năm Mùi (tiêu đề, lời), tuổi hợp (chữ, lời), việc nên làm (icon, tiêu đề, phụ đề, lời), kết, nút)
+Z = [
+("Tý","🐭","1984 · 1996 · 2008","lam","NĂM 2027 CẦN BIẾT","Tuổi Tý ơi, năm hai không hai bảy có một điều bạn nên biết trước.",
+ "Hại Thái Tuế","Tý với Mùi là lục hại, nên năm nay dễ bị hiểu lầm vì lời nói.","Thân, Thìn, Sửu","Bạn hợp làm việc với tuổi Thân, tuổi Thìn, và lục hợp với tuổi Sửu.",
+ ("📝","Nói rõ, ghi lại","Tiền bạc có giấy tờ","Chuyện tiền bạc cứ ghi ra giấy, rõ ràng là êm."),"Chỉ là lời nhắc cẩn thận thôi, đừng lo nha. Tuổi Tý điểm danh nào!","Tuổi Tý điểm danh"),
+("Sửu","🐃","1985 · 1997 · 2009","nau","2027 ĐỪNG VỘI","Tuổi Sửu, năm Đinh Mùi này chậm mà chắc là thắng.",
+ "Xung Thái Tuế","Sửu và Mùi xung nhau, nên công việc, chỗ ở có thể nhiều thay đổi.","Tỵ, Dậu, Tý","Có việc lớn thì hỏi ý tuổi Tỵ, tuổi Dậu, hoặc tuổi Tý, đều là tuổi hợp.",
+ ("🐢","Chậm lại một nhịp","Đừng quyết lúc nóng giận","Trước khi ký hay chuyển việc, ngủ một đêm rồi hãy quyết."),"Thay đổi cũng có khi là cơ hội. Gửi cho người tuổi Sửu nha!","Gửi người tuổi Sửu"),
+("Dần","🐯","1986 · 1998 · 2010","cam","2027 CÓ GÌ HAY?","Tuổi Dần đâu rồi? Năm nay của bạn dễ thở lắm nha.",
+ "Bình hòa với năm Mùi","Dần không xung, không hại với Mùi, nên năm này khá yên.","Ngọ, Tuất, Hợi","Tuổi Ngọ, tuổi Tuất là tam hợp, còn tuổi Hợi là lục hợp của bạn.",
+ ("🎯","Chọn một mục tiêu","Làm tới nơi tới chốn","Năm yên thì hợp làm việc lớn. Chọn một mục tiêu thôi, làm cho tới."),"Mục tiêu năm hai không hai bảy của bạn là gì? Viết ra đây nha.","Viết mục tiêu của bạn"),
+("Mão","🐱","1987 · 1999 · 2011","la","TAM HỢP NĂM 2027","Tuổi Mão ơi, năm Đinh Mùi là năm tam hợp của bạn đó!",
+ "Tam hợp Hợi Mão Mùi","Mão nằm trong bộ tam hợp với Mùi, tượng trưng cho quý nhân giúp đỡ.","Hợi, Mùi, Tuất","Bạn hợp tuổi Hợi, tuổi Mùi, và lục hợp với tuổi Tuất.",
+ ("🤝","Mở lời trước","Gặp người, nhờ người","Có quý nhân thì cũng phải mở lời. Cần giúp gì, cứ nói ra."),"Hợp tuổi là khởi đầu đẹp, còn lại là ở mình. Tuổi Mão thả tim nha!","Tuổi Mão thả tim"),
+("Thìn","🐲","1988 · 2000 · 2012","vang","2027 GIỮ TIỀN THẾ NÀO?","Tuổi Thìn làm nhiều mà tiền đi đâu hết? Nghe SongNi nói nè.",
+ "Bình hòa với năm Mùi","Thìn và Mùi đều thuộc Thổ, không xung nhau, nên năm này nghiêng về ổn định.","Tý, Thân, Dậu","Tuổi Tý, tuổi Thân là tam hợp, tuổi Dậu là lục hợp của bạn.",
+ ("🏦","Để dành trước","Có lương là cất một phần","Có tiền về là cất trước một phần, rồi mới tiêu phần còn lại."),"Bạn đang để dành được mấy phần? Bình luận con số nha.","Bạn để dành mấy phần?"),
+("Tỵ","🐍","1989 · 2001 · 2013","tim","2027 ĐƯỢC AI GIÚP?","Tuổi Tỵ, coi thử năm hai không hai bảy ai là người hợp với bạn.",
+ "Tam hội Tỵ Ngọ Mùi","Tỵ, Ngọ, Mùi là bộ tam hội phương Nam, nên bạn với năm Mùi khá gần gũi.","Dậu, Sửu, Thân","Tuổi Dậu, tuổi Sửu là tam hợp, tuổi Thân là lục hợp.",
+ ("📚","Học thêm một nghề","Một kỹ năng mỗi quý","Năm này hợp để học thêm. Mỗi quý một kỹ năng mới là đẹp."),"Tag một người tuổi Dậu hoặc tuổi Sửu mà bạn quý nha!","Tag người bạn quý"),
+("Ngọ","🐴","1990 · 2002 · 2014","do","QUA NĂM TUỔI RỒI!","Tuổi Ngọ thở phào được rồi, năm tuổi của bạn sắp qua!",
+ "Lục hợp với năm Mùi","Bính Ngọ là năm tuổi, còn Đinh Mùi là lục hợp, như gặp lại bạn thân.","Dần, Tuất, Mùi","Bạn hợp tuổi Dần, tuổi Tuất, và hợp nhất với tuổi Mùi.",
+ ("🚀","Làm lại việc bỏ dở","Bắt đầu từ việc nhỏ","Việc gì năm rồi bỏ dở, giờ bắt đầu lại từ bước nhỏ nhất."),"Năm rồi của bạn thế nào? Kể SongNi nghe với.","Kể năm rồi của bạn"),
+("Mùi","🐐","1991 · 2003 · 2015","vang","NĂM TUỔI 2027","Tuổi Mùi ơi, hai không hai bảy là năm tuổi của bạn đó, coi kỹ nha!",
+ "Trực Thái Tuế","Năm tuổi gọi là trực Thái Tuế. Dân gian khuyên giữ sự ổn định.","Hợi, Mão, Ngọ","Bên bạn có tuổi Hợi, tuổi Mão là tam hợp, và tuổi Ngọ là lục hợp.",
+ ("💪","Giữ sức khỏe trước","Ngủ đủ, khám định kỳ","Quan trọng nhất là sức khỏe. Ngủ đủ và đi khám định kỳ nha."),"Năm tuổi không đáng sợ, mình cẩn thận là được. Tuổi Mùi điểm danh!","Tuổi Mùi điểm danh"),
+("Thân","🐵","1992 · 2004 · 2016","ngoc","2027 LÀM GÌ CHO ĐÚNG?","Tuổi Thân nhanh trí, nhưng năm nay nhớ một chữ thôi: bền.",
+ "Bình hòa với năm Mùi","Thân không xung hại với Mùi, nên năm này đi đều là tới.","Tý, Thìn, Tỵ","Tuổi Tý, tuổi Thìn là tam hợp, tuổi Tỵ là lục hợp của bạn.",
+ ("✅","Bớt ôm việc","Làm xong rồi hãy nhận thêm","Bớt ôm việc lại. Xong việc này rồi hãy nhận việc khác."),"Bạn đang ôm mấy việc cùng lúc? Bình luận thiệt lòng nha.","Bạn đang ôm mấy việc?"),
+("Dậu","🐔","1993 · 2005 · 2017","cam","2027 HỢP VỚI AI?","Tuổi Dậu muốn tìm người hợp làm ăn thì coi hết video này nha.",
+ "Bình hòa với năm Mùi","Dậu với Mùi không xung, không hại, nên năm này khá thuận.","Tỵ, Sửu, Thìn","Hợp nhất là tuổi Tỵ, tuổi Sửu, và lục hợp với tuổi Thìn.",
+ ("📋","Chia việc rõ ràng","Ai làm gì, chia sao","Hợp tuổi rồi vẫn phải chia rõ, ai làm gì, lời lỗ chia sao."),"Tag người bạn muốn làm ăn chung vô đây!","Tag bạn làm ăn"),
+("Tuất","🐶","1994 · 2006 · 2018","xam","2027 GIỮ LỜI NÓI","Tuổi Tuất thẳng tính, nên năm Đinh Mùi nhớ giúp SongNi điều này.",
+ "Hình Thái Tuế","Tuất và Mùi là tương hình, nên dễ va chạm vì những chuyện nhỏ.","Dần, Ngọ, Mão","Lúc căng thẳng, tìm tuổi Dần, tuổi Ngọ, hoặc tuổi Mão mà tâm sự.",
+ ("🤐","Đếm tới mười","Rồi hãy trả lời","Đang bực thì đếm tới mười rồi hãy trả lời tin nhắn."),"Ai tuổi Tuất mà thẳng như ruột ngựa, tag vô đây nha!","Tag người tuổi Tuất"),
+("Hợi","🐷","1983 · 1995 · 2007","do","TAM HỢP NĂM 2027","Tuổi Hợi đâu rồi? Năm Đinh Mùi được xem là năm rất hợp với bạn!",
+ "Tam hợp Hợi Mão Mùi","Hợi, Mão, Mùi là một bộ tam hợp, tượng trưng cho sự thuận hòa.","Mão, Mùi, Dần","Bạn hợp tuổi Mão, tuổi Mùi, và lục hợp với tuổi Dần.",
+ ("🌱","Bắt đầu điều mới","Nhỏ thôi, nhưng làm liền","Muốn bắt đầu điều gì mới thì năm này hợp lắm. Nhỏ thôi, nhưng làm liền."),"Hợp tuổi là lời chúc, cố gắng mới là chính. Tuổi Hợi thả tim nha!","Tuổi Hợi thả tim"),
+]
+def zodiac(z):
+    c, ic, yrs, th, hk, ht, rel, rs, hop, hs, (i3, t3, s3, v3), cl, pl = z
+    return (th, [f"TUỔI {c.upper()}", hk], ht, [(ic, rel, yrs, rs), ("🤝", "Tuổi hợp với bạn", hop, hs), (i3, t3, s3, v3)], cl, pl)
+O = P  # 30 kịch bản cũ, dùng lại những bài không dính ngày tháng
+keep = lambda n: O[n-1] + (n,)  # n = số bài cũ, dùng lại luôn giọng đã đọc
+MEO = [
+("do", ["TẾT 2027", "KHÔNG CÓ NGÀY 30"], "Tết năm hai không hai bảy không có ngày ba mươi đâu nha!",
+ [("🏮","29 tháng Chạp","Thứ Sáu, 5/2: giao thừa","Tháng Chạp này chỉ có hai mươi chín ngày. Giao thừa là tối thứ Sáu, mùng năm tháng hai."),
+  ("🧧","Mùng 1 Tết","Thứ Bảy, 6/2/2027","Mùng một là thứ Bảy, mùng sáu tháng hai dương lịch."),
+  ("🐐","Năm Đinh Mùi","Mệnh Thiên Hà Thủy","Năm mới là Đinh Mùi, tuổi con Dê, mệnh Thiên Hà Thủy, nghĩa là nước trên trời.")],
+ "Gửi liền cho người lo sắm Tết trong nhà, kẻo chuẩn bị trễ!", "Gửi người lo sắm Tết"),
+("vang", ["MÀU VÍ HỢP MỆNH", "ĐÓN LỘC 2027"], "Sắp mua ví mới hả? Coi mệnh của mình hợp màu nào trước đã.",
+ [("🟡","Mệnh Kim","Ví vàng, nâu","Mệnh Kim chọn ví vàng hoặc nâu, vì Thổ sinh Kim."),
+  ("⚫","Mệnh Mộc","Ví đen, xanh dương","Mệnh Mộc chọn đen hoặc xanh dương, vì Thủy sinh Mộc."),
+  ("⚪","Mệnh Thủy","Ví trắng, bạc","Mệnh Thủy chọn trắng hoặc bạc, vì Kim sinh Thủy."),
+  ("🟢","Mệnh Hỏa","Ví xanh lá","Mệnh Hỏa chọn xanh lá, vì Mộc sinh Hỏa."),
+  ("🔴","Mệnh Thổ","Ví đỏ, tím","Còn mệnh Thổ chọn đỏ hoặc tím, vì Hỏa sinh Thổ.")],
+ "Ví của bạn đang màu gì, có hợp mệnh chưa? Bình luận nha!", "Ví bạn màu gì?"),
+keep(3), keep(4), keep(5), keep(6), keep(15), keep(17), keep(18), keep(19), keep(21), keep(22),
+("do", ["ĐƯA ÔNG TÁO 2027", "TRƯỚC GIỜ NÀY"], "Năm nay ngày đưa ông Táo rơi vào thứ Bảy, ba mươi tháng một. Nhớ ba điều này.",
+ [("🕛","Trước 12 giờ trưa","Kịp giờ lên chầu trời","Một, nên cúng trước mười hai giờ trưa, vì người xưa tin sau giờ Ngọ là ông Táo đã lên chầu trời."),
+  ("🐟","Thả cá nhẹ tay","Đừng ném cả túi ni lông","Hai, thả cá nhẹ tay, đừng ném theo túi ni lông."),
+  ("💬","Nói điều tử tế","Cả nhà cùng kể","Ba, cả nhà cùng kể một điều tử tế đã làm trong năm.")],
+ "Ông Táo mà báo cáo về bạn thì sẽ nói gì ta? Bình luận đi!", "Ông Táo sẽ nói gì?"),
+("cam", ["MÙNG 1 TẾT", "3 ĐIỀU KIÊNG KỴ"], "Mùng một Tết, ông bà mình dặn kiêng ba điều này nè.",
+ [("🧹","Quét nhà, đổ rác","Sợ quét mất lộc","Một, kiêng quét nhà đổ rác, vì sợ quét luôn lộc ra ngoài."),
+  ("💢","Cãi nhau, nói lời xui","Đầu năm giữ hòa khí","Hai, kiêng cãi nhau, nói lời xui. Đầu năm giữ hòa khí cho vui."),
+  ("💸","Đòi nợ, vay tiền","Xong trước giao thừa","Ba, kiêng đòi nợ, vay tiền. Chuyện này tính xong trước giao thừa.")],
+ "Nhà bạn còn kiêng gì nữa không? Kể SongNi nghe nha!", "Nhà bạn kiêng gì?"),
+("do", ["ĐÊM GIAO THỪA", "NHỚ LÀM 3 VIỆC"], "Đêm giao thừa, nhớ làm ba việc nhỏ này để đón lộc đầu năm nha.",
+ [("👛","Ví có chút tiền","Đừng để ví trống","Một, để chút tiền trong ví, người xưa kiêng để ví trống lúc sang năm."),
+  ("🏮","Bật đèn sáng nhà","Chào đón năm mới","Hai, bật đèn sáng nhà để chào năm mới."),
+  ("🤗","Ôm người thân","Nói một lời chúc","Ba, ôm người thân và nói một lời chúc. Lộc lớn nhất là còn có nhau.")],
+ "SongNi chúc bạn năm Đinh Mùi an vui, phúc lộc đầy nhà!", "Chúc mừng năm mới!"),
+]
+TUOI = [keep(9)] + [zodiac(z) for z in Z] + [keep(27), keep(28)]
+assert len(MEO) == len(TUOI) == 15
 out = []
-for i, (theme, hook, ht, items, close, pill) in enumerate(P):
-    d = start + D.timedelta(i); am = "30/11" if i == 0 else f"{i}/12"
-    assert len(items) == 3
-    out.append({"day": i+1, "id": f"ngay{i+1:02d}", "date": f"{d.day:02d}/{d.month:02d}/{d.year}", "weekday": WD[d.weekday()], "lunar": am, "left": 30-i,
-                "theme": theme, "hook": hook, "pill": pill, "items": [{"icon": a, "title": b, "sub": c} for a, b, c, _ in items], "voice": [ht] + [x[3] for x in items] + [close]})
-assert len(out) == 30
+for i in range(30):
+    d, slot = i // 2 + 1, i % 2 + 1; v = (MEO if slot == 1 else TUOI)[d-1]
+    theme, hook, ht, items, close, pill = v[:6]
+    spoken = [ht] + [x[3] for x in items] + [close]
+    brand = any("SongNi" in x for x in spoken)  # tên kênh luôn đọc đủ "SongNi Tài Lộc" (người dùng yêu cầu 30/12/2026)
+    spoken = [x.replace("SongNi", "SongNi Tài Lộc") for x in spoken]
+    out.append({"n": i+1, "id": f"v{i+1:02d}", "day": d, "slot": slot, "label": f"Ngày {d}/15", "old": v[6] if len(v) > 6 and not brand else None, "theme": theme, "hook": hook, "pill": pill,
+                "items": [{"icon": a, "title": b, "sub": c} for a, b, c, _ in items], "voice": spoken})
 json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "plan.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-print(sum(len(v) for o in out for v in o["voice"]), "chars;", out[-1]["date"], out[-1]["weekday"], out[-1]["lunar"])
+print(sum(len(v) for o in out if not o["old"] for v in o["voice"]), "ký tự cần đọc mới;", sum(1 for o in out if o["old"]), "bài dùng lại giọng")

@@ -1,9 +1,9 @@
 """python3 assets/songni/make.py voice|render 1 2 3 ...  (chạy trong itera_kit; cần API_Itera cho voice)
 voice: mỗi ngày một file giọng đọc -> STT lấy mốc từ -> props. render: Remotion -> out/songni/ngayNN.mp4 (-14 LUFS)."""
-import json, os, re, subprocess, sys, time, unicodedata, difflib, urllib.request, uuid
+import json, os, re, shutil, subprocess, sys, time, unicodedata, difflib, urllib.request, uuid
 from concurrent.futures import ThreadPoolExecutor
 B = "https://api.itera102.space"; UA = "tts-client/1.0"; VOICE = "56f7e4d6-d013-478e-851f-ca4ab5da70a0"  # MiniMax "Podcast nữ" (người dùng chọn 30/12/2026)
-PLAN = {p["day"]: p for p in json.load(open("assets/songni/plan.json", encoding="utf-8"))}
+PLAN = {p["n"]: p for p in json.load(open("assets/songni/plan.json", encoding="utf-8"))}
 SAY = [("SongNi", "Song Ni"), ("Tag ", "Tác ")]
 def http(m, u, data=None, h=None):
     for i in range(6):
@@ -30,6 +30,7 @@ def stt(path):
 def voice(n):
     p = PLAN[n]; w = f"assets/shorts/songni"; os.makedirs(w, exist_ok=True); os.makedirs("public/shorts/songni", exist_ok=True); os.makedirs("out/songni", exist_ok=True)
     f = f"{w}/{p['id']}.mp3"; cost = 0
+    if p["old"] and not os.path.exists(f) and os.path.exists(o := f"{w}/ngay{p['old']:02d}.mp3"): shutil.copy(o, f)
     if not os.path.exists(f):
         r = json.loads(http("POST", f"{B}/v1/text-to-speech/{VOICE}", json.dumps({"text": say("\n\n".join(p["voice"])), "provider": "minimax", "model_id": "speech-2.8-hd", "language_code": "Vietnamese", "voice_settings": {"speed": 1.0, "pitch": 0, "vol": 1.0}}).encode(), {"Content-Type": "application/json"}))
         r = wait(f"/v1/history/{r['id']}")
@@ -69,7 +70,7 @@ def voice(n):
         if t == "Song" and i+1 < len(toks) and toks[i+1][0].startswith("Ni"): t = "SongNi" + toks[i+1][0][2:]; e = i+1
         if t == "Tác": t = "Tag"
         words.append({"t": t, "s": round(T[i][0],3), "e": round(T[e][1],3), "k": k}); i = e+1
-    starts = [next(x["s"] for x in words if x["k"] == k) for k in range(5)]; starts[0] = 0
+    starts = [next(x["s"] for x in words if x["k"] == k) for k in range(len(p["voice"]))]; starts[0] = 0
     json.dump({**{k: v for k, v in p.items() if k != "voice"}, "words": words, "starts": starts, "dur": round(dur,3)}, open(f"out/songni/{p['id']}.json","w",encoding="utf-8"), ensure_ascii=False)
     miss = " ".join(f"{'/'.join(A[a:b])}->{'/'.join(H[c:d])}" for tag,a,b,c,d in m.get_opcodes() if tag != "equal")
     return f"{n:02d} {dur:.1f}s credits={cost} match={ratio:.0%} starts={starts} | {miss}"

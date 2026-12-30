@@ -1,17 +1,17 @@
 [
  {
+  "n": 1,
+  "id": "v01",
   "day": 1,
-  "id": "ngay01",
-  "date": "07/01/2027",
-  "weekday": "Thứ Năm",
-  "lunar": "30/11",
-  "left": 30,
+  "slot": 1,
+  "label": "Ngày 1/15",
+  "old": null,
   "theme": "do",
   "hook": [
    "TẾT 2027",
    "KHÔNG CÓ NGÀY 30"
   ],
-  "pill": "Theo dõi đủ 30 ngày",
+  "pill": "Gửi người lo sắm Tết",
   "items": [
    {
     "icon": "🏮",
@@ -30,286 +30,20 @@
    }
   ],
   "voice": [
-   "Tết năm nay không có ngày ba mươi đâu nha, coi chừng chuẩn bị trễ!",
-   "Tháng Chạp này chỉ có hai mươi chín ngày. Giao thừa rơi vào tối thứ Sáu, mùng năm tháng hai.",
+   "Tết năm hai không hai bảy không có ngày ba mươi đâu nha!",
+   "Tháng Chạp này chỉ có hai mươi chín ngày. Giao thừa là tối thứ Sáu, mùng năm tháng hai.",
    "Mùng một là thứ Bảy, mùng sáu tháng hai dương lịch.",
    "Năm mới là Đinh Mùi, tuổi con Dê, mệnh Thiên Hà Thủy, nghĩa là nước trên trời.",
-   "Còn đúng ba mươi ngày. Theo dõi SongNi, mỗi ngày mình chuẩn bị một việc nhỏ nha!"
+   "Gửi liền cho người lo sắm Tết trong nhà, kẻo chuẩn bị trễ!"
   ]
  },
  {
-  "day": 2,
-  "id": "ngay02",
-  "date": "08/01/2027",
-  "weekday": "Thứ Sáu",
-  "lunar": "1/12",
-  "left": 29,
-  "theme": "vang",
-  "hook": [
-   "MÙNG 1 THÁNG CHẠP",
-   "LÀM 3 VIỆC NÀY"
-  ],
-  "pill": "Kể việc còn dở",
-  "items": [
-   {
-    "icon": "📝",
-    "title": "Ghi việc còn dở",
-    "sub": "Chọn 3 việc phải xong"
-   },
-   {
-    "icon": "🕯️",
-    "title": "Thắp nén hương",
-    "sub": "Cảm ơn một năm đã qua"
-   },
-   {
-    "icon": "💰",
-    "title": "Lập quỹ Tết",
-    "sub": "Chia sẵn từng khoản"
-   }
-  ],
-  "voice": [
-   "Hôm nay mùng một tháng Chạp, tháng cuối cùng của năm. Làm ba việc này cho nhẹ người.",
-   "Một, ghi ra những việc còn dở, rồi chọn đúng ba việc phải xong trước Tết.",
-   "Hai, thắp nén hương đầu tháng, cảm ơn một năm đã qua.",
-   "Ba, lập quỹ Tết, chia sẵn từng khoản để khỏi tiêu lố.",
-   "Bạn đang còn dở việc gì? Kể SongNi nghe ở bình luận nha."
-  ]
- },
- {
-  "day": 3,
-  "id": "ngay03",
-  "date": "09/01/2027",
-  "weekday": "Thứ Bảy",
-  "lunar": "2/12",
-  "left": 28,
-  "theme": "ngoc",
-  "hook": [
-   "BỎ NGAY 3 THỨ NÀY",
-   "KHỎI CHIẾC VÍ"
-  ],
-  "pill": "Bình luận: 1, 2 hay 3?",
-  "items": [
-   {
-    "icon": "🧾",
-    "title": "Hóa đơn cũ",
-    "sub": "Ví rối, tiền cũng rối"
-   },
-   {
-    "icon": "💳",
-    "title": "Thẻ hết hạn",
-    "sub": "Đồ hết dùng, nên bỏ"
-   },
-   {
-    "icon": "💸",
-    "title": "Tiền rách, nhàu",
-    "sub": "Vuốt phẳng, xếp một chiều"
-   }
-  ],
-  "voice": [
-   "Mở ví ra coi, có ba thứ này thì bỏ ra liền nha!",
-   "Thứ nhất, hóa đơn cũ. Người xưa nói ví rối thì tiền cũng rối.",
-   "Thứ hai, thẻ hết hạn. Đồ không còn dùng thì đừng giữ.",
-   "Thứ ba, tiền rách, tiền nhàu. Tờ nào còn tốt thì vuốt phẳng, xếp cùng một chiều.",
-   "Ví của bạn có mấy thứ trong đây? Bình luận một con số nha."
-  ]
- },
- {
-  "day": 4,
-  "id": "ngay04",
-  "date": "10/01/2027",
-  "weekday": "Chủ Nhật",
-  "lunar": "3/12",
-  "left": 27,
-  "theme": "do",
-  "hook": [
-   "CỬA NHÀ BẠN",
-   "CÓ 3 LỖI NÀY KHÔNG?"
-  ],
-  "pill": "Lưu lại cuối tuần làm",
-  "items": [
-   {
-    "icon": "👟",
-    "title": "Giày dép bừa bộn",
-    "sub": "Chắn ngay lối vào"
-   },
-   {
-    "icon": "💡",
-    "title": "Đèn cửa bị hỏng",
-    "sub": "Lối vào tối, kém vui"
-   },
-   {
-    "icon": "🚪",
-    "title": "Cửa kêu cọt kẹt",
-    "sub": "Tra dầu là xong"
-   }
-  ],
-  "voice": [
-   "Phong thủy gọi cửa chính là miệng đón khí. Coi nhà mình có ba lỗi này không?",
-   "Lỗi một, giày dép bừa bộn chắn ngay lối vào.",
-   "Lỗi hai, đèn cửa hỏng, bước vào nhà thấy tối thui.",
-   "Lỗi ba, cửa kêu cọt kẹt. Tra chút dầu là xong liền.",
-   "Sửa ba lỗi này chưa tới một buổi. Lưu lại cuối tuần làm nha!"
-  ]
- },
- {
-  "day": 5,
-  "id": "ngay05",
-  "date": "11/01/2027",
-  "weekday": "Thứ Hai",
-  "lunar": "4/12",
-  "left": 26,
-  "theme": "vang",
-  "hook": [
-   "3 HƯỚNG SÁNG",
-   "NĂM 2027"
-  ],
-  "pill": "Lưu lại để đo hướng",
-  "items": [
-   {
-    "icon": "💰",
-    "title": "Đông Nam",
-    "sub": "Sao Bát Bạch: tiền tài"
-   },
-   {
-    "icon": "📚",
-    "title": "Chính Nam",
-    "sub": "Sao Tứ Lục: học hành"
-   },
-   {
-    "icon": "🏆",
-    "title": "Tây Bắc",
-    "sub": "Sao Nhất Bạch: công danh"
-   }
-  ],
-  "voice": [
-   "Theo phi tinh năm hai không hai bảy, trong nhà có ba hướng rất sáng.",
-   "Đông Nam có sao Bát Bạch, chủ về tiền tài. Giữ góc này sáng và gọn.",
-   "Chính Nam có sao Tứ Lục, chủ về học hành. Hợp đặt bàn học.",
-   "Tây Bắc có sao Nhất Bạch, chủ về công danh. Hợp đặt bàn làm việc.",
-   "Mở la bàn trên điện thoại, đứng giữa nhà là coi được. Lưu lại nha!"
-  ]
- },
- {
-  "day": 6,
-  "id": "ngay06",
-  "date": "12/01/2027",
-  "weekday": "Thứ Ba",
-  "lunar": "5/12",
-  "left": 25,
-  "theme": "tim",
-  "hook": [
-   "3 HƯỚNG NÊN",
-   "GIỮ YÊN NĂM 2027"
-  ],
-  "pill": "Gửi người sắp sửa nhà",
-  "items": [
-   {
-    "icon": "🧭",
-    "title": "Chính Bắc",
-    "sub": "Sao Ngũ Hoàng"
-   },
-   {
-    "icon": "🌙",
-    "title": "Chính Tây",
-    "sub": "Sao Nhị Hắc, Tam Sát"
-   },
-   {
-    "icon": "🐐",
-    "title": "Tây Nam",
-    "sub": "Phương Thái Tuế"
-   }
-  ],
-  "voice": [
-   "Tính sửa nhà năm hai không hai bảy hả? Coi ba hướng này trước đã.",
-   "Chính Bắc có sao Ngũ Hoàng. Dân gian khuyên tránh khoan đục, động thổ.",
-   "Chính Tây có sao Nhị Hắc và Tam Sát. Nên giữ sạch, thoáng.",
-   "Tây Nam là phương Thái Tuế của năm Mùi. Cũng nên hạn chế động thổ.",
-   "Đây là quan niệm để tham khảo thôi, đừng lo quá. Gửi cho người sắp sửa nhà nha."
-  ]
- },
- {
-  "day": 7,
-  "id": "ngay07",
-  "date": "13/01/2027",
-  "weekday": "Thứ Tư",
-  "lunar": "6/12",
-  "left": 24,
-  "theme": "tim",
-  "hook": [
-   "4 TUỔI NÀY",
-   "CHẬM LẠI MỘT CHÚT"
-  ],
-  "pill": "Bạn tuổi gì?",
-  "items": [
-   {
-    "icon": "🐐",
-    "title": "Tuổi Mùi",
-    "sub": "Trực Thái Tuế: năm tuổi"
-   },
-   {
-    "icon": "🐃",
-    "title": "Tuổi Sửu",
-    "sub": "Xung Thái Tuế"
-   },
-   {
-    "icon": "🐭",
-    "title": "Tuổi Tý và Tuất",
-    "sub": "Hại và Hình Thái Tuế"
-   }
-  ],
-  "voice": [
-   "Năm Đinh Mùi, có bốn tuổi được khuyên nên chậm lại một chút.",
-   "Tuổi Mùi gặp năm tuổi, gọi là trực Thái Tuế.",
-   "Tuổi Sửu xung với Mùi, nên tính kỹ trước việc lớn.",
-   "Tuổi Tý và tuổi Tuất là hại và hình, nên nói năng nhẹ nhàng, giấy tờ rõ ràng.",
-   "Không phải điềm xui đâu, chỉ là lời nhắc cẩn thận. Bạn tuổi gì, bình luận nha?"
-  ]
- },
- {
-  "day": 8,
-  "id": "ngay08",
-  "date": "14/01/2027",
-  "weekday": "Thứ Năm",
-  "lunar": "7/12",
-  "left": 23,
-  "theme": "vang",
-  "hook": [
-   "3 TUỔI HỢP",
-   "NĂM CON DÊ"
-  ],
-  "pill": "Tag người có tên",
-  "items": [
-   {
-    "icon": "🐷",
-    "title": "Tuổi Hợi",
-    "sub": "Tam hợp Hợi Mão Mùi"
-   },
-   {
-    "icon": "🐱",
-    "title": "Tuổi Mão",
-    "sub": "Tam hợp Hợi Mão Mùi"
-   },
-   {
-    "icon": "🐴",
-    "title": "Tuổi Ngọ",
-    "sub": "Lục hợp với Mùi"
-   }
-  ],
-  "voice": [
-   "Ba con giáp này được xem là hợp nhất với năm Đinh Mùi. Có bạn không?",
-   "Tuổi Hợi, nằm trong bộ tam hợp Hợi, Mão, Mùi.",
-   "Tuổi Mão, cũng chung bộ tam hợp này.",
-   "Và tuổi Ngọ, lục hợp với Mùi, như đôi bạn thân.",
-   "Hợp tuổi là lời chúc, còn thành công là nhờ mình cố gắng. Tag người có tên nha!"
-  ]
- },
- {
-  "day": 9,
-  "id": "ngay09",
-  "date": "15/01/2027",
-  "weekday": "Thứ Sáu",
-  "lunar": "8/12",
-  "left": 22,
+  "n": 2,
+  "id": "v02",
+  "day": 1,
+  "slot": 2,
+  "label": "Ngày 1/15",
+  "old": 9,
   "theme": "ngoc",
   "hook": [
    "TÍNH MỆNH",
@@ -342,202 +76,404 @@
   ]
  },
  {
-  "day": 10,
-  "id": "ngay10",
-  "date": "16/01/2027",
-  "weekday": "Thứ Bảy",
-  "lunar": "9/12",
-  "left": 21,
-  "theme": "xam",
+  "n": 3,
+  "id": "v03",
+  "day": 2,
+  "slot": 1,
+  "label": "Ngày 2/15",
+  "old": null,
+  "theme": "vang",
   "hook": [
-   "MỆNH KIM",
-   "TẾT NÀY MẶC MÀU GÌ?"
+   "MÀU VÍ HỢP MỆNH",
+   "ĐÓN LỘC 2027"
   ],
-  "pill": "Lưu lại đi mua đồ",
+  "pill": "Ví bạn màu gì?",
   "items": [
    {
     "icon": "🟡",
-    "title": "Vàng, nâu đất",
-    "sub": "Thổ sinh Kim: tương sinh"
+    "title": "Mệnh Kim",
+    "sub": "Ví vàng, nâu"
+   },
+   {
+    "icon": "⚫",
+    "title": "Mệnh Mộc",
+    "sub": "Ví đen, xanh dương"
    },
    {
     "icon": "⚪",
-    "title": "Trắng, bạc",
-    "sub": "Màu bản mệnh"
-   },
-   {
-    "icon": "🔴",
-    "title": "Đỏ, hồng",
-    "sub": "Hỏa khắc Kim: dùng ít"
-   }
-  ],
-  "voice": [
-   "Mệnh Kim ơi, sắm đồ Tết thì coi ba nhóm màu này trước nha.",
-   "Màu tương sinh là vàng và nâu đất, vì Thổ sinh Kim.",
-   "Màu bản mệnh là trắng và bạc, nhìn sang và dễ phối.",
-   "Đỏ và hồng thuộc Hỏa, khắc Kim. Thích thì dùng làm điểm nhấn thôi.",
-   "Mai tới mệnh Mộc nha. Lưu lại đi mua đồ cho lẹ!"
-  ]
- },
- {
-  "day": 11,
-  "id": "ngay11",
-  "date": "17/01/2027",
-  "weekday": "Chủ Nhật",
-  "lunar": "10/12",
-  "left": 20,
-  "theme": "la",
-  "hook": [
-   "MỆNH MỘC",
-   "TẾT NÀY MẶC MÀU GÌ?"
-  ],
-  "pill": "Gửi bạn mệnh Mộc",
-  "items": [
-   {
-    "icon": "🔵",
-    "title": "Xanh dương, đen",
-    "sub": "Thủy sinh Mộc: tương sinh"
+    "title": "Mệnh Thủy",
+    "sub": "Ví trắng, bạc"
    },
    {
     "icon": "🟢",
-    "title": "Xanh lá",
-    "sub": "Màu bản mệnh"
+    "title": "Mệnh Hỏa",
+    "sub": "Ví xanh lá"
    },
    {
-    "icon": "⚪",
-    "title": "Trắng, bạc",
-    "sub": "Kim khắc Mộc: dùng ít"
+    "icon": "🔴",
+    "title": "Mệnh Thổ",
+    "sub": "Ví đỏ, tím"
    }
   ],
   "voice": [
-   "Mệnh Mộc đâu rồi? Bảng màu Tết của bạn đây nè.",
-   "Màu tương sinh là xanh dương và đen, vì nước nuôi cây.",
-   "Màu bản mệnh là xanh lá, tươi như chồi non.",
-   "Trắng và bạc thuộc Kim, khắc Mộc, nên dùng vừa phải.",
-   "Mai tới mệnh Thủy. Gửi cho đứa bạn mệnh Mộc của bạn nha!"
+   "Sắp mua ví mới hả? Coi mệnh của mình hợp màu nào trước đã.",
+   "Mệnh Kim chọn ví vàng hoặc nâu, vì Thổ sinh Kim.",
+   "Mệnh Mộc chọn đen hoặc xanh dương, vì Thủy sinh Mộc.",
+   "Mệnh Thủy chọn trắng hoặc bạc, vì Kim sinh Thủy.",
+   "Mệnh Hỏa chọn xanh lá, vì Mộc sinh Hỏa.",
+   "Còn mệnh Thổ chọn đỏ hoặc tím, vì Hỏa sinh Thổ.",
+   "Ví của bạn đang màu gì, có hợp mệnh chưa? Bình luận nha!"
   ]
  },
  {
-  "day": 12,
-  "id": "ngay12",
-  "date": "18/01/2027",
-  "weekday": "Thứ Hai",
-  "lunar": "11/12",
-  "left": 19,
+  "n": 4,
+  "id": "v04",
+  "day": 2,
+  "slot": 2,
+  "label": "Ngày 2/15",
+  "old": null,
   "theme": "lam",
   "hook": [
-   "MỆNH THỦY",
-   "NĂM NAY RẤT ĐẶC BIỆT"
+   "TUỔI TÝ",
+   "NĂM 2027 CẦN BIẾT"
   ],
-  "pill": "Mệnh Thủy điểm danh",
+  "pill": "Tuổi Tý điểm danh",
   "items": [
    {
-    "icon": "⚪",
-    "title": "Trắng, bạc",
-    "sub": "Kim sinh Thủy: tương sinh"
+    "icon": "🐭",
+    "title": "Hại Thái Tuế",
+    "sub": "1984 · 1996 · 2008"
    },
    {
-    "icon": "🔵",
-    "title": "Đen, xanh dương",
-    "sub": "Màu bản mệnh"
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Thân, Thìn, Sửu"
    },
    {
-    "icon": "🟤",
-    "title": "Vàng, nâu đất",
-    "sub": "Thổ khắc Thủy: dùng ít"
+    "icon": "📝",
+    "title": "Nói rõ, ghi lại",
+    "sub": "Tiền bạc có giấy tờ"
    }
   ],
   "voice": [
-   "Đinh Mùi là năm mệnh Thủy, nên bạn mệnh Thủy coi kỹ nha!",
-   "Màu tương sinh là trắng và bạc, vì Kim sinh Thủy.",
-   "Màu bản mệnh là đen và xanh dương.",
-   "Vàng và nâu đất thuộc Thổ, khắc Thủy, nên dùng ít thôi.",
-   "Mai tới mệnh Hỏa nha. Mệnh Thủy điểm danh ở bình luận nào!"
+   "Tuổi Tý ơi, năm hai không hai bảy có một điều bạn nên biết trước.",
+   "Tý với Mùi là lục hại, nên năm nay dễ bị hiểu lầm vì lời nói.",
+   "Bạn hợp làm việc với tuổi Thân, tuổi Thìn, và lục hợp với tuổi Sửu.",
+   "Chuyện tiền bạc cứ ghi ra giấy, rõ ràng là êm.",
+   "Chỉ là lời nhắc cẩn thận thôi, đừng lo nha. Tuổi Tý điểm danh nào!"
   ]
  },
  {
-  "day": 13,
-  "id": "ngay13",
-  "date": "19/01/2027",
-  "weekday": "Thứ Ba",
-  "lunar": "12/12",
-  "left": 18,
-  "theme": "do",
+  "n": 5,
+  "id": "v05",
+  "day": 3,
+  "slot": 1,
+  "label": "Ngày 3/15",
+  "old": 3,
+  "theme": "ngoc",
   "hook": [
-   "MỆNH HỎA",
-   "TẾT NÀY MẶC MÀU GÌ?"
+   "BỎ NGAY 3 THỨ NÀY",
+   "KHỎI CHIẾC VÍ"
   ],
-  "pill": "Mai tới mệnh Thổ",
+  "pill": "Bình luận: 1, 2 hay 3?",
   "items": [
    {
-    "icon": "🟢",
-    "title": "Xanh lá",
-    "sub": "Mộc sinh Hỏa: tương sinh"
+    "icon": "🧾",
+    "title": "Hóa đơn cũ",
+    "sub": "Ví rối, tiền cũng rối"
    },
    {
-    "icon": "🔴",
-    "title": "Đỏ, hồng, tím",
-    "sub": "Màu bản mệnh"
+    "icon": "💳",
+    "title": "Thẻ hết hạn",
+    "sub": "Đồ hết dùng, nên bỏ"
    },
    {
-    "icon": "🔵",
-    "title": "Đen, xanh dương",
-    "sub": "Thủy khắc Hỏa: dùng ít"
+    "icon": "💸",
+    "title": "Tiền rách, nhàu",
+    "sub": "Vuốt phẳng, xếp một chiều"
    }
   ],
   "voice": [
-   "Mệnh Hỏa thì Tết mặc đỏ là chuẩn rồi, nhưng còn một màu hay hơn nữa.",
-   "Đó là xanh lá, màu tương sinh, vì gỗ nuôi lửa.",
-   "Đỏ, hồng, tím là màu bản mệnh, mặc Tết là rực rỡ.",
-   "Đen và xanh dương thuộc Thủy, khắc Hỏa, nên dùng ít lại.",
-   "Mai là mệnh cuối cùng, mệnh Thổ. Nhớ quay lại nha!"
+   "Mở ví ra coi, có ba thứ này thì bỏ ra liền nha!",
+   "Thứ nhất, hóa đơn cũ. Người xưa nói ví rối thì tiền cũng rối.",
+   "Thứ hai, thẻ hết hạn. Đồ không còn dùng thì đừng giữ.",
+   "Thứ ba, tiền rách, tiền nhàu. Tờ nào còn tốt thì vuốt phẳng, xếp cùng một chiều.",
+   "Ví của bạn có mấy thứ trong đây? Bình luận một con số nha."
   ]
  },
  {
-  "day": 14,
-  "id": "ngay14",
-  "date": "20/01/2027",
-  "weekday": "Thứ Tư",
-  "lunar": "13/12",
-  "left": 17,
+  "n": 6,
+  "id": "v06",
+  "day": 3,
+  "slot": 2,
+  "label": "Ngày 3/15",
+  "old": null,
   "theme": "nau",
   "hook": [
-   "MỆNH THỔ",
-   "TẾT NÀY MẶC MÀU GÌ?"
+   "TUỔI SỬU",
+   "2027 ĐỪNG VỘI"
   ],
-  "pill": "Lưu đủ bộ 5 mệnh",
+  "pill": "Gửi người tuổi Sửu",
   "items": [
    {
-    "icon": "🔴",
-    "title": "Đỏ, hồng, tím",
-    "sub": "Hỏa sinh Thổ: tương sinh"
+    "icon": "🐃",
+    "title": "Xung Thái Tuế",
+    "sub": "1985 · 1997 · 2009"
    },
    {
-    "icon": "🟡",
-    "title": "Vàng, nâu đất",
-    "sub": "Màu bản mệnh"
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Tỵ, Dậu, Tý"
    },
    {
-    "icon": "🟢",
-    "title": "Xanh lá",
-    "sub": "Mộc khắc Thổ: dùng ít"
+    "icon": "🐢",
+    "title": "Chậm lại một nhịp",
+    "sub": "Đừng quyết lúc nóng giận"
    }
   ],
   "voice": [
-   "Mệnh Thổ chờ lâu chưa? Tới lượt bạn rồi nè!",
-   "Màu tương sinh là đỏ, hồng, tím, vì Hỏa sinh Thổ. Hợp Tết quá trời.",
-   "Màu bản mệnh là vàng và nâu đất, ấm và sang.",
-   "Xanh lá thuộc Mộc, khắc Thổ, nên chỉ điểm nhẹ.",
-   "Vậy là đủ năm mệnh rồi. Lưu cả bộ để đi sắm Tết nha!"
+   "Tuổi Sửu, năm Đinh Mùi này chậm mà chắc là thắng.",
+   "Sửu và Mùi xung nhau, nên công việc, chỗ ở có thể nhiều thay đổi.",
+   "Có việc lớn thì hỏi ý tuổi Tỵ, tuổi Dậu, hoặc tuổi Tý, đều là tuổi hợp.",
+   "Trước khi ký hay chuyển việc, ngủ một đêm rồi hãy quyết.",
+   "Thay đổi cũng có khi là cơ hội. Gửi cho người tuổi Sửu nha!"
   ]
  },
  {
-  "day": 15,
-  "id": "ngay15",
-  "date": "21/01/2027",
-  "weekday": "Thứ Năm",
-  "lunar": "14/12",
-  "left": 16,
+  "n": 7,
+  "id": "v07",
+  "day": 4,
+  "slot": 1,
+  "label": "Ngày 4/15",
+  "old": 4,
+  "theme": "do",
+  "hook": [
+   "CỬA NHÀ BẠN",
+   "CÓ 3 LỖI NÀY KHÔNG?"
+  ],
+  "pill": "Lưu lại cuối tuần làm",
+  "items": [
+   {
+    "icon": "👟",
+    "title": "Giày dép bừa bộn",
+    "sub": "Chắn ngay lối vào"
+   },
+   {
+    "icon": "💡",
+    "title": "Đèn cửa bị hỏng",
+    "sub": "Lối vào tối, kém vui"
+   },
+   {
+    "icon": "🚪",
+    "title": "Cửa kêu cọt kẹt",
+    "sub": "Tra dầu là xong"
+   }
+  ],
+  "voice": [
+   "Phong thủy gọi cửa chính là miệng đón khí. Coi nhà mình có ba lỗi này không?",
+   "Lỗi một, giày dép bừa bộn chắn ngay lối vào.",
+   "Lỗi hai, đèn cửa hỏng, bước vào nhà thấy tối thui.",
+   "Lỗi ba, cửa kêu cọt kẹt. Tra chút dầu là xong liền.",
+   "Sửa ba lỗi này chưa tới một buổi. Lưu lại cuối tuần làm nha!"
+  ]
+ },
+ {
+  "n": 8,
+  "id": "v08",
+  "day": 4,
+  "slot": 2,
+  "label": "Ngày 4/15",
+  "old": null,
+  "theme": "cam",
+  "hook": [
+   "TUỔI DẦN",
+   "2027 CÓ GÌ HAY?"
+  ],
+  "pill": "Viết mục tiêu của bạn",
+  "items": [
+   {
+    "icon": "🐯",
+    "title": "Bình hòa với năm Mùi",
+    "sub": "1986 · 1998 · 2010"
+   },
+   {
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Ngọ, Tuất, Hợi"
+   },
+   {
+    "icon": "🎯",
+    "title": "Chọn một mục tiêu",
+    "sub": "Làm tới nơi tới chốn"
+   }
+  ],
+  "voice": [
+   "Tuổi Dần đâu rồi? Năm nay của bạn dễ thở lắm nha.",
+   "Dần không xung, không hại với Mùi, nên năm này khá yên.",
+   "Tuổi Ngọ, tuổi Tuất là tam hợp, còn tuổi Hợi là lục hợp của bạn.",
+   "Năm yên thì hợp làm việc lớn. Chọn một mục tiêu thôi, làm cho tới.",
+   "Mục tiêu năm hai không hai bảy của bạn là gì? Viết ra đây nha."
+  ]
+ },
+ {
+  "n": 9,
+  "id": "v09",
+  "day": 5,
+  "slot": 1,
+  "label": "Ngày 5/15",
+  "old": 5,
+  "theme": "vang",
+  "hook": [
+   "3 HƯỚNG SÁNG",
+   "NĂM 2027"
+  ],
+  "pill": "Lưu lại để đo hướng",
+  "items": [
+   {
+    "icon": "💰",
+    "title": "Đông Nam",
+    "sub": "Sao Bát Bạch: tiền tài"
+   },
+   {
+    "icon": "📚",
+    "title": "Chính Nam",
+    "sub": "Sao Tứ Lục: học hành"
+   },
+   {
+    "icon": "🏆",
+    "title": "Tây Bắc",
+    "sub": "Sao Nhất Bạch: công danh"
+   }
+  ],
+  "voice": [
+   "Theo phi tinh năm hai không hai bảy, trong nhà có ba hướng rất sáng.",
+   "Đông Nam có sao Bát Bạch, chủ về tiền tài. Giữ góc này sáng và gọn.",
+   "Chính Nam có sao Tứ Lục, chủ về học hành. Hợp đặt bàn học.",
+   "Tây Bắc có sao Nhất Bạch, chủ về công danh. Hợp đặt bàn làm việc.",
+   "Mở la bàn trên điện thoại, đứng giữa nhà là coi được. Lưu lại nha!"
+  ]
+ },
+ {
+  "n": 10,
+  "id": "v10",
+  "day": 5,
+  "slot": 2,
+  "label": "Ngày 5/15",
+  "old": null,
+  "theme": "la",
+  "hook": [
+   "TUỔI MÃO",
+   "TAM HỢP NĂM 2027"
+  ],
+  "pill": "Tuổi Mão thả tim",
+  "items": [
+   {
+    "icon": "🐱",
+    "title": "Tam hợp Hợi Mão Mùi",
+    "sub": "1987 · 1999 · 2011"
+   },
+   {
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Hợi, Mùi, Tuất"
+   },
+   {
+    "icon": "🤝",
+    "title": "Mở lời trước",
+    "sub": "Gặp người, nhờ người"
+   }
+  ],
+  "voice": [
+   "Tuổi Mão ơi, năm Đinh Mùi là năm tam hợp của bạn đó!",
+   "Mão nằm trong bộ tam hợp với Mùi, tượng trưng cho quý nhân giúp đỡ.",
+   "Bạn hợp tuổi Hợi, tuổi Mùi, và lục hợp với tuổi Tuất.",
+   "Có quý nhân thì cũng phải mở lời. Cần giúp gì, cứ nói ra.",
+   "Hợp tuổi là khởi đầu đẹp, còn lại là ở mình. Tuổi Mão thả tim nha!"
+  ]
+ },
+ {
+  "n": 11,
+  "id": "v11",
+  "day": 6,
+  "slot": 1,
+  "label": "Ngày 6/15",
+  "old": 6,
+  "theme": "tim",
+  "hook": [
+   "3 HƯỚNG NÊN",
+   "GIỮ YÊN NĂM 2027"
+  ],
+  "pill": "Gửi người sắp sửa nhà",
+  "items": [
+   {
+    "icon": "🧭",
+    "title": "Chính Bắc",
+    "sub": "Sao Ngũ Hoàng"
+   },
+   {
+    "icon": "🌙",
+    "title": "Chính Tây",
+    "sub": "Sao Nhị Hắc, Tam Sát"
+   },
+   {
+    "icon": "🐐",
+    "title": "Tây Nam",
+    "sub": "Phương Thái Tuế"
+   }
+  ],
+  "voice": [
+   "Tính sửa nhà năm hai không hai bảy hả? Coi ba hướng này trước đã.",
+   "Chính Bắc có sao Ngũ Hoàng. Dân gian khuyên tránh khoan đục, động thổ.",
+   "Chính Tây có sao Nhị Hắc và Tam Sát. Nên giữ sạch, thoáng.",
+   "Tây Nam là phương Thái Tuế của năm Mùi. Cũng nên hạn chế động thổ.",
+   "Đây là quan niệm để tham khảo thôi, đừng lo quá. Gửi cho người sắp sửa nhà nha."
+  ]
+ },
+ {
+  "n": 12,
+  "id": "v12",
+  "day": 6,
+  "slot": 2,
+  "label": "Ngày 6/15",
+  "old": null,
+  "theme": "vang",
+  "hook": [
+   "TUỔI THÌN",
+   "2027 GIỮ TIỀN THẾ NÀO?"
+  ],
+  "pill": "Bạn để dành mấy phần?",
+  "items": [
+   {
+    "icon": "🐲",
+    "title": "Bình hòa với năm Mùi",
+    "sub": "1988 · 2000 · 2012"
+   },
+   {
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Tý, Thân, Dậu"
+   },
+   {
+    "icon": "🏦",
+    "title": "Để dành trước",
+    "sub": "Có lương là cất một phần"
+   }
+  ],
+  "voice": [
+   "Tuổi Thìn làm nhiều mà tiền đi đâu hết? Nghe SongNi Tài Lộc nói nè.",
+   "Thìn và Mùi đều thuộc Thổ, không xung nhau, nên năm này nghiêng về ổn định.",
+   "Tuổi Tý, tuổi Thân là tam hợp, tuổi Dậu là lục hợp của bạn.",
+   "Có tiền về là cất trước một phần, rồi mới tiêu phần còn lại.",
+   "Bạn đang để dành được mấy phần? Bình luận con số nha."
+  ]
+ },
+ {
+  "n": 13,
+  "id": "v13",
+  "day": 7,
+  "slot": 1,
+  "label": "Ngày 7/15",
+  "old": null,
   "theme": "cam",
   "hook": [
    "GIAN BẾP",
@@ -566,54 +502,54 @@
    "Bếp lửa và bồn rửa đừng sát nhau quá, vì nước kỵ lửa, mà nấu cũng dễ văng nước.",
    "Dao kéo cất vào ngăn, vừa êm mắt vừa an toàn.",
    "Hũ gạo đậy kín, đừng để cạn đáy trong mấy ngày Tết.",
-   "Bếp nhà bạn đạt mấy trên ba? Bình luận cho SongNi biết nha."
+   "Bếp nhà bạn đạt mấy trên ba? Bình luận cho SongNi Tài Lộc biết nha."
   ]
  },
  {
-  "day": 16,
-  "id": "ngay16",
-  "date": "22/01/2027",
-  "weekday": "Thứ Sáu",
-  "lunar": "15/12",
-  "left": 15,
-  "theme": "vang",
+  "n": 14,
+  "id": "v14",
+  "day": 7,
+  "slot": 2,
+  "label": "Ngày 7/15",
+  "old": null,
+  "theme": "tim",
   "hook": [
-   "RẰM CUỐI CÙNG",
-   "CỦA NĂM BÍNH NGỌ"
+   "TUỔI TỴ",
+   "2027 ĐƯỢC AI GIÚP?"
   ],
-  "pill": "Viết điều bạn biết ơn",
+  "pill": "Tag người bạn quý",
   "items": [
    {
-    "icon": "🌸",
-    "title": "Hoa tươi",
-    "sub": "Một bình nhỏ là đủ"
+    "icon": "🐍",
+    "title": "Tam hội Tỵ Ngọ Mùi",
+    "sub": "1989 · 2001 · 2013"
    },
    {
-    "icon": "💧",
-    "title": "Nước sạch",
-    "sub": "Thay mới mỗi ngày"
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Dậu, Sửu, Thân"
    },
    {
-    "icon": "🙏",
-    "title": "Lời cảm ơn",
-    "sub": "Kể lại 3 điều tốt"
+    "icon": "📚",
+    "title": "Học thêm một nghề",
+    "sub": "Một kỹ năng mỗi quý"
    }
   ],
   "voice": [
-   "Hôm nay là rằm tháng Chạp, ngày rằm cuối cùng của năm Bính Ngọ.",
-   "Chỉ cần một bình hoa tươi nhỏ, không cần cầu kỳ.",
-   "Một ly nước sạch, thay mới.",
-   "Và một lời cảm ơn, kể lại ba điều tốt trong năm qua.",
-   "Năm nay bạn biết ơn điều gì nhất? Viết ở dưới, SongNi đọc hết nha."
+   "Tuổi Tỵ, coi thử năm hai không hai bảy ai là người hợp với bạn.",
+   "Tỵ, Ngọ, Mùi là bộ tam hội phương Nam, nên bạn với năm Mùi khá gần gũi.",
+   "Tuổi Dậu, tuổi Sửu là tam hợp, tuổi Thân là lục hợp.",
+   "Năm này hợp để học thêm. Mỗi quý một kỹ năng mới là đẹp.",
+   "Tag một người tuổi Dậu hoặc tuổi Sửu mà bạn quý nha!"
   ]
  },
  {
-  "day": 17,
-  "id": "ngay17",
-  "date": "23/01/2027",
-  "weekday": "Thứ Bảy",
-  "lunar": "16/12",
-  "left": 14,
+  "n": 15,
+  "id": "v15",
+  "day": 8,
+  "slot": 1,
+  "label": "Ngày 8/15",
+  "old": 17,
   "theme": "ngoc",
   "hook": [
    "BÀN LÀM VIỆC",
@@ -646,12 +582,50 @@
   ]
  },
  {
-  "day": 18,
-  "id": "ngay18",
-  "date": "24/01/2027",
-  "weekday": "Chủ Nhật",
-  "lunar": "17/12",
-  "left": 13,
+  "n": 16,
+  "id": "v16",
+  "day": 8,
+  "slot": 2,
+  "label": "Ngày 8/15",
+  "old": null,
+  "theme": "do",
+  "hook": [
+   "TUỔI NGỌ",
+   "QUA NĂM TUỔI RỒI!"
+  ],
+  "pill": "Kể năm rồi của bạn",
+  "items": [
+   {
+    "icon": "🐴",
+    "title": "Lục hợp với năm Mùi",
+    "sub": "1990 · 2002 · 2014"
+   },
+   {
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Dần, Tuất, Mùi"
+   },
+   {
+    "icon": "🚀",
+    "title": "Làm lại việc bỏ dở",
+    "sub": "Bắt đầu từ việc nhỏ"
+   }
+  ],
+  "voice": [
+   "Tuổi Ngọ thở phào được rồi, năm tuổi của bạn sắp qua!",
+   "Bính Ngọ là năm tuổi, còn Đinh Mùi là lục hợp, như gặp lại bạn thân.",
+   "Bạn hợp tuổi Dần, tuổi Tuất, và hợp nhất với tuổi Mùi.",
+   "Việc gì năm rồi bỏ dở, giờ bắt đầu lại từ bước nhỏ nhất.",
+   "Năm rồi của bạn thế nào? Kể SongNi Tài Lộc nghe với."
+  ]
+ },
+ {
+  "n": 17,
+  "id": "v17",
+  "day": 9,
+  "slot": 1,
+  "label": "Ngày 9/15",
+  "old": null,
   "theme": "tim",
   "hook": [
    "NGỦ KHÔNG NGON?",
@@ -680,16 +654,54 @@
    "Gương chiếu thẳng vào giường. Nửa đêm nhìn cũng giật mình, nên xoay hoặc che lại.",
    "Kệ hay đồ nặng ngay trên đầu giường, dời đi cho an toàn.",
    "Gầm giường chất đầy đồ, dọn ra cho thoáng và bớt bụi.",
-   "Đổi thử tối nay đi, rồi mai kể SongNi nghe nha."
+   "Đổi thử tối nay đi, rồi mai kể SongNi Tài Lộc nghe nha."
   ]
  },
  {
-  "day": 19,
-  "id": "ngay19",
-  "date": "25/01/2027",
-  "weekday": "Thứ Hai",
-  "lunar": "18/12",
-  "left": 12,
+  "n": 18,
+  "id": "v18",
+  "day": 9,
+  "slot": 2,
+  "label": "Ngày 9/15",
+  "old": null,
+  "theme": "vang",
+  "hook": [
+   "TUỔI MÙI",
+   "NĂM TUỔI 2027"
+  ],
+  "pill": "Tuổi Mùi điểm danh",
+  "items": [
+   {
+    "icon": "🐐",
+    "title": "Trực Thái Tuế",
+    "sub": "1991 · 2003 · 2015"
+   },
+   {
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Hợi, Mão, Ngọ"
+   },
+   {
+    "icon": "💪",
+    "title": "Giữ sức khỏe trước",
+    "sub": "Ngủ đủ, khám định kỳ"
+   }
+  ],
+  "voice": [
+   "Tuổi Mùi ơi, hai không hai bảy là năm tuổi của bạn đó, coi kỹ nha!",
+   "Năm tuổi gọi là trực Thái Tuế. Dân gian khuyên giữ sự ổn định.",
+   "Bên bạn có tuổi Hợi, tuổi Mão là tam hợp, và tuổi Ngọ là lục hợp.",
+   "Quan trọng nhất là sức khỏe. Ngủ đủ và đi khám định kỳ nha.",
+   "Năm tuổi không đáng sợ, mình cẩn thận là được. Tuổi Mùi điểm danh!"
+  ]
+ },
+ {
+  "n": 19,
+  "id": "v19",
+  "day": 10,
+  "slot": 1,
+  "label": "Ngày 10/15",
+  "old": 19,
   "theme": "la",
   "hook": [
    "3 CHẬU CÂY",
@@ -722,50 +734,50 @@
   ]
  },
  {
-  "day": 20,
-  "id": "ngay20",
-  "date": "26/01/2027",
-  "weekday": "Thứ Ba",
-  "lunar": "19/12",
-  "left": 11,
-  "theme": "cam",
+  "n": 20,
+  "id": "v20",
+  "day": 10,
+  "slot": 2,
+  "label": "Ngày 10/15",
+  "old": null,
+  "theme": "ngoc",
   "hook": [
-   "MÂM NGŨ QUẢ",
-   "BẮC NAM KHÁC NHAU"
+   "TUỔI THÂN",
+   "2027 LÀM GÌ CHO ĐÚNG?"
   ],
-  "pill": "Nhà bạn có quả gì?",
+  "pill": "Bạn đang ôm mấy việc?",
   "items": [
    {
-    "icon": "🍌",
-    "title": "Miền Bắc",
-    "sub": "Có nải chuối xanh"
+    "icon": "🐵",
+    "title": "Bình hòa với năm Mùi",
+    "sub": "1992 · 2004 · 2016"
    },
    {
-    "icon": "🥭",
-    "title": "Miền Nam",
-    "sub": "Cầu, dừa, đủ, xoài"
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Tý, Thìn, Tỵ"
    },
    {
-    "icon": "🍉",
-    "title": "Điểm chung",
-    "sub": "Quả tươi, lòng thành"
+    "icon": "✅",
+    "title": "Bớt ôm việc",
+    "sub": "Làm xong rồi hãy nhận thêm"
    }
   ],
   "voice": [
-   "Mâm ngũ quả hai miền khác nhau ở đâu? Coi ba điều này nè.",
-   "Miền Bắc thường có nải chuối xanh, như bàn tay che chở.",
-   "Miền Nam chọn mãng cầu, dừa, đu đủ, xoài, đọc lái là cầu vừa đủ xài.",
-   "Điểm chung là quả tươi và lòng thành, không cần mâm thật to.",
-   "Mâm nhà bạn có quả gì đặc biệt? Kể SongNi nghe với!"
+   "Tuổi Thân nhanh trí, nhưng năm nay nhớ một chữ thôi: bền.",
+   "Thân không xung hại với Mùi, nên năm này đi đều là tới.",
+   "Tuổi Tý, tuổi Thìn là tam hợp, tuổi Tỵ là lục hợp của bạn.",
+   "Bớt ôm việc lại. Xong việc này rồi hãy nhận việc khác.",
+   "Bạn đang ôm mấy việc cùng lúc? Bình luận thiệt lòng nha."
   ]
  },
  {
-  "day": 21,
-  "id": "ngay21",
-  "date": "27/01/2027",
-  "weekday": "Thứ Tư",
-  "lunar": "20/12",
-  "left": 10,
+  "n": 21,
+  "id": "v21",
+  "day": 11,
+  "slot": 1,
+  "label": "Ngày 11/15",
+  "old": 21,
   "theme": "ngoc",
   "hook": [
    "DỌN NHÀ ĐÓN TẾT",
@@ -798,12 +810,50 @@
   ]
  },
  {
-  "day": 22,
-  "id": "ngay22",
-  "date": "28/01/2027",
-  "weekday": "Thứ Năm",
-  "lunar": "21/12",
-  "left": 9,
+  "n": 22,
+  "id": "v22",
+  "day": 11,
+  "slot": 2,
+  "label": "Ngày 11/15",
+  "old": null,
+  "theme": "cam",
+  "hook": [
+   "TUỔI DẬU",
+   "2027 HỢP VỚI AI?"
+  ],
+  "pill": "Tag bạn làm ăn",
+  "items": [
+   {
+    "icon": "🐔",
+    "title": "Bình hòa với năm Mùi",
+    "sub": "1993 · 2005 · 2017"
+   },
+   {
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Tỵ, Sửu, Thìn"
+   },
+   {
+    "icon": "📋",
+    "title": "Chia việc rõ ràng",
+    "sub": "Ai làm gì, chia sao"
+   }
+  ],
+  "voice": [
+   "Tuổi Dậu muốn tìm người hợp làm ăn thì coi hết video này nha.",
+   "Dậu với Mùi không xung, không hại, nên năm này khá thuận.",
+   "Hợp nhất là tuổi Tỵ, tuổi Sửu, và lục hợp với tuổi Thìn.",
+   "Hợp tuổi rồi vẫn phải chia rõ, ai làm gì, lời lỗ chia sao.",
+   "Tag người bạn muốn làm ăn chung vô đây!"
+  ]
+ },
+ {
+  "n": 23,
+  "id": "v23",
+  "day": 12,
+  "slot": 1,
+  "label": "Ngày 12/15",
+  "old": null,
   "theme": "do",
   "hook": [
    "LAU DỌN BÀN THỜ",
@@ -828,7 +878,7 @@
    }
   ],
   "voice": [
-   "Trước khi dọn bàn thờ cuối năm, nhớ giúp SongNi ba điều này.",
+   "Trước khi dọn bàn thờ cuối năm, nhớ giúp SongNi Tài Lộc ba điều này.",
    "Một, thắp nén hương, thưa với ông bà một lời trước khi dọn.",
    "Hai, dùng khăn sạch riêng, không dùng chung với khăn lau nhà.",
    "Ba, giữ yên bát hương, lau nhẹ tay, tránh xê dịch.",
@@ -836,53 +886,53 @@
   ]
  },
  {
-  "day": 23,
-  "id": "ngay23",
-  "date": "29/01/2027",
-  "weekday": "Thứ Sáu",
-  "lunar": "22/12",
-  "left": 8,
-  "theme": "vang",
+  "n": 24,
+  "id": "v24",
+  "day": 12,
+  "slot": 2,
+  "label": "Ngày 12/15",
+  "old": null,
+  "theme": "xam",
   "hook": [
-   "MAI LÀ 23 THÁNG CHẠP",
-   "CHUẨN BỊ GÌ?"
+   "TUỔI TUẤT",
+   "2027 GIỮ LỜI NÓI"
   ],
-  "pill": "Tối nay hay sáng mai?",
+  "pill": "Tag người tuổi Tuất",
   "items": [
    {
-    "icon": "🎩",
-    "title": "Bộ mũ áo ông Táo",
-    "sub": "Theo nếp mỗi nhà"
+    "icon": "🐶",
+    "title": "Hình Thái Tuế",
+    "sub": "1994 · 2006 · 2018"
    },
    {
-    "icon": "🐟",
-    "title": "Cá chép",
-    "sub": "Cá thật hoặc cá giấy"
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Dần, Ngọ, Mão"
    },
    {
-    "icon": "🍲",
-    "title": "Mâm cơm nhỏ",
-    "sub": "Xôi, chè, trái cây"
+    "icon": "🤐",
+    "title": "Đếm tới mười",
+    "sub": "Rồi hãy trả lời"
    }
   ],
   "voice": [
-   "Mai đưa ông Táo về trời rồi, chiều nay chuẩn bị ba thứ này nha.",
-   "Một, bộ mũ áo ông Công ông Táo, theo nếp nhà mình.",
-   "Hai, cá chép, cá thật hay cá giấy đều được.",
-   "Ba, mâm cơm nhỏ, có xôi, chè, trái cây là ấm cúng rồi.",
-   "Nhà bạn cúng tối nay hay sáng mai? Bình luận nha!"
+   "Tuổi Tuất thẳng tính, nên năm Đinh Mùi nhớ giúp SongNi Tài Lộc điều này.",
+   "Tuất và Mùi là tương hình, nên dễ va chạm vì những chuyện nhỏ.",
+   "Lúc căng thẳng, tìm tuổi Dần, tuổi Ngọ, hoặc tuổi Mão mà tâm sự.",
+   "Đang bực thì đếm tới mười rồi hãy trả lời tin nhắn.",
+   "Ai tuổi Tuất mà thẳng như ruột ngựa, tag vô đây nha!"
   ]
  },
  {
-  "day": 24,
-  "id": "ngay24",
-  "date": "30/01/2027",
-  "weekday": "Thứ Bảy",
-  "lunar": "23/12",
-  "left": 7,
+  "n": 25,
+  "id": "v25",
+  "day": 13,
+  "slot": 1,
+  "label": "Ngày 13/15",
+  "old": null,
   "theme": "do",
   "hook": [
-   "ĐƯA ÔNG TÁO",
+   "ĐƯA ÔNG TÁO 2027",
    "TRƯỚC GIỜ NÀY"
   ],
   "pill": "Ông Táo sẽ nói gì?",
@@ -904,96 +954,96 @@
    }
   ],
   "voice": [
-   "Hôm nay hai mươi ba tháng Chạp. Theo tục lệ, nên đưa ông Táo trước mười hai giờ trưa.",
-   "Vì người xưa tin, sau giờ Ngọ là ông Táo đã lên chầu trời.",
-   "Thả cá thì thả nhẹ tay, và đừng ném theo túi ni lông.",
-   "Rồi cả nhà cùng kể một điều tử tế đã làm trong năm.",
+   "Năm nay ngày đưa ông Táo rơi vào thứ Bảy, ba mươi tháng một. Nhớ ba điều này.",
+   "Một, nên cúng trước mười hai giờ trưa, vì người xưa tin sau giờ Ngọ là ông Táo đã lên chầu trời.",
+   "Hai, thả cá nhẹ tay, đừng ném theo túi ni lông.",
+   "Ba, cả nhà cùng kể một điều tử tế đã làm trong năm.",
    "Ông Táo mà báo cáo về bạn thì sẽ nói gì ta? Bình luận đi!"
   ]
  },
  {
-  "day": 25,
-  "id": "ngay25",
-  "date": "31/01/2027",
-  "weekday": "Chủ Nhật",
-  "lunar": "24/12",
-  "left": 6,
-  "theme": "nau",
-  "hook": [
-   "TRẢ TRƯỚC TẾT",
-   "CHO NHẸ LÒNG"
-  ],
-  "pill": "Tag người mượn đồ",
-  "items": [
-   {
-    "icon": "💵",
-    "title": "Nợ nhỏ",
-    "sub": "Trả được thì trả liền"
-   },
-   {
-    "icon": "📚",
-    "title": "Đồ mượn",
-    "sub": "Cuốn sách, cái áo"
-   },
-   {
-    "icon": "💌",
-    "title": "Lời xin lỗi",
-    "sub": "Một tin nhắn là đủ"
-   }
-  ],
-  "voice": [
-   "Ông bà mình dặn, có ba thứ nên trả xong trước Tết.",
-   "Một, nợ nhỏ. Trả được bao nhiêu thì trả, chưa đủ thì hẹn rõ ngày.",
-   "Hai, đồ mượn, cuốn sách, cái áo, trả lại người ta.",
-   "Ba, một lời xin lỗi. Có khi chỉ cần một tin nhắn.",
-   "Tag người còn giữ đồ của bạn vô đây, nhắc khéo nha!"
-  ]
- },
- {
-  "day": 26,
-  "id": "ngay26",
-  "date": "01/02/2027",
-  "weekday": "Thứ Hai",
-  "lunar": "25/12",
-  "left": 5,
+  "n": 26,
+  "id": "v26",
+  "day": 13,
+  "slot": 2,
+  "label": "Ngày 13/15",
+  "old": null,
   "theme": "do",
   "hook": [
-   "LÌ XÌ SAO CHO",
-   "ĐẸP Ý?"
+   "TUỔI HỢI",
+   "TAM HỢP NĂM 2027"
   ],
-  "pill": "Đồng ý thì thả tim",
+  "pill": "Tuổi Hợi thả tim",
   "items": [
    {
-    "icon": "🧧",
-    "title": "Bao màu đỏ, vàng",
-    "sub": "May mắn, ấm áp"
+    "icon": "🐷",
+    "title": "Tam hợp Hợi Mão Mùi",
+    "sub": "1983 · 1995 · 2007"
    },
    {
-    "icon": "💵",
-    "title": "Tiền phẳng, sạch",
-    "sub": "Đổi sớm ở ngân hàng"
+    "icon": "🤝",
+    "title": "Tuổi hợp với bạn",
+    "sub": "Mão, Mùi, Dần"
    },
    {
-    "icon": "✍️",
-    "title": "Một lời chúc",
-    "sub": "Viết tay càng quý"
+    "icon": "🌱",
+    "title": "Bắt đầu điều mới",
+    "sub": "Nhỏ thôi, nhưng làm liền"
    }
   ],
   "voice": [
-   "Chuẩn bị lì xì thì nhớ ba điều nhỏ này cho đẹp ý.",
-   "Một, chọn bao màu đỏ hoặc vàng, màu của may mắn.",
-   "Hai, tiền phẳng và sạch. Đổi ở ngân hàng, đừng đổi ngoài mất phí.",
-   "Ba, kèm một lời chúc. Viết tay thì càng quý.",
-   "Lì xì là lời chúc, không phải con số. Bạn đồng ý không?"
+   "Tuổi Hợi đâu rồi? Năm Đinh Mùi được xem là năm rất hợp với bạn!",
+   "Hợi, Mão, Mùi là một bộ tam hợp, tượng trưng cho sự thuận hòa.",
+   "Bạn hợp tuổi Mão, tuổi Mùi, và lục hợp với tuổi Dần.",
+   "Muốn bắt đầu điều gì mới thì năm này hợp lắm. Nhỏ thôi, nhưng làm liền.",
+   "Hợp tuổi là lời chúc, cố gắng mới là chính. Tuổi Hợi thả tim nha!"
   ]
  },
  {
-  "day": 27,
-  "id": "ngay27",
-  "date": "02/02/2027",
-  "weekday": "Thứ Ba",
-  "lunar": "26/12",
-  "left": 4,
+  "n": 27,
+  "id": "v27",
+  "day": 14,
+  "slot": 1,
+  "label": "Ngày 14/15",
+  "old": null,
+  "theme": "cam",
+  "hook": [
+   "MÙNG 1 TẾT",
+   "3 ĐIỀU KIÊNG KỴ"
+  ],
+  "pill": "Nhà bạn kiêng gì?",
+  "items": [
+   {
+    "icon": "🧹",
+    "title": "Quét nhà, đổ rác",
+    "sub": "Sợ quét mất lộc"
+   },
+   {
+    "icon": "💢",
+    "title": "Cãi nhau, nói lời xui",
+    "sub": "Đầu năm giữ hòa khí"
+   },
+   {
+    "icon": "💸",
+    "title": "Đòi nợ, vay tiền",
+    "sub": "Xong trước giao thừa"
+   }
+  ],
+  "voice": [
+   "Mùng một Tết, ông bà mình dặn kiêng ba điều này nè.",
+   "Một, kiêng quét nhà đổ rác, vì sợ quét luôn lộc ra ngoài.",
+   "Hai, kiêng cãi nhau, nói lời xui. Đầu năm giữ hòa khí cho vui.",
+   "Ba, kiêng đòi nợ, vay tiền. Chuyện này tính xong trước giao thừa.",
+   "Nhà bạn còn kiêng gì nữa không? Kể SongNi Tài Lộc nghe nha!"
+  ]
+ },
+ {
+  "n": 28,
+  "id": "v28",
+  "day": 14,
+  "slot": 2,
+  "label": "Ngày 14/15",
+  "old": 27,
   "theme": "vang",
   "hook": [
    "AI XÔNG ĐẤT",
@@ -1026,12 +1076,50 @@
   ]
  },
  {
-  "day": 28,
-  "id": "ngay28",
-  "date": "03/02/2027",
-  "weekday": "Thứ Tư",
-  "lunar": "27/12",
-  "left": 3,
+  "n": 29,
+  "id": "v29",
+  "day": 15,
+  "slot": 1,
+  "label": "Ngày 15/15",
+  "old": null,
+  "theme": "do",
+  "hook": [
+   "ĐÊM GIAO THỪA",
+   "NHỚ LÀM 3 VIỆC"
+  ],
+  "pill": "Chúc mừng năm mới!",
+  "items": [
+   {
+    "icon": "👛",
+    "title": "Ví có chút tiền",
+    "sub": "Đừng để ví trống"
+   },
+   {
+    "icon": "🏮",
+    "title": "Bật đèn sáng nhà",
+    "sub": "Chào đón năm mới"
+   },
+   {
+    "icon": "🤗",
+    "title": "Ôm người thân",
+    "sub": "Nói một lời chúc"
+   }
+  ],
+  "voice": [
+   "Đêm giao thừa, nhớ làm ba việc nhỏ này để đón lộc đầu năm nha.",
+   "Một, để chút tiền trong ví, người xưa kiêng để ví trống lúc sang năm.",
+   "Hai, bật đèn sáng nhà để chào năm mới.",
+   "Ba, ôm người thân và nói một lời chúc. Lộc lớn nhất là còn có nhau.",
+   "SongNi Tài Lộc chúc bạn năm Đinh Mùi an vui, phúc lộc đầy nhà!"
+  ]
+ },
+ {
+  "n": 30,
+  "id": "v30",
+  "day": 15,
+  "slot": 2,
+  "label": "Ngày 15/15",
+  "old": 28,
   "theme": "cam",
   "hook": [
    "MÙNG 1 TẾT 2027",
@@ -1061,82 +1149,6 @@
    "Chín giờ đến mười một giờ là giờ Tỵ, cũng là giờ hoàng đạo.",
    "Hướng Tây Nam là hướng Hỷ Thần của ngày, tượng trưng cho niềm vui.",
    "Lưu lại để sáng mùng một mở ra coi nha!"
-  ]
- },
- {
-  "day": 29,
-  "id": "ngay29",
-  "date": "04/02/2027",
-  "weekday": "Thứ Năm",
-  "lunar": "28/12",
-  "left": 2,
-  "theme": "la",
-  "hook": [
-   "HÔM NAY LẬP XUÂN",
-   "MÙA XUÂN VỀ RỒI"
-  ],
-  "pill": "Bạn về nhà chưa?",
-  "items": [
-   {
-    "icon": "🌤️",
-    "title": "Mở hết cửa sổ",
-    "sub": "Đón nắng và gió mới"
-   },
-   {
-    "icon": "💐",
-    "title": "Cắm bình hoa tươi",
-    "sub": "Đặt nơi cả nhà thấy"
-   },
-   {
-    "icon": "🎋",
-    "title": "Gói bánh, nấu bánh",
-    "sub": "Cùng người mình thương"
-   }
-  ],
-  "voice": [
-   "Hôm nay là Lập Xuân, mùng bốn tháng hai. Đón mùa xuân bằng ba việc nhỏ nha.",
-   "Một, mở hết cửa sổ, đón nắng và gió mới vào nhà.",
-   "Hai, cắm bình hoa tươi, đặt ở chỗ cả nhà đều thấy.",
-   "Ba, gói bánh chưng, bánh tét cùng người mình thương.",
-   "Chỉ còn hai ngày nữa là Tết. Bạn về tới nhà chưa?"
-  ]
- },
- {
-  "day": 30,
-  "id": "ngay30",
-  "date": "05/02/2027",
-  "weekday": "Thứ Sáu",
-  "lunar": "29/12",
-  "left": 1,
-  "theme": "do",
-  "hook": [
-   "ĐÊM NAY GIAO THỪA",
-   "LÀM 3 VIỆC NÀY"
-  ],
-  "pill": "Chúc mừng năm mới!",
-  "items": [
-   {
-    "icon": "👛",
-    "title": "Ví có chút tiền",
-    "sub": "Đừng để ví trống"
-   },
-   {
-    "icon": "🏮",
-    "title": "Bật đèn sáng nhà",
-    "sub": "Chào đón năm mới"
-   },
-   {
-    "icon": "🤗",
-    "title": "Ôm người thân",
-    "sub": "Nói một lời chúc"
-   }
-  ],
-  "voice": [
-   "Đêm nay giao thừa rồi! Làm ba việc nhỏ này để đón lộc đầu năm nha.",
-   "Một, để chút tiền trong ví, người xưa kiêng để ví trống lúc sang năm.",
-   "Hai, bật đèn sáng nhà để chào năm mới.",
-   "Ba, ôm người thân và nói một lời chúc. Lộc lớn nhất là còn có nhau.",
-   "SongNi chúc bạn năm Đinh Mùi an vui, tài lộc đầy nhà!"
   ]
  }
 ]
