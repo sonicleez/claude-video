@@ -43,6 +43,6 @@ const Ask = () => { const t = useT(); const a = S.e - 0.25; if (t < a) return nu
 export const D05 = () => { const t = useT(); return <AbsoluteFill style={{fontFamily: T.sans, background: INK}}>{t < S.c + 0.3 && <Hall />}<Clock />{t < S.e + 0.1 && <Inside />}<Ask />
   <AbsoluteFill style={{background: 'radial-gradient(circle at 510px 850px, transparent 560px, rgba(0,0,0,0.75) 1250px)'}} />
   {t < S.b - 0.1 && <div style={{position: 'absolute', left: 0, width: 1020, top: 190, textAlign: 'center', fontWeight: 800, letterSpacing: -4, lineHeight: 1.1, color: '#fff', WebkitTextStroke: `18px ${INK}`, paintOrder: 'stroke fill'}}><div style={{fontSize: 92}}>3 người,</div><div style={{fontSize: 122, color: '#FF5A4D'}}>4 đôi dép?</div></div>}
-  <Captions D={D} tl={tl} stroke={INK} /><Bed src="getit_yt/mystery.wav" v={0.12} total={total} /><Audio src={staticFile('plan30/d05/wind.wav')} volume={(n) => 0.8 * windVol(n / FPS)} /><Voice dir="d05" tl={tl} />
+  <Captions D={D} tl={tl} stroke={INK} /><Bed src="getit_yt/mystery.wav" v={0.12} total={total} /><Audio src={staticFile('plan30/d05/wind.wav')} volume={(n) => 0.4 * windVol(n / FPS)} /><Voice dir="d05" tl={tl} />
   {KN.map((d) => <Sfx key={d} src="fx/impact.wav" t={KNOCK + d} v={0.22} />)}<Sfx src="getit_yt/knock.wav" t={KNOCK} v={0.9} /><Sfx src="getit_yt/creak.wav" t={S.d + 0.9} v={0.4} /><Sfx src="fx/impact.wav" t={TWIST} v={0.55} /><Sfx src="fx/pop.wav" t={FOUR} v={0.3} />
 </AbsoluteFill>; };
