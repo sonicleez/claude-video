@@ -3,8 +3,8 @@
  "template": "SalaryP2",
  "work": "/tmp/claude-0/s/671570575431/scratchpad/ep4/p2",
  "voice": {
-  "name": "Ân",
-  "voice_id": "zIusdI28yOZPwIBus0aI",
+  "name": "Thảo Võ",
+  "voice_id": "OsqRMPy9qCjnbNUxpLur",
   "provider": "elevenlabs",
   "model_id": "eleven_v3",
   "language_code": "vi",
@@ -17,8 +17,8 @@
  },
  "voices": {
   "narr": {
-   "name": "Ân",
-   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
    "provider": "elevenlabs",
    "model_id": "eleven_v3",
    "language_code": "vi",
@@ -43,8 +43,8 @@
    }
   },
   "lan": {
-   "name": "Ân",
-   "voice_id": "zIusdI28yOZPwIBus0aI",
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
    "provider": "elevenlabs",
    "model_id": "eleven_v3",
    "language_code": "vi",

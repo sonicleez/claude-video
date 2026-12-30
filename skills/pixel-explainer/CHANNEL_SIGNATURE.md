@@ -13,7 +13,7 @@ Mỗi tập là một câu chuyện có mâu thuẫn, kết thúc bằng một c
 | Màu chủ đạo | Cam đào `#f3c9a8`, đỏ son `#c8464f`, vàng `#e2bb4e`, mực `#2a1f2e`, kem `#fff6e8` |
 | Bối cảnh | Phòng màu cam đào (`peach`): đèn thả trần, cửa sổ đêm, sàn gạch |
 | Nhân vật cố định | **Lan** (tóc nâu gợn sóng, vest đỏ rượu), **Hùng** (kính tròn, sơ mi xanh, gile xanh than), **Mẹ chồng** (tóc búi muối tiêu, áo khoác tím), **Bố chồng** (tóc bạc, áo len nâu) |
-| Giọng | Lan: Ân (kể chính). Hùng: Minh Sơn. Mẹ chồng: Nắng Xuân, đọc kiểu giận dữ ở câu gắt. Bố chồng: Hùng Phạm, hạ tông 0.96 |
+| Giọng | Lan: Thảo Võ (`OsqRMPy9qCjnbNUxpLur`, eleven_v3, stability 0.5), kể chính và lời thoại của Lan. Hùng: Minh Sơn. Mẹ chồng: Nắng Xuân, đọc kiểu giận dữ ở câu gắt. Bố chồng: Hùng Phạm, hạ tông 0.96 |
 | Âm thanh nhận diện | `remotion/public/fx/signature_sting.wav`: 3 nốt chuông ấm, phát ở màn kết của mọi tập. Tự tổng hợp, không vướng bản quyền (`scripts/signature_sting.py`) |
 | Câu chào cuối | Lan đọc: "Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau." |
 | Màn kết 4 giây | Logo lớn, Lan và Hùng hai bên, hai thẻ **A / B**, dòng "Bình luận A hoặc B 👇", dòng "Theo dõi để xem Tập N+1" (`Outro`) |
