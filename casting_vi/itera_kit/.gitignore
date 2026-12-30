@@ -5,3 +5,6 @@ public/kit/
 *.mp4
 public/shorts/
 assets/shorts/*/
+
+# SongNi: ảnh nhân vật (gửi riêng cho người dùng, không đưa lên git)
+public/songni/*.png
