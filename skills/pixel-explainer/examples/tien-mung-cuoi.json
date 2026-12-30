@@ -75,7 +75,7 @@
   },
   {
    "who": "mc",
-   "text": "Vàng cưới với tiền mừng, đưa hết đây mẹ giữ cho. Vợ chồng trẻ cầm tiền trong tay, chỉ tổ tiêu hoang."
+   "text": "[angry] Vàng cưới với tiền mừng, đưa hết đây cho mẹ! Vợ chồng trẻ cầm tiền trong tay, không tiêu hoang thì cũng bị người ta lừa mất!"
   },
   {
    "who": "narr",
@@ -87,15 +87,15 @@
   },
   {
    "who": "narr",
-   "text": "Phòng khách chùng hẳn xuống. Mẹ chồng không quát. Bà chỉ cười nhạt."
+   "text": "Phòng khách chùng hẳn xuống. Mẹ chồng đặt mạnh chén trà xuống bàn, nhìn tôi từ đầu tới chân."
   },
   {
    "who": "mc",
-   "text": "Cô chưa hiểu phép tắc nhà này rồi. Về làm dâu thì mọi thứ phải gom về một mối."
+   "text": "[angry] Cô chưa hiểu phép tắc nhà này rồi! Bước chân qua cửa nhà tôi thì cái gì cũng phải gom về một mối. Ở đây không có chuyện tiền cô, tiền tôi!"
   },
   {
    "who": "mc",
-   "text": "Nói thẳng luôn. Tháng trước nhà mượn anh chị họ một khoản để sửa lại mặt tiền đón dâu. Giờ lấy tiền mừng ra trả là vừa đẹp."
+   "text": "[angry] Nói thẳng cho cô biết! Tháng trước nhà phải đi mượn anh chị họ một khoản để sửa mặt tiền đón cô về. Giờ lấy tiền mừng ra trả, là phải đạo!"
   },
   {
    "who": "narr",
@@ -111,7 +111,7 @@
   },
   {
    "who": "mc",
-   "text": "Đấy, chồng cô còn biết điều. Nhà này, đàn ông nói là xong."
+   "text": "[angry] Đấy! Chồng cô còn biết điều. Nhà này, đàn ông nói là xong, đàn bà không có phần cãi!"
   },
   {
    "who": "narr",
@@ -135,7 +135,7 @@
   },
   {
    "who": "mc",
-   "text": "Trời ơi, cô định chia phe ngay trong nhà tôi à? Mới cưới hai ngày đã phân rõ tiền nhà cô, tiền nhà tôi!"
+   "text": "[shouting] Trời đất ơi! Mới về làm dâu hai ngày đã chia phe, đã tính tiền nhà cô, tiền nhà tôi! Nhà tôi rước phải loại con dâu gì thế này?"
   },
   {
    "who": "narr",
