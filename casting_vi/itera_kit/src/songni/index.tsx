@@ -189,8 +189,8 @@ const NguoiDan: React.FC<H2> = (p) => {
       {k >= 1 && k <= n && <div style={{position: 'absolute', left: 60, width: 960, top: 182, height: 212, boxSizing: 'border-box', ...card, borderWidth: 5, borderRadius: 40, display: 'flex', alignItems: 'center', gap: 26, padding: '0 34px', transform: `translateX(${(1 - sp(f, s[k] - 0.1, 14)) * (k % 2 ? 1100 : -1100)}px)`}}>
         <div style={{fontSize: 118, width: 150, textAlign: 'center', transform: `scale(${sp(f, s[k] + 0.08, 8, 170)})`}}>{it.icon}</div>
         <div style={{flex: 1}}>
-          <div style={{fontWeight: 800, ...goldText, fontSize: fit(it.title, it.sub.length > 24 ? 62 : 74, 700, 0.6), lineHeight: 1.2, whiteSpace: 'nowrap'}}>{it.title}</div>
-          {(it.sub.length > 24 ? it.sub.split(' · ') : [it.sub]).map((r, i, a) => <div key={i} style={{fontWeight: 700, color: '#fff', fontSize: fit(r, a.length > 1 ? 38 : 44, 700, 0.56), lineHeight: 1.22, whiteSpace: 'nowrap', marginTop: i ? 0 : 4}}>{r}</div>)}
+          <div style={{fontWeight: 800, ...goldText, fontSize: fit(it.title, it.sub.split(' · ').length > 2 ? 50 : it.sub.length > 24 ? 62 : 74, 700, 0.6), lineHeight: 1.2, whiteSpace: 'nowrap'}}>{it.title}</div>
+          {(it.sub.length > 24 ? it.sub.split(' · ') : [it.sub]).map((r, i, a) => <div key={i} style={{fontWeight: 700, color: '#fff', fontSize: fit(r, a.length > 2 ? 33 : a.length > 1 ? 38 : 44, 700, 0.56), lineHeight: 1.22, whiteSpace: 'nowrap', marginTop: i ? 0 : 4}}>{r}</div>)}
         </div>
       </div>}
       {k === n + 1 && <div style={{position: 'absolute', left: 60, width: 960, top: 178, ...card, borderWidth: 5, borderRadius: 40, padding: '18px 40px 26px', boxSizing: 'border-box', transform: `scale(${sp(f, s[n + 1] - 0.1, 14)})`}}>
