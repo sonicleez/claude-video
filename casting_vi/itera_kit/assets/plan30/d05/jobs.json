@@ -1,0 +1,47 @@
+[
+ {
+  "name": "a",
+  "preset": "an_human",
+  "text": "[whispers] Nhà mình có ba người... [short pause] Mà đêm nào, trước cửa cũng có bốn đôi dép.",
+  "show": [
+   "Nhà mình có ba người...",
+   "Mà đêm nào, trước cửa cũng có bốn đôi dép."
+  ]
+ },
+ {
+  "name": "b",
+  "preset": "an_human",
+  "text": "[mysterious] Ba giờ sáng... [short pause] có tiếng gõ cửa.",
+  "show": [
+   "Ba giờ sáng...",
+   "có tiếng gõ cửa."
+  ]
+ },
+ {
+  "name": "c",
+  "preset": "an_human",
+  "text": "[whispers] Mẹ nói vọng ra: đừng mở! [short pause] Cả nhà mình, đang ở đây hết rồi.",
+  "show": [
+   "Mẹ nói vọng ra: đừng mở!",
+   "Cả nhà mình đang ở đây hết rồi."
+  ]
+ },
+ {
+  "name": "d",
+  "preset": "an_human",
+  "text": "[whispers] Mình quay lại nhìn... [long pause] Mẹ... đang ngủ, kế bên mình.",
+  "show": [
+   "Mình quay lại nhìn...",
+   "Mẹ... đang ngủ kế bên mình."
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "podcast_nu",
+  "text": "Phần hai, bạn dám nghe không? Mở, hay chạy?",
+  "show": [
+   "Phần 2, bạn dám nghe không?",
+   "Mở, hay chạy?"
+  ]
+ }
+]

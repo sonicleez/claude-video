@@ -16,6 +16,9 @@ import {IteraApi, ITERAAPI_DURATION} from './IteraApi';
 import {IteraCapcut, ITERACAPCUT_DURATION} from './IteraCapcut';
 import {IteraIntro, ITERAINTRO_DURATION} from './IteraIntro';
 import {IteraNight, ITERANIGHT_DURATION} from './IteraNight';
+import {D01, D01_DURATION} from './plan30/D01';
+import {D05, D05_DURATION} from './plan30/D05';
+import {D06, D06_DURATION} from './plan30/D06';
 import {LinkWorld, LINKWORLD_DURATION} from './LinkWorld';
 // Day01 = hand-built kit layout. Short = data-driven template for daily videos (props from assets/make_short.py).
 const SAMPLE: ShortProps = {id: 'sample', tag: 'MẪU', index: '00', hook: ['ITERA'], segs: [], endKit: false};
@@ -37,6 +40,9 @@ export const RemotionRoot = () => (
     <Composition id="IteraClaude" component={IteraClaude} durationInFrames={ITERACLAUDE_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="IteraApi" component={IteraApi} durationInFrames={ITERAAPI_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="IteraCapcut" component={IteraCapcut} durationInFrames={ITERACAPCUT_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D01" component={D01} durationInFrames={D01_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D05" component={D05} durationInFrames={D05_DURATION} fps={FPS} width={W} height={H} />
+    <Composition id="D06" component={D06} durationInFrames={D06_DURATION} fps={FPS} width={W} height={H} />
     <Composition id="Short" component={Short as any} durationInFrames={300} fps={FPS} width={W} height={H} defaultProps={SAMPLE as any}
       calculateMetadata={({props}) => ({durationInFrames: shortDuration(props as any)})} />
     <Composition id="Reel" component={Reel as any} durationInFrames={300} fps={FPS} width={W} height={H}

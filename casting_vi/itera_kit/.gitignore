@@ -60,3 +60,7 @@ public/itera_capcut/
 assets/itera_capcut/*.mp3
 assets/itera_capcut/*.srt
 assets/itera_capcut/*.words.json
+public/plan30/
+assets/plan30/**/*.mp3
+assets/plan30/**/*.srt
+assets/plan30/**/*.words.json

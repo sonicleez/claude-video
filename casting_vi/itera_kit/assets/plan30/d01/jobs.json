@@ -1,0 +1,56 @@
+[
+ {
+  "name": "h",
+  "preset": "podcast_nu",
+  "text": "Một lời hứa năm mới, ba giọng đọc. Giọng nào nghe đáng tin nhất?",
+  "show": [
+   "Một lời hứa năm mới,",
+   "ba giọng đọc.",
+   "Giọng nào nghe đáng tin nhất?"
+  ]
+ },
+ {
+  "name": "v1",
+  "preset": "an_human",
+  "text": "[excited] Năm nay, tôi sẽ giảm cân! [short pause] [chuckles] Từ ngày mai.",
+  "show": [
+   "Năm nay tôi sẽ giảm cân!",
+   "Từ ngày mai."
+  ]
+ },
+ {
+  "name": "v2",
+  "preset": "minhtri",
+  "text": "Năm nay, tôi sẽ giảm cân. [short pause] Từ ngày mai.",
+  "show": [
+   "Năm nay tôi sẽ giảm cân.",
+   "Từ ngày mai."
+  ]
+ },
+ {
+  "name": "v3",
+  "preset": "annhien",
+  "text": "[whispers] Năm nay, tôi sẽ giảm cân... [sighs] từ ngày mai.",
+  "show": [
+   "Năm nay tôi sẽ giảm cân...",
+   "từ ngày mai."
+  ]
+ },
+ {
+  "name": "q",
+  "preset": "podcast_nu",
+  "text": "Cả ba đều là giọng ây ai. Bạn tin giọng số mấy?",
+  "show": [
+   "Cả ba đều là giọng AI.",
+   "Bạn tin giọng số mấy?"
+  ]
+ },
+ {
+  "name": "e",
+  "preset": "podcast_nu",
+  "text": "Bình luận một, hai, hoặc ba nha!",
+  "show": [
+   "Bình luận 1, 2 hoặc 3 nha!"
+  ]
+ }
+]

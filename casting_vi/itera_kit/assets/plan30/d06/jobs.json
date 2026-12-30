@@ -1,0 +1,30 @@
+[
+ {
+  "name": "a",
+  "preset": "podcast_nu",
+  "text": "Cùng một câu này, bạn thích giọng nào hơn?",
+  "show": [
+   "Cùng một câu này,",
+   "bạn thích giọng nào hơn?"
+  ]
+ },
+ {
+  "name": "b",
+  "preset": "podcast_nu",
+  "text": "Giọng một là Eleven Labs, giọng hai là Mini Max. Cả hai, có sẵn trong Itera.",
+  "show": [
+   "Giọng 1 là ElevenLabs,",
+   "giọng 2 là MiniMax.",
+   "Cả hai có sẵn trong ITERA."
+  ]
+ },
+ {
+  "name": "z",
+  "preset": "podcast_nu",
+  "text": "Bạn chọn giọng nào? Bình luận một, hoặc hai nha!",
+  "show": [
+   "Bạn chọn giọng nào?",
+   "Bình luận 1 hoặc 2 nha!"
+  ]
+ }
+]
