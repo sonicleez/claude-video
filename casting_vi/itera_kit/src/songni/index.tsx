@@ -88,7 +88,7 @@ const PhongThuy: React.FC<P> = (p) => {
       <Bg theme={p.theme} starts={s} />
       <div style={{position: 'absolute', top: 150, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>
         <div style={{padding: '10px 30px', borderRadius: 60, background: 'rgba(30,2,2,.5)', border: `3px solid ${GOLD}`, color: CREAM, fontWeight: 700, fontSize: 33, whiteSpace: 'nowrap'}}>
-          Phong thủy 2027 · <span style={{color: GOLD, fontWeight: 800}}>{p.label}</span>
+          <span style={{color: GOLD, fontWeight: 800}}>Phong thủy 2027</span>
         </div>
       </div>
       {k === 0 && (
