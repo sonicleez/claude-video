@@ -1,0 +1,1142 @@
+[
+ {
+  "n": 1,
+  "id": "b01",
+  "day": 1,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "TẾT 2027",
+   "KHÔNG CÓ NGÀY 30"
+  ],
+  "pill": "Gửi người lo sắm Tết",
+  "items": [
+   {
+    "icon": "🏮",
+    "title": "29 tháng Chạp",
+    "sub": "Thứ Sáu, 5/2: giao thừa"
+   },
+   {
+    "icon": "🧧",
+    "title": "Mùng 1 Tết",
+    "sub": "Thứ Bảy, 6/2/2027"
+   },
+   {
+    "icon": "🐐",
+    "title": "Năm Đinh Mùi",
+    "sub": "Mệnh Thiên Hà Thủy"
+   }
+  ],
+  "voice": [
+   "Tết năm hai không hai bảy không có ngày ba mươi đâu nhé!",
+   "Tháng Chạp này chỉ có hai mươi chín ngày. Giao thừa là tối thứ Sáu, mùng năm tháng hai.",
+   "Mùng một là thứ Bảy, mùng sáu tháng hai dương lịch.",
+   "Năm mới là Đinh Mùi, tuổi con Dê, mệnh Thiên Hà Thủy, nghĩa là nước trên trời.",
+   "Gửi ngay cho người lo sắm Tết trong nhà, kẻo chuẩn bị muộn nhé!"
+  ]
+ },
+ {
+  "n": 2,
+  "id": "b02",
+  "day": 1,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI HỢI",
+   "TIN VUI TRƯỚC, LO SAU"
+  ],
+  "pill": "Gọi tên người tuổi Hợi",
+  "items": [
+   {
+    "icon": "🐷",
+    "title": "Tam hợp, tam tai cuối",
+    "sub": "1959 1971 1983 · 1995 2007"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Mão, Mùi, Dần"
+   },
+   {
+    "icon": "✅",
+    "title": "Khám sức khỏe",
+    "sub": "Làm ngay đầu năm"
+   }
+  ],
+  "voice": [
+   "Nhà ai có vợ hay chồng tuổi Hợi, nghe tin vui trước nhé.",
+   "Vừa là tuổi tam hợp với năm Mùi, vừa là năm cuối tam tai. Có người giúp, nhưng đừng chủ quan.",
+   "Hợp với người tuổi Mão, Mùi và Dần.",
+   "Việc nên làm là đi khám sức khỏe ngay đầu năm.",
+   "Người tuổi Hợi nhà bạn sinh năm nào? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 3,
+  "id": "b03",
+  "day": 2,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "TAM TAI 2027",
+   "GỌI TÊN 3 TUỔI NÀY"
+  ],
+  "pill": "Nhà bạn có ai không?",
+  "items": [
+   {
+    "icon": "🐷",
+    "title": "Tuổi Hợi",
+    "sub": "1959 1971 1983 · 1995 2007"
+   },
+   {
+    "icon": "🐱",
+    "title": "Tuổi Mão",
+    "sub": "1963 1975 1987 · 1999 2011"
+   },
+   {
+    "icon": "🐐",
+    "title": "Tuổi Mùi",
+    "sub": "1955 1967 1979 · 1991 2003"
+   }
+  ],
+  "voice": [
+   "Tam tai năm hai không hai bảy gọi tên ba tuổi: Hợi, Mão, Mùi.",
+   "Tuổi Hợi, xem năm sinh trên màn hình nhé.",
+   "Rồi tới tuổi Mão.",
+   "Và tuổi Mùi. Tin vui là đây đã là năm cuối của ba năm tam tai. Cứ giữ sức khỏe, bớt vay mượn, đừng quá lo.",
+   "Nhà bạn có ai trong ba tuổi này? Bình luận năm sinh nhé!"
+  ]
+ },
+ {
+  "n": 4,
+  "id": "b04",
+  "day": 2,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI MÙI",
+   "NĂM TUỔI PHẢI NHỚ"
+  ],
+  "pill": "Gọi tên người tuổi Mùi",
+  "items": [
+   {
+    "icon": "🐐",
+    "title": "Năm tuổi, tam tai cuối",
+    "sub": "1955 1967 1979 · 1991 2003"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Hợi, Mão, Ngọ"
+   },
+   {
+    "icon": "✅",
+    "title": "Giữ sức khỏe trước",
+    "sub": "Việc lớn bàn cả nhà"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người tuổi Mùi, năm nay là năm tuổi đấy.",
+   "Năm nay vừa là năm tuổi, vừa là năm cuối tam tai. Cứ đi chậm mà chắc.",
+   "Hợp với người tuổi Hợi, Mão và Ngọ.",
+   "Việc nên làm là giữ sức khỏe trước, việc lớn thì bàn với cả nhà.",
+   "Người tuổi Mùi nhà bạn sinh năm nào? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 5,
+  "id": "b05",
+  "day": 3,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "SAO HẠN 2027",
+   "AI GẶP 3 SAO NÀY?"
+  ],
+  "pill": "Lưu lại để xem",
+  "items": [
+   {
+    "icon": "🌑",
+    "title": "Sao La Hầu",
+    "sub": "Nam 1973 1982 1991 2000 · Nữ 1968 1977 1986 1995"
+   },
+   {
+    "icon": "☄️",
+    "title": "Sao Kế Đô",
+    "sub": "Nam 1967 1976 1985 1994 · Nữ 1973 1982 1991 2000"
+   },
+   {
+    "icon": "⭐",
+    "title": "Sao Thái Bạch",
+    "sub": "Nam 1970 1979 1988 1997 · Nữ 1966 1975 1984 1993"
+   }
+  ],
+  "voice": [
+   "Ba sao hạn các cụ hay nhắc năm hai không hai bảy, xem có tên bạn không.",
+   "Sao La Hầu, các cụ dặn giữ lời ăn tiếng nói.",
+   "Sao Kế Đô, dặn giữ hòa khí trong nhà.",
+   "Sao Thái Bạch, dặn giữ tiền, đừng cho vay lớn.",
+   "Sao nào cũng có cách sống cho nhẹ. Bạn gặp sao gì? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 6,
+  "id": "b06",
+  "day": 3,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI TUẤT",
+   "ĐỪNG CHÊ VỘI"
+  ],
+  "pill": "Gọi tên người tuổi Tuất",
+  "items": [
+   {
+    "icon": "🐶",
+    "title": "Hình Thái Tuế",
+    "sub": "1958 1970 1982 · 1994 2006"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Dần, Ngọ, Mão"
+   },
+   {
+    "icon": "✅",
+    "title": "Đếm tới mười",
+    "sub": "Rồi hãy trả lời"
+   }
+  ],
+  "voice": [
+   "Ai có chồng hay vợ tuổi Tuất thì đừng chê vội nhé.",
+   "Tuất với Mùi là hình nhau, dễ va chạm lời nói, nhất là trong nhà.",
+   "Hợp với người tuổi Dần, Ngọ và Mão.",
+   "Việc nên làm là đang giận thì đếm tới mười rồi hãy trả lời.",
+   "Người tuổi Tuất nhà bạn thế nào? Kể nghe với!"
+  ]
+ },
+ {
+  "n": 7,
+  "id": "b07",
+  "day": 4,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "tai",
+  "hook": [
+   "ĐEO VÀNG HAY ĐEO BẠC?",
+   "XEM MỆNH ĐÃ"
+  ],
+  "pill": "Bạn mệnh gì?",
+  "items": [
+   {
+    "icon": "💍",
+    "title": "Kim, Thủy, Thổ",
+    "sub": "Kim: cả hai · Thủy: bạc · Thổ: vàng"
+   },
+   {
+    "icon": "🌿",
+    "title": "Mệnh Mộc",
+    "sub": "Chọn đá xanh, vòng gỗ"
+   },
+   {
+    "icon": "🔥",
+    "title": "Mệnh Hỏa",
+    "sub": "Thêm đá đỏ, đá tím"
+   }
+  ],
+  "voice": [
+   "Đeo vàng hay đeo bạc, xem mệnh mình trước đã nhé.",
+   "Mệnh Kim đeo vàng hay bạc đều hợp. Mệnh Thủy hợp bạc, mệnh Thổ hợp vàng.",
+   "Mệnh Mộc nên đeo ít kim loại, chọn đá xanh hoặc vòng gỗ.",
+   "Mệnh Hỏa thì đeo món nhỏ, thêm đá đỏ hoặc đá tím.",
+   "Bạn mệnh gì, đang đeo vàng hay bạc? Bình luận cho vui nhé!"
+  ]
+ },
+ {
+  "n": 8,
+  "id": "b08",
+  "day": 4,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI DẦN",
+   "HỢP VỚI AI NHẤT?"
+  ],
+  "pill": "Gọi tên người tuổi Dần",
+  "items": [
+   {
+    "icon": "🐯",
+    "title": "Bình hòa với năm Mùi",
+    "sub": "1962 1974 1986 · 1998 2010"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Ngọ, Tuất, Hợi"
+   },
+   {
+    "icon": "✅",
+    "title": "Chọn một mục tiêu",
+    "sub": "Làm cho tới cùng"
+   }
+  ],
+  "voice": [
+   "Tuổi Dần hợp với ai nhất, vợ chồng nghe thử nhé.",
+   "Năm nay bình hòa, không xung cũng không hợp, được hay không là do mình.",
+   "Hợp với người tuổi Ngọ, Tuất và Hợi.",
+   "Việc nên làm là chọn một mục tiêu và làm cho tới cùng.",
+   "Tuổi Dần đang ở cùng tuổi gì? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 9,
+  "id": "b09",
+  "day": 5,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "tai",
+  "hook": [
+   "THẦN TÀI, ÔNG ĐỊA",
+   "AI BÊN TRÁI?"
+  ],
+  "pill": "Nhà bạn đặt đúng chưa?",
+  "items": [
+   {
+    "icon": "🙏",
+    "title": "Đứng ngoài nhìn vào",
+    "sub": "Trái: Thần Tài · Phải: Ông Địa"
+   },
+   {
+    "icon": "🚪",
+    "title": "Lưng tựa tường",
+    "sub": "Mặt nhìn ra cửa"
+   },
+   {
+    "icon": "🧼",
+    "title": "Chỗ đặt sạch sẽ",
+    "sub": "Tránh sát nhà vệ sinh"
+   }
+  ],
+  "voice": [
+   "Nhà ai thờ Thần Tài, Ông Địa, kiểm tra ngay ba chỗ này.",
+   "Đứng ngoài nhìn vào, Thần Tài bên trái, Ông Địa bên phải.",
+   "Bàn thờ dựa lưng vào tường, mặt nhìn ra cửa.",
+   "Chỗ đặt phải sạch, sáng, tránh sát nhà vệ sinh.",
+   "Nhà bạn đặt đúng chưa? Xem lại rồi bình luận nhé!"
+  ]
+ },
+ {
+  "n": 10,
+  "id": "b10",
+  "day": 5,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI MÃO",
+   "CÓ QUÝ NHÂN KHÔNG?"
+  ],
+  "pill": "Gọi tên người tuổi Mão",
+  "items": [
+   {
+    "icon": "🐱",
+    "title": "Tam hợp, tam tai cuối",
+    "sub": "1963 1975 1987 · 1999 2011"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Hợi, Mùi, Tuất"
+   },
+   {
+    "icon": "✅",
+    "title": "Đọc kỹ giấy tờ",
+    "sub": "Trước khi đặt bút ký"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người tuổi Mão, năm nay có hợp mà cũng có lo.",
+   "Tam hợp với năm Mùi, nhưng cũng là năm cuối tam tai. Có quý nhân thì cũng phải tự giữ mình.",
+   "Hợp với người tuổi Hợi, Mùi và Tuất.",
+   "Việc nên làm là đọc kỹ giấy tờ trước khi ký.",
+   "Người tuổi Mão nhà bạn sinh năm nào? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 11,
+  "id": "b11",
+  "day": 6,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "tai",
+  "hook": [
+   "MỆNH KIM",
+   "NĂM 2027 NHỚ KỸ"
+  ],
+  "pill": "Nhà ai mệnh Kim?",
+  "items": [
+   {
+    "icon": "⚪",
+    "title": "Ai là mệnh Kim?",
+    "sub": "1962 1963 1970 1971 1984 · 1985 1992 1993 2000 2001"
+   },
+   {
+    "icon": "🌊",
+    "title": "Kim sinh Thủy",
+    "sub": "Năm 2027 mệnh Thủy"
+   },
+   {
+    "icon": "👛",
+    "title": "Trắng, vàng, nâu",
+    "sub": "Bớt màu đỏ"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người mệnh Kim thì nghe kỹ ba điều này cho năm hai không hai bảy.",
+   "Xem năm sinh trên màn hình, có tên bạn hay người nhà không?",
+   "Năm nay mệnh Thủy, mà Kim sinh Thủy. Các cụ nói là mình dễ cho đi nhiều, nhớ giữ lại một phần.",
+   "Ví nên chọn màu trắng, vàng hoặc nâu, bớt màu đỏ.",
+   "Mệnh Kim đâu, điểm danh năm sinh nào!"
+  ]
+ },
+ {
+  "n": 12,
+  "id": "b12",
+  "day": 6,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI SỬU",
+   "ĐỪNG QUYẾT VỘI"
+  ],
+  "pill": "Gọi tên người tuổi Sửu",
+  "items": [
+   {
+    "icon": "🐮",
+    "title": "Xung Thái Tuế",
+    "sub": "1961 1973 1985 · 1997 2009"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Tỵ, Dậu, Tý"
+   },
+   {
+    "icon": "✅",
+    "title": "Chậm lại một nhịp",
+    "sub": "Việc lớn chờ ba ngày"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người tuổi Sửu, năm nay dặn họ đừng quyết vội.",
+   "Sửu với Mùi xung nhau, nên năm nay hay có thay đổi: chỗ ở, công việc, đi lại.",
+   "Hợp với người tuổi Tỵ, Dậu và Tý.",
+   "Việc nên làm là việc lớn cứ chờ ba ngày rồi hãy quyết.",
+   "Người tuổi Sửu nhà bạn có đang định đổi gì không?"
+  ]
+ },
+ {
+  "n": 13,
+  "id": "b13",
+  "day": 7,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "tai",
+  "hook": [
+   "MỆNH MỘC",
+   "NĂM 2027 NHỚ KỸ"
+  ],
+  "pill": "Nhà ai mệnh Mộc?",
+  "items": [
+   {
+    "icon": "🌳",
+    "title": "Ai là mệnh Mộc?",
+    "sub": "1958 1959 1972 1973 1980 · 1981 1988 1989 2002 2003"
+   },
+   {
+    "icon": "🌊",
+    "title": "Thủy sinh Mộc",
+    "sub": "Năm 2027 mệnh Thủy"
+   },
+   {
+    "icon": "👛",
+    "title": "Xanh lá, xanh dương",
+    "sub": "Bớt màu trắng"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người mệnh Mộc thì nghe kỹ ba điều này cho năm hai không hai bảy.",
+   "Xem năm sinh trên màn hình, có tên bạn hay người nhà không?",
+   "Năm nay mệnh Thủy, mà Thủy sinh Mộc. Như cây gặp nước, hợp để học nghề, mở việc mới.",
+   "Ví nên chọn màu xanh lá, xanh dương hoặc đen, bớt màu trắng.",
+   "Mệnh Mộc đâu, điểm danh năm sinh nào!"
+  ]
+ },
+ {
+  "n": 14,
+  "id": "b14",
+  "day": 7,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI NGỌ",
+   "QUA NĂM TUỔI RỒI!"
+  ],
+  "pill": "Gọi tên người tuổi Ngọ",
+  "items": [
+   {
+    "icon": "🐴",
+    "title": "Lục hợp với năm Mùi",
+    "sub": "1966 1978 1990 · 2002 2014"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Dần, Tuất, Mùi"
+   },
+   {
+    "icon": "✅",
+    "title": "Làm lại việc bỏ dở",
+    "sub": "Bắt đầu từ việc nhỏ"
+   }
+  ],
+  "voice": [
+   "Người tuổi Ngọ ơi, qua năm tuổi rồi, thở phào được rồi đấy!",
+   "Năm tuổi đã qua, năm nay lại lục hợp với Mùi. Các cụ coi là dễ gặp người hợp ý.",
+   "Hợp với người tuổi Dần, Tuất và Mùi.",
+   "Việc nên làm là làm lại một việc năm ngoái còn bỏ dở.",
+   "Năm qua của bạn thế nào? Kể một câu nhé!"
+  ]
+ },
+ {
+  "n": 15,
+  "id": "b15",
+  "day": 8,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "tai",
+  "hook": [
+   "THÙNG GẠO ĐỂ ĐÂY",
+   "LÀ PHẢI DỜI NGAY"
+  ],
+  "pill": "Nhà bạn để ở đâu?",
+  "items": [
+   {
+    "icon": "🚽",
+    "title": "Gần nhà vệ sinh",
+    "sub": "Ẩm, mùi, kém sạch"
+   },
+   {
+    "icon": "🧱",
+    "title": "Sát nền đất",
+    "sub": "Kê cao một chút"
+   },
+   {
+    "icon": "🍚",
+    "title": "Để cạn đáy",
+    "sub": "Còn một phần thì đong thêm"
+   }
+  ],
+  "voice": [
+   "Thùng gạo nhà bạn mà để ba chỗ này thì nên dời ngay.",
+   "Một, gần nhà vệ sinh. Vừa ẩm mùi, vừa bị kiêng.",
+   "Hai, sát nền nhà. Nên kê cao lên cho khỏi ẩm mốc.",
+   "Ba, để cạn tới đáy. Còn một phần là đong thêm, nhất là trước giao thừa.",
+   "Thùng gạo nhà bạn đang để ở đâu? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 16,
+  "id": "b16",
+  "day": 8,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI TÝ",
+   "TIỀN BẠC PHẢI RÕ"
+  ],
+  "pill": "Gọi tên người tuổi Tý",
+  "items": [
+   {
+    "icon": "🐭",
+    "title": "Hại Thái Tuế",
+    "sub": "1960 1972 1984 · 1996 2008"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Thân, Thìn, Sửu"
+   },
+   {
+    "icon": "✅",
+    "title": "Nói rõ, ghi lại",
+    "sub": "Kể cả với người thân"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người tuổi Tý, năm nay chuyện tiền bạc phải rõ.",
+   "Tý với Mùi là hại nhau, nghĩa là dễ hiểu lầm, nhất là chuyện tiền nong.",
+   "Hợp với người tuổi Thân, Thìn và Sửu.",
+   "Việc nên làm là chuyện tiền thì nói rõ và ghi lại, kể cả với người thân.",
+   "Tuổi Tý nhà bạn giữ tiền có giỏi không? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 17,
+  "id": "b17",
+  "day": 9,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "tai",
+  "hook": [
+   "MỆNH THỦY",
+   "NĂM 2027 NHỚ KỸ"
+  ],
+  "pill": "Nhà ai mệnh Thủy?",
+  "items": [
+   {
+    "icon": "💧",
+    "title": "Ai là mệnh Thủy?",
+    "sub": "1966 1967 1974 1975 1982 · 1983 1996 1997 2004 2005"
+   },
+   {
+    "icon": "🌊",
+    "title": "Thủy gặp Thủy",
+    "sub": "Năm 2027 mệnh Thủy"
+   },
+   {
+    "icon": "👛",
+    "title": "Đen, xanh dương, trắng",
+    "sub": "Bớt màu vàng, nâu"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người mệnh Thủy thì nghe kỹ ba điều này cho năm hai không hai bảy.",
+   "Xem năm sinh trên màn hình, có tên bạn hay người nhà không?",
+   "Năm nay cũng mệnh Thủy, hai dòng nước gặp nhau. Các cụ nói dễ có bạn đồng hành, nhưng đừng cả nể.",
+   "Ví nên chọn màu đen, xanh dương hoặc trắng, bớt màu vàng, nâu.",
+   "Mệnh Thủy đâu, điểm danh năm sinh nào!"
+  ]
+ },
+ {
+  "n": 18,
+  "id": "b18",
+  "day": 9,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI TỴ",
+   "NĂM NAY AI GIÚP?"
+  ],
+  "pill": "Gọi tên người tuổi Tỵ",
+  "items": [
+   {
+    "icon": "🐍",
+    "title": "Tam hội Tỵ Ngọ Mùi",
+    "sub": "1965 1977 1989 · 2001 2013"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Dậu, Sửu, Thân"
+   },
+   {
+    "icon": "✅",
+    "title": "Học thêm một nghề",
+    "sub": "Mỗi ngày 20 phút"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người tuổi Tỵ, xem năm nay ai giúp được mình.",
+   "Tỵ, Ngọ, Mùi là tam hội, cùng một nhóm, nên năm nay hợp đi cùng bạn bè, anh em.",
+   "Hợp với người tuổi Dậu, Sửu và Thân.",
+   "Việc nên làm là học thêm một nghề nhỏ, mỗi ngày hai mươi phút.",
+   "Tuổi Tỵ nhà bạn đang muốn học gì? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 19,
+  "id": "b19",
+  "day": 10,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "tai",
+  "hook": [
+   "MỆNH HỎA",
+   "NĂM 2027 NHỚ KỸ"
+  ],
+  "pill": "Nhà ai mệnh Hỏa?",
+  "items": [
+   {
+    "icon": "🔥",
+    "title": "Ai là mệnh Hỏa?",
+    "sub": "1964 1965 1978 1979 1986 · 1987 1994 1995 2008 2009"
+   },
+   {
+    "icon": "🌊",
+    "title": "Thủy khắc Hỏa",
+    "sub": "Năm 2027 mệnh Thủy"
+   },
+   {
+    "icon": "👛",
+    "title": "Đỏ, tím, xanh lá",
+    "sub": "Bớt màu đen"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người mệnh Hỏa thì nghe kỹ ba điều này cho năm hai không hai bảy.",
+   "Xem năm sinh trên màn hình, có tên bạn hay người nhà không?",
+   "Năm nay mệnh Thủy, mà nước thì khắc lửa. Các cụ dặn bớt nóng, việc lớn cứ bàn kỹ rồi hãy làm.",
+   "Ví nên chọn màu đỏ, tím hoặc xanh lá, bớt màu đen.",
+   "Mệnh Hỏa đâu, điểm danh năm sinh nào!"
+  ]
+ },
+ {
+  "n": 20,
+  "id": "b20",
+  "day": 10,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI THÂN",
+   "BỚT ÔM VIỆC LẠI"
+  ],
+  "pill": "Gọi tên người tuổi Thân",
+  "items": [
+   {
+    "icon": "🐵",
+    "title": "Bình hòa với năm Mùi",
+    "sub": "1956 1968 1980 · 1992 2004"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Tý, Thìn, Tỵ"
+   },
+   {
+    "icon": "✅",
+    "title": "Bớt ôm việc",
+    "sub": "Bỏ một việc trong tuần"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người tuổi Thân, nhắc họ bớt ôm việc nhé.",
+   "Năm nay bình hòa, việc đến đều đều. Cái khó là tuổi Thân hay ôm nhiều việc một lúc.",
+   "Hợp với người tuổi Tý, Thìn và Tỵ.",
+   "Việc nên làm là mỗi tuần bỏ bớt một việc không cần.",
+   "Tuổi Thân nhà bạn có hay ôm việc không? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 21,
+  "id": "b21",
+  "day": 11,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "tai",
+  "hook": [
+   "MỆNH THỔ",
+   "NĂM 2027 NHỚ KỸ"
+  ],
+  "pill": "Nhà ai mệnh Thổ?",
+  "items": [
+   {
+    "icon": "⛰️",
+    "title": "Ai là mệnh Thổ?",
+    "sub": "1968 1969 1976 1977 1990 · 1991 1998 1999 2006 2007"
+   },
+   {
+    "icon": "🌊",
+    "title": "Thổ khắc Thủy",
+    "sub": "Năm 2027 mệnh Thủy"
+   },
+   {
+    "icon": "👛",
+    "title": "Vàng, nâu, đỏ",
+    "sub": "Bớt màu xanh lá"
+   }
+  ],
+  "voice": [
+   "Nhà ai có người mệnh Thổ thì nghe kỹ ba điều này cho năm hai không hai bảy.",
+   "Xem năm sinh trên màn hình, có tên bạn hay người nhà không?",
+   "Năm nay mệnh Thủy, mà Thổ khắc Thủy. Mình ở thế giữ được nước, nhưng tốn sức, nên làm từng việc một.",
+   "Ví nên chọn màu vàng, nâu hoặc đỏ, bớt màu xanh lá.",
+   "Mệnh Thổ đâu, điểm danh năm sinh nào!"
+  ]
+ },
+ {
+  "n": 22,
+  "id": "b22",
+  "day": 11,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI THÌN",
+   "AI GIỮ TIỀN ĐÂY?"
+  ],
+  "pill": "Gọi tên người tuổi Thìn",
+  "items": [
+   {
+    "icon": "🐲",
+    "title": "Bình hòa với năm Mùi",
+    "sub": "1964 1976 1988 · 2000 2012"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Thân, Tý, Dậu"
+   },
+   {
+    "icon": "✅",
+    "title": "Để dành trước",
+    "sub": "Rồi mới tiêu"
+   }
+  ],
+  "voice": [
+   "Nhà có người tuổi Thìn, năm nay ai giữ tiền đây?",
+   "Năm nay bình hòa, tiền vào đều thì cũng dễ ra đều.",
+   "Hợp với người tuổi Thân, Tý và Dậu.",
+   "Việc nên làm là có tiền thì để dành trước một phần, rồi mới tiêu.",
+   "Nhà bạn ai giữ tiền? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 23,
+  "id": "b23",
+  "day": 12,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "cam",
+  "hook": [
+   "3 THỨ TRONG VÍ",
+   "BỎ NGAY TRƯỚC TẾT"
+  ],
+  "pill": "Mở ví ra xem!",
+  "items": [
+   {
+    "icon": "🧾",
+    "title": "Hóa đơn cũ",
+    "sub": "Chật ví, rối chi tiêu"
+   },
+   {
+    "icon": "💳",
+    "title": "Thẻ hết hạn",
+    "sub": "Cắt đôi rồi bỏ"
+   },
+   {
+    "icon": "💵",
+    "title": "Tiền rách, nhàu",
+    "sub": "Đổi ở ngân hàng"
+   }
+  ],
+  "voice": [
+   "Mở ví ra xem, có ba thứ này thì bỏ ngay trước Tết.",
+   "Một là hóa đơn cũ, để lâu vừa chật ví vừa rối.",
+   "Hai là thẻ hết hạn, cắt đôi rồi hãy bỏ.",
+   "Ba là tiền rách, đem ra ngân hàng đổi, rồi vuốt phẳng xếp gọn.",
+   "Ví bạn có mấy thứ trong ba thứ này? Bình luận thật nhé!"
+  ]
+ },
+ {
+  "n": 24,
+  "id": "b24",
+  "day": 12,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "NHÀ CÓ NGƯỜI TUỔI DẬU",
+   "KỸ TÍNH MÀ THƯƠNG"
+  ],
+  "pill": "Gọi tên người tuổi Dậu",
+  "items": [
+   {
+    "icon": "🐔",
+    "title": "Bình hòa với năm Mùi",
+    "sub": "1957 1969 1981 · 1993 2005"
+   },
+   {
+    "icon": "🤝",
+    "title": "Hợp làm ăn, kết bạn",
+    "sub": "Tỵ, Sửu, Thìn"
+   },
+   {
+    "icon": "✅",
+    "title": "Chia việc rõ ràng",
+    "sub": "Mỗi người một phần"
+   }
+  ],
+  "voice": [
+   "Ai có vợ hay chồng tuổi Dậu chắc hiểu, kỹ tính mà thương.",
+   "Năm nay bình hòa, hợp để làm cho gọn, cho kỹ những việc đang có.",
+   "Hợp với người tuổi Tỵ, Sửu và Thìn.",
+   "Việc nên làm là chia việc nhà cho rõ, mỗi người một phần.",
+   "Tuổi Dậu nhà bạn kỹ tính chuyện gì nhất? Kể nghe với!"
+  ]
+ },
+ {
+  "n": 25,
+  "id": "b25",
+  "day": 13,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "BÌNH HOA, ĐĨA QUẢ",
+   "ĐẶT BÊN NÀO?"
+  ],
+  "pill": "Lưu lại trước Tết",
+  "items": [
+   {
+    "icon": "💐",
+    "title": "Đứng nhìn vào",
+    "sub": "Phải: bình hoa · Trái: đĩa quả"
+   },
+   {
+    "icon": "🧣",
+    "title": "Khăn sạch dùng riêng",
+    "sub": "Thắp hương xin phép trước"
+   },
+   {
+    "icon": "🪔",
+    "title": "Bát hương để yên",
+    "sub": "Lau nhẹ xung quanh"
+   }
+  ],
+  "voice": [
+   "Bình hoa, đĩa quả trên bàn thờ, bạn đặt bên nào?",
+   "Các cụ có câu đông bình tây quả. Đứng nhìn vào, bình hoa bên phải, đĩa quả bên trái.",
+   "Trước khi lau dọn thì thắp hương xin phép, dùng khăn sạch để riêng.",
+   "Bát hương giữ yên một chỗ, chỉ lau nhẹ xung quanh.",
+   "Mỗi vùng một nếp, nhà bạn đặt thế nào? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 26,
+  "id": "b26",
+  "day": 13,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "cam",
+  "hook": [
+   "MÙNG 1 TẾT",
+   "3 ĐIỀU KIÊNG KỴ"
+  ],
+  "pill": "Nhà bạn kiêng gì?",
+  "items": [
+   {
+    "icon": "🧹",
+    "title": "Quét nhà, đổ rác",
+    "sub": "Sợ quét mất lộc"
+   },
+   {
+    "icon": "💢",
+    "title": "Cãi nhau, nói lời xui",
+    "sub": "Đầu năm giữ hòa khí"
+   },
+   {
+    "icon": "💸",
+    "title": "Đòi nợ, vay tiền",
+    "sub": "Xong trước giao thừa"
+   }
+  ],
+  "voice": [
+   "Mùng một Tết, các cụ dặn kiêng ba điều này.",
+   "Một, kiêng quét nhà đổ rác, vì sợ quét luôn lộc ra ngoài.",
+   "Hai, kiêng cãi nhau, nói lời xui. Đầu năm giữ hòa khí cho vui.",
+   "Ba, kiêng đòi nợ, vay tiền. Chuyện này tính xong trước giao thừa.",
+   "Nhà bạn còn kiêng gì nữa? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 27,
+  "id": "b27",
+  "day": 14,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "cam",
+  "hook": [
+   "TIỄN ÔNG TÁO 2027",
+   "NHỚ ĐÚNG NGÀY NÀY"
+  ],
+  "pill": "Thứ Bảy, 30/1/2027",
+  "items": [
+   {
+    "icon": "🕛",
+    "title": "Trước 12 giờ trưa",
+    "sub": "Ngày 23 tháng Chạp"
+   },
+   {
+    "icon": "🐟",
+    "title": "Thả cá nhẹ tay",
+    "sub": "Không vứt túi ni lông"
+   },
+   {
+    "icon": "🍲",
+    "title": "Mâm cúng vừa đủ",
+    "sub": "Sạch sẽ, thành tâm"
+   }
+  ],
+  "voice": [
+   "Tiễn ông Táo năm nay rơi vào thứ Bảy, ba mươi tháng một dương lịch.",
+   "Theo lệ, nên cúng xong trước mười hai giờ trưa.",
+   "Thả cá thì nhẹ tay, sát mặt nước, đừng vứt túi ni lông.",
+   "Mâm cúng vừa đủ thôi, cốt sạch sẽ và thành tâm.",
+   "Ông Táo nhà bạn sẽ báo cáo chuyện gì? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 28,
+  "id": "b28",
+  "day": 14,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "AI XÔNG ĐẤT",
+   "NĂM ĐINH MÙI?"
+  ],
+  "pill": "Nhà bạn nhờ ai?",
+  "items": [
+   {
+    "icon": "🐐",
+    "title": "Tuổi hợp năm Mùi",
+    "sub": "Hợi · Mão · Ngọ"
+   },
+   {
+    "icon": "😄",
+    "title": "Tính vui vẻ",
+    "sub": "Gia đình êm ấm"
+   },
+   {
+    "icon": "📱",
+    "title": "Hẹn trước",
+    "sub": "Đừng để khách bất ngờ"
+   }
+  ],
+  "voice": [
+   "Năm Đinh Mùi này nên nhờ ai xông đất?",
+   "Các cụ hay chọn người tuổi Hợi, Mão, Ngọ, vì hợp với năm Mùi.",
+   "Nhưng quan trọng hơn là người vui tính, nhà cửa êm ấm.",
+   "Và nhớ hẹn trước, đừng để người ta bất ngờ.",
+   "Nhà bạn năm nay nhờ ai xông đất? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 29,
+  "id": "b29",
+  "day": 15,
+  "slot": 1,
+  "old": null,
+  "sig": true,
+  "theme": "do",
+  "hook": [
+   "ĐÊM GIAO THỪA",
+   "NHỚ LÀM 3 VIỆC"
+  ],
+  "pill": "Gửi cả nhà cùng làm",
+  "items": [
+   {
+    "icon": "👛",
+    "title": "Ví có chút tiền",
+    "sub": "Đừng để ví trống"
+   },
+   {
+    "icon": "🏮",
+    "title": "Bật đèn sáng nhà",
+    "sub": "Chào đón năm mới"
+   },
+   {
+    "icon": "🤗",
+    "title": "Ôm người thân",
+    "sub": "Nói một lời chúc"
+   }
+  ],
+  "voice": [
+   "Đêm giao thừa, cả nhà nhớ làm ba việc nhỏ này.",
+   "Một, để chút tiền trong ví, các cụ kiêng ví trống lúc sang năm.",
+   "Hai, bật đèn sáng nhà để chào năm mới.",
+   "Ba, ôm người thân và nói một lời chúc. Lộc lớn nhất là còn có nhau.",
+   "Bạn sẽ đón giao thừa cùng ai? Bình luận nhé!"
+  ]
+ },
+ {
+  "n": 30,
+  "id": "b30",
+  "day": 15,
+  "slot": 2,
+  "old": null,
+  "sig": true,
+  "theme": "cam",
+  "hook": [
+   "XUẤT HÀNH MÙNG 1",
+   "GIỜ NÀO, HƯỚNG NÀO?"
+  ],
+  "pill": "Lưu lại cho mùng 1",
+  "items": [
+   {
+    "icon": "🌅",
+    "title": "7 giờ đến 9 giờ",
+    "sub": "Giờ Thìn"
+   },
+   {
+    "icon": "☀️",
+    "title": "9 giờ đến 11 giờ",
+    "sub": "Giờ Tỵ"
+   },
+   {
+    "icon": "🧭",
+    "title": "Hướng Tây Nam",
+    "sub": "Hỷ Thần: niềm vui"
+   }
+  ],
+  "voice": [
+   "Mùng một Tết hai không hai bảy, xuất hành giờ nào, hướng nào?",
+   "Bảy giờ đến chín giờ sáng là giờ Thìn, hợp đi lễ, đi chúc Tết ông bà.",
+   "Chín giờ đến mười một giờ là giờ Tỵ, cũng là giờ hoàng đạo.",
+   "Hướng Tây Nam là hướng Hỷ Thần của ngày, tượng trưng cho niềm vui.",
+   "Mùng một bạn đi đâu đầu tiên? Bình luận nhé!"
+  ]
+ }
+]

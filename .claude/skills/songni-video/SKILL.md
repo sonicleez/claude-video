@@ -14,3 +14,12 @@ Chạy trong `casting_vi/itera_kit`. Mọi ảnh và video AI đều tạo bằn
 4. **Kiểm tra**: xem bảng khung hình của từng clip (mặt, tay, chữ trên dây chuyền) trước khi ghép.
 5. **Dựng**: `make.py render N...` -> `out/songni/vNN.mp4`; xem lại hình, tiếng và thời lượng.
 Quy tắc: giữ dòng "Quan niệm dân gian, để tham khảo · Giọng đọc và hình bằng AI"; không hứa chắc giàu; không giới thiệu nhân vật AI như chuyên gia có thật; không đăng khi người dùng chưa đồng ý; không commit ảnh nhân vật, giọng, video hay khóa.
+
+## Chữ ký kênh (người dùng yêu cầu 30/12/2026: phát triển theo một hướng duy nhất)
+Mọi video mới đi theo đúng khuôn này, không trộn kiểu khác:
+- **Người và cảnh**: Thầy Bình, áo dài xám than, bàn trà nhà gỗ ngày Tết, tượng dê vàng trên bàn. Thầy là nhân vật AI hư cấu, không xưng bằng cấp hay kinh nghiệm.
+- **Công thức**: câu đầu gọi đúng tên một nhóm người (tuổi, mệnh, vợ chồng) hoặc một lỗi cụ thể → 3 điều → câu hỏi để bình luận → chữ ký.
+- **Chữ ký cuối (3,7 giây, giống hệt nhau)**: Thầy xoa đầu dê, "Xoa đầu dê, lộc theo về! Song Ni Tài Lộc.", chuông Sol–Si–Rê–Sol, xu vàng rơi. Có sẵn trong composition `NguoiDan` khi props có `sig: true`; clip `public/songni/binh/sig/xoa-de.mp4`, tiếng `public/shorts/songni/chuky.wav` (không có trên git).
+- **Mở đầu**: chuông 2 nốt ngay giây 0, không có intro.
+- **Kịch bản**: `assets/songni/plan_binh.py` → `plan_binh.json` (b01–b30). Năm sinh đặt trên thẻ, không đọc hết bằng giọng.
+- **Không làm**: hứa hết nợ, chắc chắn giàu, bảng xếp hạng ngày sinh, bán vật phẩm giải hạn, dọa người xem.
