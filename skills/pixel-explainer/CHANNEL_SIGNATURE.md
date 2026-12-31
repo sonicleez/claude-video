@@ -1,71 +1,97 @@
-# Chuyện nhà Lan & Hùng: bộ nhận diện kênh
+# Chuyện nhà Lan & Hùng: bộ nhận diện kênh (bản 2)
 
-Kênh kể chuyện hoạt hình về hôn nhân và gia đình Việt: ở chung nhà, mẹ chồng nàng dâu, tiền bạc vợ chồng.
-Mỗi tập là một câu chuyện có mâu thuẫn, kết thúc bằng một câu hỏi để người xem chọn phe.
+Kênh kể chuyện hoạt hình về hôn nhân và gia đình Việt: ở chung nhà, mẹ chồng nàng dâu, tiền bạc vợ chồng, những tổn thương âm thầm trong hôn nhân.
+Mỗi tập là **một tình huống cụ thể có cú lật**, kết bằng **một câu bài học** và **một câu hỏi A/B** để người xem chọn phe.
+
+**Định vị:** "Chuyện nhà ai cũng có, kể bằng hoạt hình dễ thương, không ghét một chiều". Các video triệu view cùng thể loại thắng nhờ câu chuyện, không nhờ hình ảnh phức tạp (xem `plan/PHAN_TICH_DRAMA_TRIEU_VIEW.md`). Kênh mình giữ lợi thế là hoạt hình chibi riêng và giọng AI nhất quán.
 
 ## 1. Bộ nhận diện (dùng giống nhau ở mọi tập)
 
 | Yếu tố | Quy định |
 |---|---|
-| Tên series | **CHUYỆN NHÀ LAN & HÙNG**, đánh số **TẬP N** |
+| Tên series | **CHUYỆN NHÀ LAN & HÙNG**. Có thể ghi "PHẦN 1/2" khi chia phần; không bắt buộc số tập |
 | Logo | Mái nhà đỏ có trái tim (`HouseMark` trong `remotion/src/Signature.tsx`) |
-| Huy hiệu | Góc trên giữa, có suốt video: logo + tên series + "TẬP N" (`SeriesBadge`). Phóng to trong 2 giây đầu, sau đó thu nhỏ |
+| **Băng tiêu đề cố định (mới)** | Phía trên màn hình suốt video: dải nhỏ "CHUYỆN NHÀ LAN & HÙNG" + khung mực 2 dòng tiêu đề (dòng 1 trắng, dòng 2 vàng). Phóng to 2 giây đầu. `SeriesBadge title={[dòng1, dòng2]}` (trong SalaryEp đặt `TITLE` của tập) |
+| **Thẻ bài học (mới)** | Màn kết: khung kem có dấu ngoặc kép đỏ, một câu bài học ≤ 20 chữ, trên phần bình chọn A/B. `Outro lesson="…"` (trong SalaryEp đặt `LESSON`) |
 | Màu chủ đạo | Cam đào `#f3c9a8`, đỏ son `#c8464f`, vàng `#e2bb4e`, mực `#2a1f2e`, kem `#fff6e8` |
-| Bối cảnh | Phòng màu cam đào (`peach`): đèn thả trần, cửa sổ đêm, sàn gạch |
+| Bối cảnh | Phòng có chuyển động (`LivelyRoom`: phòng khách, bếp, phòng ngủ), siêu thị, ngân hàng, quán cà phê khi cần |
 | Nhân vật cố định | **Lan** (tóc nâu gợn sóng, vest đỏ rượu), **Hùng** (kính tròn, sơ mi xanh, gile xanh than), **Mẹ chồng** (tóc búi muối tiêu, áo khoác tím), **Bố chồng** (tóc bạc, áo len nâu) |
-| Giọng | Lan: Thảo Võ (`OsqRMPy9qCjnbNUxpLur`, eleven_v3, stability 0.5), kể chính và lời thoại của Lan. Hùng: Minh Sơn. Mẹ chồng: Nắng Xuân, đọc kiểu giận dữ ở câu gắt. Bố chồng: Hùng Phạm, hạ tông 0.96. Tốc độ đọc cả tập: `"tempo": 1.1` trong spec |
-| Âm thanh nhận diện | `remotion/public/fx/signature_sting.wav`: 3 nốt chuông ấm, phát ở màn kết của mọi tập. Tự tổng hợp, không vướng bản quyền (`scripts/signature_sting.py`) |
+| Giọng | Lan: Thảo Võ (`OsqRMPy9qCjnbNUxpLur`, eleven_v3), kể chính và lời thoại của Lan. Hùng: Minh Sơn (eleven_v4). Mẹ chồng: Nắng Xuân. Bố chồng: Hùng Phạm, hạ tông 0.96. Có thẻ cảm xúc (`[angry]`, `[crying]`, `[sighs]`…). Tốc độ cả tập `"tempo": 1.1` |
+| Âm thanh nhận diện | `remotion/public/fx/signature_sting.wav`: 3 nốt chuông ấm ở màn kết (`"sting"` trong spec) |
 | Câu chào cuối | Lan đọc: "Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau." |
-| Màn kết 4 giây | Logo lớn, Lan và Hùng hai bên, hai thẻ **A / B**, dòng "Bình luận A hoặc B 👇", dòng "Theo dõi để xem Tập N+1" (`Outro`) |
+| Màn kết 4 giây | Logo, thẻ bài học, Lan và Hùng hai bên, hai thẻ **A / B**, "Bình luận A hoặc B 👇", "Theo dõi để xem tập sau" (Phần 1: "CÒN TIẾP… Xem tiếp Phần 2") |
 | Phụ đề | Chữ trắng đậm, tô vàng chữ đang đọc, nhãn người nói ("LAN KỂ", "HÙNG", "MẸ", "BỐ") |
 | Chân video | "Câu chuyện minh hoạ · Voice by ITERA · giọng đọc tạo bằng AI" |
 
-## 2. Công thức một tập (2 phút 30 giây đến 3 phút)
+## 2. Hai định dạng cho mỗi tập
 
-1. **Câu mở đầu, giây 0 đến 3:** một câu thoại gây sốc của nhân vật gây áp lực (thường là mẹ chồng), kèm thẻ tiêu đề dạng câu hỏi: "Ở CHUNG VỚI BỐ MẸ / CHỒNG CÓ DÁM ĐỨNG RA?"
-2. **Bối cảnh, khoảng 15 giây:** vì sao tình huống này khó (cưới bao lâu, tiền bạc). Cho nhà chồng có điểm tốt để người xem không ghét một chiều.
-3. **Ba chi tiết leo thang:** liệt kê ba chuyện nhỏ, cụ thể, đời thường; mỗi chuyện có một chữ dán.
-4. **Câu gắt nhất của mẹ chồng:** nền tia đỏ, chữ dán lớn.
-5. **Người chồng im lặng:** đây là điểm người xem bức xúc nhất.
-6. **Đỉnh điểm:** một hình ảnh mạnh (vali, túi du lịch, phòng tối).
-7. **Cách xử lý của Lan hoặc Hùng:** bình tĩnh, cụ thể, có ranh giới rõ.
-8. **Hậu quả thật:** không kết thúc có hậu trọn vẹn (lạnh nhạt hai tuần, không ai nói với ai).
-9. **Hai phía đều có lý:** "Có người sẽ bảo… / Có người sẽ bảo…"
-10. **Câu hỏi A/B**, câu chào cuối, màn kết.
+| Bản | Độ dài | Nơi đăng | Cách làm |
+|---|---|---|---|
+| **Bản ngắn** (chủ lực) | **60–90 giây** | TikTok, Reels, YouTube Shorts | `scripts/cut_short.py <tập.mp4> <props.json> <ra.mp4> <các câu giữ lại>`: giữ câu móc, 3–4 nhịp leo thang, câu gắt, đỉnh điểm, cách xử lý, câu hỏi; luôn giữ màn kết |
+| Bản đầy đủ | 2–3 phút | YouTube, Facebook | Render đầy đủ từ spec |
 
-## 3. Nhóm chủ đề (xoay vòng để kênh không nhàm)
+Lý do: trong 13 video triệu view đã phân tích, video ngắn chỉ dài 16–105 giây. Video dài chỉ thắng khi là tập tiếp của chuỗi đã có người theo dõi.
 
-| Nhóm | Ví dụ |
-|---|---|
-| Tiền bạc | tiền mừng cưới, sổ hồng, lương ai giữ, trả nợ nhà chồng |
-| Ở chung | luật lệ ngầm, giờ giấc, việc nhà, quyền mua sắm |
-| Người chồng | im lặng, đứng giữa, dám đứng ra |
-| Con cái | dạy con, ông bà chiều cháu, sinh con trai |
-| Nhà ngoại | bố mẹ vợ, gửi tiền về nhà ngoại, Tết nhà ai |
+## 3. Công thức một tập (bản đầy đủ khoảng 2 phút)
 
-## 4. Tiêu đề, mô tả, hashtag
+1. **Giây 0–3, câu móc = chi tiết cụ thể + cú lật.** Một câu thoại gắt ("Vàng cưới đâu?") hoặc một câu kể có đồ vật ("Đi siêu thị, tôi quẹt thẻ của chồng… thẻ đã bị khóa"). Không mở bằng ý chung chung.
+2. **Bối cảnh khoảng 10 giây:** vì sao khó; cho nhà chồng có điểm tốt để không ghét một chiều.
+3. **Ba chi tiết leo thang**, nhỏ và đời thường, mỗi chi tiết một chữ dán.
+4. **Câu gắt nhất** (nền tia đỏ, chữ dán lớn).
+5. **Người im lặng** (chồng, bố chồng): điểm người xem bức xúc nhất.
+6. **Đỉnh điểm:** một hình ảnh mạnh (ví ném xuống bàn, nhẫn nấu chảy, vali).
+7. **Cách xử lý:** bình tĩnh, cụ thể, có ranh giới.
+8. **Hậu quả thật + một khoảnh khắc ấm** (mẹ chồng ngồi một mình nhìn tấm thẻ).
+9. **Câu bài học** (thẻ ở màn kết, có thể kèm câu đọc).
+10. **Câu hỏi A/B**, câu chào cuối, chuông.
 
-- **Tiêu đề:** `Tập N · <câu hỏi gây tranh cãi>`, ví dụ: `Tập 3 · Ở chung bố mẹ, chồng có dám đứng ra?`
-- **Dòng đầu mô tả:** câu hỏi A/B, ví dụ: `A: Đứng ra / B: Im lặng. Bạn chọn gì?`
-- **Hashtag:** `#chuyennhalanhung #mechongnangdau #giadinh #honnhan #lamdau #tap3`
-- **Ghim bình luận đầu:** "A hay B? Mình đọc hết bình luận để làm tập sau 👇"
+## 4. Đề tài (theo video triệu view)
 
-## 5. Lịch đăng gợi ý
-- 1 tập mỗi ngày hoặc cách ngày, khung **19:00–22:00**.
-- Tập nào có nhiều bình luận nhất thì làm **phần 2** (chuyện của chính cặp đó, 1 tuần sau).
+| Nhóm | Tỷ lệ | Ví dụ |
+|---|---|---|
+| Tiền bạc nhà chồng | 30% | thẻ lương mẹ giữ, vàng cưới, cho em chồng vay, lương con dâu |
+| **Vợ chồng âm thầm** (mới, mạnh nhất) | 25% | chồng đeo tai nghe trong bữa cơm, vợ thôi gọi điện, chồng mang đồ ăn thừa về, chồng chi tiền cho người ngoài |
+| Ở chung, việc nhà | 15% | luật ngầm, giờ giấc, phòng không khóa |
+| Đảo vai | 15% | Lan sai (giấu vàng, gửi tiền về ngoại), vợ thiên vị nhà ngoại |
+| Con cái, ông bà | 10% | dạy con, đẻ con trai, ông bà chiều cháu |
+| Ấm áp, cú lật dễ thương | 5–10% | mẹ chồng mắng vì con dâu mua quá nhiều đồ cho mẹ |
 
-## 6. Danh sách tập
+Nỗi đau âm thầm (im lặng, hy sinh không được ghi nhận) được chia sẻ nhiều hơn tiếng quát. Mẹ chồng gay gắt vẫn dùng, nhưng không tập nào chỉ có quát.
 
-| Tập | Tên | File |
+## 5. Tiêu đề, mô tả, hashtag
+
+- **Tiêu đề = đồ vật / con số + cú lật**, không nêu chủ đề chung:
+  - "Thẻ lương của chồng nằm trong ví mẹ 6 năm 😳"
+  - "Bán vàng cưới không hỏi ai, tôi sai hay mẹ chồng làm quá?"
+  - "Chồng đeo tai nghe trong bữa cơm suốt một tháng…"
+- **Băng tiêu đề trên video** = cùng ý với tiêu đề, 2 dòng, dòng 2 là cú lật.
+- **Dòng đầu mô tả:** câu hỏi A/B. **Dòng 2:** câu bài học.
+- **Hashtag:** `#chuyennhalanhung #mechongnangdau #honnhan #giadinh #lamdau` + 1 hashtag đề tài (`#tienbac`, `#vochong`).
+- **Ghim bình luận:** "A hay B? Mình đọc hết bình luận để làm tập sau 👇"
+
+## 6. Lịch đăng
+
+- **2 bản ngắn mỗi ngày: 19:00 và 21:30.** Tập 19:00 có thể là Phần 1, dừng ở đoạn căng nhất.
+- Bản đầy đủ đăng YouTube/Facebook cùng ngày hoặc gộp cuối tuần.
+- Tập nhiều bình luận nhất trong tuần → làm Phần 2 hoặc kể lại từ phía nhân vật còn lại.
+- Sau 7 ngày, xem tỷ lệ xem hết của bản ngắn; nếu dưới 30%, rút bản ngắn còn 45–60 giây.
+
+## 7. Danh sách tập
+
+| Tập | Tên | File (trong `ITERA_video_long_tieng/`) |
 |---|---|---|
 | 1 | Nhà đứng tên tôi, tôi là người ở nhờ? | `Me_chong_nha_dung_ten_toi_Lan_Hung.mp4` |
 | 2 | Tiền mừng cưới, mẹ giữ hộ? | `Tien_mung_cuoi_me_giu_ho_Lan_Hung_v2.mp4` |
 | 3 | Ở chung bố mẹ, chồng có dám đứng ra? | `O_chung_bo_me_Tap3_Lan_Hung.mp4` |
+| – | Lương con dâu, mẹ giữ hộ? (Phần 1, 2) | `Luong_con_dau_Phan{1,2}_nhanh.mp4` |
+| – | Thẻ lương của chồng nằm trong ví mẹ 6 năm | `The_ATM_cua_chong_trong_vi_me_v2.mp4`, bản ngắn `..._ngan.mp4` |
+| – | Bán vàng cưới không hỏi ai | `Vang_cuoi_di_dau_v2.mp4`, bản ngắn `..._ngan.mp4` |
 
-Tập 1 và 2 làm trước khi có bộ nhận diện. Muốn đồng bộ thì thêm `SeriesBadge` và `Outro` vào `MotherInLaw.tsx` và `WeddingMoney.tsx`, thêm `"sting"` vào file cấu hình, rồi render lại (không tốn credit giọng).
+Các tập làm trước bản 2 chưa có băng tiêu đề và thẻ bài học. Muốn đồng bộ: thêm `title` cho `SeriesBadge` và `lesson` cho `Outro`, render lại (không tốn credit giọng).
 
-## 7. Làm tập mới
+## 8. Làm tập mới
 
-1. Sao chép `examples/o-chung-bo-me.json`, đổi `id`, `work` và `lines`; đặt `series.ep` thành số tập mới.
-2. Sao chép `remotion/src/SharedHome.tsx`, sửa `SERIES` (ep, a, b), `SEQ` (cảnh) và `FACE` (nét mặt); đăng ký trong `Root.tsx`.
+1. Sao chép `examples/the-atm-trong-vi-me.json`, đổi `id`, `work`, `lines`.
+2. Trong `remotion/src/SalaryEp.tsx` thêm một đối tượng `Ep` (SPEAKER, CAPS, SEQ, FACE, ASK, **TITLE**, **LESSON**) rồi `export const X = make(ep, 0, 'A', 'B')`; đăng ký trong `Root.tsx`.
 3. `python3 scripts/make_explainer.py examples/<tap>.json`
+4. Cắt bản ngắn: `python3 scripts/cut_short.py <work>/<id>.mp4 <work>/props.json <ra>_ngan.mp4 0,2,3,...`
