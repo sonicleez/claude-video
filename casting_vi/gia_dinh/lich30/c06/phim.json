@@ -1,0 +1,74 @@
+{
+ "title": [
+  "DẠY CON GÁI 4 ĐIỀU",
+  "TRƯỚC KHI CON LỚN"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 5.3,
+   "subs": [
+    [
+     0,
+     4.7,
+     "Một: Không thích thì\ncon được nói không."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.43,
+   "end": 4.5,
+   "subs": [
+    [
+     0.73,
+     3.9,
+     "Hai: Muộn mấy,\ngọi là bố tới đón."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.55,
+   "end": 4.35,
+   "subs": [
+    [
+     0.85,
+     3.72,
+     "Ba: Ăn no đã, đẹp tính sau."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 1.51,
+   "end": 6.02,
+   "subs": [
+    [
+     1.81,
+     5.72,
+     "Bốn: Con không cần\ngiỏi mới được thương."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 5.16,
+   "subs": [
+    [
+     0,
+     2.19,
+     "Con nhớ rồi."
+    ],
+    [
+     2.19,
+     4.56,
+     "Bố mẹ cũng thế nhé!"
+    ]
+   ]
+  }
+ ]
+}

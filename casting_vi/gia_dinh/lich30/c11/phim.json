@@ -1,0 +1,74 @@
+{
+ "title": [
+  "ĐỘI CON THUA RỒI",
+  "BỐ KHÔNG NÓI \"CỐ LÊN\""
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 3.98,
+   "subs": [
+    [
+     0,
+     3.38,
+     "Tại con mà đội thua, bố ạ."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.91,
+   "end": 3.96,
+   "subs": [
+    [
+     1.21,
+     3.96,
+     "Ừ. Thua thì buồn thật."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.05,
+   "end": 5.52,
+   "subs": [
+    [
+     1.35,
+     4.92,
+     "Bố không bảo con cố lên à?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.23,
+   "end": 4.88,
+   "subs": [
+    [
+     0.53,
+     2.39,
+     "Con cố rồi mà."
+    ],
+    [
+     2.39,
+     4.28,
+     "Bố đứng xem từ đầu trận."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 3.08,
+   "end": 6.02,
+   "subs": [
+    [
+     3.08,
+     6.02,
+     "Ngày mai bố ra\nsân cùng con nhé?"
+    ]
+   ]
+  }
+ ]
+}

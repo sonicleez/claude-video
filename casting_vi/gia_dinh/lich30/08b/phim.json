@@ -1,0 +1,74 @@
+{
+ "title": [
+  "CON TRAI VỤNG LẮM",
+  "NHƯNG THƯƠNG MẸ THẾ NÀY"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 1.29,
+   "end": 5.9,
+   "subs": [
+    [
+     1.59,
+     5.3,
+     "Trời ơi, con làm gì\ncái bếp thế này?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 2.09,
+   "end": 9.52,
+   "subs": [
+    [
+     2.39,
+     5.23,
+     "Con nấu mì cho mẹ."
+    ],
+    [
+     5.23,
+     8.92,
+     "Mà nó cháy mất rồi."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.61,
+   "end": 5.41,
+   "subs": [
+    [
+     1.91,
+     4.62,
+     "Sao tự dưng con lại nấu cho mẹ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 5.26,
+   "subs": [
+    [
+     0,
+     4.66,
+     "Tại hôm qua mẹ ăn\nmỗi cơm nguội."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 1.61,
+   "end": 5.86,
+   "subs": [
+    [
+     1.91,
+     5.26,
+     "Mì ngon lắm. Mẹ ăn hết luôn."
+    ]
+   ]
+  }
+ ]
+}

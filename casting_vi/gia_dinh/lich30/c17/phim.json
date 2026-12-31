@@ -1,0 +1,74 @@
+{
+ "title": [
+  "HỌP PHỤ HUYNH",
+  "BỐ NGỒI BÀN CUỐI"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.79,
+   "end": 5.46,
+   "subs": [
+    [
+     1.09,
+     4.86,
+     "Cả lớp được khen,\nchưa thấy tên con mình."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 1.65,
+   "end": 6.0,
+   "subs": [
+    [
+     1.95,
+     5.4,
+     "Cô bảo con hay ở lại\nxếp ghế giúp bạn."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.31,
+   "end": 5.2,
+   "subs": [
+    [
+     0.61,
+     4.6,
+     "Bố ơi, cô có nói\ngì con không ạ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.63,
+   "end": 6.02,
+   "subs": [
+    [
+     0.93,
+     2.25,
+     "Có."
+    ],
+    [
+     2.25,
+     5.8,
+     "Cô nói bố có đứa con tử tế."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0.09,
+   "end": 3.89,
+   "subs": [
+    [
+     0.39,
+     3.02,
+     "Tử tế thì được mấy điểm hả bố?"
+    ]
+   ]
+  }
+ ]
+}

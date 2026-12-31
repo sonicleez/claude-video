@@ -1,0 +1,79 @@
+{
+ "title": [
+  "CON BỊ BẠN TRÊU",
+  "MẸ HỎI 3 CÂU"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 5.1,
+   "subs": [
+    [
+     0,
+     4.5,
+     "Mẹ ơi, bạn gọi con là đồ lùn."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.71,
+   "end": 4.51,
+   "subs": [
+    [
+     1.01,
+     2.92,
+     "Lúc đấy con thấy thế nào?"
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.77,
+   "end": 5.94,
+   "subs": [
+    [
+     1.07,
+     2.09,
+     "Con tức."
+    ],
+    [
+     2.09,
+     5.34,
+     "Mà con không dám nói gì."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.27,
+   "end": 4.58,
+   "subs": [
+    [
+     0.57,
+     3.98,
+     "Con muốn mẹ giúp,\nhay mẹ nghe thôi?"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0.63,
+   "end": 5.74,
+   "subs": [
+    [
+     0.93,
+     2.83,
+     "Mẹ đứng cạnh con."
+    ],
+    [
+     2.83,
+     5.14,
+     "Con tự nói với bạn."
+    ]
+   ]
+  }
+ ]
+}

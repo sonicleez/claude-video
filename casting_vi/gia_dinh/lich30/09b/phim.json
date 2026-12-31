@@ -1,0 +1,74 @@
+{
+ "title": [
+  "SINH NHẬT MẸ",
+  "KHÔNG AI NHỚ?"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 1.23,
+   "end": 5.74,
+   "subs": [
+    [
+     1.53,
+     5.14,
+     "Hôm nay ngày gì,\nchắc chẳng ai nhớ đâu."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.11,
+   "end": 4.36,
+   "subs": [
+    [
+     0.41,
+     3.76,
+     "Em ơi, tối nay anh về muộn nhé."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 4.24,
+   "subs": [
+    [
+     0,
+     3.64,
+     "Mẹ ơi, mẹ xuống nhà\nđổ rác giúp con với."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 5.3,
+   "subs": [
+    [
+     0,
+     2.31,
+     "Chúc mừng sinh nhật mẹ!"
+    ],
+    [
+     2.31,
+     4.7,
+     "Con nhớ từ hôm qua!"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0.51,
+   "end": 5.32,
+   "subs": [
+    [
+     0.81,
+     4.72,
+     "Mẹ tưởng làm mẹ rồi\nthì hết sinh nhật."
+    ]
+   ]
+  }
+ ]
+}

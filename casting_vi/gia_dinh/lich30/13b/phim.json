@@ -1,0 +1,69 @@
+{
+ "title": [
+  "BỐ VỀ MUỘN",
+  "NHÀ VẪN SÁNG ĐÈN"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.49,
+   "end": 5.4,
+   "subs": [
+    [
+     0.79,
+     4.8,
+     "Mười một giờ rồi,\nchắc cả nhà ngủ hết."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.91,
+   "end": 4.71,
+   "subs": [
+    [
+     1.21,
+     3.96,
+     "Em có chờ đâu, em xem nốt phim."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 2.15,
+   "end": 5.95,
+   "subs": [
+    [
+     2.45,
+     4.36,
+     "Tivi tắt mà em."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 1.63,
+   "end": 6.02,
+   "subs": [
+    [
+     1.93,
+     5.44,
+     "Canh em hâm ba lần rồi, ăn đi."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 2.93,
+   "end": 6.02,
+   "subs": [
+    [
+     3.23,
+     6.02,
+     "Đi làm mệt mấy,\nthấy đèn sáng là hết."
+    ]
+   ]
+  }
+ ]
+}

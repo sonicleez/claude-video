@@ -1,0 +1,79 @@
+{
+ "title": [
+  "TẤM ẢNH CŨ",
+  "MẸ TỪNG NHƯ THẾ NÀY"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.45,
+   "end": 4.94,
+   "subs": [
+    [
+     0.75,
+     4.34,
+     "Cô này xinh thế, là ai hả mẹ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.29,
+   "end": 4.52,
+   "subs": [
+    [
+     0.59,
+     3.92,
+     "Là mẹ đấy, hồi mẹ hai mươi."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 4.96,
+   "subs": [
+    [
+     0,
+     4.36,
+     "Mẹ hồi đấy thích làm gì ạ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.27,
+   "end": 6.02,
+   "subs": [
+    [
+     0.57,
+     2.35,
+     "Mẹ thích hát."
+    ],
+    [
+     2.35,
+     5.52,
+     "Lâu rồi mẹ không hát nữa."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 4.86,
+   "subs": [
+    [
+     0,
+     2.13,
+     "Bố ơi, nhanh lên!"
+    ],
+    [
+     2.13,
+     4.26,
+     "Mẹ sắp hát này!"
+    ]
+   ]
+  }
+ ]
+}

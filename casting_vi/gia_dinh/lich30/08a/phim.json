@@ -1,0 +1,94 @@
+{
+ "title": [
+  "KHI CON KHÓC",
+  "THAY 4 CÂU NÀY"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     2.91,
+     "Đừng nói \"Nín ngay\"."
+    ],
+    [
+     2.91,
+     5.52,
+     "Nói: \"Mẹ ở đây rồi\"."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 5.92,
+   "subs": [
+    [
+     0,
+     2.35,
+     "Đừng nói \"Con trai\nai lại khóc\"."
+    ],
+    [
+     2.35,
+     5.32,
+     "Nói: \"Bố cũng từng khóc\"."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     2.55,
+     "Đừng nói \"Có thế mà cũng khóc\"."
+    ],
+    [
+     2.55,
+     5.68,
+     "Nói: \"Kể bà nghe nào\"."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.25,
+   "end": 6.02,
+   "subs": [
+    [
+     0.55,
+     3.05,
+     "Đừng nói \"Khóc là hư\"."
+    ],
+    [
+     3.05,
+     6.02,
+     "Nói: \"Khóc xong\nmình tính tiếp\"."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 6.0,
+   "subs": [
+    [
+     0,
+     2.57,
+     "Con khóc xong rồi."
+    ],
+    [
+     2.57,
+     5.4,
+     "Mẹ ôm thêm tí nữa nhé."
+    ]
+   ]
+  }
+ ]
+}

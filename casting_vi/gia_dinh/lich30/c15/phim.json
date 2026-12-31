@@ -1,0 +1,74 @@
+{
+ "title": [
+  "BÀ LÊN PHỐ CHƠI",
+  "LUẬT CỦA MẸ HẾT HIỆU LỰC"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 4.48,
+   "subs": [
+    [
+     0,
+     3.88,
+     "Trước bữa cơm không\năn kẹo nhé con."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 4.26,
+   "subs": [
+    [
+     0,
+     3.66,
+     "Há miệng ra bà xem răng nào."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.19,
+   "end": 4.99,
+   "subs": [
+    [
+     1.49,
+     3.32,
+     "Con đang ăn gì đấy?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 5.26,
+   "subs": [
+    [
+     0,
+     4.66,
+     "Bà ơi, mẹ hỏi răng\nnào ngọt nhất ạ!"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 5.6,
+   "subs": [
+    [
+     0,
+     2.89,
+     "Ngày xưa mẹ cũng cấm bố nó."
+    ],
+    [
+     2.89,
+     5.0,
+     "Mà bà nội nó cũng thế."
+    ]
+   ]
+  }
+ ]
+}

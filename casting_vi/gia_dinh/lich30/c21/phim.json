@@ -1,0 +1,74 @@
+{
+ "title": [
+  "MƯA TO QUÁ",
+  "NHÀ CÓ MỘT CÁI ÁO MƯA"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 2.53,
+   "end": 6.02,
+   "subs": [
+    [
+     2.83,
+     5.72,
+     "Con chui vào đây, kín chưa?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.95,
+   "end": 5.54,
+   "subs": [
+    [
+     1.25,
+     4.94,
+     "Con khô rồi. Thế còn bố?"
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 7.21,
+   "end": 10.03,
+   "subs": [
+    [
+     7.51,
+     10.03,
+     "Bố có mũ rồi, mưa nào vào được."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 3.96,
+   "end": 6.02,
+   "subs": [
+    [
+     3.96,
+     6.48,
+     "Ướt thế này mà bảo\nmưa không vào à?"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 5.06,
+   "subs": [
+    [
+     0,
+     2.31,
+     "Mai con cho bố mặc."
+    ],
+    [
+     2.31,
+     4.46,
+     "Con chui sau lưng bố."
+    ]
+   ]
+  }
+ ]
+}

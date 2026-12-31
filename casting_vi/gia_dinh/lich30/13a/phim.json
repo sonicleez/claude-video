@@ -1,0 +1,74 @@
+{
+ "title": [
+  "BỮA CƠM CÓ 4 CÁI ĐIỆN THOẠI",
+  "MẸ ĐỔI LUẬT"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.35,
+   "end": 5.5,
+   "subs": [
+    [
+     0.65,
+     4.9,
+     "Cả nhà ăn cơm,\nhay điện thoại ăn cơm?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 4.9,
+   "subs": [
+    [
+     0,
+     4.3,
+     "Ai cầm máy trước,\nngười đó rửa bát."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 2.59,
+   "end": 6.02,
+   "subs": [
+    [
+     2.89,
+     4.86,
+     "Bố bỏ đầu tiên nhé!"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 4.62,
+   "subs": [
+    [
+     0,
+     4.02,
+     "Hôm nay ở lớp con có\nchuyện này buồn cười lắm!"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 3.8,
+   "subs": [
+    [
+     0,
+     1.23,
+     "Chuông của ai đấy?"
+    ],
+    [
+     1.23,
+     3.12,
+     "Thôi, bát này anh rửa."
+    ]
+   ]
+  }
+ ]
+}

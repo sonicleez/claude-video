@@ -1,0 +1,69 @@
+{
+ "title": [
+  "2 GIỜ SÁNG",
+  "AI ĐẮP CHĂN CHO CON?"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.71,
+   "end": 4.51,
+   "subs": [
+    [
+     1.01,
+     3.74,
+     "Lại đạp chăn rồi, lạnh thế này."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.15,
+   "end": 3.95,
+   "subs": [
+    [
+     0.45,
+     3.2,
+     "Em ngủ đi, để anh xem con cho."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.85,
+   "end": 4.65,
+   "subs": [
+    [
+     1.15,
+     3.52,
+     "Đắp thêm cái này cho ấm."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.25,
+   "end": 5.04,
+   "subs": [
+    [
+     0.55,
+     4.44,
+     "Sao đêm qua con mơ bị\ncái bánh chưng đè ạ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 2.05,
+   "end": 5.85,
+   "subs": [
+    [
+     2.35,
+     5.16,
+     "Thì ra ai cũng dậy."
+    ]
+   ]
+  }
+ ]
+}

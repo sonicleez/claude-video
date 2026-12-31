@@ -1,0 +1,74 @@
+{
+ "title": [
+  "DẠY CON TRAI 4 ĐIỀU",
+  "KHÔNG CÓ TRONG SÁCH"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 5.96,
+   "subs": [
+    [
+     0,
+     5.36,
+     "Một: Mạnh là để che chở,\nkhông phải để bắt nạt."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 1.77,
+   "end": 6.02,
+   "subs": [
+    [
+     2.07,
+     5.54,
+     "Hai: Bếp không\nphải của riêng mẹ."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.27,
+   "end": 5.07,
+   "subs": [
+    [
+     1.57,
+     3.8,
+     "Ba: Con trai cũng được khóc."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     5.82,
+     "Bốn: Hứa với ai thì\ngiữ lời với người ta."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0.47,
+   "end": 6.02,
+   "subs": [
+    [
+     0.77,
+     3.73,
+     "Anh hứa cho em chơi trước."
+    ],
+    [
+     3.73,
+     5.46,
+     "Anh giữ lời."
+    ]
+   ]
+  }
+ ]
+}

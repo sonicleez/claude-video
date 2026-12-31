@@ -1,0 +1,79 @@
+{
+ "title": [
+  "CON ĂN VẠ GIỮA SIÊU THỊ",
+  "MẸ LÀM 3 BƯỚC"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 5.88,
+   "subs": [
+    [
+     0,
+     2.01,
+     "Con muốn cái đó!"
+    ],
+    [
+     2.01,
+     5.28,
+     "Mua cho con đi!"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.79,
+   "end": 4.59,
+   "subs": [
+    [
+     1.09,
+     3.36,
+     "Mẹ thấy con thích nó lắm."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.21,
+   "end": 4.74,
+   "subs": [
+    [
+     0.51,
+     4.14,
+     "Hôm nay mình chỉ mua đồ\năn thôi, mẹ đã nói rồi."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.45,
+   "end": 4.74,
+   "subs": [
+    [
+     0.75,
+     4.14,
+     "Con muốn ngồi thêm một phút,\nhay đẩy xe giúp mẹ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     2.15,
+     "Con đẩy xe."
+    ],
+    [
+     2.15,
+     5.5,
+     "Nhưng con vẫn hơi buồn nhé."
+    ]
+   ]
+  }
+ ]
+}

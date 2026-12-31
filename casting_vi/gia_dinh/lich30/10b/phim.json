@@ -1,0 +1,69 @@
+{
+ "title": [
+  "TIN NHẮN CỦA BÀ",
+  "THIẾU HẾT DẤU"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.59,
+   "end": 5.08,
+   "subs": [
+    [
+     0.89,
+     4.48,
+     "Bà nhắn gì mà anh\nđọc mãi không ra."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     6.02,
+     "Để con đọc: \"Bà...\nnhớ... cháu\"."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 5.08,
+   "subs": [
+    [
+     0,
+     4.48,
+     "Học cả tuần mới nhắn\nđược từng ấy chữ."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 5.64,
+   "subs": [
+    [
+     0,
+     5.04,
+     "Bà ơi, cháu cũng nhớ bà,\ncó dấu luôn!"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 1.63,
+   "end": 6.02,
+   "subs": [
+    [
+     1.93,
+     5.9,
+     "Bà học cả tuần, còn mình\nlười trả lời một phút."
+    ]
+   ]
+  }
+ ]
+}

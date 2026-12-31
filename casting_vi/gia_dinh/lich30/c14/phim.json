@@ -1,0 +1,79 @@
+{
+ "title": [
+  "\"ĐỂ ANH GIÚP EM\"",
+  "SAI TỪ CHỮ ĐẦU TIÊN"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 5.52,
+   "subs": [
+    [
+     0,
+     4.92,
+     "Em ơi, để anh giúp em rửa bát."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 5.33,
+   "end": 9.13,
+   "subs": [
+    [
+     5.63,
+     8.08,
+     "Anh ăn cơm là anh giúp em ăn à?"
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.07,
+   "end": 4.87,
+   "subs": [
+    [
+     1.37,
+     3.86,
+     "Ờ nhỉ. Bát của anh mà."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.39,
+   "end": 5.36,
+   "subs": [
+    [
+     0.69,
+     2.77,
+     "Bố ơi, con cũng ăn."
+    ],
+    [
+     2.77,
+     4.76,
+     "Con tráng cho."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 5.68,
+   "subs": [
+    [
+     0,
+     3.13,
+     "Không phải giúp mẹ."
+    ],
+    [
+     3.13,
+     5.08,
+     "Nhà mình cùng làm."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "title": [
+  "MẸ ĐI CHỢ TẾT",
+  "ĐỈNH CAO MẶC CẢ"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 1.59,
+   "end": 5.39,
+   "subs": [
+    [
+     1.89,
+     3.94,
+     "Con nhìn mẹ học này."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 4.14,
+   "subs": [
+    [
+     0,
+     3.54,
+     "Đẹp đấy, mà hơi ít nụ nhỉ."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.27,
+   "end": 4.64,
+   "subs": [
+    [
+     0.57,
+     4.04,
+     "Mẹ ơi, sao mình lại bỏ đi ạ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 1.09,
+   "end": 3.38,
+   "subs": [
+    [
+     1.39,
+     3.38,
+     "Đếm đến ba là người ta gọi lại."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 1.13,
+   "end": 6.02,
+   "subs": [
+    [
+     1.43,
+     5.86,
+     "Bố ơi, mẹ giảm được hai chục,\nxong mua thêm ba trăm!"
+    ]
+   ]
+  }
+ ]
+}

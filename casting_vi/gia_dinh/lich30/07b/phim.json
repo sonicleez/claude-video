@@ -1,0 +1,74 @@
+{
+ "title": [
+  "ĐÔI GIÀY CỦA BỐ",
+  "ĐI TỪ NĂM NÀO?"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 1.97,
+   "end": 6.02,
+   "subs": [
+    [
+     2.27,
+     5.78,
+     "Bố ơi, giày bố há mồm rồi kìa."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.61,
+   "end": 4.92,
+   "subs": [
+    [
+     0.91,
+     4.32,
+     "Bố dán lại là đi\nđược cả năm nữa."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.63,
+   "end": 4.88,
+   "subs": [
+    [
+     0.93,
+     4.28,
+     "Thế sao tháng nào bố\ncũng mua giày cho con?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 1.13,
+   "end": 6.02,
+   "subs": [
+    [
+     1.43,
+     5.56,
+     "Vì chân con lớn,\ncòn chân bố thì đứng yên rồi."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 4.1,
+   "subs": [
+    [
+     0,
+     1.23,
+     "Bố đi thử đi."
+    ],
+    [
+     1.23,
+     3.5,
+     "Tiền heo của con đấy!"
+    ]
+   ]
+  }
+ ]
+}

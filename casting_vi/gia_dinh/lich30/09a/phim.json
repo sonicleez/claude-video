@@ -1,0 +1,84 @@
+{
+ "title": [
+  "CON HỎI BỐ",
+  "\"NHÀ MÌNH GIÀU KHÔNG?\""
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 5.84,
+   "subs": [
+    [
+     0,
+     5.24,
+     "Bố ơi, nhà mình\ncó giàu không ạ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 5.38,
+   "subs": [
+    [
+     0,
+     1.95,
+     "Giàu chứ."
+    ],
+    [
+     1.95,
+     4.78,
+     "Bố có hẳn hai cục vàng."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 4.42,
+   "subs": [
+    [
+     0,
+     2.43,
+     "Anh ơi! Nhà mình có vàng!"
+    ],
+    [
+     2.43,
+     3.82,
+     "Đi tìm mau!"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 5.18,
+   "subs": [
+    [
+     0,
+     4.58,
+     "Tìm cả nhà rồi,\nchỉ thấy tất bẩn của bố."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 5.12,
+   "subs": [
+    [
+     0,
+     2.31,
+     "Vàng đây này."
+    ],
+    [
+     2.31,
+     4.52,
+     "Mà vàng này ăn khoẻ lắm."
+    ]
+   ]
+  }
+ ]
+}

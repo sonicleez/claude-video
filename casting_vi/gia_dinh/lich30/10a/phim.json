@@ -1,0 +1,84 @@
+{
+ "title": [
+  "AI DẠY CON HỌC",
+  "NGƯỜI ĐÓ TĂNG XÔNG"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 1.47,
+   "end": 5.64,
+   "subs": [
+    [
+     1.77,
+     3.07,
+     "Hôm nay bố dạy."
+    ],
+    [
+     3.07,
+     5.04,
+     "Bố bình tĩnh lắm."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 5.72,
+   "subs": [
+    [
+     0,
+     5.12,
+     "Tám cộng năm bằng...\nmười hai ạ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 2.15,
+   "end": 6.02,
+   "subs": [
+    [
+     2.45,
+     3.63,
+     "Bố vẫn bình tĩnh."
+    ],
+    [
+     3.63,
+     6.02,
+     "Con đếm lại xem nào."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.71,
+   "end": 4.51,
+   "subs": [
+    [
+     1.01,
+     3.84,
+     "Em ơi, vào thay ca cho anh!"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 1.77,
+   "end": 6.02,
+   "subs": [
+    [
+     2.07,
+     3.65,
+     "Mười ba!"
+    ],
+    [
+     3.65,
+     5.68,
+     "Con đùa bố tí thôi mà."
+    ]
+   ]
+  }
+ ]
+}

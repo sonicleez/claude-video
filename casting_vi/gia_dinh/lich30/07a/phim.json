@@ -1,0 +1,74 @@
+{
+ "title": [
+  "CON NÓI DỐI",
+  "MẸ KHÔNG QUÁT"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.75,
+   "end": 4.55,
+   "subs": [
+    [
+     1.05,
+     3.76,
+     "Ai làm vỡ lọ hoa\ncủa mẹ thế này?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.65,
+   "end": 4.6,
+   "subs": [
+    [
+     0.95,
+     4.0,
+     "Dạ, con mèo ạ."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.25,
+   "end": 2.64,
+   "subs": [
+    [
+     0.55,
+     2.64,
+     "Nhà mình đâu có nuôi mèo."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 4.28,
+   "subs": [
+    [
+     0,
+     3.68,
+     "Con sợ mẹ mắng nên con nói thế."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 4.66,
+   "subs": [
+    [
+     0,
+     2.01,
+     "Lọ vỡ mẹ mua được."
+    ],
+    [
+     2.01,
+     4.06,
+     "Con cứ nói thật với mẹ."
+    ]
+   ]
+  }
+ ]
+}

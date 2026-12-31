@@ -1,0 +1,69 @@
+{
+ "title": [
+  "TAY BÀ XẤU LẮM",
+  "CHÁU ĐỪNG NHÌN"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 4.98,
+   "subs": [
+    [
+     0,
+     4.38,
+     "Bà ơi, sao tay bà\nnhăn nheo thế?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     5.92,
+     "Tay bà già rồi,\nxấu lắm, đừng nhìn."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.13,
+   "end": 6.02,
+   "subs": [
+    [
+     1.43,
+     6.02,
+     "Tay này bế bố,\nrồi bế cả hai đứa đấy con."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 5.26,
+   "subs": [
+    [
+     0,
+     4.66,
+     "Thế đây là tay đẹp\nnhất nhà mình rồi."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 5.08,
+   "subs": [
+    [
+     0,
+     4.48,
+     "Bố con nhà này,\nchỉ giỏi làm bà khóc."
+    ]
+   ]
+  }
+ ]
+}

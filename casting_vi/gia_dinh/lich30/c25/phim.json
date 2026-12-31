@@ -1,0 +1,74 @@
+{
+ "title": [
+  "LÁ THƯ DƯỚI GỐI",
+  "CON VIẾT CHO BỐ"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 2.59,
+   "end": 6.02,
+   "subs": [
+    [
+     2.89,
+     5.58,
+     "Sao dưới gối lại có\ntờ giấy thế này?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 1.61,
+   "end": 6.02,
+   "subs": [
+    [
+     1.91,
+     6.02,
+     "\"Bố ơi, con xin lỗi vì\nhôm qua con cãi bố.\""
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 5.6,
+   "subs": [
+    [
+     0,
+     5.0,
+     "\"Con thương bố,\nnhưng con ngại nói.\""
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 2.13,
+   "end": 6.02,
+   "subs": [
+    [
+     2.43,
+     5.98,
+     "Hai bố con giống nhau y đúc."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 5.24,
+   "subs": [
+    [
+     0,
+     1.55,
+     "Bố nhận được thư rồi."
+    ],
+    [
+     1.55,
+     4.64,
+     "Bố cũng ngại nói, bố ôm nhé."
+    ]
+   ]
+  }
+ ]
+}

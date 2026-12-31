@@ -1,0 +1,74 @@
+{
+ "title": [
+  "3 CUỘC GỌI NHỠ",
+  "CỦA BÀ NỘI"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 1.71,
+   "end": 6.02,
+   "subs": [
+    [
+     2.01,
+     5.66,
+     "Bà gọi ba cuộc,\nchắc có chuyện gì rồi."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 4.62,
+   "subs": [
+    [
+     0,
+     2.05,
+     "À, không có gì."
+    ],
+    [
+     2.05,
+     4.02,
+     "Mẹ bấm nhầm thôi."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.37,
+   "end": 5.2,
+   "subs": [
+    [
+     0.67,
+     4.6,
+     "Bấm nhầm một lần,\nchứ ai nhầm ba lần hả anh?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 1.65,
+   "end": 6.02,
+   "subs": [
+    [
+     1.95,
+     5.68,
+     "Mẹ ơi, con cũng vừa\nbấm nhầm đường về đây."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0.09,
+   "end": 3.89,
+   "subs": [
+    [
+     0.39,
+     2.66,
+     "Cơm mẹ vẫn để phần đấy."
+    ]
+   ]
+  }
+ ]
+}

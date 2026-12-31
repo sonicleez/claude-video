@@ -1,0 +1,84 @@
+{
+ "title": [
+  "BỐ ƠI, ĐỪNG BUÔNG TAY",
+  "BỐ BUÔNG TỪ LÚC NÀO?"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.41,
+   "end": 5.14,
+   "subs": [
+    [
+     0.71,
+     4.54,
+     "Bố giữ chắc nhé,\nđừng buông đấy!"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 4.38,
+   "subs": [
+    [
+     0,
+     3.78,
+     "Bố giữ đây. Con cứ nhìn thẳng."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 5.58,
+   "subs": [
+    [
+     0,
+     3.15,
+     "Bố ơi, con đi được này!"
+    ],
+    [
+     3.15,
+     4.98,
+     "Bố đâu rồi?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.13,
+   "end": 5.02,
+   "subs": [
+    [
+     0.43,
+     2.73,
+     "Bố ở ngay sau con."
+    ],
+    [
+     2.73,
+     4.42,
+     "Lúc nào cũng thế."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 5.54,
+   "subs": [
+    [
+     0,
+     2.19,
+     "Hôm nay xe đạp."
+    ],
+    [
+     2.19,
+     4.94,
+     "Mai kia con đi xa hơn đấy anh."
+    ]
+   ]
+  }
+ ]
+}

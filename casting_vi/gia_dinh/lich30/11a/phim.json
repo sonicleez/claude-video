@@ -1,0 +1,74 @@
+{
+ "title": [
+  "CÒN 14 NGÀY NỮA TẾT",
+  "AI CŨNG CÓ MỘT DANH SÁCH"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     5.9,
+     "Mua gạo, lau cửa,\nsắm áo, đặt gà."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 5.68,
+   "subs": [
+    [
+     0,
+     5.08,
+     "Rửa xe, trả nợ, xin nghỉ sớm."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.05,
+   "end": 6.02,
+   "subs": [
+    [
+     1.35,
+     5.48,
+     "Ngủ nướng, ăn kẹo,\nkhông làm bài tập!"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 6.0,
+   "subs": [
+    [
+     0,
+     1.55,
+     "Quét sân."
+    ],
+    [
+     1.55,
+     5.4,
+     "Rồi ngồi đợi chúng nó về."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 4.5,
+   "subs": [
+    [
+     0,
+     3.9,
+     "Danh sách của ông bà\ncó đúng một dòng thôi."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": [
+  "3 RƯỠI TAN HỌC",
+  "2 GIỜ ÔNG ĐÃ ĐỨNG ĐÂY"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 3.8,
+   "subs": [
+    [
+     0,
+     3.04,
+     "Ba rưỡi cháu mới tan mà bố."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.81,
+   "end": 6.02,
+   "subs": [
+    [
+     1.11,
+     6.02,
+     "Đi sớm, nhỡ cháu nó ra sớm."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 4.38,
+   "subs": [
+    [
+     0,
+     3.78,
+     "Ông ơi! Ông đợi cháu lâu chưa?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.75,
+   "end": 4.55,
+   "subs": [
+    [
+     1.05,
+     3.64,
+     "Ông vừa mới tới thôi."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 5.42,
+   "subs": [
+    [
+     0,
+     1.83,
+     "Ông nói dối."
+    ],
+    [
+     1.83,
+     4.82,
+     "Bác bảo vệ kể hết rồi."
+    ]
+   ]
+  }
+ ]
+}

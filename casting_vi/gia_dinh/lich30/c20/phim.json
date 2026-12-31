@@ -1,0 +1,69 @@
+{
+ "title": [
+  "ÔNG HAY QUÊN",
+  "NHƯNG KHÔNG QUÊN ĐIỀU NÀY"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.95,
+   "end": 5.1,
+   "subs": [
+    [
+     1.25,
+     4.5,
+     "Ông để cái kính ở đâu rồi nhỉ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 3.8,
+   "subs": [
+    [
+     0,
+     2.54,
+     "Kính trên đầu ông kìa!"
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.61,
+   "end": 5.22,
+   "subs": [
+    [
+     0.91,
+     4.62,
+     "Dạo này ông quên\nnhiều lắm, cháu ạ."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     5.98,
+     "Đây, cháu thích trứng\nrán cháy cạnh, lòng đào."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 4.6,
+   "subs": [
+    [
+     0,
+     4.0,
+     "Ông quên kính,\nchứ ông không quên cháu."
+    ]
+   ]
+  }
+ ]
+}

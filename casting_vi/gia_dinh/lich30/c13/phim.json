@@ -1,0 +1,74 @@
+{
+ "title": [
+  "BỐ CẮT TÓC CHO CON",
+  "TIẾT KIỆM 50 NGHÌN"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.63,
+   "end": 4.43,
+   "subs": [
+    [
+     0.93,
+     3.62,
+     "Ra tiệm làm gì, để bố cắt cho."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 1.65,
+   "end": 5.5,
+   "subs": [
+    [
+     1.95,
+     4.9,
+     "Bố đã cắt cho ai bao giờ chưa?"
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.55,
+   "end": 5.74,
+   "subs": [
+    [
+     1.85,
+     2.87,
+     "Bên này hơi ngắn."
+    ],
+    [
+     2.87,
+     5.14,
+     "Để bố sửa bên kia."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 2.25,
+   "end": 6.02,
+   "subs": [
+    [
+     2.55,
+     5.62,
+     "Trời ơi, ai gặm đầu\ncon tôi thế này?"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0.69,
+   "end": 5.16,
+   "subs": [
+    [
+     0.99,
+     4.56,
+     "Bố ơi, giờ tới lượt\ncon cắt cho bố."
+    ]
+   ]
+  }
+ ]
+}
