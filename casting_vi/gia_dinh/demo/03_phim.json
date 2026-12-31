@@ -1,0 +1,7 @@
+{
+ "title": ["CON LÀM VỠ BÁT", "BỐ HỎI ĐÚNG MỘT CÂU"],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {"clip": "canh_01.mp4", "subs": [[0.0, 2.55, "Bát vỡ thì mua cái khác."], [2.6, 4.5, "Tay con có đau không?"]]}
+ ]
+}

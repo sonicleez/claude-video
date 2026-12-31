@@ -1,0 +1,86 @@
+[
+ {
+  "name": "bo_A",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 40-year-old father, short neat black hair, thin moustache, laugh lines, warm tan skin, olive green polo shirt, calm gentle smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "bo_B",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 38-year-old father, clean-shaven, slightly round face, thin-framed glasses, light blue button shirt with rolled sleeves, kind teacher-like smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "bo_C",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 45-year-old father, lean face, a few grey hairs at the temples, sun-tanned skin, plain dark navy T-shirt, honest warm smile, hard-working look. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "me_A",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 36-year-old mother, black hair in a low bun, oval face, dusty pink cotton blouse, gentle motherly smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "me_B",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 34-year-old mother, shoulder-length black hair, round friendly face, cream knit cardigan over a white T-shirt, bright cheerful smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "me_C",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 42-year-old mother, hair clipped back, soft lines around the eyes, simple brown linen shirt, calm wise expression with a slight smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "ong_A",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 68-year-old grandfather, short silver hair, deep smile lines, white short-sleeve shirt, serene kind smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "ong_B",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 72-year-old grandfather, thinning white hair, short white goatee, brown traditional ba ba shirt, humorous twinkling eyes. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "ba_A",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 66-year-old grandmother, silver hair in a small bun, dark plum ba ba blouse, loving gentle smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "ba_B",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 63-year-old grandmother, short permed greying hair, flower-print blouse, cheerful lively smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "con_trai_A",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 9-year-old boy, short black hair, bright eyes, mustard yellow hoodie, slightly shy smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "con_trai_B",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 9-year-old boy, slightly messy black hair, tan skin, orange crew-neck T-shirt, playful big smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "con_gai_A",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 7-year-old girl, black hair in two low pigtails, straight fringe, red crew-neck T-shirt, sweet cheerful smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ },
+ {
+  "name": "con_gai_B",
+  "kind": "image",
+  "aspect": "3:4",
+  "prompt": "Photorealistic casting portrait of one fictional person, waist-up, facing the camera. A 12-year-old girl, long black hair in a neat ponytail, white Vietnamese school shirt with a red scarf, polite confident smile. Kinh Vietnamese from Vietnam, natural Vietnamese facial features, natural skin with real texture, no heavy makeup, no beauty filter. Friendly and sincere, someone a Vietnamese family would trust. Soft daylight from a window, plain warm beige backdrop, 85mm lens, eye level, modest everyday clothes. Only one person, no text, no logo, no watermark."
+ }
+]

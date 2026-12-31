@@ -1,0 +1,5 @@
+[
+ {"name": "canh_01", "kind": "video", "aspect": "9:16", "seconds": 6,
+  "refs": ["canh_01.jpg"],
+  "prompt": "Animate this exact image as the first frame; keep both faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The father turns the boy's hands over to check them, then says in Vietnamese, in a warm calm Northern Vietnamese voice: \"Bát vỡ thì mua cái khác. Tay con có đau không?\" The boy slowly shakes his head and relaxes. Natural lip sync, only the father speaks. Quiet kitchen ambience, no music, no subtitles, no on-screen text."}
+]

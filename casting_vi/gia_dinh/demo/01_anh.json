@@ -1,0 +1,5 @@
+[
+ {"name": "canh_01", "kind": "image", "aspect": "9:16",
+  "refs": ["../casting/bo_A.jpg", "../casting/con_trai_A.jpg"],
+  "prompt": "Photorealistic vertical film still. Use the two reference portraits for identity: the first is the father, the second is his 9-year-old son. Keep both faces, hairstyles and clothes exactly the same (olive green polo, mustard hoodie). In a modest, lived-in Vietnamese home kitchen in the evening, a rice bowl lies broken on the patterned tile floor. The father crouches at the boy's eye level, gently holding the boy's hands to check them, worried but tender. The boy looks up, sorry and surprised. Both faces clearly visible, medium shot, warm lamp light, natural skin. No text, no watermark."}
+]
