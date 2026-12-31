@@ -1,0 +1,84 @@
+{
+ "title": [
+  "QUÁT CON XONG",
+  "MẸ NGỒI KHÓC MỘT MÌNH"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 1.81,
+   "end": 5.61,
+   "subs": [
+    [
+     2.11,
+     4.52,
+     "Mẹ nói bao nhiêu lần rồi hả!"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.25,
+   "end": 4.05,
+   "subs": [
+    [
+     0.55,
+     3.18,
+     "Mình vừa làm cái gì thế này."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 2.35,
+   "end": 6.02,
+   "subs": [
+    [
+     2.65,
+     4.43,
+     "Em mệt cả ngày rồi."
+    ],
+    [
+     4.43,
+     6.02,
+     "Em không phải mẹ tồi đâu."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     2.13,
+     "Mẹ xin lỗi."
+    ],
+    [
+     2.13,
+     5.82,
+     "Mẹ mệt, nhưng mẹ\nkhông nên quát con."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 3.92,
+   "subs": [
+    [
+     0,
+     1.51,
+     "Con hết buồn rồi."
+    ],
+    [
+     1.51,
+     3.32,
+     "Mẹ hết mệt chưa?"
+    ]
+   ]
+  }
+ ]
+}

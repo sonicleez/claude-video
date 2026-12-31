@@ -1,0 +1,84 @@
+{
+ "title": [
+  "CON XIN THÊM 5 PHÚT",
+  "BỐ KHÔNG GIẬT MÁY"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 2.67,
+   "end": 6.02,
+   "subs": [
+    [
+     2.97,
+     5.36,
+     "Năm phút nữa thôi bố ơi!"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 2.61,
+   "end": 6.02,
+   "subs": [
+    [
+     2.91,
+     5.7,
+     "Được. Nhưng con là\nngười canh giờ."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.23,
+   "end": 4.54,
+   "subs": [
+    [
+     0.53,
+     1.71,
+     "Con canh á?"
+    ],
+    [
+     1.71,
+     3.94,
+     "Thế con tự tắt luôn ạ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 4.92,
+   "subs": [
+    [
+     0,
+     1.99,
+     "Hết giờ rồi!"
+    ],
+    [
+     1.99,
+     4.32,
+     "Con tắt đúng giờ nhé!"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 1.29,
+   "end": 5.2,
+   "subs": [
+    [
+     1.59,
+     2.37,
+     "Giỏi."
+    ],
+    [
+     2.37,
+     4.6,
+     "Bố còn chưa tắt được như con."
+    ]
+   ]
+  }
+ ]
+}

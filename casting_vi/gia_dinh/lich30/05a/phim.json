@@ -1,0 +1,74 @@
+{
+ "title": [
+  "HAI ANH EM TRANH ĐỒ",
+  "MẸ KHÔNG PHÂN XỬ"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 5.04,
+   "subs": [
+    [
+     0,
+     4.44,
+     "Mẹ ơi, anh giành của con!"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.33,
+   "end": 6.02,
+   "subs": [
+    [
+     0.63,
+     4.11,
+     "Đồ chơi mẹ giữ."
+    ],
+    [
+     4.11,
+     6.02,
+     "Hai con nghĩ ra cách rồi lấy."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     5.86,
+     "Hay anh chơi trước,\nđếm một trăm rồi tới em?"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 2.85,
+   "end": 6.02,
+   "subs": [
+    [
+     3.15,
+     6.02,
+     "Không, đếm hai mươi thôi!"
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0.17,
+   "end": 4.52,
+   "subs": [
+    [
+     0.47,
+     3.92,
+     "Đấy, toà nhà mình tự\nhoà giải xong rồi."
+    ]
+   ]
+  }
+ ]
+}

@@ -133,9 +133,15 @@ def films(keys, wait=False):
             score = difflib.SequenceMatcher(None, said, want).ratio()
             if score < 0.999:
                 print(f"{k}/{s['name']} {score:.2f} | {s['line']} | {' '.join(x[0] for x in w)}", flush=True)
+            # babble after the line: keep the words that fit the script best and cut before the rest
+            fit = max(range(1, len(w) + 1), key=lambda n: difflib.SequenceMatcher(None, plain(" ".join(x[0] for x in w[:n])), want).ratio(), default=0)
+            stop = max(w[fit - 1][2] + 0.1, w[fit][1] - 0.1) if len(w) - fit >= 2 else dur
+            if stop < dur:
+                print(f"{k}/{s['name']} CUT at {stop:.2f} before: {' '.join(x[0] for x in w[fit:])}", flush=True)
+                w = w[:fit]
             t0, t1 = (w[0][1], w[-1][2]) if w else (0, dur)
             start = max(0, round(t0 - 0.35, 2))
-            end = min(dur, max(t1 + 1.3, start + 3.8))
+            end = min(stop, max(t1 + 1.3, start + 3.8))
             parts = re.findall(r"[^.?!]+[.?!]+[\"”]?|[^.?!]+$", s["line"])
             parts = [p.strip() for p in parts if p.strip()]
             rows = []                       # very short sentences share one subtitle

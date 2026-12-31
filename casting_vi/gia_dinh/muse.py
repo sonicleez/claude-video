@@ -53,10 +53,13 @@ def run(job, root, out, force=False):
         time.sleep(8 if video else 4)
         try:
             state = call(f"{path}/{tid}")
-        except (urllib.error.URLError, TimeoutError):
+        except OSError:             # network trouble while asking: the task itself goes on
             continue
         if state["status"] in ("completed", "succeeded", "success"):
-            data = call(f"{path}/{tid}/content", raw=True)
+            try:
+                data = call(f"{path}/{tid}/content", raw=True)
+            except OSError:
+                continue
             tmp = dest.with_suffix(".part")
             tmp.write_bytes(data)
             if not video and not data.startswith(b"\xff\xd8"):   # Muse sometimes returns WebP or PNG
