@@ -56,12 +56,16 @@ def make(kind, keys, wait=False):
                 line = muse.run(j, HERE / k, HERE / k)
             except urllib.error.HTTPError as e:
                 line = f"FAIL {j['name']}: HTTP {e.code} {e.read()[:200].decode(errors='replace')}"
-                if e.code == 429:           # refused, nothing was started
+                if e.code == 429 or e.code >= 500:   # refused or server down, nothing was started
                     fails = 0
-                    time.sleep(10)
+                    time.sleep(10 if e.code == 429 else 60)
             except Exception as e:
                 line = f"FAIL {j['name']}: {e!r}"
                 fails = 5                   # unclear: look before sending twice
+            if "cooling down" in line:          # accounts resting: wait, this is not the scene's fault
+                fails = 0
+                left = re.search(r"~(\d+)m", line)
+                time.sleep(min(600, 60 * int(left[1]) if left else 60) + 5)
             with lock:
                 busy.discard(me)
                 if line.startswith("FAIL"):
