@@ -31,7 +31,7 @@ import {MotherInLaw} from './MotherInLaw';
 import {WeddingMoney} from './WeddingMoney';
 import {SharedHome} from './SharedHome';
 import {SalaryP1, SalaryP2, AtmEp, GoldEp} from './SalaryEp';
-import {FlatCastBoard, ChibiS1Board} from './FlatCast';
+import {FlatCastBoard, ChibiS1Board, ChibiS1Cast} from './FlatCast';
 import {ParentFight} from './ParentFight';
 import {AnimeSprite, AnimeBg, SPRITES, BGS} from './AnimeAssets';
 import {PixelfxSkit, fxSkitDuration} from './PixelfxSkit';
@@ -108,6 +108,7 @@ export const RemotionRoot = () => (
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
       <Composition id="GoldEp" component={GoldEp as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+    <Composition id="ChibiS1Cast" component={ChibiS1Cast} durationInFrames={1} fps={30} width={1920} height={1990} />
     <Composition id="ChibiS1Board" component={ChibiS1Board} durationInFrames={1} fps={30} width={1910} height={1180} />
     <Composition id="FlatCastBoard" component={FlatCastBoard} durationInFrames={1} fps={30} width={1910} height={1180} />
     <Composition id="AnimeSprite" component={AnimeSprite} durationInFrames={SPRITES.length} fps={30} width={320} height={800} />

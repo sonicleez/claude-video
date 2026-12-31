@@ -169,3 +169,20 @@ export const ChibiS1Board: React.FC = () => (
       </div>))}
   </AbsoluteFill>
 );
+
+// ---------- Season-1 cast board, version A (chosen): all 11 characters
+const CAST11: [string, string, string][] = [['lanp', 'LAN', 'Con dâu · 28'], ['hung', 'HÙNG', 'Chồng · 30'], ['mc', 'BÀ HẠNH', 'Mẹ chồng · 58'], ['bo', 'ÔNG PHÚC', 'Bố chồng · 62'],
+  ['trinh', 'TRINH', 'Chị chồng · 33'], ['giang', 'GIANG', 'Em chồng · 24'], ['thu', 'BÀ THU', 'Mẹ Lan · 55'], ['tam', 'ÔNG TÂM', 'Bố Lan · 58'],
+  ['thao', 'THẢO', 'Bạn thân Lan · 28'], ['ut', 'CÔ ÚT', 'Họ hàng · 50'], ['na1', 'BÉ NA', 'Con gái · 5']];
+export const ChibiS1Cast: React.FC = () => (
+  <AbsoluteFill style={{background: '#fbf3e8', fontFamily: 'Be Vietnam Pro, sans-serif'}}>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 150, background: '#2a1f2e', color: '#fff', padding: '18px 50px'}}>
+      <div style={{fontSize: 30, fontWeight: 900, color: '#e2bb4e'}}>CHUYỆN NHÀ LAN & HÙNG</div>
+      <div style={{fontSize: 56, fontWeight: 900}}>Bảng nhân vật Mùa 1 · chibi <span style={{fontSize: 32, color: '#f3c9a8'}}>· vẽ bằng code, miễn phí</span></div></div>
+    {CAST11.map(([w, nm, sub], i) => {const row = i < 6 ? 0 : 1, col = row ? i - 6 : i, n = row ? 5 : 6; const cw = 1920 / n;
+      return (<div key={w} style={{position: 'absolute', left: col * cw, top: 170 + row * 900, width: cw, height: 880}}>
+        <svg width={cw} height={780} viewBox="0 60 640 1580" style={{position: 'absolute', left: 0, top: 0}}><ellipse cx={320} cy={1560} rx={150} ry={20} fill="rgba(0,0,0,.12)" /><AnimeChar who={w} e="neutral" open={false} s1 /></svg>
+        <div style={{position: 'absolute', left: 0, top: 790, width: cw, textAlign: 'center'}}><span style={{background: '#c8464f', color: '#fff', fontWeight: 900, fontSize: 30, padding: '2px 16px', borderRadius: 12}}>{nm}</span>
+          <div style={{fontSize: 24, fontWeight: 700, color: '#5a4a50', marginTop: 8}}>{sub}</div></div></div>);})}
+  </AbsoluteFill>
+);
