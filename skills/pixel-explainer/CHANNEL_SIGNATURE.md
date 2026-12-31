@@ -16,7 +16,7 @@ Mỗi tập là **một tình huống cụ thể có cú lật**, kết bằng *
 | Màu chủ đạo | Cam đào `#f3c9a8`, đỏ son `#c8464f`, vàng `#e2bb4e`, mực `#2a1f2e`, kem `#fff6e8` |
 | Bối cảnh | Phòng có chuyển động (`LivelyRoom`: phòng khách, bếp, phòng ngủ), siêu thị, ngân hàng, quán cà phê khi cần |
 | Nhân vật cố định | **Bộ chibi Mùa 1 (bản A, vẽ bằng code)**, xem `cast/free_trial/BANG_NHAN_VAT_MUA1_CHIBI.jpg`. Luôn vẽ bằng `AnimeChar … s1`. Lan (tóc nâu dài, blazer và váy đỏ rượu), Hùng (kính tròn gọng vàng, sơ mi xanh, gile xanh than, quần kaki be), bà Hạnh (búi cao vừa, trâm vàng, cardigan tím mận, ngọc trai), ông Phúc (kính chữ nhật, áo len nâu), Trinh, Giang, bà Thu, ông Tâm, Thảo, Cô Út, bé Na (khoá `trinh`, `giang`, `thu`, `tam`, `thao`, `ut`, `na1`) |
-| Giọng | Lan: Thảo Võ (`OsqRMPy9qCjnbNUxpLur`, eleven_v3), kể chính và lời thoại của Lan. Hùng: Minh Sơn (eleven_v4). Mẹ chồng: Nắng Xuân. Bố chồng: Hùng Phạm, hạ tông 0.96. Có thẻ cảm xúc (`[angry]`, `[crying]`, `[sighs]`…). Tốc độ cả tập `"tempo": 1.1` |
+| Giọng | Lan: Thảo Võ (`OsqRMPy9qCjnbNUxpLur`, eleven_v3), kể chính và lời thoại của Lan. Hùng: Minh Sơn (eleven_v4). Mẹ chồng: Nắng Xuân. Bố chồng: **Trung Caha** (`ueSxRO0nLF1bj93J2hVt`, eleven_v3, giọng Bắc trung niên), hạ tông nhẹ 0.97. Có thẻ cảm xúc (`[angry]`, `[crying]`, `[sighs]`…). Tốc độ cả tập `"tempo": 1.1` |
 | Âm thanh nhận diện | `remotion/public/fx/signature_sting.wav`: 3 nốt chuông ấm ở màn kết (`"sting"` trong spec) |
 | Câu chào cuối | Lan đọc: "Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau." |
 | Màn kết 4 giây | Logo, thẻ bài học, Lan và Hùng hai bên, hai thẻ **A / B**, "Bình luận A hoặc B 👇", "Theo dõi để xem tập sau" (Phần 1: "CÒN TIẾP… Xem tiếp Phần 2") |

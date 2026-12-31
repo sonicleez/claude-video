@@ -15,7 +15,7 @@ Nguyên tắc "uy tín": gương mặt hiền, sạch sẽ, trang phục chỉn 
 | **Lan** | Con dâu, người kể | 28 | Hiền, nhẫn nại, có chính kiến, nói nhẹ mà chắc | Blazer đỏ rượu vang, áo kem, tóc nâu gợn sóng ngang vai | Thảo Võ |
 | **Hùng** | Chồng | 30 | Hiền, sợ va chạm, thương mẹ, dần học cách đứng ra | Kính tròn gọng mảnh, sơ mi xanh nhạt, gile xanh than | Minh Sơn |
 | **Bà Hạnh (mẹ chồng)** | Mẹ Hùng | 58 | Nghiêm, kiểm soát, sợ mất con trai; bên trong cô đơn | Tóc búi muối tiêu, áo khoác tím than, ngọc trai nhỏ | Nắng Xuân |
-| **Ông Phúc (bố chồng)** | Bố Hùng | 62 | Ít nói, né xung đột, thỉnh thoảng nói một câu chốt | Tóc bạc, áo len nâu, kính lão | Hùng Phạm (hạ tông) |
+| **Ông Phúc (bố chồng)** | Bố Hùng | 62 | Ít nói, né xung đột, thỉnh thoảng nói một câu chốt | Tóc bạc, áo len nâu, kính lão | Trung Caha (ueSxRO0nLF1bj93J2hVt)|
 
 ## Nhân vật phụ
 
