@@ -193,7 +193,7 @@ const HairFront: React.FC<{who: Who}> = ({who}) => {
 };
 
 // ---------- outfits (torso, arms, legs)
-type Fit = {top: string; topSh: string; sleeve: string; sleeveSh: string; cuff: string; pants: string; shoe: string; skirt?: string; shorts?: boolean; shortSleeve?: boolean};
+type Fit = {noTie?: boolean; pearls?: boolean; rectGlasses?: boolean; goldGlasses?: boolean; top: string; topSh: string; sleeve: string; sleeveSh: string; cuff: string; pants: string; shoe: string; skirt?: string; shorts?: boolean; shortSleeve?: boolean};
 const FIT: Record<Who, Fit> = {
   hung: {top: '#a9cbee', topSh: '#86a9cf', sleeve: '#a9cbee', sleeveSh: '#86a9cf', cuff: '#d6e7f8', pants: '#212b45', shoe: '#5a3a2a'},
   lan: {top: '#f19ab6', topSh: '#d77a98', sleeve: '#f19ab6', sleeveSh: '#d77a98', cuff: '#ffffff', pants: '#2b3552', shoe: '#2a2230', skirt: '#2b3552'},
@@ -319,9 +319,9 @@ const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
   if (who === 'hung') return (<g>
     <P d={TORSO} f={f.top} />{shade}
     <P d="M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z" f="#d6e7f8" w={3.7} /><P d={mx('M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z')} f="#d6e7f8" w={3.7} />
-    <P d="M 308 372 Q 320 368 332 372 Q 340 486 342 600 Q 332 616 320 628 Q 308 616 298 600 Q 300 486 308 372 Z" f="#e57a2c" w={3.7} />
+    {!f.noTie && <><P d="M 308 372 Q 320 368 332 372 Q 340 486 342 600 Q 332 616 320 628 Q 308 616 298 600 Q 300 486 308 372 Z" f="#e57a2c" w={3.7} />
     {[420, 470, 520, 570].map((y) => <L key={y} d={`M ${304 + (y - 400) * 0.04} ${y} L ${336 - (y - 400) * 0.04} ${y + 16}`} c="#b85a1e" w={3.1} />)}
-    <P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={3.7} />
+    <P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={3.7} /></>}
     <P d="M 210 404 Q 246 388 280 382 Q 298 460 320 530 Q 342 460 360 382 Q 394 388 430 404 C 446 480 452 560 450 620 C 448 680 444 720 440 742 Q 390 758 334 764 Q 326 750 320 742 Q 314 750 306 764 Q 250 758 200 742 C 196 720 192 680 190 620 C 188 560 194 480 210 404 Z" f="#202a44" />
     <path d="M 392 400 Q 414 402 430 408 C 446 480 450 560 448 620 C 446 680 442 716 438 738 Q 410 748 384 752 C 390 640 394 520 392 400 Z" fill="#171f36" />
     <L d="M 230 520 L 270 520" c="#3a4a6a" w={3.1} /><L d={mx('M 230 520 L 270 520')} c="#3a4a6a" w={3.1} />
@@ -369,8 +369,15 @@ const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
   </g>);
 };
 
-export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e, open}) => {
-  const f = FIT[who];
+// Season-1 costume pass (cast/CHARACTER_BIBLE.md): opt-in with s1 so older episodes keep their look
+const S1FIT: Partial<Record<Who, Partial<Fit>>> = {
+  lanp: {skirt: undefined, pants: '#26222b', shoe: '#1c181f'},
+  hung: {pants: '#d8c4a0', shoe: '#6b4128', noTie: true, goldGlasses: true},
+  mc: {top: '#f1e4d4', topSh: '#d9c8b2', sleeve: '#5b2c55', sleeveSh: '#43203f', cuff: '#43203f', skirt: undefined, pants: '#2b2630', pearls: true},
+  bo: {top: '#6a4630', topSh: '#523422', sleeve: '#6a4630', sleeveSh: '#523422', cuff: '#523422', rectGlasses: true},
+};
+export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean; s1?: boolean}> = ({who, e, open, s1}) => {
+  const f: Fit = {...FIT[who], ...(s1 ? S1FIT[who] : {})};
   const kid = who === 'bin' || who === 'na';
   return (<g transform={`translate(0 ${kid ? 498 : 330})`}>
     <g transform="translate(320 300) scale(1.42) translate(-320 -300)"><HairBack who={who} /></g>
@@ -379,8 +386,9 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e,
     <g transform="translate(320 390) scale(1.04 0.8) translate(-320 -390)"><Arm f={f} side={-1} who={who} /><Arm f={f} side={1} who={who} /></g>
     <Torso who={who} f={f} />
     <P d="M 292 280 L 348 280 L 350 350 L 290 350 Z" f={SKIN} />
+    {f.pearls && Array.from({length: 11}).map((_, i) => {const a = Math.PI * (0.1 + 0.8 * i / 10); return <circle key={i} cx={320 - Math.cos(a) * 46} cy={330 + Math.sin(a) * 40} r={7} fill="#fbf6ee" stroke="#8a7e76" strokeWidth={2} />;})}
     <path d="M 292 296 Q 320 336 348 296 L 348 324 Q 320 350 292 324 Z" fill={who === 'lanp' || who === 'hung' ? '#efc4a8' : SKIN_SH} />
-    {who === 'hung' && <><P d="M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z" f="#d6e7f8" w={3.7} /><P d={mx('M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z')} f="#d6e7f8" w={3.7} /><P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={3.7} /></>}
+    {who === 'hung' && <><P d="M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z" f="#d6e7f8" w={3.7} /><P d={mx('M 288 332 Q 302 356 320 374 Q 310 388 300 396 Q 282 378 274 352 Q 280 340 288 332 Z')} f="#d6e7f8" w={3.7} />{!f.noTie && <P d="M 306 362 L 334 362 L 330 384 L 310 384 Z" f="#c8641f" w={3.7} />}</>}
     {who === 'lan' && <P d="M 282 336 Q 256 366 244 400 Q 262 418 274 436 Q 262 446 256 456 Q 288 512 316 566 Q 296 452 282 336 Z" f={f.topSh} w={3.7} />}
     {who === 'lan' && <P d={mx('M 282 336 Q 256 366 244 400 Q 262 418 274 436 Q 262 446 256 456 Q 288 512 316 566 Q 296 452 282 336 Z')} f={f.topSh} w={3.7} />}
     </g>
@@ -401,8 +409,9 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean}> = ({who, e,
     {(who === 'binh' || who === 'bo') && <P d="M 288 262 C 300 248 316 252 320 258 C 324 252 340 248 352 262 C 340 266 330 264 320 266 C 310 264 300 266 288 262 Z" f="#d8d8de" w={2.5} />}
     <Mouth e={e} open={open} />
     <HairFront who={who} />
-    {who === 'hung' && <g fill="rgba(255,255,255,.12)" stroke="#2a2030" strokeWidth={3.7}>
-      <rect x={234} y={170} width={84} height={72} rx={30} /><rect x={322} y={170} width={84} height={72} rx={30} />
+    {f.rectGlasses && <g fill="rgba(255,255,255,.12)" stroke="#55505a" strokeWidth={3.4}><rect x={240} y={184} width={74} height={46} rx={12} /><rect x={326} y={184} width={74} height={46} rx={12} /><path d="M 314 200 L 326 200" fill="none" /></g>}
+    {who === 'hung' && <g fill="rgba(255,255,255,.12)" stroke={f.goldGlasses ? '#b08a3a' : '#2a2030'} strokeWidth={3.7}>
+      {f.goldGlasses ? <><circle cx={276} cy={206} r={40} /><circle cx={364} cy={206} r={40} /></> : <><rect x={234} y={170} width={84} height={72} rx={30} /><rect x={322} y={170} width={84} height={72} rx={30} /></>}
       <path d="M 318 196 Q 320 190 322 196" fill="none" /><path d="M 234 196 L 222 190" fill="none" /><path d="M 406 196 L 418 190" fill="none" />
       <path d="M 252 186 L 266 186" stroke="#fff" strokeWidth={2.5} fill="none" /><path d="M 336 186 L 350 186" stroke="#fff" strokeWidth={2.5} fill="none" /></g>}
     {(e === 'nervous' || e === 'shocked') && <P d="M 414 120 C 426 140 430 156 418 162 C 406 156 408 140 414 120 Z" f="#8fd4f4" w={3.1} />}
