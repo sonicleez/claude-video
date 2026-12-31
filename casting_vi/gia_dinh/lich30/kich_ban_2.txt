@@ -63,7 +63,7 @@ BT T: Tại con mà đội thua, bố ạ. // Edge of a schoolyard football pitc
 BT B: Ừ. Thua thì buồn thật. // The father sits on the grass next to him, looking at the pitch too. // The father stretches out his legs, quiet.
 BT T: Bố không bảo con cố lên à? // The boy looks at his father, surprised. // The father shakes his head.
 BT B: Con cố rồi mà. Bố đứng xem từ đầu trận. // Close on both, golden light. // The boy's eyes get wet; he leans on his father.
-BT T: Mai bố đá với con nhé? // They walk home side by side, the boy carries the ball. // The boy bounces the ball to the father.
+BT T: Ngày mai bố đá bóng với con nhé? // They walk home side by side, the boy carries the ball. // The boy bounces the ball to the father.
 c12|Tình huống|CON BỊ BẠN TRÊU|MẸ HỎI 3 CÂU|Nếu con kể bị bạn trêu, bạn sẽ hỏi gì trước?
 MT T: Mẹ ơi, bạn gọi con là đồ lùn. // Kitchen at late afternoon, the boy stands with his school bag still on, eyes down; the mother turns to him. // The mother puts down the knife and dries her hands.
 MT M: Lúc đấy con thấy thế nào? // The mother and the boy sit at the table facing each other. // She takes the heavy bag off his shoulders.
@@ -130,7 +130,7 @@ BM B: Em ngủ đi, để anh xem con cho. // Dark hallway, the sleepy father me
 A A: Đắp thêm cái này cho ấm. // Dark bedroom, the grandmother carries a small wool blanket, tiptoeing. // She lays the blanket down gently.
 MT T: Sao đêm qua con mơ bị cái bánh chưng đè ạ? // Morning bedroom, the boy sits up buried under a huge comical pile of five thick folded wool blankets and quilts in different colours stacked up to his chest, sweaty, the mother at the door. // He pushes off one blanket after another.
 BMA M: Thì ra ai cũng dậy. // Kitchen morning, the father, the mother and the grandmother yawn over tea, then look at each other. // They burst out laughing.
-c23|Đồng cảm|3 GIỜ TAN HỌC|2 GIỜ ÔNG ĐÃ ĐỨNG ĐÂY|Ngày xưa ai là người đón bạn tan học?
+c23|Đồng cảm|3 RƯỠI TAN HỌC|2 GIỜ ÔNG ĐÃ ĐỨNG ĐÂY|Ngày xưa ai là người đón bạn tan học?
 OM M: Ba rưỡi cháu mới tan mà bố. // Apartment door, the grandfather puts on his cap, the mother looks at him, amused. // He picks up a small bag of cakes.
 O O: Đi sớm, nhỡ cháu nó ra sớm. // School gate, empty street, the grandfather alone under a tree. // He looks at the closed gate and smiles.
 OG G: Ông ơi! Ông đợi cháu lâu chưa? // School gate busy with children, the girl runs into the grandfather's arms. // He bends down and catches her.
