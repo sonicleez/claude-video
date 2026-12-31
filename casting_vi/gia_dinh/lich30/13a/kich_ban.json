@@ -24,7 +24,7 @@
    ],
    "speaker": "me",
    "line": "Ai cầm máy trước, người đó rửa bát.",
-   "scene": "The mother puts a woven basket in the middle of the table; the boy looks up.",
+   "scene": "The mother puts an EMPTY woven basket in the middle of the table; the boy looks up.",
    "action": "She taps the basket.",
    "name": "c2"
   },
@@ -57,9 +57,11 @@
    ],
    "speaker": "bo",
    "line": "Chuông của ai đấy? Thôi, bát này anh rửa.",
-   "scene": "The parents look at the basket; the father sheepish.",
+   "scene": "The parents look at the woven basket, which holds only four black mobile phones, one phone screen glowing; the father sheepish.",
    "action": "He stands up and puts on an apron.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c3",
+   "like_what": "the woven basket with the black mobile phones"
   }
  ]
 }

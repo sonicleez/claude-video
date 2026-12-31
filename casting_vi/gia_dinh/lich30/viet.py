@@ -15,7 +15,7 @@ CAL = {"ref": "lich30/dao_cu/lich_thang_2.jpg", "look": "the paper wall calendar
 PROPS = {("c03", 1): CAL, ("c03", 2): CAL, ("c03", 5): CAL}   # (film, scene) -> object kept the same across shots
 
 # (film, scene): (earlier scene, object). Object None = same room
-LIKE = {("c25", 3): (1, None), ("c25", 4): (1, None), ("09a", 5): (3, None), ("15b", 5): (1, None), ("04a", 4): (2, None), ("03b", 3): (1, None), ("03b", 5): (1, None), ("06b", 5): (1, "the test paper"),
+LIKE = {("13a", 5): (3, "the woven basket with the black mobile phones"), ("c25", 3): (1, None), ("c25", 4): (1, None), ("09a", 5): (3, None), ("15b", 5): (1, None), ("04a", 4): (2, None), ("03b", 3): (1, None), ("03b", 5): (1, None), ("06b", 5): (1, "the test paper"),
         ("02a", 3): (2, "the small round kitchen timer"), ("02a", 4): (2, "the small round kitchen timer"), ("02b", 5): (1, "the thick grey coat"),
         ("05a", 2): (1, None), ("05a", 4): (3, None), ("05a", 3): (1, None), ("12a", 5): (2, "the small peach blossom branch"), ("12b", 5): (3, "the red dress"),
         ("15a", 4): (3, "the glass jars"), ("c04", 4): (3, "the small old teddy bear"), ("c13", 4): (3, "the boy's new uneven haircut"),

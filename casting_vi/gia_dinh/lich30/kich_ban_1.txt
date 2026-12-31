@@ -133,10 +133,10 @@ BG G: Bố ơi, mẹ sờ cái áo đỏ xong bỏ lại đấy. // Outside the 
 BM B: Áo năm kia để năm kia. Tết này mặc cái này. // Bedroom, the father holds a red dress in front of the mother. // She presses the dress to her chest, eyes wet.
 13a|Tình huống|BỮA CƠM CÓ 4 CÁI ĐIỆN THOẠI|MẸ ĐỔI LUẬT|Tối nay thử luật này ở nhà bạn nhé.
 BMTG M: Cả nhà ăn cơm, hay điện thoại ăn cơm? // Dinner table, the father and both children look at phones, food untouched; the mother looks at them, tired. // Nobody looks up.
-MT M: Ai cầm máy trước, người đó rửa bát. // The mother puts a woven basket in the middle of the table; the boy looks up. // She taps the basket.
+MT M: Ai cầm máy trước, người đó rửa bát. // The mother puts an EMPTY woven basket in the middle of the table; the boy looks up. // She taps the basket.
 BT B: Bố bỏ đầu tiên nhé! // The father drops his phone into the basket, quickly; the boy hurries to do the same. // Both phones land in the basket.
 TG G: Hôm nay ở lớp con có chuyện này buồn cười lắm! // The girl talks excitedly with her hands, the boy listens, rice bowls in hand. // The boy laughs with his mouth full.
-BM B: Chuông của ai đấy? Thôi, bát này anh rửa. // The parents look at the basket; the father sheepish. // He stands up and puts on an apron.
+BM B: Chuông của ai đấy? Thôi, bát này anh rửa. // The parents look at the woven basket, which holds only four black mobile phones, one phone screen glowing; the father sheepish. // He stands up and puts on an apron.
 13b|Đồng cảm|BỐ VỀ MUỘN|NHÀ VẪN SÁNG ĐÈN|Nhà bạn, ai là người để đèn chờ?
 B B: Mười một giờ rồi, chắc cả nhà ngủ hết. // Dark alley at night, the father walks home with his work bag, exhausted. // He looks up at a window and stops.
 BM M: Em có chờ đâu, em xem nốt phim. // Living room, the mother on the sofa under a blanket, sleepy, TV off; the father at the door. // She rubs her eyes and stands up.

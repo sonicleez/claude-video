@@ -14,3 +14,8 @@ htmlcov/
 
 # local Claude Code settings
 .claude/settings.local.json
+
+# films of the 30-day plan are kept on Drive, only scripts and job files are in git
+/casting_vi/gia_dinh/lich30/???/*.mp4
+/casting_vi/gia_dinh/lich30/???/*.jpg
+/casting_vi/gia_dinh/lich30/???/*.words.json
