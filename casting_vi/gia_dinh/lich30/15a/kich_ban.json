@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON XIN TIỀN MUA ĐỒ CHƠI",
+  "BỐ ĐƯA 3 CÁI LỌ"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, mua cho con con rô-bốt kia đi!",
+   "scene": "Outside a toy shop, the boy pulls the father's hand, pointing.",
+   "action": "He bounces on his toes.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Bố không mua. Nhưng bố giúp con tự mua.",
+   "scene": "Living room table, the father puts down three empty glass jars; the boy confused.",
+   "action": "He lines up the jars.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Lọ này để tiêu, lọ này để dành, lọ này để tặng.",
+   "scene": "Same table, the father touches each jar in turn.",
+   "action": "The boy leans in, counting jars.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Hai tháng nữa là anh đủ tiền rồi!",
+   "scene": "Bedroom, the boy shakes a jar with coins, the girl watches with big eyes.",
+   "action": "The coins rattle; the girl claps.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Con mua xe cho em trước ạ. Rô-bốt để sau.",
+   "scene": "Same shop door, the boy holds a small toy car; the father looks down at him, surprised.",
+   "action": "The father squeezes his shoulder, proud.",
+   "name": "c5"
+  }
+ ]
+}

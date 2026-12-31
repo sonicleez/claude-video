@@ -1,0 +1,63 @@
+{
+ "title": [
+  "KHI CON KHÓC",
+  "THAY 4 CÂU NÀY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Đừng nói \"Nín ngay\". Nói: \"Mẹ ở đây rồi\".",
+   "scene": "Bedroom, the girl cries on the bed, the mother sits beside her.",
+   "action": "The mother opens her arms and waits.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Đừng nói \"Con trai ai lại khóc\". Nói: \"Bố cũng từng khóc\".",
+   "scene": "Park bench, the boy with a scraped knee wipes tears, the father beside him.",
+   "action": "The father puts a hand on his back.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Đừng nói \"Có thế mà cũng khóc\". Nói: \"Kể bà nghe nào\".",
+   "scene": "Porch, the girl with a broken kite, the grandmother beside her.",
+   "action": "The grandmother takes the kite and listens.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Đừng nói \"Khóc là hư\". Nói: \"Khóc xong mình tính tiếp\".",
+   "scene": "Yard, the boy sits on a step crying, the grandfather sits down next to him.",
+   "action": "The grandfather hands him a handkerchief.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Con khóc xong rồi. Mẹ ôm thêm tí nữa nhé.",
+   "scene": "Bedroom, the girl in the mother's arms, calm now.",
+   "action": "The mother rocks her gently.",
+   "name": "c5"
+  }
+ ]
+}

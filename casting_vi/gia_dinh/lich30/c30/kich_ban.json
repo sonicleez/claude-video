@@ -1,0 +1,63 @@
+{
+ "title": [
+  "XẾP VALI VỀ QUÊ",
+  "NẶNG NHẤT LÀ GÌ?"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Quần áo, thuốc men, quà cho ông bà.",
+   "scene": "Bedroom, an open suitcase on the bed, the mother folds clothes, the boy helps.",
+   "action": "She presses the clothes down.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Va li chật rồi, em bỏ bớt áo của anh ra.",
+   "scene": "The father takes his own shirts out of the suitcase.",
+   "action": "He puts gift boxes in their place.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Con mang tranh con vẽ ông bà nữa.",
+   "scene": "The girl hugs a rolled-up drawing, the boy holds a school notebook.",
+   "action": "She slides the roll into the suitcase.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Lúc đi thì chật quà, lúc về lại chật rau với trứng.",
+   "scene": "The parents sit on the suitcase to close it.",
+   "action": "They bounce on the lid and laugh.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ong",
+    "ba"
+   ],
+   "speaker": "ba",
+   "line": "Ông ơi, quét sân thêm lượt nữa. Mai chúng nó về.",
+   "scene": "Village yard at dusk, the grandmother at the door, the grandfather with a broom.",
+   "action": "He sweeps the already clean yard, smiling.",
+   "name": "c5"
+  }
+ ]
+}

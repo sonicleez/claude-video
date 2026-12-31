@@ -1,0 +1,67 @@
+{
+ "title": [
+  "NGÀY CUỐI CÙNG CỦA NĂM",
+  "BỐ HỎI CẢ NHÀ MỘT CÂU"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Năm nay, cả nhà mình được cái gì nhỉ?",
+   "scene": "Small balcony at night, city lights far away, the father, the mother and both children sit close on a mat with cups of warm tea.",
+   "action": "The father looks at each of them in turn.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Con được cao thêm bốn phân!",
+   "scene": "Same balcony at night, the boy stretches up proudly, the mother beside him.",
+   "action": "The boy raises his hand flat above his head.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Con được bố đón đúng giờ... ba lần.",
+   "scene": "Same balcony, the girl holds up three fingers to the father.",
+   "action": "The father's smile fades into a guilty, tender look.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Sang năm bố đón con nhiều hơn. Bố hứa.",
+   "scene": "Same balcony, close, the father faces the girl, sincere.",
+   "action": "He offers his pinky; she hooks it with hers.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Mẹ thì được cả nhà ngồi đây, đủ bốn người.",
+   "scene": "Same balcony at night, the four wrapped in one large blanket, distant glow of fireworks in the sky.",
+   "action": "The mother pulls the blanket around everyone; they lean in.",
+   "name": "c5"
+  }
+ ]
+}

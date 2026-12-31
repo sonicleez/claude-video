@@ -1,0 +1,63 @@
+{
+ "title": [
+  "SƠN LẠI NHÀ ĐÓN TẾT",
+  "CHỪA CHỖ NÀY RA!"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Khoan, anh đừng sơn chỗ này!",
+   "scene": "Living room being repainted, daytime. The father holds a paint roller near a door frame covered with small pencil height marks. The mother rushes in, alarmed.",
+   "action": "The mother grabs his wrist and stops the roller just before the marks.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Có mấy vạch bút chì thôi mà em.",
+   "scene": "Close at the door frame with pencil marks, the father puzzled, the mother touching the lowest mark.",
+   "action": "The father lowers the roller and looks at the marks.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Vạch này con ba tuổi, đứng còn phải vịn mẹ.",
+   "scene": "The mother kneels at the door frame, finger on a low pencil mark; the son stands beside her.",
+   "action": "She strokes the low mark, then looks up at the tall boy.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "me"
+   ],
+   "speaker": "con_trai",
+   "line": "Giờ con cao gần tới vai mẹ rồi này.",
+   "scene": "The boy stands straight with his back against the marked door frame, proud; the mother stands beside him.",
+   "action": "The boy stretches up; the mother puts her palm on top of his head.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Thôi, tường này để xấu cũng được.",
+   "scene": "The parents stand side by side looking at the unpainted strip by the door, moved.",
+   "action": "The father puts the roller down and hugs her shoulder.",
+   "name": "c5"
+  }
+ ]
+}

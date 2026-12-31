@@ -1,0 +1,52 @@
+[
+ {
+  "name": "c1",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c1.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. She shows her palm. The daughter says in Vietnamese, in a 7-year-old Northern Vietnamese girl's voice: \"Bố ơi, răng con rơi rồi! Con hỏng rồi!\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c2",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c2.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He points up at the roof. The grandfather says in Vietnamese, in a slow, kind Northern Vietnamese elderly man's voice: \"Răng trên ném gầm giường, răng dưới ném lên mái.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c3",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c3.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He counts teeth with his finger in the air. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Khoan, răng này là răng trên hay răng dưới?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c4",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c4.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. They throw together and look up. The son says in Vietnamese, in a 9-year-old Northern Vietnamese boy's voice: \"Một, hai, ba, ném!\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c5",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c5.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The grandmother laughs heartily behind her hand. The daughter says in Vietnamese, in a 7-year-old Northern Vietnamese girl's voice: \"Bà ơi, bà cũng mới rụng răng ạ?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ }
+]

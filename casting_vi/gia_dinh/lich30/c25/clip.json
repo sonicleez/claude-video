@@ -1,0 +1,52 @@
+[
+ {
+  "name": "c1",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c1.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He unfolds the paper. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Sao dưới gối lại có tờ giấy thế này?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c2",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c2.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The boy writes carefully, tongue out. The son says in Vietnamese, in a 9-year-old Northern Vietnamese boy's voice: \"\"Bố ơi, con xin lỗi vì hôm qua con cãi bố.\"\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c3",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c3.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He takes off his glasses and wipes his eyes. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"\"Con thương bố, nhưng con ngại nói.\"\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c4",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c4.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The father folds the paper into his shirt pocket. The mother says in Vietnamese, in a soft, gentle Northern Vietnamese woman's voice, mid thirties: \"Hai bố con giống nhau y đúc.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c5",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c5.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. They hug tightly. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Bố nhận được thư rồi. Bố cũng ngại nói, bố ôm nhé.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ }
+]

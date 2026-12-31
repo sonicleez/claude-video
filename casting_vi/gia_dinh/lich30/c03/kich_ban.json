@@ -1,0 +1,63 @@
+{
+ "title": [
+  "TỜ LỊCH NHÀ BÀ",
+  "KHOANH ĐÚNG MỘT NGÀY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bà ơi, sao bà khoanh đỏ ngày này?",
+   "scene": "Village house, a paper wall calendar with one red circle, the girl points at it, the grandmother beside her.",
+   "action": "The girl puts her finger on the red circle.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Ngày đấy cả nhà cháu về ăn Tết.",
+   "scene": "Same place, the grandmother smiling shyly, a red pen in her hand.",
+   "action": "She strokes the page.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Thế các ngày khác bà làm gì ạ?",
+   "scene": "Close on the two, the girl curious.",
+   "action": "The grandmother pauses and looks out of the window.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Các ngày khác bà đợi ngày này.",
+   "scene": "Same place, window light on the grandmother's face.",
+   "action": "She smiles, eyes shining; the girl takes her hand.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Con đưa bố cái bút. Mình khoanh thêm mấy ngày nữa.",
+   "scene": "The father crouches by the girl in front of the wall calendar, holding the red pen, moved.",
+   "action": "He draws a circle on the page; the girl claps.",
+   "name": "c5"
+  }
+ ]
+}

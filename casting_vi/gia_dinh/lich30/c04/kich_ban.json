@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON SỢ BÓNG TỐI",
+  "BỐ KHÔNG CHÊ CON NHÁT"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố ơi, trong tủ có con gì ấy!",
+   "scene": "Dark bedroom, the girl clutches a blanket, the father at the door.",
+   "action": "She points at the wardrobe.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Để bố hỏi nó xem nó cần gì.",
+   "scene": "The father crouches seriously in front of the wardrobe, the girl peeks from behind him.",
+   "action": "He knocks politely on the wardrobe door.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Nó bảo nó cũng sợ tối, xin ngủ nhờ.",
+   "scene": "The father pulls a small old teddy bear out of the wardrobe.",
+   "action": "He holds the teddy to his ear, nodding.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bạn đừng sợ. Có tớ đây rồi.",
+   "scene": "Bed, the girl hugs the teddy bear, brave face; the father sits on the edge.",
+   "action": "She tucks the teddy under her blanket.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Con hết sợ rồi. Giờ anh hơi sợ cái tủ.",
+   "scene": "Hallway at night, the father whispers to the mother.",
+   "action": "She laughs silently and pulls him away.",
+   "name": "c5"
+  }
+ ]
+}

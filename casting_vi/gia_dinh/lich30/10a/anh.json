@@ -1,0 +1,52 @@
+[
+ {
+  "name": "c1",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Study desk at evening, the father rolls up his sleeves, confident; the boy with a notebook. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c2",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same desk, the boy guesses with a hopeful smile. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Study desk at evening, the father rolls up his sleeves, confident; the boy with a notebook.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c3",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The father grips the edge of the desk, a forced smile. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Study desk at evening, the father rolls up his sleeves, confident; the boy with a notebook.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c4",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg",
+   "../../casting/me_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Hallway, the father leans on the wall fanning himself; the mother holds a glass of water. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c5",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Desk, the boy grins at the mother and holds up his notebook. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ }
+]

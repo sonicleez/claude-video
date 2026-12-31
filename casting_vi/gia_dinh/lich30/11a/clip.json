@@ -1,0 +1,52 @@
+[
+ {
+  "name": "c1",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c1.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. She counts on her fingers. The mother says in Vietnamese, in a soft, gentle Northern Vietnamese woman's voice, mid thirties: \"Mua gạo, lau cửa, sắm áo, đặt gà.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c2",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c2.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He ticks one finger after another. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Rửa xe, trả nợ, xin nghỉ sớm.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c3",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c3.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. They high-five. The son says in Vietnamese, in a 9-year-old Northern Vietnamese boy's voice: \"Ngủ nướng, ăn kẹo, không làm bài tập!\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c4",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c4.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He stops sweeping and looks at the gate. The grandfather says in Vietnamese, in a slow, kind Northern Vietnamese elderly man's voice: \"Quét sân. Rồi ngồi đợi chúng nó về.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c5",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c5.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The grandmother smiles and dusts his shoulder. The grandmother says in Vietnamese, in a cheerful, loving Northern Vietnamese elderly woman's voice: \"Danh sách của ông bà có đúng một dòng thôi.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ }
+]

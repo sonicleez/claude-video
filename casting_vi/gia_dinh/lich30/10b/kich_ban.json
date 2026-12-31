@@ -1,0 +1,61 @@
+{
+ "title": [
+  "TIN NHẮN CỦA BÀ",
+  "THIẾU HẾT DẤU"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Bà nhắn gì mà anh đọc mãi không ra.",
+   "scene": "Sofa at night, the parents look at one phone together, puzzled.",
+   "action": "The father turns the phone sideways.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Để con đọc: \"Bà... nhớ... cháu\".",
+   "scene": "The girl sits between, holding the phone close, concentrating.",
+   "action": "She moves her finger along the screen slowly.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba"
+   ],
+   "speaker": "ba",
+   "line": "Học cả tuần mới nhắn được từng ấy chữ.",
+   "scene": "Village house at night, the grandmother with reading glasses, holding a phone far from her face, a small notebook beside her.",
+   "action": "She taps the screen with one finger.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bà ơi, cháu cũng nhớ bà, có dấu luôn!",
+   "scene": "The girl hugs the grandmother on the village porch, daytime.",
+   "action": "The grandmother laughs and rocks her.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Bà học cả tuần, còn mình lười trả lời một phút.",
+   "scene": "The father alone on the porch step at dusk, looking at his phone, regretful.",
+   "action": "He puts the phone in his pocket and looks up.",
+   "name": "c5"
+  }
+ ]
+}

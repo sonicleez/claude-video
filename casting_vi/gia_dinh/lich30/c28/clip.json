@@ -1,0 +1,52 @@
+[
+ {
+  "name": "c1",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c1.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He takes out a notebook and pen. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Mẹ ơi, Tết này mẹ thích gì để con mua?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c2",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c2.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. She shakes her head, smiling. The grandmother says in Vietnamese, in a cheerful, loving Northern Vietnamese elderly woman's voice: \"Mẹ có thiếu gì đâu. Nhà chật rồi.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c3",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c3.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He clicks the pen. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Mẹ cứ nói đi. Đắt con cũng mua.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c4",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c4.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. She looks down at the beans. The grandmother says in Vietnamese, in a cheerful, loving Northern Vietnamese elderly woman's voice: \"Thế... mua cho mẹ thêm hai ngày nữa nhé.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c5",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c5.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. She laughs and wipes her eyes with her sleeve. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Con xin nghỉ được rồi. Con về hẳn một tuần.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ }
+]

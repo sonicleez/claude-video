@@ -1,0 +1,61 @@
+{
+ "title": [
+  "LÁ THƯ DƯỚI GỐI",
+  "CON VIẾT CHO BỐ"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Sao dưới gối lại có tờ giấy thế này?",
+   "scene": "Bedroom at night, the father sits on the bed holding a folded paper, tired after work.",
+   "action": "He unfolds the paper.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "\"Bố ơi, con xin lỗi vì hôm qua con cãi bố.\"",
+   "scene": "Bedroom, the boy at his desk writes with a pencil, seen from the side, the father blurred at the door.",
+   "action": "The boy writes carefully, tongue out.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "\"Con thương bố, nhưng con ngại nói.\"",
+   "scene": "Close on the father reading the paper, lips pressed.",
+   "action": "He takes off his glasses and wipes his eyes.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Hai bố con giống nhau y đúc.",
+   "scene": "The mother leans at the bedroom door, smiling.",
+   "action": "The father folds the paper into his shirt pocket.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Bố nhận được thư rồi. Bố cũng ngại nói, bố ôm nhé.",
+   "scene": "Morning, breakfast table, the father opens his arms to the boy.",
+   "action": "They hug tightly.",
+   "name": "c5"
+  }
+ ]
+}

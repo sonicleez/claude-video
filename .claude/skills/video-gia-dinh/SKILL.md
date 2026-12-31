@@ -27,3 +27,6 @@ Work in `casting_vi/gia_dinh/`. Muse needs no key in this environment (the proxy
 `tet2027/viet.py` holds six original 6-scene scripts (`tet01`-`tet06`) and writes their `kich_ban.json`; edit lines there, rerun it, then `python3 phim.py tet2027/tetNN`. The cast speaks Northern Vietnamese: use peach blossoms (hoa đào), not yellow apricot (hoa mai).
 
 Lessons from `tet2027/tet02` (finished film): a prop the story turns on must be visible in the stills and counted at full zoom; to fix a count, edit the still with itself as the reference. State the time of day and the emotion ("not smiling") in every scene, or people grin in daylight. In `phim.json` use `start` to cut silence before the first line and `subs_y` to keep subtitles off the prop.
+
+## 30-day plan (31 Dec 2026 - 29 Jan 2027, two films a day)
+`lich30/kich_ban_*.txt` holds the scripts (one scene per line), `lich30/viet.py` the order; it writes `lich30/<key>/kich_ban.json` and `lich30/lich.json`. Look up a date in `lich.json`, run `python3 phim.py lich30/<key>`, then stills, clips, `phim.json`, `dung_phim.py`. `c01` (31 Dec) is finished. Avoid lines starting with "Còn mẹ": the voice can come out as "Con mẹ", which is rude. Tet films `tet01`, `tet03`-`tet06` follow after the plan, 4-11 Feb.

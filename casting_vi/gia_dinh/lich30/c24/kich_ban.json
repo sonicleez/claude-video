@@ -1,0 +1,61 @@
+{
+ "title": [
+  "BỐ ƠI, ĐỪNG BUÔNG TAY",
+  "BỐ BUÔNG TỪ LÚC NÀO?"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố giữ chắc nhé, đừng buông đấy!",
+   "scene": "Quiet park path in the morning, the girl on a small bicycle with a helmet, the father holds the seat from behind.",
+   "action": "She wobbles; he steadies her.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Bố giữ đây. Con cứ nhìn thẳng.",
+   "scene": "Same path, the father jogs behind holding the seat.",
+   "action": "He jogs, looking at her with pride.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố ơi, con đi được này! Bố đâu rồi?",
+   "scene": "The girl rides alone, delighted, the path empty behind her.",
+   "action": "She pedals steadily, laughing.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Bố ở ngay sau con. Lúc nào cũng thế.",
+   "scene": "The father stands on the path, hands empty, out of breath, eyes wet.",
+   "action": "He slowly lowers his hands.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Hôm nay xe đạp. Mai kia con đi xa hơn đấy anh.",
+   "scene": "Park bench, the mother holds the father's arm, both looking ahead.",
+   "action": "He nods and holds her hand.",
+   "name": "c5"
+  }
+ ]
+}

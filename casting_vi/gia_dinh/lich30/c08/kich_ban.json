@@ -1,0 +1,63 @@
+{
+ "title": [
+  "BỐ MẸ GIÀ KHÔNG CẦN NHIỀU",
+  "CHỈ CẦN 5 ĐIỀU"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "ba",
+   "line": "Một: Gọi mà không cần có việc.",
+   "scene": "Village house, the grandmother on the phone, bright face; father not visible in the room but standing at the doorway arriving with a phone in hand.",
+   "action": "She laughs into the phone, then sees him.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ong",
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Hai: Nghe lại chuyện cũ như mới nghe lần đầu.",
+   "scene": "Porch, the grandfather tells a story, the father listens with interest.",
+   "action": "The grandfather gestures; the father laughs.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Ba: Khen món mẹ nấu, rồi xin thêm bát nữa.",
+   "scene": "Dinner table, the mother holds out her empty bowl to the grandmother.",
+   "action": "The grandmother fills it, delighted.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bốn: Dạy ông dùng điện thoại, đừng thở dài.",
+   "scene": "Sofa, the boy patiently shows the grandfather a phone.",
+   "action": "The grandfather taps; the boy gives a thumbs-up.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ong",
+    "ba"
+   ],
+   "speaker": "ong",
+   "line": "Năm: Về. Không cần mang gì cả.",
+   "scene": "Gate at dusk, the grandparents stand side by side, looking out.",
+   "action": "The grandfather opens the gate wide.",
+   "name": "c5"
+  }
+ ]
+}

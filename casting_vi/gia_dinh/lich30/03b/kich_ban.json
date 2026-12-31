@@ -1,0 +1,63 @@
+{
+ "title": [
+  "BỐ BẢO BỐ ĂN RỒI",
+  "HỘP CƠM CÒN NGUYÊN"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Con ăn đi, bố ăn ở cơ quan rồi.",
+   "scene": "Small kitchen at night. One last fried chicken leg on a plate; the father pushes it to the daughter.",
+   "action": "He slides the plate over and swallows.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Thế sao bụng bố kêu to thế ạ?",
+   "scene": "Same table, the girl leans her ear toward the father's belly, suspicious.",
+   "action": "She puts her ear to his belly; he freezes.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "bo"
+   ],
+   "speaker": "me",
+   "line": "Anh ơi, hộp cơm trưa còn nguyên này.",
+   "scene": "Kitchen counter, the mother holds an open lunch box still full of rice, looks at the father.",
+   "action": "The father scratches his head, caught.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Chiều họp gấp quá, anh quên mất.",
+   "scene": "Same counter, the father tired, loosened collar, a guilty smile.",
+   "action": "The mother says nothing and turns on the stove.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố một miếng, con một miếng. Con canh đấy nhé.",
+   "scene": "Table, the girl holds a piece of chicken with chopsticks to the father's mouth.",
+   "action": "The father takes the bite, eyes wet, laughing.",
+   "name": "c5"
+  }
+ ]
+}

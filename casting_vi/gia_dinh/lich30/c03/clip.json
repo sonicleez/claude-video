@@ -1,0 +1,52 @@
+[
+ {
+  "name": "c1",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c1.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The girl puts her finger on the red circle. The daughter says in Vietnamese, in a 7-year-old Northern Vietnamese girl's voice: \"Bà ơi, sao bà khoanh đỏ ngày này?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c2",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c2.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. She strokes the page. The grandmother says in Vietnamese, in a cheerful, loving Northern Vietnamese elderly woman's voice: \"Ngày đấy cả nhà cháu về ăn Tết.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c3",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c3.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The grandmother pauses and looks out of the window. The daughter says in Vietnamese, in a 7-year-old Northern Vietnamese girl's voice: \"Thế các ngày khác bà làm gì ạ?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c4",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c4.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. She smiles, eyes shining; the girl takes her hand. The grandmother says in Vietnamese, in a cheerful, loving Northern Vietnamese elderly woman's voice: \"Các ngày khác bà đợi ngày này.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c5",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c5.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He draws a circle on the page; the girl claps. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Con đưa bố cái bút. Mình khoanh thêm mấy ngày nữa.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ }
+]

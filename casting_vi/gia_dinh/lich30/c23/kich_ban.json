@@ -1,0 +1,62 @@
+{
+ "title": [
+  "3 GIỜ TAN HỌC",
+  "2 GIỜ ÔNG ĐÃ ĐỨNG ĐÂY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "ong",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Ba rưỡi cháu mới tan mà bố.",
+   "scene": "Apartment door, the grandfather puts on his cap, the mother looks at him, amused.",
+   "action": "He picks up a small bag of cakes.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ong"
+   ],
+   "speaker": "ong",
+   "line": "Đi sớm, nhỡ cháu nó ra sớm.",
+   "scene": "School gate, empty street, the grandfather alone under a tree.",
+   "action": "He looks at the closed gate and smiles.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Ông ơi! Ông đợi cháu lâu chưa?",
+   "scene": "School gate busy with children, the girl runs into the grandfather's arms.",
+   "action": "He bends down and catches her.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_gai"
+   ],
+   "speaker": "ong",
+   "line": "Ông vừa mới tới thôi.",
+   "scene": "Close, the grandfather hides his tired leg, wiping sweat.",
+   "action": "He hands her a small cake.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Ông nói dối. Bác bảo vệ kể hết rồi.",
+   "scene": "They walk home hand in hand, the girl looks up at him.",
+   "action": "She squeezes his hand and slows to his pace.",
+   "name": "c5"
+  }
+ ]
+}

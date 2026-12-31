@@ -1,0 +1,67 @@
+{
+ "title": [
+  "CHỌN CÀNH ĐÀO",
+  "MỖI NGƯỜI MỘT Ý"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Bố thích cành này, dáng rồng bay!",
+   "scene": "Vietnamese peach blossom garden, winter daylight, the father holds a crooked branch, the mother and children look at it doubtfully.",
+   "action": "He turns the branch proudly.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Rồng nào bay, giống cái móc áo thì có.",
+   "scene": "Same garden, the mother laughs, the father offended.",
+   "action": "She tilts her head at the branch.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Cành này bé nhất, không ai mua, tội nó lắm.",
+   "scene": "The girl hugs a very small peach branch with few blossoms, the boy beside her.",
+   "action": "She strokes a blossom.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Ừ, thế mình đón em nó về.",
+   "scene": "The father crouches in front of the girl and the small branch.",
+   "action": "He gives up his crooked branch and takes hers.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mẹ ơi, nó nở rồi! Nở đúng nhà mình!",
+   "scene": "Living room, the small peach branch in a vase now covered with pink blossoms, the family around it.",
+   "action": "The boy points; everyone leans in.",
+   "name": "c5"
+  }
+ ]
+}

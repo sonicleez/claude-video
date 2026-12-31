@@ -1,0 +1,63 @@
+{
+ "title": [
+  "AI DẠY CON HỌC",
+  "NGƯỜI ĐÓ TĂNG XÔNG"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Hôm nay bố dạy. Bố bình tĩnh lắm.",
+   "scene": "Study desk at evening, the father rolls up his sleeves, confident; the boy with a notebook.",
+   "action": "The father cracks his knuckles.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Tám cộng năm bằng... mười hai ạ?",
+   "scene": "Same desk, the boy guesses with a hopeful smile.",
+   "action": "The father's smile twitches.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Bố vẫn bình tĩnh. Con đếm lại xem nào.",
+   "scene": "The father grips the edge of the desk, a forced smile.",
+   "action": "He breathes in deeply through his nose.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Em ơi, vào thay ca cho anh!",
+   "scene": "Hallway, the father leans on the wall fanning himself; the mother holds a glass of water.",
+   "action": "She hands him the water and rolls up her sleeves.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mười ba! Con đùa bố tí thôi mà.",
+   "scene": "Desk, the boy grins at the mother and holds up his notebook.",
+   "action": "The mother bursts out laughing.",
+   "name": "c5"
+  }
+ ]
+}

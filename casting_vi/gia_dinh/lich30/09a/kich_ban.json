@@ -1,0 +1,64 @@
+{
+ "title": [
+  "CON HỎI BỐ",
+  "\"NHÀ MÌNH GIÀU KHÔNG?\""
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố ơi, nhà mình có giàu không ạ?",
+   "scene": "Balcony at evening, the father and daughter sit eating oranges.",
+   "action": "The girl tilts her head, curious.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Giàu chứ. Bố có hẳn hai cục vàng.",
+   "scene": "Same balcony, the father leans in, mysterious.",
+   "action": "He holds up two fingers.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Anh ơi! Nhà mình có vàng! Đi tìm mau!",
+   "scene": "Living room, the girl shakes her brother's arm, excited.",
+   "action": "The boy jumps up from his book.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Tìm cả nhà rồi, chỉ thấy tất bẩn của bố.",
+   "scene": "Living room with cushions thrown everywhere, the boy holds a dirty sock away from his nose.",
+   "action": "The girl pinches her nose.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Vàng đây này. Mà vàng này ăn khoẻ lắm.",
+   "scene": "The father hugs both children, one on each side.",
+   "action": "He squeezes them; both giggle.",
+   "name": "c5"
+  }
+ ]
+}

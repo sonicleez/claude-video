@@ -1,0 +1,64 @@
+{
+ "title": [
+  "SINH NHẬT MẸ",
+  "KHÔNG AI NHỚ?"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Hôm nay ngày gì, chắc chẳng ai nhớ đâu.",
+   "scene": "Kitchen at late afternoon, the mother alone chopping vegetables, a bit sad.",
+   "action": "She looks at an ordinary wall, then keeps chopping.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Em ơi, tối nay anh về muộn nhé.",
+   "scene": "Doorway, the father with his bag avoids her eyes; the mother nods, disappointed.",
+   "action": "He hurries out.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mẹ ơi, mẹ xuống nhà đổ rác giúp con với.",
+   "scene": "Living room, the boy nervously holds out a trash bag, hiding a grin.",
+   "action": "The mother takes the bag with a sigh.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Chúc mừng sinh nhật mẹ! Con nhớ từ hôm qua!",
+   "scene": "Dark living room lit by a small cake with one candle; the father and both children around it, the mother at the door.",
+   "action": "The mother covers her face with both hands.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Mẹ tưởng làm mẹ rồi thì hết sinh nhật.",
+   "scene": "Close on the couple in candle light, the mother in happy tears.",
+   "action": "The father wipes her tear with his thumb.",
+   "name": "c5"
+  }
+ ]
+}

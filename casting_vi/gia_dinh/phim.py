@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Turn kich_ban.json into Muse jobs: phim.py FOLDER -> FOLDER/anh.json, FOLDER/clip.json"""
-import json, sys
+import json, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -13,13 +13,18 @@ def main():
     cast = json.loads((HERE / "cast_da_chon.json").read_text())
     up = "../" * len(folder.relative_to(HERE).parts)
     stills, clips = [], []
+    base = ""   # each still is drawn alone, so "Same kitchen" must carry the shot that set the place up
     for s in script["scenes"]:
+        if base and re.match(r"(Same|Close|The|They)\b", s["scene"]):
+            place = f"Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"{base}\" "
+        else:
+            place, base = "", s["scene"]
         who = " ".join(f"The {ORDINAL[i]} reference is {cast[c]['look']}." for i, c in enumerate(s["cast"]))
         stills.append({"name": s["name"], "kind": "image", "aspect": "9:16",
                        "refs": [up + cast[c]["ref"] for c in s["cast"]],
                        "prompt": f"Photorealistic vertical film still of a Vietnamese family. {who} Keep every face, hairstyle and outfit exactly "
-                                 f"like the references. Exactly {len(s['cast'])} people. {s['scene']} "
-                                 f"{'' if s.get('to_camera') else 'Candid moment: they look at each other, nobody looks at the camera. '}Modest, lived-in Vietnamese home, faces clearly "
+                                 f"like the references. Exactly {len(s['cast'])} people. {s['scene']} {place}"
+                                 f"{'' if s.get('to_camera') else 'Candid moment: they look at each other, nobody looks at the camera. '}Modest, lived-in Vietnamese setting, faces clearly "
                                  "visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."})
         if s.get("line"):
             talk = (f"{cast[s['speaker']]['look'].split(':')[0].capitalize()} says in Vietnamese, in {cast[s['speaker']]['voice']}: "

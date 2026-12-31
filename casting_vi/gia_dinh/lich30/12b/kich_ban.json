@@ -1,0 +1,64 @@
+{
+ "title": [
+  "CẢ NHÀ CÓ ÁO TẾT",
+  "TRỪ MỘT NGƯỜI"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Đủ hết rồi nhé, về thôi.",
+   "scene": "Clothing shop, the mother holds bags, both children happy with new clothes over their arms.",
+   "action": "She checks the bags, satisfied.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Ơ, thế áo của mẹ đâu?",
+   "scene": "Shop aisle, the girl looks into the bags, then up.",
+   "action": "She pulls the bag open wider.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Mẹ còn cái áo năm kia, mới lắm.",
+   "scene": "Same aisle, the mother touches the sleeve of a red dress on a rack, then lets go.",
+   "action": "She lets go quickly and smiles at the girl.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố ơi, mẹ sờ cái áo đỏ xong bỏ lại đấy.",
+   "scene": "Outside the shop at evening, the girl whispers into the father's ear.",
+   "action": "The father looks back at the shop.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Áo năm kia để năm kia. Tết này mặc cái này.",
+   "scene": "Bedroom, the father holds a red dress in front of the mother.",
+   "action": "She presses the dress to her chest, eyes wet.",
+   "name": "c5"
+  }
+ ]
+}

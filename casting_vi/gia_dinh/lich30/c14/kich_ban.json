@@ -1,0 +1,63 @@
+{
+ "title": [
+  "\"ĐỂ ANH GIÚP EM\"",
+  "SAI TỪ CHỮ ĐẦU TIÊN"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Em ơi, để anh giúp em rửa bát.",
+   "scene": "Kitchen, the mother at the sink with a tired face, the father walks in proudly.",
+   "action": "She turns her head slowly toward him.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Anh ăn cơm là anh giúp em ăn à?",
+   "scene": "Same kitchen, the mother with a raised eyebrow, foam on her hands.",
+   "action": "The father's smile freezes.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Ờ nhỉ. Bát anh ăn mà.",
+   "scene": "The father looks at the pile of bowls, enlightened.",
+   "action": "He rolls up his sleeves.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, con cũng ăn. Con tráng cho.",
+   "scene": "The father and the boy at the sink together.",
+   "action": "The boy climbs onto a stool and rinses a bowl.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Không phải giúp mẹ. Nhà mình cùng làm.",
+   "scene": "Living room, the mother finally sits down with tea, smiling at the father who dries his hands.",
+   "action": "She lifts her tea cup to him.",
+   "name": "c5"
+  }
+ ]
+}

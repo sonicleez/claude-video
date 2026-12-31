@@ -1,0 +1,50 @@
+[
+ {
+  "name": "c1",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. Keep every face, hairstyle and outfit exactly like the references. Exactly 1 people. Bedroom at night, the father sits on the bed holding a folded paper, tired after work. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c2",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Bedroom, the boy at his desk writes with a pencil, seen from the side, the father blurred at the door. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c3",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. Keep every face, hairstyle and outfit exactly like the references. Exactly 1 people. Close on the father reading the paper, lips pressed. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Bedroom, the boy at his desk writes with a pencil, seen from the side, the father blurred at the door.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c4",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg",
+   "../../casting/me_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The mother leans at the bedroom door, smiling. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Bedroom, the boy at his desk writes with a pencil, seen from the side, the father blurred at the door.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c5",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Morning, breakfast table, the father opens his arms to the boy. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ }
+]

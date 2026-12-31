@@ -1,0 +1,63 @@
+{
+ "title": [
+  "5 CÂU NGẮN",
+  "CON NHỚ CẢ ĐỜI"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Một: Bố tin con.",
+   "scene": "Morning at the school gate, the father crouches with both hands on the son's shoulders.",
+   "action": "The boy nods and stands taller.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Hai: Con cứ từ từ, mẹ đợi.",
+   "scene": "Hallway, the daughter struggles with her shoelaces, the mother sits on the step beside her, unhurried.",
+   "action": "The girl ties a clumsy knot and grins.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Ba: Sai thì ông cháu mình làm lại.",
+   "scene": "Yard, the grandfather and the boy hold a crooked wooden birdhouse.",
+   "action": "The grandfather pulls out a bent nail and hands the boy the hammer.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Bốn: Kể bà nghe xem nào.",
+   "scene": "Porch, the granddaughter sits on a stool beside the grandmother, upset.",
+   "action": "The grandmother puts down her vegetables and turns fully to the girl.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Năm: Mẹ xin lỗi con.",
+   "scene": "Bedroom at night, the mother sits on the bed edge holding the son's hand, sincere, not smiling.",
+   "action": "The boy leans his head on her shoulder.",
+   "name": "c5"
+  }
+ ]
+}

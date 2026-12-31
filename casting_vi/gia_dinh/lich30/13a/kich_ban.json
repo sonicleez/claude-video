@@ -1,0 +1,65 @@
+{
+ "title": [
+  "BỮA CƠM CÓ 4 CÁI ĐIỆN THOẠI",
+  "MẸ ĐỔI LUẬT"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Cả nhà ăn cơm, hay điện thoại ăn cơm?",
+   "scene": "Dinner table, the father and both children look at phones, food untouched; the mother looks at them, tired.",
+   "action": "Nobody looks up.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Ai cầm máy trước, người đó rửa bát.",
+   "scene": "The mother puts a woven basket in the middle of the table; the boy looks up.",
+   "action": "She taps the basket.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Bố bỏ đầu tiên nhé!",
+   "scene": "The father drops his phone into the basket, quickly; the boy hurries to do the same.",
+   "action": "Both phones land in the basket.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Hôm nay ở lớp con có chuyện này buồn cười lắm!",
+   "scene": "The girl talks excitedly with her hands, the boy listens, rice bowls in hand.",
+   "action": "The boy laughs with his mouth full.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Chuông của ai đấy? Thôi, bát này anh rửa.",
+   "scene": "The parents look at the basket; the father sheepish.",
+   "action": "He stands up and puts on an apron.",
+   "name": "c5"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "title": [
+  "MỤC TIÊU NĂM MỚI",
+  "SỐNG ĐƯỢC MẤY PHÚT?"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Năm nay bố sẽ chạy bộ mỗi sáng!",
+   "scene": "Living room morning, the father in his blue shirt with new running shoes, heroic pose.",
+   "action": "He stretches one leg, determined.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Năm nay mẹ sẽ không cáu nữa.",
+   "scene": "Kitchen, the mother with eyes closed, breathing calmly, hands together.",
+   "action": "She exhales slowly, serene.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Con sẽ không trêu em nữa ạ.",
+   "scene": "Sofa, the boy with a hand on his heart, the girl looks at him with doubt.",
+   "action": "The girl squints at him.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Ai vẽ lên tường thế này hả?!",
+   "scene": "Living room, the mother points at a crayon drawing on the wall; both children freeze.",
+   "action": "She gasps, then remembers and forces a smile.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, bố chạy xong chưa ạ?",
+   "scene": "Same living room, the father asleep on the sofa with running shoes on; the boy leans over him.",
+   "action": "The boy lifts the father's arm; it flops down.",
+   "name": "c5"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+[
+ {
+  "name": "c1",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c2",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The boy holds out a bowl of burnt noodles with both hands, ashamed. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c3",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The mother crouches, softened, flour on the floor. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c4",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same kitchen, close on the two faces. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c5",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Table, the mother eats the burnt noodles, the boy watches with his chin on his hands. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ }
+]

@@ -1,0 +1,63 @@
+{
+ "title": [
+  "SÁNG THỨ HAI",
+  "NHÀ NÀO CŨNG THẾ NÀY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Dậy đi con, bảy giờ rồi!",
+   "scene": "Bedroom, the boy buried under a blanket, the mother pulls the curtain open; early light, clock out of view.",
+   "action": "She pulls the blanket; he pulls it back.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mẹ ơi, mẹ bảo bảy giờ từ lúc sáu giờ.",
+   "scene": "The boy pokes his sleepy head out of the blanket, hair messy.",
+   "action": "He squints at her, unimpressed.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố ơi, bố mặc áo trái rồi kìa.",
+   "scene": "Hallway, the father hurries with his shirt inside out, the girl neatly dressed with a school bag.",
+   "action": "The girl points; he looks down at his shirt.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Đủ cặp, đủ mũ, đủ con. Đi!",
+   "scene": "Front door, the father counts the two children wearing helmets.",
+   "action": "He pats each helmet while counting.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Yên tĩnh rồi. Ơ, hộp cơm!",
+   "scene": "Kitchen, the mother about to sip coffee, sees three lunch boxes left on the table.",
+   "action": "She freezes, grabs the boxes and runs.",
+   "name": "c5"
+  }
+ ]
+}

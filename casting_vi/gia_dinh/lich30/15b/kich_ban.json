@@ -1,0 +1,65 @@
+{
+ "title": [
+  "THƯỞNG TẾT CỦA BỐ",
+  "NĂM NAY ÍT HƠN"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Em ơi, năm nay thưởng ít hơn năm ngoái.",
+   "scene": "Kitchen at night, the father puts a thin envelope on the table, ashamed; the mother opposite.",
+   "action": "He keeps his hand on the envelope.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Anh có gầy hơn năm ngoái đâu, thế là được rồi.",
+   "scene": "Same table, the mother puts her hand over his, a gentle joke.",
+   "action": "He lets out a breath and half laughs.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Anh sợ các con thiệt với bạn bè.",
+   "scene": "Close on the father, tired eyes.",
+   "action": "He looks toward the children's room.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Em ơi, năm nay mình không xin quần áo mới nhé.",
+   "scene": "Dark hallway, both children listen by the door, whispering.",
+   "action": "The girl nods seriously.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Đủ bốn người ngồi đây, bố con mang về đủ cả rồi.",
+   "scene": "The whole family of four hugs at the kitchen table under the lamp.",
+   "action": "The children run in and hug the father.",
+   "name": "c5"
+  }
+ ]
+}

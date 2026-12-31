@@ -1,0 +1,63 @@
+{
+ "title": [
+  "TẾT NÀY BIẾU ÔNG BÀ GÌ?",
+  "BÀ ĐÒI MỘT THỨ LẠ"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Mẹ ơi, Tết này mẹ thích gì để con mua?",
+   "scene": "Village porch, daytime, the father sits beside the grandmother who shells beans.",
+   "action": "He takes out a notebook and pen.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "ba",
+   "line": "Mẹ có thiếu gì đâu. Nhà chật rồi.",
+   "scene": "Same porch, the grandmother keeps shelling beans.",
+   "action": "She shakes her head, smiling.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Mẹ cứ nói đi. Đắt con cũng mua.",
+   "scene": "Same porch, the father leans in, insisting.",
+   "action": "He clicks the pen.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "ba",
+   "line": "Thế... mua cho mẹ thêm hai ngày nữa nhé.",
+   "scene": "Close on the grandmother, hesitant, hands still.",
+   "action": "She looks down at the beans.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Con xin nghỉ được rồi. Con về hẳn một tuần.",
+   "scene": "Evening at the same porch, the father holds a phone, the grandmother drops the beans in surprise.",
+   "action": "She laughs and wipes her eyes with her sleeve.",
+   "name": "c5"
+  }
+ ]
+}

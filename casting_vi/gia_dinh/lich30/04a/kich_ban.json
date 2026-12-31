@@ -1,0 +1,63 @@
+{
+ "title": [
+  "HÔM NAY AI RỬA BÁT?",
+  "CẢ NHÀ BIẾN MẤT"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Ăn xong rồi, hôm nay ai rửa bát nào?",
+   "scene": "Dining table after dinner, dirty bowls everywhere, the mother stands with hands on hips.",
+   "action": "She looks around the empty chairs.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Suỵt, nằm im, mẹ không thấy đâu.",
+   "scene": "Behind a sofa, the father and son crouch hiding, funny serious faces.",
+   "action": "The father puts a finger to his lips; the boy covers his mouth.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Mẹ ơi, bố với anh trốn sau ghế ạ!",
+   "scene": "Living room, the girl points at the sofa, the mother grins.",
+   "action": "The girl points with a straight arm.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, mình bị lộ rồi.",
+   "scene": "Same place behind the sofa, both look up, caught.",
+   "action": "They raise their hands slowly in surrender.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Hai người rửa, mẹ với con gái ăn dưa hấu.",
+   "scene": "Kitchen, the father and son wash dishes at the sink in the background; the mother in front eats watermelon.",
+   "action": "The father splashes foam on the boy; both laugh.",
+   "name": "c5"
+  }
+ ]
+}

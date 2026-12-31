@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON XIN THÊM 5 PHÚT",
+  "BỐ KHÔNG GIẬT MÁY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Năm phút nữa thôi bố ơi!",
+   "scene": "Living room at evening. The son lies on the sofa holding a phone, eyes glued to it; the father stands beside the sofa.",
+   "action": "The boy hugs the phone closer without looking up.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Được. Nhưng con là người canh giờ.",
+   "scene": "The father crouches by the sofa and offers a small round kitchen timer to the boy, calm.",
+   "action": "The boy takes the timer, surprised.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Con canh á? Thế con tự tắt luôn ạ?",
+   "scene": "The boy sits up, timer in one hand, phone in the other, curious.",
+   "action": "He turns the dial of the timer.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Hết giờ rồi! Con tắt đúng giờ nhé!",
+   "scene": "The boy holds the timer up, the phone lies face down on the sofa, proud face.",
+   "action": "He raises both arms in triumph.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Giỏi. Bố còn chưa tắt được như con.",
+   "scene": "The father looks guiltily at his own phone in his hand; the boy points at it, laughing.",
+   "action": "The father puts his own phone face down on the table.",
+   "name": "c5"
+  }
+ ]
+}

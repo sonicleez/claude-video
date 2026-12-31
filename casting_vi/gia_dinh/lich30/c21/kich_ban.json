@@ -1,0 +1,63 @@
+{
+ "title": [
+  "MƯA TO QUÁ",
+  "NHÀ CÓ MỘT CÁI ÁO MƯA"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Con chui vào đây, kín chưa?",
+   "scene": "Heavy rain on a street, a parked motorbike, the father spreads a blue raincoat over the boy, both wearing helmets.",
+   "action": "He tucks the raincoat around the boy.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Con khô rồi. Thế còn bố?",
+   "scene": "Under a shop awning, the boy in the big raincoat, the father's shirt soaking wet.",
+   "action": "The boy looks at his father's dripping sleeves.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Bố có mũ rồi, mưa nào vào được.",
+   "scene": "Same awning, the father smiles, water running down his face.",
+   "action": "He knocks on his helmet.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "bo"
+   ],
+   "speaker": "me",
+   "line": "Ướt thế này mà bảo mưa không vào à?",
+   "scene": "Home doorway, the mother dries the father's hair with a towel, scolding tenderly.",
+   "action": "The father sneezes and grins.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mai con cho bố mặc. Con chui sau lưng bố.",
+   "scene": "Living room, the boy holds out the folded raincoat to the father.",
+   "action": "The father ruffles his hair, moved.",
+   "name": "c5"
+  }
+ ]
+}

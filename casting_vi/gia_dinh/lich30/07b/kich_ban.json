@@ -1,0 +1,63 @@
+{
+ "title": [
+  "ĐÔI GIÀY CỦA BỐ",
+  "ĐI TỪ NĂM NÀO?"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, giày bố há mồm rồi kìa.",
+   "scene": "Doorway, the father puts on an old worn black shoe with the sole coming off; the boy crouches looking at it.",
+   "action": "The boy pokes the open sole.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Bố dán lại là đi được cả năm nữa.",
+   "scene": "Same doorway, the father holds a tube of glue, cheerful.",
+   "action": "He squeezes glue onto the sole.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Thế sao tháng nào bố cũng mua giày cho con?",
+   "scene": "Bedroom, the boy sits by a row of small clean sneakers, thoughtful; the mother stands beside him.",
+   "action": "The mother stops folding clothes.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Vì chân con lớn, còn chân bố thì đứng yên rồi.",
+   "scene": "Same bedroom, the mother sits on the floor beside the boy.",
+   "action": "The boy looks down and hugs his piggy bank.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố đi thử đi. Tiền heo của con đấy!",
+   "scene": "Living room, the boy offers a plain shoe box to the father, beaming.",
+   "action": "The father opens the box and pulls the boy into a hug.",
+   "name": "c5"
+  }
+ ]
+}

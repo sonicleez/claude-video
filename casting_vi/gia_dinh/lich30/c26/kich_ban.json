@@ -1,0 +1,63 @@
+{
+ "title": [
+  "BÁT CANH MẶN CỦA CON DÂU",
+  "MẸ CHỒNG ĂN HẾT"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Em ơi, canh hôm nay... hơi đậm nhỉ.",
+   "scene": "Dinner table, the father makes a face with a spoon at his lips, the mother worried.",
+   "action": "He reaches for a glass of water.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ba",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Chết, con cho muối hai lần rồi mẹ ạ.",
+   "scene": "The mother puts a hand to her forehead; the grandmother sits opposite with a bowl.",
+   "action": "The mother reaches to take the bowl away.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "me"
+   ],
+   "speaker": "ba",
+   "line": "Để đấy. Mẹ đang thèm mặn.",
+   "scene": "The grandmother holds on to her bowl and drinks calmly.",
+   "action": "She takes another spoonful.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Mẹ đừng cố, mặn lắm ạ.",
+   "scene": "Kitchen, later, the two women stand by the sink, the mother embarrassed.",
+   "action": "The grandmother waves her hand.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ba",
+    "me"
+   ],
+   "speaker": "ba",
+   "line": "Ngày mẹ mới về nhà này, nồi cơm còn cháy đen kìa.",
+   "scene": "Same kitchen, the grandmother leans in and whispers.",
+   "action": "Both burst into laughter, arm in arm.",
+   "name": "c5"
+  }
+ ]
+}

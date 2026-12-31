@@ -1,0 +1,63 @@
+{
+ "title": [
+  "MẸ ĐI CHỢ TẾT",
+  "ĐỈNH CAO MẶC CẢ"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Con nhìn mẹ học này.",
+   "scene": "Crowded Vietnamese Tet market, the mother with a basket, confident, the boy beside her. Peach blossom branches for sale around.",
+   "action": "She rolls up a sleeve like a fighter.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Đẹp đấy, mà hơi ít nụ nhỉ.",
+   "scene": "The mother inspects a small peach branch with a critical face; the boy watches in awe.",
+   "action": "She turns the branch around, shaking her head.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mẹ ơi, sao mình lại bỏ đi ạ?",
+   "scene": "The mother pulls the boy away from the stall, both walking.",
+   "action": "She walks slowly, listening behind her.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Đếm đến ba là người ta gọi lại.",
+   "scene": "Same lane, the mother whispers to the boy, sly.",
+   "action": "She holds up three fingers, one at a time.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, mẹ giảm được hai chục, xong mua thêm ba trăm!",
+   "scene": "Home doorway, the boy and the mother loaded with bags and a peach branch.",
+   "action": "The boy laughs; the mother pretends not to hear.",
+   "name": "c5"
+  }
+ ]
+}

@@ -1,0 +1,2050 @@
+[
+ {
+  "date": "2026-12-31",
+  "slot": "trua",
+  "key": "phim01",
+  "kind": "Tình huống",
+  "title": [
+   "CON LÀM SAI",
+   "CẢ NHÀ NÓI THẾ NÀY"
+  ],
+  "caption": "Con làm sai, câu đầu tiên bạn nói là gì?",
+  "done": true,
+  "lines": [
+   [
+    "bo",
+    "Ba điểm à? Câu nào khó nhất, chỉ bố xem."
+   ],
+   [
+    "me",
+    "Tranh đẹp đấy. Giờ hai mẹ con mình cùng lau nhé."
+   ],
+   [
+    "ba",
+    "Canh đổ thì bà nấu nồi khác. Cháu có sao không?"
+   ],
+   [
+    "ong",
+    "Cây gãy cành thì mình ươm lại. Lại đây ông chỉ cho."
+   ],
+   [
+    "bo",
+    "Về cuối mà vẫn chạy tới đích, bố phục con lắm."
+   ],
+   [
+    "me",
+    "Nhà là nơi con được sai, rồi được làm lại."
+   ]
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "toi",
+  "key": "c01",
+  "kind": "Đồng cảm",
+  "title": [
+   "NGÀY CUỐI CÙNG CỦA NĂM",
+   "BỐ HỎI CẢ NHÀ MỘT CÂU"
+  ],
+  "caption": "Năm qua, điều gì làm bạn vui nhất?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Năm nay, cả nhà mình được cái gì nhỉ?"
+   ],
+   [
+    "con_trai",
+    "Con được cao thêm bốn phân!"
+   ],
+   [
+    "con_gai",
+    "Con được bố đón đúng giờ... ba lần."
+   ],
+   [
+    "bo",
+    "Sang năm bố đón con nhiều hơn. Bố hứa."
+   ],
+   [
+    "me",
+    "Mẹ thì được cả nhà ngồi đây, đủ bốn người."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "trua",
+  "key": "c02",
+  "kind": "Hài",
+  "title": [
+   "MỤC TIÊU NĂM MỚI",
+   "SỐNG ĐƯỢC MẤY PHÚT?"
+  ],
+  "caption": "Mục tiêu năm mới của bạn sống được mấy ngày?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Năm nay bố sẽ chạy bộ mỗi sáng!"
+   ],
+   [
+    "me",
+    "Năm nay mẹ sẽ không cáu nữa."
+   ],
+   [
+    "con_trai",
+    "Con sẽ không trêu em nữa ạ."
+   ],
+   [
+    "me",
+    "Ai vẽ lên tường thế này hả?!"
+   ],
+   [
+    "con_trai",
+    "Bố ơi, bố chạy xong chưa ạ?"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-01",
+  "slot": "toi",
+  "key": "c03",
+  "kind": "Đồng cảm",
+  "title": [
+   "TỜ LỊCH NHÀ BÀ",
+   "KHOANH ĐÚNG MỘT NGÀY"
+  ],
+  "caption": "Bao giờ bạn về với bố mẹ?",
+  "done": false,
+  "lines": [
+   [
+    "con_gai",
+    "Bà ơi, sao bà khoanh đỏ ngày này?"
+   ],
+   [
+    "ba",
+    "Ngày đấy cả nhà cháu về ăn Tết."
+   ],
+   [
+    "con_gai",
+    "Thế các ngày khác bà làm gì ạ?"
+   ],
+   [
+    "ba",
+    "Các ngày khác bà đợi ngày này."
+   ],
+   [
+    "bo",
+    "Con đưa bố cái bút. Mình khoanh thêm mấy ngày nữa."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "trua",
+  "key": "04a",
+  "kind": "Hài",
+  "title": [
+   "HÔM NAY AI RỬA BÁT?",
+   "CẢ NHÀ BIẾN MẤT"
+  ],
+  "caption": "Ở nhà bạn, ai là người \"biến mất\" nhanh nhất?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Ăn xong rồi, hôm nay ai rửa bát nào?"
+   ],
+   [
+    "bo",
+    "Suỵt, nằm im, mẹ không thấy đâu."
+   ],
+   [
+    "con_gai",
+    "Mẹ ơi, bố với anh trốn sau ghế ạ!"
+   ],
+   [
+    "con_trai",
+    "Bố ơi, mình bị lộ rồi."
+   ],
+   [
+    "me",
+    "Hai người rửa, mẹ với con gái ăn dưa hấu."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "toi",
+  "key": "03b",
+  "kind": "Đồng cảm",
+  "title": [
+   "BỐ BẢO BỐ ĂN RỒI",
+   "HỘP CƠM CÒN NGUYÊN"
+  ],
+  "caption": "Ngày bé, bạn có từng tin câu \"bố ăn rồi\" không?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Con ăn đi, bố ăn ở cơ quan rồi."
+   ],
+   [
+    "con_gai",
+    "Thế sao bụng bố kêu to thế ạ?"
+   ],
+   [
+    "me",
+    "Anh ơi, hộp cơm trưa còn nguyên này."
+   ],
+   [
+    "bo",
+    "Chiều họp gấp quá, anh quên mất."
+   ],
+   [
+    "con_gai",
+    "Bố một miếng, con một miếng. Con canh đấy nhé."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "trua",
+  "key": "c09",
+  "kind": "Hài",
+  "title": [
+   "CON KHÔNG CHỊU ĂN RAU",
+   "BÀ RA TAY"
+  ],
+  "caption": "Nhà bạn dụ con ăn rau bằng cách nào?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Ăn một miếng rau thôi con."
+   ],
+   [
+    "bo",
+    "Máy bay rau hạ cánh đây, ù ù!"
+   ],
+   [
+    "ba",
+    "Để đấy. Rau này của bà, cấm ai đụng vào."
+   ],
+   [
+    "con_gai",
+    "Bà cho cháu xin một miếng thôi mà!"
+   ],
+   [
+    "me",
+    "Mình thua bà ba mươi năm kinh nghiệm."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-03",
+  "slot": "toi",
+  "key": "05b",
+  "kind": "Đồng cảm",
+  "title": [
+   "MẸ NGHỈ MỘT NGÀY",
+   "CẢ NHÀ NHỚ RA MỌI THỨ"
+  ],
+  "caption": "Nếu mẹ nghỉ một ngày, nhà bạn sẽ thế nào?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Hôm nay mẹ ốm, cả nhà tự lo nhé."
+   ],
+   [
+    "con_trai",
+    "Bố ơi, tất của con ở đâu ạ?"
+   ],
+   [
+    "con_gai",
+    "Bố buộc tóc con như cái chổi ấy."
+   ],
+   [
+    "bo",
+    "Một buổi sáng mà anh đã muốn khóc rồi."
+   ],
+   [
+    "con_gai",
+    "Mẹ mau khoẻ, nhưng mẹ cứ nghỉ thêm nhé."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-04",
+  "slot": "trua",
+  "key": "06a",
+  "kind": "Hài",
+  "title": [
+   "SÁNG THỨ HAI",
+   "NHÀ NÀO CŨNG THẾ NÀY"
+  ],
+  "caption": "Gắn tên người dậy muộn nhất nhà bạn vào đây.",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Dậy đi con, bảy giờ rồi!"
+   ],
+   [
+    "con_trai",
+    "Mẹ ơi, mẹ bảo bảy giờ từ lúc sáu giờ."
+   ],
+   [
+    "con_gai",
+    "Bố ơi, bố mặc áo trái rồi kìa."
+   ],
+   [
+    "bo",
+    "Đủ cặp, đủ mũ, đủ con. Đi!"
+   ],
+   [
+    "me",
+    "Yên tĩnh rồi. Ơ, hộp cơm!"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-04",
+  "slot": "toi",
+  "key": "06b",
+  "kind": "Đồng cảm",
+  "title": [
+   "CON ĐƯỢC 7 ĐIỂM",
+   "BỐ HỎI MỘT CÂU"
+  ],
+  "caption": "Bạn thường hỏi con câu gì khi xem điểm?",
+  "done": false,
+  "lines": [
+   [
+    "con_trai",
+    "Bố đừng giận. Con được có bảy điểm."
+   ],
+   [
+    "bo",
+    "Lần trước con được mấy?"
+   ],
+   [
+    "con_trai",
+    "Dạ, năm ạ."
+   ],
+   [
+    "bo",
+    "Thế là con vừa thắng chính con hai điểm."
+   ],
+   [
+    "con_trai",
+    "Mẹ ơi! Con thắng con hai điểm!"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-05",
+  "slot": "trua",
+  "key": "05a",
+  "kind": "Tình huống",
+  "title": [
+   "HAI ANH EM TRANH ĐỒ",
+   "MẸ KHÔNG PHÂN XỬ"
+  ],
+  "caption": "Khi con cãi nhau, bạn phân xử hay để con tự giải quyết?",
+  "done": false,
+  "lines": [
+   [
+    "con_gai",
+    "Mẹ ơi, anh giành của con!"
+   ],
+   [
+    "me",
+    "Đồ chơi mẹ giữ. Hai con nghĩ ra cách rồi lấy."
+   ],
+   [
+    "con_trai",
+    "Hay anh chơi trước, đếm một trăm rồi tới em?"
+   ],
+   [
+    "con_gai",
+    "Không, đếm hai mươi thôi!"
+   ],
+   [
+    "me",
+    "Đấy, toà nhà mình tự hoà giải xong rồi."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-05",
+  "slot": "toi",
+  "key": "02b",
+  "kind": "Đồng cảm",
+  "title": [
+   "MẸ BẢO MẸ KHÔNG LẠNH",
+   "CON TIN SUỐT 9 NĂM"
+  ],
+  "caption": "Mẹ bạn hay nói dối câu nào nhất?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Con mặc vào đi, mẹ không lạnh."
+   ],
+   [
+    "con_trai",
+    "Mẹ ơi, sao tay mẹ lạnh thế?"
+   ],
+   [
+    "me",
+    "Tại mẹ vừa rửa bát xong ấy mà."
+   ],
+   [
+    "con_trai",
+    "Bố ơi, mẹ nói dối. Mình đang ở ngoài đường mà."
+   ],
+   [
+    "con_trai",
+    "Mẹ mặc đi. Giờ tới lượt con không lạnh."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-06",
+  "slot": "trua",
+  "key": "03a",
+  "kind": "Danh sách",
+  "title": [
+   "5 CÂU NGẮN",
+   "CON NHỚ CẢ ĐỜI"
+  ],
+  "caption": "Bạn đã nói câu nào với con hôm nay?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Một: Bố tin con."
+   ],
+   [
+    "me",
+    "Hai: Con cứ từ từ, mẹ đợi."
+   ],
+   [
+    "ong",
+    "Ba: Sai thì ông cháu mình làm lại."
+   ],
+   [
+    "ba",
+    "Bốn: Kể bà nghe xem nào."
+   ],
+   [
+    "me",
+    "Năm: Mẹ xin lỗi con."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-06",
+  "slot": "toi",
+  "key": "c19",
+  "kind": "Đồng cảm",
+  "title": [
+   "QUÁT CON XONG",
+   "MẸ NGỒI KHÓC MỘT MÌNH"
+  ],
+  "caption": "Bạn đã từng quát con rồi hối hận chưa?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Mẹ nói bao nhiêu lần rồi hả!"
+   ],
+   [
+    "me",
+    "Mình vừa làm cái gì thế này."
+   ],
+   [
+    "bo",
+    "Em mệt cả ngày rồi. Em không phải mẹ tồi đâu."
+   ],
+   [
+    "me",
+    "Mẹ xin lỗi. Mẹ mệt, nhưng mẹ không nên quát con."
+   ],
+   [
+    "con_trai",
+    "Con hết buồn rồi. Mẹ hết mệt chưa?"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-07",
+  "slot": "trua",
+  "key": "02a",
+  "kind": "Tình huống",
+  "title": [
+   "CON XIN THÊM 5 PHÚT",
+   "BỐ KHÔNG GIẬT MÁY"
+  ],
+  "caption": "Nhà bạn xử lý câu \"năm phút nữa\" thế nào?",
+  "done": false,
+  "lines": [
+   [
+    "con_trai",
+    "Năm phút nữa thôi bố ơi!"
+   ],
+   [
+    "bo",
+    "Được. Nhưng con là người canh giờ."
+   ],
+   [
+    "con_trai",
+    "Con canh á? Thế con tự tắt luôn ạ?"
+   ],
+   [
+    "con_trai",
+    "Hết giờ rồi! Con tắt đúng giờ nhé!"
+   ],
+   [
+    "bo",
+    "Giỏi. Bố còn chưa tắt được như con."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-07",
+  "slot": "toi",
+  "key": "c21",
+  "kind": "Đồng cảm",
+  "title": [
+   "MƯA TO QUÁ",
+   "NHÀ CÓ MỘT CÁI ÁO MƯA"
+  ],
+  "caption": "Ngày bé, ai chở bạn đi học trong mưa?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Con chui vào đây, kín chưa?"
+   ],
+   [
+    "con_trai",
+    "Con khô rồi. Thế còn bố?"
+   ],
+   [
+    "bo",
+    "Bố có mũ rồi, mưa nào vào được."
+   ],
+   [
+    "me",
+    "Ướt thế này mà bảo mưa không vào à?"
+   ],
+   [
+    "con_trai",
+    "Mai con cho bố mặc. Con chui sau lưng bố."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-08",
+  "slot": "trua",
+  "key": "c05",
+  "kind": "Danh sách",
+  "title": [
+   "ĐỪNG HỎI \"ĐƯỢC MẤY ĐIỂM?\"",
+   "HỎI 5 CÂU NÀY"
+  ],
+  "caption": "Lưu lại, chiều nay hỏi con thử một câu.",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Hôm nay có gì làm con cười?"
+   ],
+   [
+    "bo",
+    "Hôm nay con giúp được ai không?"
+   ],
+   [
+    "ba",
+    "Trưa nay con ngồi ăn với bạn nào?"
+   ],
+   [
+    "ong",
+    "Có câu nào khó, kể ông nghe thử?"
+   ],
+   [
+    "me",
+    "Ngày mai con mong điều gì nhất?"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-08",
+  "slot": "toi",
+  "key": "07b",
+  "kind": "Đồng cảm",
+  "title": [
+   "ĐÔI GIÀY CỦA BỐ",
+   "ĐI TỪ NĂM NÀO?"
+  ],
+  "caption": "Đôi giày cũ nhất nhà bạn là của ai?",
+  "done": false,
+  "lines": [
+   [
+    "con_trai",
+    "Bố ơi, giày bố há mồm rồi kìa."
+   ],
+   [
+    "bo",
+    "Bố dán lại là đi được cả năm nữa."
+   ],
+   [
+    "con_trai",
+    "Thế sao tháng nào bố cũng mua giày cho con?"
+   ],
+   [
+    "me",
+    "Vì chân con lớn, còn chân bố thì đứng yên rồi."
+   ],
+   [
+    "con_trai",
+    "Bố đi thử đi. Tiền heo của con đấy!"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-09",
+  "slot": "trua",
+  "key": "c13",
+  "kind": "Hài",
+  "title": [
+   "BỐ CẮT TÓC CHO CON",
+   "TIẾT KIỆM 50 NGHÌN"
+  ],
+  "caption": "Bố bạn đã từng cắt tóc cho bạn chưa?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Ra tiệm làm gì, để bố cắt cho."
+   ],
+   [
+    "con_trai",
+    "Bố đã cắt cho ai bao giờ chưa?"
+   ],
+   [
+    "bo",
+    "Bên này hơi ngắn. Để bố sửa bên kia."
+   ],
+   [
+    "me",
+    "Trời ơi, ai gặm đầu con tôi thế này?"
+   ],
+   [
+    "con_trai",
+    "Bố ơi, giờ tới lượt con cắt cho bố."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-09",
+  "slot": "toi",
+  "key": "c24",
+  "kind": "Đồng cảm",
+  "title": [
+   "BỐ ƠI, ĐỪNG BUÔNG TAY",
+   "BỐ BUÔNG TỪ LÚC NÀO?"
+  ],
+  "caption": "Ai là người dạy bạn đi xe đạp?",
+  "done": false,
+  "lines": [
+   [
+    "con_gai",
+    "Bố giữ chắc nhé, đừng buông đấy!"
+   ],
+   [
+    "bo",
+    "Bố giữ đây. Con cứ nhìn thẳng."
+   ],
+   [
+    "con_gai",
+    "Bố ơi, con đi được này! Bố đâu rồi?"
+   ],
+   [
+    "bo",
+    "Bố ở ngay sau con. Lúc nào cũng thế."
+   ],
+   [
+    "me",
+    "Hôm nay xe đạp. Mai kia con đi xa hơn đấy anh."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-10",
+  "slot": "trua",
+  "key": "10a",
+  "kind": "Hài",
+  "title": [
+   "AI DẠY CON HỌC",
+   "NGƯỜI ĐÓ TĂNG XÔNG"
+  ],
+  "caption": "Gắn tên người dạy con học tối nay.",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Hôm nay bố dạy. Bố bình tĩnh lắm."
+   ],
+   [
+    "con_trai",
+    "Tám cộng năm bằng... mười hai ạ?"
+   ],
+   [
+    "bo",
+    "Bố vẫn bình tĩnh. Con đếm lại xem nào."
+   ],
+   [
+    "bo",
+    "Em ơi, vào thay ca cho anh!"
+   ],
+   [
+    "con_trai",
+    "Mười ba! Con đùa bố tí thôi mà."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-10",
+  "slot": "toi",
+  "key": "c18",
+  "kind": "Đồng cảm",
+  "title": [
+   "TAY BÀ XẤU LẮM",
+   "CHÁU ĐỪNG NHÌN"
+  ],
+  "caption": "Lần cuối bạn nắm tay mẹ là khi nào?",
+  "done": false,
+  "lines": [
+   [
+    "con_gai",
+    "Bà ơi, sao tay bà nhăn thế?"
+   ],
+   [
+    "ba",
+    "Tay bà già rồi, xấu lắm, đừng nhìn."
+   ],
+   [
+    "bo",
+    "Tay này bế bố, rồi bế cả hai đứa đấy con."
+   ],
+   [
+    "con_gai",
+    "Thế đây là tay đẹp nhất nhà mình rồi."
+   ],
+   [
+    "ba",
+    "Bố con nhà này, chỉ giỏi làm bà khóc."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-11",
+  "slot": "trua",
+  "key": "07a",
+  "kind": "Tình huống",
+  "title": [
+   "CON NÓI DỐI",
+   "MẸ KHÔNG QUÁT"
+  ],
+  "caption": "Lần đầu con nói dối, bạn đã làm gì?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Ai làm vỡ lọ hoa của mẹ thế này?"
+   ],
+   [
+    "con_gai",
+    "Dạ, con mèo ạ."
+   ],
+   [
+    "me",
+    "Nhà mình đâu có nuôi mèo."
+   ],
+   [
+    "con_gai",
+    "Con sợ mẹ mắng nên con nói thế."
+   ],
+   [
+    "me",
+    "Lọ vỡ mẹ mua được. Con cứ nói thật với mẹ."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-11",
+  "slot": "toi",
+  "key": "13b",
+  "kind": "Đồng cảm",
+  "title": [
+   "BỐ VỀ MUỘN",
+   "NHÀ VẪN SÁNG ĐÈN"
+  ],
+  "caption": "Nhà bạn, ai là người để đèn chờ?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Mười một giờ rồi, chắc cả nhà ngủ hết."
+   ],
+   [
+    "me",
+    "Em có chờ đâu, em xem nốt phim."
+   ],
+   [
+    "bo",
+    "Tivi tắt mà em."
+   ],
+   [
+    "me",
+    "Canh em hâm ba lần rồi, ăn đi."
+   ],
+   [
+    "bo",
+    "Đi làm mệt mấy, thấy đèn sáng là hết."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-12",
+  "slot": "trua",
+  "key": "c06",
+  "kind": "Danh sách",
+  "title": [
+   "DẠY CON GÁI 4 ĐIỀU",
+   "TRƯỚC KHI CON LỚN"
+  ],
+  "caption": "Nhà có con gái, bạn dạy con điều nào trước?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Một: Không thích thì con được nói không."
+   ],
+   [
+    "bo",
+    "Hai: Muộn mấy, gọi là bố tới đón."
+   ],
+   [
+    "ba",
+    "Ba: Ăn no đã, đẹp tính sau."
+   ],
+   [
+    "me",
+    "Bốn: Con không cần giỏi mới được thương."
+   ],
+   [
+    "con_gai",
+    "Con nhớ rồi. Bố mẹ cũng thế nhé!"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-12",
+  "slot": "toi",
+  "key": "c17",
+  "kind": "Đồng cảm",
+  "title": [
+   "HỌP PHỤ HUYNH",
+   "BỐ NGỒI BÀN CUỐI"
+  ],
+  "caption": "Họp phụ huynh cho con, bạn nhớ nhất câu nào?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Cả lớp được khen, chưa thấy tên con mình."
+   ],
+   [
+    "bo",
+    "Cô bảo con hay ở lại xếp ghế giúp bạn."
+   ],
+   [
+    "con_trai",
+    "Bố ơi, cô có nói gì con không ạ?"
+   ],
+   [
+    "bo",
+    "Có. Cô nói bố có đứa con tử tế."
+   ],
+   [
+    "con_trai",
+    "Tử tế thì được mấy điểm hả bố?"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-13",
+  "slot": "trua",
+  "key": "c14",
+  "kind": "Tình huống",
+  "title": [
+   "\"ĐỂ ANH GIÚP EM\"",
+   "SAI TỪ CHỮ ĐẦU TIÊN"
+  ],
+  "caption": "Nhà bạn chia việc nhà thế nào?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Em ơi, để anh giúp em rửa bát."
+   ],
+   [
+    "me",
+    "Anh ăn cơm là anh giúp em ăn à?"
+   ],
+   [
+    "bo",
+    "Ờ nhỉ. Bát anh ăn mà."
+   ],
+   [
+    "con_trai",
+    "Bố ơi, con cũng ăn. Con tráng cho."
+   ],
+   [
+    "me",
+    "Không phải giúp mẹ. Nhà mình cùng làm."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-13",
+  "slot": "toi",
+  "key": "08b",
+  "kind": "Đồng cảm",
+  "title": [
+   "CON TRAI VỤNG LẮM",
+   "NHƯNG THƯƠNG MẸ THẾ NÀY"
+  ],
+  "caption": "Nhà bạn có cậu con trai nào vụng mà tình cảm không?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Trời ơi, con làm gì cái bếp thế này?"
+   ],
+   [
+    "con_trai",
+    "Con nấu mì cho mẹ. Mà nó cháy mất rồi."
+   ],
+   [
+    "me",
+    "Sao tự dưng con lại nấu cho mẹ?"
+   ],
+   [
+    "con_trai",
+    "Tại hôm qua mẹ ăn mỗi cơm nguội."
+   ],
+   [
+    "me",
+    "Mì ngon lắm. Mẹ ăn hết luôn."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-14",
+  "slot": "trua",
+  "key": "c16",
+  "kind": "Hài",
+  "title": [
+   "CON RỤNG CÁI RĂNG ĐẦU TIÊN",
+   "CẢ NHÀ HỌP KHẨN"
+  ],
+  "caption": "Ngày xưa bạn ném răng lên mái hay xuống gầm giường?",
+  "done": false,
+  "lines": [
+   [
+    "con_gai",
+    "Bố ơi, răng con rơi rồi! Con hỏng rồi!"
+   ],
+   [
+    "ong",
+    "Răng trên ném gầm giường, răng dưới ném lên mái."
+   ],
+   [
+    "bo",
+    "Khoan, răng này là răng trên hay răng dưới?"
+   ],
+   [
+    "con_trai",
+    "Một, hai, ba, ném!"
+   ],
+   [
+    "con_gai",
+    "Bà ơi, bà cũng mới rụng răng ạ?"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-14",
+  "slot": "toi",
+  "key": "c20",
+  "kind": "Đồng cảm",
+  "title": [
+   "ÔNG HAY QUÊN",
+   "NHƯNG KHÔNG QUÊN ĐIỀU NÀY"
+  ],
+  "caption": "Ông bà bạn hay quên gì nhất?",
+  "done": false,
+  "lines": [
+   [
+    "ong",
+    "Ông để cái kính ở đâu rồi nhỉ?"
+   ],
+   [
+    "con_trai",
+    "Kính trên đầu ông kìa!"
+   ],
+   [
+    "ba",
+    "Dạo này ông quên nhiều lắm, cháu ạ."
+   ],
+   [
+    "ong",
+    "Đây, cháu thích trứng rán cháy cạnh, không hành."
+   ],
+   [
+    "con_trai",
+    "Ông quên kính, chứ ông không quên cháu."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-15",
+  "slot": "trua",
+  "key": "c10",
+  "kind": "Tình huống",
+  "title": [
+   "CON ĂN VẠ GIỮA SIÊU THỊ",
+   "MẸ LÀM 3 BƯỚC"
+  ],
+  "caption": "Bạn đã từng rơi vào cảnh này chưa?",
+  "done": false,
+  "lines": [
+   [
+    "con_gai",
+    "Con muốn cái đó! Mua cho con đi!"
+   ],
+   [
+    "me",
+    "Mẹ thấy con thích nó lắm."
+   ],
+   [
+    "me",
+    "Hôm nay mình chỉ mua đồ ăn thôi, mẹ đã nói rồi."
+   ],
+   [
+    "me",
+    "Con muốn ngồi thêm một phút, hay đẩy xe giúp mẹ?"
+   ],
+   [
+    "con_gai",
+    "Con đẩy xe. Nhưng con vẫn hơi buồn nhé."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-15",
+  "slot": "toi",
+  "key": "04b",
+  "kind": "Đồng cảm",
+  "title": [
+   "3 CUỘC GỌI NHỠ",
+   "CỦA BÀ NỘI"
+  ],
+  "caption": "Hôm nay bạn đã gọi cho mẹ chưa?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Bà gọi ba cuộc, chắc có chuyện gì rồi."
+   ],
+   [
+    "ba",
+    "À, không có gì. Mẹ bấm nhầm thôi."
+   ],
+   [
+    "me",
+    "Bấm nhầm một lần, chứ ai nhầm ba lần hả anh?"
+   ],
+   [
+    "bo",
+    "Mẹ ơi, con cũng vừa bấm nhầm đường về đây."
+   ],
+   [
+    "ba",
+    "Cơm mẹ vẫn để phần đấy."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-16",
+  "slot": "trua",
+  "key": "c15",
+  "kind": "Hài",
+  "title": [
+   "BÀ LÊN PHỐ CHƠI",
+   "LUẬT CỦA MẸ HẾT HIỆU LỰC"
+  ],
+  "caption": "Ở nhà bạn, bà có bênh cháu không?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Trước bữa cơm không ăn kẹo nhé con."
+   ],
+   [
+    "ba",
+    "Há miệng ra bà xem răng nào."
+   ],
+   [
+    "me",
+    "Con đang ăn gì đấy?"
+   ],
+   [
+    "con_gai",
+    "Bà ơi, mẹ hỏi răng nào ngọt nhất ạ!"
+   ],
+   [
+    "ba",
+    "Ngày xưa mẹ cũng cấm bố nó. Mà bà nội nó cũng thế."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-16",
+  "slot": "toi",
+  "key": "c26",
+  "kind": "Đồng cảm",
+  "title": [
+   "BÁT CANH MẶN CỦA CON DÂU",
+   "MẸ CHỒNG ĂN HẾT"
+  ],
+  "caption": "Mẹ chồng bạn đã từng nói câu nào làm bạn nhớ mãi?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Em ơi, canh hôm nay... hơi đậm nhỉ."
+   ],
+   [
+    "me",
+    "Chết, con cho muối hai lần rồi mẹ ạ."
+   ],
+   [
+    "ba",
+    "Để đấy. Mẹ đang thèm mặn."
+   ],
+   [
+    "me",
+    "Mẹ đừng cố, mặn lắm ạ."
+   ],
+   [
+    "ba",
+    "Ngày mẹ mới về nhà này, nồi cơm còn cháy đen kìa."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-17",
+  "slot": "trua",
+  "key": "09a",
+  "kind": "Hài",
+  "title": [
+   "CON HỎI BỐ",
+   "\"NHÀ MÌNH GIÀU KHÔNG?\""
+  ],
+  "caption": "Con bạn đã từng hỏi câu này chưa?",
+  "done": false,
+  "lines": [
+   [
+    "con_gai",
+    "Bố ơi, nhà mình có giàu không ạ?"
+   ],
+   [
+    "bo",
+    "Giàu chứ. Bố có hẳn hai cục vàng."
+   ],
+   [
+    "con_gai",
+    "Anh ơi! Nhà mình có vàng! Đi tìm mau!"
+   ],
+   [
+    "con_trai",
+    "Tìm cả nhà rồi, chỉ thấy tất bẩn của bố."
+   ],
+   [
+    "bo",
+    "Vàng đây này. Mà vàng này ăn khoẻ lắm."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-17",
+  "slot": "toi",
+  "key": "c23",
+  "kind": "Đồng cảm",
+  "title": [
+   "3 GIỜ TAN HỌC",
+   "2 GIỜ ÔNG ĐÃ ĐỨNG ĐÂY"
+  ],
+  "caption": "Ngày xưa ai là người đón bạn tan học?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Ba rưỡi cháu mới tan mà bố."
+   ],
+   [
+    "ong",
+    "Đi sớm, nhỡ cháu nó ra sớm."
+   ],
+   [
+    "con_gai",
+    "Ông ơi! Ông đợi cháu lâu chưa?"
+   ],
+   [
+    "ong",
+    "Ông vừa mới tới thôi."
+   ],
+   [
+    "con_gai",
+    "Ông nói dối. Bác bảo vệ kể hết rồi."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-18",
+  "slot": "trua",
+  "key": "c11",
+  "kind": "Tình huống",
+  "title": [
+   "ĐỘI CON THUA RỒI",
+   "BỐ KHÔNG NÓI \"CỐ LÊN\""
+  ],
+  "caption": "Khi con thua, bạn thường nói gì?",
+  "done": false,
+  "lines": [
+   [
+    "con_trai",
+    "Tại con mà đội thua, bố ạ."
+   ],
+   [
+    "bo",
+    "Ừ. Thua thì buồn thật."
+   ],
+   [
+    "con_trai",
+    "Bố không bảo con cố lên à?"
+   ],
+   [
+    "bo",
+    "Con cố rồi mà. Bố đứng xem từ đầu trận."
+   ],
+   [
+    "con_trai",
+    "Mai bố đá với con nhé?"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-18",
+  "slot": "toi",
+  "key": "c25",
+  "kind": "Đồng cảm",
+  "title": [
+   "LÁ THƯ DƯỚI GỐI",
+   "CON VIẾT CHO BỐ"
+  ],
+  "caption": "Con bạn đã từng viết thư cho bạn chưa?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Sao dưới gối lại có tờ giấy thế này?"
+   ],
+   [
+    "con_trai",
+    "\"Bố ơi, con xin lỗi vì hôm qua con cãi bố.\""
+   ],
+   [
+    "bo",
+    "\"Con thương bố, nhưng con ngại nói.\""
+   ],
+   [
+    "me",
+    "Hai bố con giống nhau y đúc."
+   ],
+   [
+    "bo",
+    "Bố nhận được thư rồi. Bố cũng ngại nói, bố ôm nhé."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-19",
+  "slot": "trua",
+  "key": "08a",
+  "kind": "Danh sách",
+  "title": [
+   "KHI CON KHÓC",
+   "THAY 4 CÂU NÀY"
+  ],
+  "caption": "Lưu lại, lần tới con khóc thì thử một câu.",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Đừng nói \"Nín ngay\". Nói: \"Mẹ ở đây rồi\"."
+   ],
+   [
+    "bo",
+    "Đừng nói \"Con trai ai lại khóc\". Nói: \"Bố cũng từng khóc\"."
+   ],
+   [
+    "ba",
+    "Đừng nói \"Có thế mà cũng khóc\". Nói: \"Kể bà nghe nào\"."
+   ],
+   [
+    "ong",
+    "Đừng nói \"Khóc là hư\". Nói: \"Khóc xong mình tính tiếp\"."
+   ],
+   [
+    "con_gai",
+    "Con khóc xong rồi. Mẹ ôm thêm tí nữa nhé."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-19",
+  "slot": "toi",
+  "key": "c22",
+  "kind": "Đồng cảm",
+  "title": [
+   "2 GIỜ SÁNG",
+   "AI ĐẮP CHĂN CHO CON?"
+  ],
+  "caption": "Nhà bạn, ai hay dậy đắp chăn nửa đêm?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Lại đạp chăn rồi, lạnh thế này."
+   ],
+   [
+    "bo",
+    "Em ngủ đi, để anh xem con cho."
+   ],
+   [
+    "ba",
+    "Đắp thêm cái này cho ấm."
+   ],
+   [
+    "con_trai",
+    "Sao đêm qua con mơ bị cái bánh chưng đè ạ?"
+   ],
+   [
+    "me",
+    "Thì ra ai cũng dậy."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "slot": "trua",
+  "key": "c07",
+  "kind": "Danh sách",
+  "title": [
+   "DẠY CON TRAI 4 ĐIỀU",
+   "KHÔNG CÓ TRONG SÁCH"
+  ],
+  "caption": "Nhà có con trai, bạn thêm điều thứ năm là gì?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Một: Mạnh là để che chở, không phải để bắt nạt."
+   ],
+   [
+    "me",
+    "Hai: Bếp không phải của riêng mẹ."
+   ],
+   [
+    "bo",
+    "Ba: Con trai cũng được khóc."
+   ],
+   [
+    "ong",
+    "Bốn: Hứa với ai thì giữ lời với người ta."
+   ],
+   [
+    "con_trai",
+    "Anh hứa cho em chơi trước. Anh giữ lời."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-20",
+  "slot": "toi",
+  "key": "14b",
+  "kind": "Đồng cảm",
+  "title": [
+   "TẤM ẢNH CŨ",
+   "MẸ TỪNG NHƯ THẾ NÀY"
+  ],
+  "caption": "Bạn đã từng thấy ảnh mẹ hồi trẻ chưa?",
+  "done": false,
+  "lines": [
+   [
+    "con_gai",
+    "Cô này xinh thế, là ai hả mẹ?"
+   ],
+   [
+    "me",
+    "Là mẹ đấy, hồi mẹ hai mươi."
+   ],
+   [
+    "con_gai",
+    "Mẹ hồi đấy thích làm gì ạ?"
+   ],
+   [
+    "me",
+    "Mẹ thích hát. Lâu rồi mẹ không hát nữa."
+   ],
+   [
+    "con_gai",
+    "Bố ơi, nhanh lên! Mẹ sắp hát này!"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-21",
+  "slot": "trua",
+  "key": "13a",
+  "kind": "Tình huống",
+  "title": [
+   "BỮA CƠM CÓ 4 CÁI ĐIỆN THOẠI",
+   "MẸ ĐỔI LUẬT"
+  ],
+  "caption": "Tối nay thử luật này ở nhà bạn nhé.",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Cả nhà ăn cơm, hay điện thoại ăn cơm?"
+   ],
+   [
+    "me",
+    "Ai cầm máy trước, người đó rửa bát."
+   ],
+   [
+    "bo",
+    "Bố bỏ đầu tiên nhé!"
+   ],
+   [
+    "con_gai",
+    "Hôm nay ở lớp con có chuyện này buồn cười lắm!"
+   ],
+   [
+    "bo",
+    "Chuông của ai đấy? Thôi, bát này anh rửa."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-21",
+  "slot": "toi",
+  "key": "10b",
+  "kind": "Đồng cảm",
+  "title": [
+   "TIN NHẮN CỦA BÀ",
+   "THIẾU HẾT DẤU"
+  ],
+  "caption": "Bố mẹ bạn nhắn tin có dấu không?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Bà nhắn gì mà anh đọc mãi không ra."
+   ],
+   [
+    "con_gai",
+    "Để con đọc: \"Bà... nhớ... cháu\"."
+   ],
+   [
+    "ba",
+    "Học cả tuần mới nhắn được từng ấy chữ."
+   ],
+   [
+    "con_gai",
+    "Bà ơi, cháu cũng nhớ bà, có dấu luôn!"
+   ],
+   [
+    "bo",
+    "Bà học cả tuần, còn mình lười trả lời một phút."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-22",
+  "slot": "trua",
+  "key": "c12",
+  "kind": "Tình huống",
+  "title": [
+   "CON BỊ BẠN TRÊU",
+   "MẸ HỎI 3 CÂU"
+  ],
+  "caption": "Nếu con kể bị bạn trêu, bạn sẽ hỏi gì trước?",
+  "done": false,
+  "lines": [
+   [
+    "con_trai",
+    "Mẹ ơi, bạn gọi con là đồ lùn."
+   ],
+   [
+    "me",
+    "Lúc đấy con thấy thế nào?"
+   ],
+   [
+    "con_trai",
+    "Con tức. Mà con không dám nói gì."
+   ],
+   [
+    "me",
+    "Con muốn mẹ giúp, hay mẹ nghe thôi?"
+   ],
+   [
+    "con_trai",
+    "Mẹ đứng cạnh con. Con tự nói với bạn."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-22",
+  "slot": "toi",
+  "key": "09b",
+  "kind": "Đồng cảm",
+  "title": [
+   "SINH NHẬT MẸ",
+   "KHÔNG AI NHỚ?"
+  ],
+  "caption": "Bạn có nhớ sinh nhật mẹ là ngày nào không?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Hôm nay ngày gì, chắc chẳng ai nhớ đâu."
+   ],
+   [
+    "bo",
+    "Em ơi, tối nay anh về muộn nhé."
+   ],
+   [
+    "con_trai",
+    "Mẹ ơi, mẹ xuống nhà đổ rác giúp con với."
+   ],
+   [
+    "con_gai",
+    "Chúc mừng sinh nhật mẹ! Con nhớ từ hôm qua!"
+   ],
+   [
+    "me",
+    "Mẹ tưởng làm mẹ rồi thì hết sinh nhật."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "slot": "trua",
+  "key": "11a",
+  "kind": "Tết",
+  "title": [
+   "CÒN 14 NGÀY NỮA TẾT",
+   "AI CŨNG CÓ MỘT DANH SÁCH"
+  ],
+  "caption": "Danh sách Tết của bạn có gì đầu tiên?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Mua gạo, lau cửa, sắm áo, đặt gà."
+   ],
+   [
+    "bo",
+    "Rửa xe, trả nợ, xin nghỉ sớm."
+   ],
+   [
+    "con_trai",
+    "Ngủ nướng, ăn kẹo, không làm bài tập!"
+   ],
+   [
+    "ong",
+    "Quét sân. Rồi ngồi đợi chúng nó về."
+   ],
+   [
+    "ba",
+    "Danh sách của ông bà có đúng một dòng thôi."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-23",
+  "slot": "toi",
+  "key": "tet02",
+  "kind": "Tết",
+  "title": [
+   "TẾT NÀY CON BẬN",
+   "ÔNG BÀ TRẢ LỜI SAO?"
+  ],
+  "caption": "Bố mẹ bảo \"bận thì thôi\", nhưng đã mua sẵn bát cho cả nhà. Tết này bạn về ngày nào?",
+  "done": true,
+  "lines": [
+   [
+    "bo",
+    "Bố ơi, Tết này con bận, chắc không về được."
+   ],
+   [
+    "ong",
+    "Ừ, bận thì thôi. Ở nhà có gì đâu."
+   ],
+   [
+    "con_gai",
+    "Bố, sao ông bà mua sáu cái bát mới?"
+   ],
+   [
+    "me",
+    "Hai ông bà thì cần gì sáu cái bát hả anh?"
+   ],
+   [
+    "ba",
+    "Bảo bận cơ mà!"
+   ],
+   [
+    "ong",
+    "Đủ sáu cái bát là đủ Tết."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-24",
+  "slot": "trua",
+  "key": "12a",
+  "kind": "Hài",
+  "title": [
+   "MẸ ĐI CHỢ TẾT",
+   "ĐỈNH CAO MẶC CẢ"
+  ],
+  "caption": "Mẹ bạn mặc cả đỉnh nhất câu nào?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Con nhìn mẹ học này."
+   ],
+   [
+    "me",
+    "Đẹp đấy, mà hơi ít nụ nhỉ."
+   ],
+   [
+    "con_trai",
+    "Mẹ ơi, sao mình lại bỏ đi ạ?"
+   ],
+   [
+    "me",
+    "Đếm đến ba là người ta gọi lại."
+   ],
+   [
+    "con_trai",
+    "Bố ơi, mẹ giảm được hai chục, xong mua thêm ba trăm!"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-24",
+  "slot": "toi",
+  "key": "c28",
+  "kind": "Đồng cảm",
+  "title": [
+   "TẾT NÀY BIẾU ÔNG BÀ GÌ?",
+   "BÀ ĐÒI MỘT THỨ LẠ"
+  ],
+  "caption": "Bạn thử hỏi bố mẹ thích gì chưa?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Mẹ ơi, Tết này mẹ thích gì để con mua?"
+   ],
+   [
+    "ba",
+    "Mẹ có thiếu gì đâu. Nhà chật rồi."
+   ],
+   [
+    "bo",
+    "Mẹ cứ nói đi. Đắt con cũng mua."
+   ],
+   [
+    "ba",
+    "Thế... mua cho mẹ thêm hai ngày nữa nhé."
+   ],
+   [
+    "bo",
+    "Con xin nghỉ được rồi. Con về hẳn một tuần."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-25",
+  "slot": "trua",
+  "key": "14a",
+  "kind": "Danh sách",
+  "title": [
+   "VIỆC NHÀ CHO CON",
+   "7 TUỔI VÀ 9 TUỔI"
+  ],
+  "caption": "Con bạn đang làm được việc nào rồi?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Bảy tuổi: tự gấp quần áo của mình."
+   ],
+   [
+    "ba",
+    "Bảy tuổi: nhặt rau cùng bà."
+   ],
+   [
+    "bo",
+    "Chín tuổi: rửa bát, vỡ một cái cũng không sao."
+   ],
+   [
+    "ong",
+    "Chín tuổi: tưới cây, nhớ cả hôm trời nắng."
+   ],
+   [
+    "con_trai",
+    "Làm xong con thấy mình lớn hẳn ra!"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-25",
+  "slot": "toi",
+  "key": "12b",
+  "kind": "Đồng cảm",
+  "title": [
+   "CẢ NHÀ CÓ ÁO TẾT",
+   "TRỪ MỘT NGƯỜI"
+  ],
+  "caption": "Tết này nhà bạn ai chưa có áo mới?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Đủ hết rồi nhé, về thôi."
+   ],
+   [
+    "con_gai",
+    "Ơ, thế áo của mẹ đâu?"
+   ],
+   [
+    "me",
+    "Mẹ còn cái áo năm kia, mới lắm."
+   ],
+   [
+    "con_gai",
+    "Bố ơi, mẹ sờ cái áo đỏ xong bỏ lại đấy."
+   ],
+   [
+    "bo",
+    "Áo năm kia để năm kia. Tết này mặc cái này."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-26",
+  "slot": "trua",
+  "key": "15a",
+  "kind": "Tình huống",
+  "title": [
+   "CON XIN TIỀN MUA ĐỒ CHƠI",
+   "BỐ ĐƯA 3 CÁI LỌ"
+  ],
+  "caption": "Nhà bạn dạy con tiêu tiền thế nào?",
+  "done": false,
+  "lines": [
+   [
+    "con_trai",
+    "Bố ơi, mua cho con con rô-bốt kia đi!"
+   ],
+   [
+    "bo",
+    "Bố không mua. Nhưng bố giúp con tự mua."
+   ],
+   [
+    "bo",
+    "Lọ này để tiêu, lọ này để dành, lọ này để tặng."
+   ],
+   [
+    "con_trai",
+    "Hai tháng nữa là anh đủ tiền rồi!"
+   ],
+   [
+    "con_trai",
+    "Con mua xe cho em trước ạ. Rô-bốt để sau."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-26",
+  "slot": "toi",
+  "key": "01b",
+  "kind": "Đồng cảm",
+  "title": [
+   "SƠN LẠI NHÀ ĐÓN TẾT",
+   "CHỪA CHỖ NÀY RA!"
+  ],
+  "caption": "Nhà bạn có bức tường nào không nỡ sơn lại không?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Khoan, anh đừng sơn chỗ này!"
+   ],
+   [
+    "bo",
+    "Có mấy vạch bút chì thôi mà em."
+   ],
+   [
+    "me",
+    "Vạch này con ba tuổi, đứng còn phải vịn mẹ."
+   ],
+   [
+    "con_trai",
+    "Giờ con cao gần tới vai mẹ rồi này."
+   ],
+   [
+    "bo",
+    "Thôi, tường này để xấu cũng được."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "slot": "trua",
+  "key": "c04",
+  "kind": "Tình huống",
+  "title": [
+   "CON SỢ BÓNG TỐI",
+   "BỐ KHÔNG CHÊ CON NHÁT"
+  ],
+  "caption": "Con bạn sợ gì nhất khi đi ngủ?",
+  "done": false,
+  "lines": [
+   [
+    "con_gai",
+    "Bố ơi, trong tủ có con gì ấy!"
+   ],
+   [
+    "bo",
+    "Để bố hỏi nó xem nó cần gì."
+   ],
+   [
+    "bo",
+    "Nó bảo nó cũng sợ tối, xin ngủ nhờ."
+   ],
+   [
+    "con_gai",
+    "Bạn đừng sợ. Có tớ đây rồi."
+   ],
+   [
+    "bo",
+    "Con hết sợ rồi. Giờ anh hơi sợ cái tủ."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-27",
+  "slot": "toi",
+  "key": "15b",
+  "kind": "Đồng cảm",
+  "title": [
+   "THƯỞNG TẾT CỦA BỐ",
+   "NĂM NAY ÍT HƠN"
+  ],
+  "caption": "Năm nay nhà bạn thế nào rồi?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Em ơi, năm nay thưởng ít hơn năm ngoái."
+   ],
+   [
+    "me",
+    "Anh có gầy hơn năm ngoái đâu, thế là được rồi."
+   ],
+   [
+    "bo",
+    "Anh sợ các con thiệt với bạn bè."
+   ],
+   [
+    "con_trai",
+    "Em ơi, năm nay mình không xin quần áo mới nhé."
+   ],
+   [
+    "me",
+    "Đủ bốn người ngồi đây, bố con mang về đủ cả rồi."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "slot": "trua",
+  "key": "c08",
+  "kind": "Danh sách",
+  "title": [
+   "BỐ MẸ GIÀ KHÔNG CẦN NHIỀU",
+   "CHỈ CẦN 5 ĐIỀU"
+  ],
+  "caption": "Hôm nay bạn làm được điều nào rồi?",
+  "done": false,
+  "lines": [
+   [
+    "ba",
+    "Một: Gọi mà không cần có việc."
+   ],
+   [
+    "bo",
+    "Hai: Nghe lại chuyện cũ như mới nghe lần đầu."
+   ],
+   [
+    "me",
+    "Ba: Khen món mẹ nấu, rồi xin thêm bát nữa."
+   ],
+   [
+    "con_trai",
+    "Bốn: Dạy ông dùng điện thoại, đừng thở dài."
+   ],
+   [
+    "ong",
+    "Năm: Về. Không cần mang gì cả."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-28",
+  "slot": "toi",
+  "key": "c27",
+  "kind": "Tết",
+  "title": [
+   "CHỌN CÀNH ĐÀO",
+   "MỖI NGƯỜI MỘT Ý"
+  ],
+  "caption": "Nhà bạn chọn đào dáng gì?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Bố thích cành này, dáng rồng bay!"
+   ],
+   [
+    "me",
+    "Rồng nào bay, giống cái móc áo thì có."
+   ],
+   [
+    "con_gai",
+    "Cành này bé nhất, không ai mua, tội nó lắm."
+   ],
+   [
+    "bo",
+    "Ừ, thế mình đón em nó về."
+   ],
+   [
+    "con_trai",
+    "Mẹ ơi, nó nở rồi! Nở đúng nhà mình!"
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "slot": "trua",
+  "key": "c29",
+  "kind": "Hài",
+  "title": [
+   "CHỤP ẢNH TẾT CẢ NHÀ",
+   "TẤM THỨ 47 MỚI ĐƯỢC"
+  ],
+  "caption": "Nhà bạn chụp mấy tấm thì được một tấm?",
+  "done": false,
+  "lines": [
+   [
+    "bo",
+    "Nhìn đây! Bố hẹn giờ mười giây!"
+   ],
+   [
+    "me",
+    "Con ơi, mở mắt ra!"
+   ],
+   [
+    "ong",
+    "Tôi cười rồi đấy chứ."
+   ],
+   [
+    "con_gai",
+    "Anh giơ sừng lên đầu con!"
+   ],
+   [
+    "ba",
+    "Thôi, tấm lộn xộn này đẹp nhất."
+   ]
+  ]
+ },
+ {
+  "date": "2027-01-29",
+  "slot": "toi",
+  "key": "c30",
+  "kind": "Tết",
+  "title": [
+   "XẾP VALI VỀ QUÊ",
+   "NẶNG NHẤT LÀ GÌ?"
+  ],
+  "caption": "Vali về quê của bạn có gì?",
+  "done": false,
+  "lines": [
+   [
+    "me",
+    "Quần áo, thuốc men, quà cho ông bà."
+   ],
+   [
+    "bo",
+    "Va li chật rồi, em bỏ bớt áo của anh ra."
+   ],
+   [
+    "con_gai",
+    "Con mang tranh con vẽ ông bà nữa."
+   ],
+   [
+    "me",
+    "Lúc đi thì chật quà, lúc về lại chật rau với trứng."
+   ],
+   [
+    "ba",
+    "Ông ơi, quét sân thêm lượt nữa. Mai chúng nó về."
+   ]
+  ]
+ }
+]

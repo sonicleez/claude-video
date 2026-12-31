@@ -1,0 +1,64 @@
+{
+ "title": [
+  "HAI ANH EM TRANH ĐỒ",
+  "MẸ KHÔNG PHÂN XỬ"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Mẹ ơi, anh giành của con!",
+   "scene": "Living room floor, the boy and the girl pull on the same toy robot, both angry.",
+   "action": "They tug the toy back and forth.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Đồ chơi mẹ giữ. Hai con nghĩ ra cách rồi lấy.",
+   "scene": "The mother stands calmly holding the toy robot; both children look up at her.",
+   "action": "The mother sits down, holding the toy on her lap.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Hay anh chơi trước, đếm một trăm rồi tới em?",
+   "scene": "The siblings sit face to face on the floor, thinking.",
+   "action": "The boy counts on his fingers.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Không, đếm hai mươi thôi!",
+   "scene": "Same place, the girl crosses her arms, bargaining.",
+   "action": "The boy sighs, then offers a pinky; she hooks it.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "bo"
+   ],
+   "speaker": "me",
+   "line": "Đấy, toà nhà mình tự hoà giải xong rồi.",
+   "scene": "Sofa, the parents watch from a distance, amused and relieved.",
+   "action": "The father gives her a small thumbs-up.",
+   "name": "c5"
+  }
+ ]
+}

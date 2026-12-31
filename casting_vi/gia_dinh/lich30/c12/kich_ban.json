@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON BỊ BẠN TRÊU",
+  "MẸ HỎI 3 CÂU"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mẹ ơi, bạn gọi con là đồ lùn.",
+   "scene": "Kitchen at late afternoon, the boy stands with his school bag still on, eyes down; the mother turns to him.",
+   "action": "The mother puts down the knife and dries her hands.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Lúc đấy con thấy thế nào?",
+   "scene": "The mother and the boy sit at the table facing each other.",
+   "action": "She takes the heavy bag off his shoulders.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Con tức. Mà con không dám nói gì.",
+   "scene": "Same table, the boy twists his fingers.",
+   "action": "He clenches a fist, then lets go.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Con muốn mẹ giúp, hay mẹ nghe thôi?",
+   "scene": "Same table, the mother leans in, calm.",
+   "action": "The boy thinks.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mẹ đứng cạnh con. Con tự nói với bạn.",
+   "scene": "School gate in the morning, the boy with his chin up, the mother one step behind.",
+   "action": "He takes a breath and walks forward.",
+   "name": "c5"
+  }
+ ]
+}

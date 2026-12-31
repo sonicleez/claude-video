@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON NÓI DỐI",
+  "MẸ KHÔNG QUÁT"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Ai làm vỡ lọ hoa của mẹ thế này?",
+   "scene": "Living room, a broken vase and scattered flowers on the floor, the mother stands looking at it, the girl stiff beside her.",
+   "action": "The girl hides her hands behind her back.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Dạ, con mèo ạ.",
+   "scene": "Close on the girl, eyes wide, avoiding the mother's look.",
+   "action": "She points at nothing.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Nhà mình đâu có nuôi mèo.",
+   "scene": "The mother kneels to the girl's height, calm, one eyebrow raised.",
+   "action": "The girl's lip trembles.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Con sợ mẹ mắng nên con nói thế.",
+   "scene": "Same place, the girl crying, the mother listening.",
+   "action": "The mother wipes her tears.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Lọ vỡ mẹ mua được. Con cứ nói thật với mẹ.",
+   "scene": "The mother hugs the girl, away from the broken pieces.",
+   "action": "The girl hugs back tightly.",
+   "name": "c5"
+  }
+ ]
+}

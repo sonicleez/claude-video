@@ -1,0 +1,63 @@
+{
+ "title": [
+  "ĐỘI CON THUA RỒI",
+  "BỐ KHÔNG NÓI \"CỐ LÊN\""
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Tại con mà đội thua, bố ạ.",
+   "scene": "Edge of a schoolyard football pitch at dusk, the boy sits on the grass hugging a ball, sad; the father arrives.",
+   "action": "The boy hides his face behind the ball.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Ừ. Thua thì buồn thật.",
+   "scene": "The father sits on the grass next to him, looking at the pitch too.",
+   "action": "The father stretches out his legs, quiet.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố không bảo con cố lên à?",
+   "scene": "The boy looks at his father, surprised.",
+   "action": "The father shakes his head.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Con cố rồi mà. Bố đứng xem từ đầu trận.",
+   "scene": "Close on both, golden light.",
+   "action": "The boy's eyes get wet; he leans on his father.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mai bố đá với con nhé?",
+   "scene": "They walk home side by side, the boy carries the ball.",
+   "action": "The boy bounces the ball to the father.",
+   "name": "c5"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON ĐƯỢC 7 ĐIỂM",
+  "BỐ HỎI MỘT CÂU"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố đừng giận. Con được có bảy điểm.",
+   "scene": "Front step at late afternoon, the boy with his school bag holds a test paper behind his back, scared.",
+   "action": "He slowly brings the paper forward.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Lần trước con được mấy?",
+   "scene": "The father sits on the step at eye level with the boy, calm.",
+   "action": "He takes the paper and pats the step beside him.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Dạ, năm ạ.",
+   "scene": "They sit side by side on the step, the boy looking at his shoes.",
+   "action": "The boy glances up nervously.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Thế là con vừa thắng chính con hai điểm.",
+   "scene": "Close, the father smiling warmly at the boy.",
+   "action": "The boy's face slowly lights up.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mẹ ơi! Con thắng con hai điểm!",
+   "scene": "Kitchen, the boy runs in waving the paper; the mother turns from the stove.",
+   "action": "The mother opens her arms, laughing.",
+   "name": "c5"
+  }
+ ]
+}

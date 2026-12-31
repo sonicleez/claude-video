@@ -1,0 +1,63 @@
+{
+ "title": [
+  "BỐ CẮT TÓC CHO CON",
+  "TIẾT KIỆM 50 NGHÌN"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Ra tiệm làm gì, để bố cắt cho.",
+   "scene": "Yard, the boy on a stool with a towel around his neck, the father with scissors, confident.",
+   "action": "The father snips the air twice.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố đã cắt cho ai bao giờ chưa?",
+   "scene": "Same yard, the boy looks up nervously.",
+   "action": "The father looks away, whistling.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Bên này hơi ngắn. Để bố sửa bên kia.",
+   "scene": "The father squints, tilting his head; tufts of hair on the towel.",
+   "action": "He trims a little more, then winces.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Trời ơi, ai gặm đầu con tôi thế này?",
+   "scene": "The mother at the doorway sees the boy with an uneven haircut, hand on her mouth.",
+   "action": "She turns his head left and right.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, giờ tới lượt con cắt cho bố.",
+   "scene": "The boy holds the scissors with an evil grin; the father sits on the stool wearing the towel.",
+   "action": "The father gulps.",
+   "name": "c5"
+  }
+ ]
+}

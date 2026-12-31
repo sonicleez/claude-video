@@ -1,0 +1,63 @@
+{
+ "title": [
+  "ÔNG HAY QUÊN",
+  "NHƯNG KHÔNG QUÊN ĐIỀU NÀY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Ông để cái kính ở đâu rồi nhỉ?",
+   "scene": "Village living room, the grandfather searches a table, his glasses pushed up on his head; the boy watches.",
+   "action": "He pats his pockets.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Kính trên đầu ông kìa!",
+   "scene": "The boy points at the grandfather's head, giggling.",
+   "action": "The grandfather touches his head and laughs.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ong",
+    "ba"
+   ],
+   "speaker": "ba",
+   "line": "Dạo này ông quên nhiều lắm, cháu ạ.",
+   "scene": "Kitchen door, the grandmother looks tenderly at the grandfather in the background.",
+   "action": "She sighs softly.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Đây, cháu thích trứng rán cháy cạnh, không hành.",
+   "scene": "Table, the grandfather puts a plate with a fried egg in front of the boy.",
+   "action": "The boy looks up, amazed.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Ông quên kính, chứ ông không quên cháu.",
+   "scene": "The boy hugs the grandfather around the waist.",
+   "action": "The grandfather rests his hand on the boy's head.",
+   "name": "c5"
+  }
+ ]
+}

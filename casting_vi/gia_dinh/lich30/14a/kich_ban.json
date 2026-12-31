@@ -1,0 +1,63 @@
+{
+ "title": [
+  "VIỆC NHÀ CHO CON",
+  "7 TUỔI VÀ 9 TUỔI"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Bảy tuổi: tự gấp quần áo của mình.",
+   "scene": "Bedroom, the girl folds a small shirt, the mother beside her.",
+   "action": "The girl presses the fold flat with both hands.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Bảy tuổi: nhặt rau cùng bà.",
+   "scene": "Porch, the grandmother and the girl pick vegetables into a basket.",
+   "action": "The girl holds up a leaf for approval.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Chín tuổi: rửa bát, vỡ một cái cũng không sao.",
+   "scene": "Kitchen sink, the boy washes bowls with foam up to his elbows, the father beside him.",
+   "action": "The boy carefully rinses a bowl.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Chín tuổi: tưới cây, nhớ cả hôm trời nắng.",
+   "scene": "Small garden, the grandfather and the boy with a watering can.",
+   "action": "The boy waters a pot.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Làm xong con thấy mình lớn hẳn ra!",
+   "scene": "Living room, the siblings stand side by side, sleeves wet, proud.",
+   "action": "They flex their arms.",
+   "name": "c5"
+  }
+ ]
+}

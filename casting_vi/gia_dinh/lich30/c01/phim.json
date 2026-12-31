@@ -1,0 +1,11 @@
+{
+ "title": ["NGÀY CUỐI CÙNG CỦA NĂM", "BỐ HỎI CẢ NHÀ MỘT CÂU"],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {"clip": "c1.mp4", "start": 0.7, "end": 5.4, "subs": [[1.0, 5.3, "Năm nay, cả nhà mình\nđược cái gì nhỉ?"]]},
+  {"clip": "c2.mp4", "start": 0.7, "end": 4.4, "subs": [[1.0, 3.8, "Con được cao thêm bốn phân!"]]},
+  {"clip": "c3.mp4", "end": 5.4, "subs": [[0, 2.3, "Con được bố đón đúng giờ..."], [2.5, 4.4, "ba lần."]]},
+  {"clip": "c4.mp4", "start": 1.6, "subs": [[2.2, 6, "Sang năm bố đón con nhiều hơn.\nBố hứa."]]},
+  {"clip": "c5.mp4", "subs": [[0.3, 5.6, "Mẹ thì được cả nhà ngồi đây,\nđủ bốn người."]]}
+ ]
+}

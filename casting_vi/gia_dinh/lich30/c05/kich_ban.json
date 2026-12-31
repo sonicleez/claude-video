@@ -1,0 +1,63 @@
+{
+ "title": [
+  "ĐỪNG HỎI \"ĐƯỢC MẤY ĐIỂM?\"",
+  "HỎI 5 CÂU NÀY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Hôm nay có gì làm con cười?",
+   "scene": "School gate in the afternoon, the mother walks with the boy, carrying his bag.",
+   "action": "The boy starts telling a story with his hands.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Hôm nay con giúp được ai không?",
+   "scene": "On a parked motorbike, the father puts a helmet on the girl.",
+   "action": "The girl nods proudly.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Trưa nay con ngồi ăn với bạn nào?",
+   "scene": "Porch, the grandmother pours water for the girl, school bag beside them.",
+   "action": "The girl drinks and answers happily.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Có câu nào khó, kể ông nghe thử?",
+   "scene": "Wooden table, the grandfather and the boy with an open notebook.",
+   "action": "The boy scratches his head and points.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Ngày mai con mong điều gì nhất?",
+   "scene": "Bedroom at night, the mother tucks the boy in.",
+   "action": "The boy thinks, then smiles.",
+   "name": "c5"
+  }
+ ]
+}

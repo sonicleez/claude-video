@@ -1,0 +1,61 @@
+{
+ "title": [
+  "CÒN 14 NGÀY NỮA TẾT",
+  "AI CŨNG CÓ MỘT DANH SÁCH"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Mua gạo, lau cửa, sắm áo, đặt gà.",
+   "scene": "Kitchen table, the mother writes in a notebook, busy.",
+   "action": "She counts on her fingers.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Rửa xe, trả nợ, xin nghỉ sớm.",
+   "scene": "Desk at the office, the father thinks with a pen at his chin.",
+   "action": "He ticks one finger after another.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Ngủ nướng, ăn kẹo, không làm bài tập!",
+   "scene": "Floor, the two children lie on their stomachs with crayons.",
+   "action": "They high-five.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ong",
+    "ba"
+   ],
+   "speaker": "ong",
+   "line": "Quét sân. Rồi ngồi đợi chúng nó về.",
+   "scene": "Village yard, the grandfather with a broom, the grandmother on the step.",
+   "action": "He stops sweeping and looks at the gate.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ong",
+    "ba"
+   ],
+   "speaker": "ba",
+   "line": "Danh sách của ông bà có đúng một dòng thôi.",
+   "scene": "The grandparents side by side on the step in late light.",
+   "action": "The grandmother smiles and dusts his shoulder.",
+   "name": "c5"
+  }
+ ]
+}

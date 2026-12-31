@@ -1,0 +1,61 @@
+{
+ "title": [
+  "3 CUỘC GỌI NHỠ",
+  "CỦA BÀ NỘI"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Bà gọi ba cuộc, chắc có chuyện gì rồi.",
+   "scene": "Office at evening, the father stares at his phone, worried.",
+   "action": "He quickly dials and puts the phone to his ear.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ba"
+   ],
+   "speaker": "ba",
+   "line": "À, không có gì. Mẹ bấm nhầm thôi.",
+   "scene": "Village house at dusk, the grandmother alone at a table with a phone at her ear, food for two untouched.",
+   "action": "She smiles and turns her face away.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Bấm nhầm một lần, chứ ai nhầm ba lần hả anh?",
+   "scene": "Apartment, the mother folds laundry and looks at the father.",
+   "action": "The father stops, realising.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Mẹ ơi, con cũng vừa bấm nhầm đường về đây.",
+   "scene": "Village gate at night, the father stands with a small bag, the grandmother opens the gate, astonished.",
+   "action": "She covers her mouth, then grabs his arm.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "ba",
+   "line": "Cơm mẹ vẫn để phần đấy.",
+   "scene": "Warm kitchen, the grandmother places a full bowl of rice before the father.",
+   "action": "He eats a big mouthful; she watches him, content.",
+   "name": "c5"
+  }
+ ]
+}

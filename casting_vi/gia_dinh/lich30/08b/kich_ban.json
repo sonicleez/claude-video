@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON TRAI VỤNG LẮM",
+  "NHƯNG THƯƠNG MẸ THẾ NÀY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Trời ơi, con làm gì cái bếp thế này?",
+   "scene": "Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.",
+   "action": "She drops her bag.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Con nấu mì cho mẹ. Mà nó cháy mất rồi.",
+   "scene": "The boy holds out a bowl of burnt noodles with both hands, ashamed.",
+   "action": "He lowers his head.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Sao tự dưng con lại nấu cho mẹ?",
+   "scene": "The mother crouches, softened, flour on the floor.",
+   "action": "She wipes flour from his cheek.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Tại hôm qua mẹ ăn mỗi cơm nguội.",
+   "scene": "Same kitchen, close on the two faces.",
+   "action": "The mother goes still, eyes wet.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Mì ngon lắm. Mẹ ăn hết luôn.",
+   "scene": "Table, the mother eats the burnt noodles, the boy watches with his chin on his hands.",
+   "action": "She chews with a crunch and gives a thumbs-up.",
+   "name": "c5"
+  }
+ ]
+}

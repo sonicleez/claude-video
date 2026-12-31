@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON RỤNG CÁI RĂNG ĐẦU TIÊN",
+  "CẢ NHÀ HỌP KHẨN"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố ơi, răng con rơi rồi! Con hỏng rồi!",
+   "scene": "Bathroom, the girl holds something tiny in her palm, panicked; the father rushes in.",
+   "action": "She shows her palm.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_gai"
+   ],
+   "speaker": "ong",
+   "line": "Răng trên ném gầm giường, răng dưới ném lên mái.",
+   "scene": "Yard, the grandfather explains with a finger pointing up, the girl listens seriously.",
+   "action": "He points up at the roof.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Khoan, răng này là răng trên hay răng dưới?",
+   "scene": "The father crouches, looking at the girl's open mouth.",
+   "action": "He counts teeth with his finger in the air.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Một, hai, ba, ném!",
+   "scene": "Yard, the boy and the girl throw something toward the tiled roof.",
+   "action": "They throw together and look up.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bà ơi, bà cũng mới rụng răng ạ?",
+   "scene": "The girl grins with a gap in her teeth at the grandmother, who covers her mouth.",
+   "action": "The grandmother laughs heartily behind her hand.",
+   "name": "c5"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "title": [
+  "MẸ BẢO MẸ KHÔNG LẠNH",
+  "CON TIN SUỐT 9 NĂM"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Con mặc vào đi, mẹ không lạnh.",
+   "scene": "Windy street at dusk, winter. The mother in only a thin cotton blouse drapes a thick grey coat over the son.",
+   "action": "She buttons the coat on him and rubs her own arms.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mẹ ơi, sao tay mẹ lạnh thế?",
+   "scene": "Same street, the boy holds the mother's hand with both hands, worried.",
+   "action": "The boy looks up; the mother hides her other hand behind her back.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Tại mẹ vừa rửa bát xong ấy mà.",
+   "scene": "Same street, close. The mother forces a smile, wind in her hair.",
+   "action": "She looks away, smiling.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, mẹ nói dối. Mình đang ở ngoài đường mà.",
+   "scene": "Doorway of home at night, the boy whispers to the father.",
+   "action": "The boy tugs his father's sleeve; the father goes quiet.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Mẹ mặc đi. Giờ tới lượt con không lạnh.",
+   "scene": "Living room, the boy on tiptoe puts the grey coat on the mother's shoulders.",
+   "action": "The mother's eyes fill; she pulls him into the coat with her.",
+   "name": "c5"
+  }
+ ]
+}

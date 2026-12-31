@@ -1,0 +1,64 @@
+{
+ "title": [
+  "TẤM ẢNH CŨ",
+  "MẸ TỪNG NHƯ THẾ NÀY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Cô này xinh thế, là ai hả mẹ?",
+   "scene": "Bedroom floor, the girl holds an old photo from a box, seen from behind so the photo is not visible; the mother sits beside her.",
+   "action": "The girl shows the photo to the mother.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Là mẹ đấy, hồi mẹ hai mươi.",
+   "scene": "Same floor, the mother takes the photo, wistful.",
+   "action": "She strokes the photo with her thumb.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Mẹ hồi đấy thích làm gì ạ?",
+   "scene": "The girl leans on the mother's arm, curious.",
+   "action": "She looks up at her mother.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Mẹ thích hát. Lâu rồi mẹ không hát nữa.",
+   "scene": "Close on the mother, a faraway look.",
+   "action": "She lowers the photo to her lap.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố ơi, nhanh lên! Mẹ sắp hát này!",
+   "scene": "Living room, the girl drags the father to the sofa; the mother laughs, holding a hairbrush like a microphone.",
+   "action": "The father claps; the mother covers her face, laughing.",
+   "name": "c5"
+  }
+ ]
+}

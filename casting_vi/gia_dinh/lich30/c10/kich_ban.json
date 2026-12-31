@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON ĂN VẠ GIỮA SIÊU THỊ",
+  "MẸ LÀM 3 BƯỚC"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Con muốn cái đó! Mua cho con đi!",
+   "scene": "Supermarket aisle, the girl sits on the floor crying, the mother with a basket.",
+   "action": "The girl kicks her feet on the floor.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Mẹ thấy con thích nó lắm.",
+   "scene": "The mother squats to the girl's level, calm.",
+   "action": "The girl sobs and looks at her.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Hôm nay mình chỉ mua đồ ăn thôi, mẹ đã nói rồi.",
+   "scene": "Same aisle, the mother speaks softly and holds out a hand.",
+   "action": "The girl wipes her nose.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Con muốn ngồi thêm một phút, hay đẩy xe giúp mẹ?",
+   "scene": "Same aisle, a small shopping cart beside them.",
+   "action": "The girl looks at the cart.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Con đẩy xe. Nhưng con vẫn hơi buồn nhé.",
+   "scene": "The girl pushes the cart, still sniffling, the mother beside her.",
+   "action": "The mother strokes her hair while walking.",
+   "name": "c5"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "title": [
+  "TAY BÀ XẤU LẮM",
+  "CHÁU ĐỪNG NHÌN"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bà ơi, sao tay bà nhăn thế?",
+   "scene": "Porch, the girl holds the grandmother's wrinkled hand.",
+   "action": "The girl traces a wrinkle with her finger.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Tay bà già rồi, xấu lắm, đừng nhìn.",
+   "scene": "The grandmother pulls her hand away and hides it under a cloth.",
+   "action": "She smiles, embarrassed.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Tay này bế bố, rồi bế cả hai đứa đấy con.",
+   "scene": "The father sits down beside the grandmother on the porch.",
+   "action": "He takes her hand out from under the cloth.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Thế đây là tay đẹp nhất nhà mình rồi.",
+   "scene": "The girl presses the grandmother's hand against her own cheek.",
+   "action": "The grandmother's lips tremble.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ba",
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Bố con nhà này, chỉ giỏi làm bà khóc.",
+   "scene": "The three hold hands on the porch, warm light.",
+   "action": "The grandmother wipes her eyes and laughs.",
+   "name": "c5"
+  }
+ ]
+}

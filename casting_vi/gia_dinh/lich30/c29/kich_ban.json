@@ -1,0 +1,69 @@
+{
+ "title": [
+  "CHỤP ẢNH TẾT CẢ NHÀ",
+  "TẤM THỨ 47 MỚI ĐƯỢC"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Nhìn đây! Bố hẹn giờ mười giây!",
+   "scene": "Living room with peach blossoms, the father runs from a camera on a tripod toward the mother and children on the sofa.",
+   "action": "He trips and slides toward the sofa.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Con ơi, mở mắt ra!",
+   "scene": "Sofa, the boy with eyes shut and a silly face, the mother poses stiffly.",
+   "action": "The boy opens one eye.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ong",
+    "ba"
+   ],
+   "speaker": "ong",
+   "line": "Tôi cười rồi đấy chứ.",
+   "scene": "The grandfather with a completely serious face next to the laughing grandmother.",
+   "action": "She pushes the corners of his mouth up with her fingers.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Anh giơ sừng lên đầu con!",
+   "scene": "The boy makes finger horns behind the girl's head.",
+   "action": "She turns and chases him.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ong",
+    "ba",
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Thôi, tấm lộn xộn này đẹp nhất.",
+   "scene": "The whole family falls laughing onto the sofa, nobody posing, peach blossoms behind.",
+   "action": "Everyone laughs and leans on each other.",
+   "name": "c5"
+  }
+ ]
+}

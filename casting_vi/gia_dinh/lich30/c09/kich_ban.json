@@ -1,0 +1,63 @@
+{
+ "title": [
+  "CON KHÔNG CHỊU ĂN RAU",
+  "BÀ RA TAY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Ăn một miếng rau thôi con.",
+   "scene": "Dinner table, the mother holds out chopsticks with green vegetables, the girl clamps her mouth shut.",
+   "action": "The girl shakes her head, lips sealed.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Máy bay rau hạ cánh đây, ù ù!",
+   "scene": "The father moves chopsticks like an airplane; the girl unimpressed.",
+   "action": "The girl turns her head at the last second.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Để đấy. Rau này của bà, cấm ai đụng vào.",
+   "scene": "The grandmother pulls the plate of vegetables toward herself and guards it.",
+   "action": "The girl looks at the plate, curious.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bà cho cháu xin một miếng thôi mà!",
+   "scene": "The girl leans over the table, begging, chopsticks ready.",
+   "action": "She snatches a piece and chews happily.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "bo"
+   ],
+   "speaker": "me",
+   "line": "Mình thua bà ba mươi năm kinh nghiệm.",
+   "scene": "The parents side by side, stunned, chopsticks in the air.",
+   "action": "They look at each other and nod slowly.",
+   "name": "c5"
+  }
+ ]
+}

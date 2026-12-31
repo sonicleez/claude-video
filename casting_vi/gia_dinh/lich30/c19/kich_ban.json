@@ -1,0 +1,62 @@
+{
+ "title": [
+  "QUÁT CON XONG",
+  "MẸ NGỒI KHÓC MỘT MÌNH"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Mẹ nói bao nhiêu lần rồi hả!",
+   "scene": "Living room at evening, spilled milk on a notebook, the mother at the end of her patience, the boy with his head down.",
+   "action": "She raises her voice, then stops suddenly.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Mình vừa làm cái gì thế này.",
+   "scene": "Dark kitchen, the mother sits on the floor against a cupboard, crying.",
+   "action": "She covers her face.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Em mệt cả ngày rồi. Em không phải mẹ tồi đâu.",
+   "scene": "The father sits down on the kitchen floor next to her.",
+   "action": "He puts her head on his shoulder.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Mẹ xin lỗi. Mẹ mệt, nhưng mẹ không nên quát con.",
+   "scene": "The boy's bedroom, the mother kneels by the bed.",
+   "action": "The boy sits up.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Con hết buồn rồi. Mẹ hết mệt chưa?",
+   "scene": "Same bedroom, the boy holds the mother's face with both hands.",
+   "action": "She laughs through tears and hugs him.",
+   "name": "c5"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "title": [
+  "2 GIỜ SÁNG",
+  "AI ĐẮP CHĂN CHO CON?"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Lại đạp chăn rồi, lạnh thế này.",
+   "scene": "Dark bedroom at night, the boy asleep uncovered, the mother pulls the blanket up.",
+   "action": "She covers him and touches his forehead.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "bo",
+   "line": "Em ngủ đi, để anh xem con cho.",
+   "scene": "Dark hallway, the sleepy father meets the mother.",
+   "action": "He pats her back and goes toward the room.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba"
+   ],
+   "speaker": "ba",
+   "line": "Đắp thêm cái này cho ấm.",
+   "scene": "Dark bedroom, the grandmother carries a small wool blanket, tiptoeing.",
+   "action": "She lays the blanket down gently.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Sao đêm qua con mơ bị cái bánh chưng đè ạ?",
+   "scene": "Morning bedroom, the boy sits up under a mountain of blankets, sweaty, the mother at the door.",
+   "action": "He pushes off one blanket after another.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me",
+    "ba"
+   ],
+   "speaker": "me",
+   "line": "Thì ra ai cũng dậy.",
+   "scene": "Kitchen morning, the father, the mother and the grandmother yawn over tea, then look at each other.",
+   "action": "They burst out laughing.",
+   "name": "c5"
+  }
+ ]
+}

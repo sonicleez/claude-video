@@ -1,0 +1,63 @@
+{
+ "title": [
+  "BÀ LÊN PHỐ CHƠI",
+  "LUẬT CỦA MẸ HẾT HIỆU LỰC"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Trước bữa cơm không ăn kẹo nhé con.",
+   "scene": "Kitchen, the mother wags a finger gently at the girl.",
+   "action": "The girl nods sadly.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Há miệng ra bà xem răng nào.",
+   "scene": "Living room corner, the grandmother slips a candy into the girl's mouth, conspiring.",
+   "action": "The girl's cheeks bulge with joy.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Con đang ăn gì đấy?",
+   "scene": "The mother stands before the girl, whose cheek bulges.",
+   "action": "The girl shakes her head, lips tight.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bà ơi, mẹ hỏi răng nào ngọt nhất ạ!",
+   "scene": "The girl runs and hides behind the grandmother.",
+   "action": "The grandmother tries not to laugh.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ba",
+    "me"
+   ],
+   "speaker": "ba",
+   "line": "Ngày xưa mẹ cũng cấm bố nó. Mà bà nội nó cũng thế.",
+   "scene": "The grandmother and the mother face each other, both laughing.",
+   "action": "The mother gives up and shakes her head.",
+   "name": "c5"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "title": [
+  "HỌP PHỤ HUYNH",
+  "BỐ NGỒI BÀN CUỐI"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Cả lớp được khen, chưa thấy tên con mình.",
+   "scene": "Classroom, the father squeezed into a small wooden desk in the last row, listening.",
+   "action": "He sits up straight, hopeful, then sinks.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Cô bảo con hay ở lại xếp ghế giúp bạn.",
+   "scene": "Classroom corridor, the father alone, holding a folded paper, a surprised smile.",
+   "action": "He looks back at the classroom.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, cô có nói gì con không ạ?",
+   "scene": "School gate, the boy waits anxiously; the father comes out.",
+   "action": "The boy grips the straps of his bag.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Có. Cô nói bố có đứa con tử tế.",
+   "scene": "The father crouches at the gate, both hands on the boy's arms.",
+   "action": "The boy blinks, not believing.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Tử tế thì được mấy điểm hả bố?",
+   "scene": "They walk hand in hand on a tree-lined street.",
+   "action": "The father laughs and lifts him onto his back.",
+   "name": "c5"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "title": [
+  "DẠY CON GÁI 4 ĐIỀU",
+  "TRƯỚC KHI CON LỚN"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Một: Không thích thì con được nói không.",
+   "scene": "Playground bench, the mother holds the girl's hands, serious and kind.",
+   "action": "The girl nods firmly.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Hai: Muộn mấy, gọi là bố tới đón.",
+   "scene": "Doorway at night, the father crouches to the girl, a helmet in his hand.",
+   "action": "He taps his chest; she smiles.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Ba: Ăn no đã, đẹp tính sau.",
+   "scene": "Table, the grandmother puts food into the girl's bowl.",
+   "action": "The girl laughs with full cheeks.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Bốn: Con không cần giỏi mới được thương.",
+   "scene": "Bedroom, the mother brushes the girl's hair in front of a mirror.",
+   "action": "She stops brushing and hugs her from behind.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Con nhớ rồi. Bố mẹ cũng thế nhé!",
+   "scene": "Sofa, the girl sits between the parents.",
+   "action": "She pulls both of them into a hug.",
+   "name": "c5"
+  }
+ ]
+}

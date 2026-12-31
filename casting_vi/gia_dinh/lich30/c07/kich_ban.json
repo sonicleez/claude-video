@@ -1,0 +1,63 @@
+{
+ "title": [
+  "DẠY CON TRAI 4 ĐIỀU",
+  "KHÔNG CÓ TRONG SÁCH"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Một: Mạnh là để che chở, không phải để bắt nạt.",
+   "scene": "Yard, the father and the boy, sleeves rolled up.",
+   "action": "The father puts a hand on the boy's shoulder.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Hai: Bếp không phải của riêng mẹ.",
+   "scene": "Kitchen, the boy in a small apron cracks an egg, the mother beside him.",
+   "action": "The egg drops into the bowl; he grins.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Ba: Con trai cũng được khóc.",
+   "scene": "Bench at dusk, the boy wipes his eyes, the father looks ahead beside him.",
+   "action": "The father puts an arm around him.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Bốn: Hứa với ai thì giữ lời với người ta.",
+   "scene": "Village porch, the grandfather holds out a hand to the boy like men shaking hands.",
+   "action": "They shake hands seriously.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_trai",
+   "line": "Anh hứa cho em chơi trước. Anh giữ lời.",
+   "scene": "Living room, the boy hands a toy robot to the girl.",
+   "action": "He lets go reluctantly; she beams.",
+   "name": "c5"
+  }
+ ]
+}

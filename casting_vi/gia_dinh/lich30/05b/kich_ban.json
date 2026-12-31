@@ -1,0 +1,63 @@
+{
+ "title": [
+  "MẸ NGHỈ MỘT NGÀY",
+  "CẢ NHÀ NHỚ RA MỌI THỨ"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Hôm nay mẹ ốm, cả nhà tự lo nhé.",
+   "scene": "Bedroom morning, the mother in bed under a blanket, pale, a cloth on her forehead.",
+   "action": "She closes her eyes, exhausted.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, tất của con ở đâu ạ?",
+   "scene": "Messy hallway, the boy with one bare foot, the father holding a burnt slice of toast, panicked.",
+   "action": "The father opens a drawer and clothes spill out.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố buộc tóc con như cái chổi ấy.",
+   "scene": "Mirror, the girl with a messy lopsided ponytail, the father with hair ties between his lips.",
+   "action": "The girl shakes her head at the mirror.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Một buổi sáng mà anh đã muốn khóc rồi.",
+   "scene": "Kitchen full of dirty dishes, the father sits on a low stool, defeated.",
+   "action": "He looks at the mess, then toward the bedroom.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "con_gai",
+   "line": "Mẹ mau khoẻ, nhưng mẹ cứ nghỉ thêm nhé.",
+   "scene": "Bedroom, the father carries a tray with a bowl of porridge; both children sit on the bed beside the mother.",
+   "action": "The mother laughs and hugs the girl.",
+   "name": "c5"
+  }
+ ]
+}
