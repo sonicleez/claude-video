@@ -2,7 +2,9 @@
 
 Dùng chung cho tạo ảnh (vidIQ image / AVIS) và tạo video (Muse Video 2). Mỗi nhân vật có một **câu mô tả cố định bằng tiếng Anh** (`LOCK`): dán y nguyên vào mọi prompt để nhân vật không đổi mặt giữa các tập. Sau khi chốt casting, ảnh casting của từng người là **ảnh tham chiếu** (reference) cho mọi ảnh và video sau.
 
-**Phong cách chung (STYLE LOCK):** `premium 3D animated feature-film style, soft warm cinematic lighting, gentle rounded proportions (slightly large head, expressive eyes), clean detailed textures, modern Vietnamese home, trustworthy and kind look, no text, no logo`
+**Casting đã chốt (31/12/2026):** phong cách **C (bán thực tế, AI drama)**, **Lan 1**, **Hùng 1**. Ảnh gốc: `cast/round1/C_ban_thuc_te.jpg`, `Lan_1.jpg`, `Hung_1.jpg` (AVIS job `447e581d…`, `8f16d3ea…`, `a7dd6e1c…`).
+
+**Phong cách chung (STYLE LOCK):** `semi-realistic stylized 3D CGI, high-end AI drama look, realistic skin and fabric, slightly idealized faces, soft natural window light, modern Vietnamese apartment, trustworthy and kind look, no text, no logo`
 
 Nguyên tắc "uy tín": gương mặt hiền, sạch sẽ, trang phục chỉn chu đời thường; không hở hang, không bạo lực; nhân vật "phản diện" (mẹ chồng, chị chồng) vẫn có nét đáng thương để người xem không ghét một chiều.
 
