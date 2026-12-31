@@ -10,7 +10,7 @@ import {clamp} from './StickExplainer';
 
 export const SIG = {name1: 'CHUYỆN NHÀ', name2: 'LAN & HÙNG', ink: '#2a1f2e', red: '#c8464f', yel: '#e2bb4e', cream: '#fff6e8', peach: '#f3c9a8'};
 const pop = (t: number) => interpolate(t, [0, 0.15, 0.26], [0.4, 1.08, 1], clamp);
-const HouseMark: React.FC<{s?: number}> = ({s = 1}) => (
+export const HouseMark: React.FC<{s?: number}> = ({s = 1}) => (
   <svg width={70 * s} height={64 * s} viewBox="0 0 70 64"><path d="M 6 30 L 35 6 L 64 30 Z" fill={SIG.red} stroke={SIG.ink} strokeWidth={4} strokeLinejoin="round" />
     <rect x={14} y={30} width={42} height={30} fill={SIG.cream} stroke={SIG.ink} strokeWidth={4} /><path d="M 35 40 c -6 -7 -15 -1 -8 7 l 8 7 l 8 -7 c 7 -8 -2 -14 -8 -7 Z" fill={SIG.red} /></svg>);
 

@@ -1,4 +1,4 @@
-# Chuyện nhà Lan & Hùng: bộ nhận diện kênh (bản 2)
+# Chuyện nhà Lan & Hùng: bộ nhận diện kênh (bản 3)
 
 Kênh kể chuyện hoạt hình về hôn nhân và gia đình Việt: ở chung nhà, mẹ chồng nàng dâu, tiền bạc vợ chồng, những tổn thương âm thầm trong hôn nhân.
 Mỗi tập là **một tình huống cụ thể có cú lật**, kết bằng **một câu bài học** và **một câu hỏi A/B** để người xem chọn phe.
@@ -15,13 +15,21 @@ Mỗi tập là **một tình huống cụ thể có cú lật**, kết bằng *
 | **Thẻ bài học (mới)** | Màn kết: khung kem có dấu ngoặc kép đỏ, một câu bài học ≤ 20 chữ, trên phần bình chọn A/B. `Outro lesson="…"` (trong SalaryEp đặt `LESSON`) |
 | Màu chủ đạo | Cam đào `#f3c9a8`, đỏ son `#c8464f`, vàng `#e2bb4e`, mực `#2a1f2e`, kem `#fff6e8` |
 | Bối cảnh | Phòng có chuyển động (`LivelyRoom`: phòng khách, bếp, phòng ngủ), siêu thị, ngân hàng, quán cà phê khi cần |
-| Nhân vật cố định | **Lan** (tóc nâu gợn sóng, vest đỏ rượu), **Hùng** (kính tròn, sơ mi xanh, gile xanh than), **Mẹ chồng** (tóc búi muối tiêu, áo khoác tím), **Bố chồng** (tóc bạc, áo len nâu) |
+| Nhân vật cố định | **Bộ chibi Mùa 1 (bản A, vẽ bằng code)**, xem `cast/free_trial/BANG_NHAN_VAT_MUA1_CHIBI.jpg`. Luôn vẽ bằng `AnimeChar … s1`. Lan (tóc nâu dài, blazer và váy đỏ rượu), Hùng (kính tròn gọng vàng, sơ mi xanh, gile xanh than, quần kaki be), bà Hạnh (búi cao vừa, trâm vàng, cardigan tím mận, ngọc trai), ông Phúc (kính chữ nhật, áo len nâu), Trinh, Giang, bà Thu, ông Tâm, Thảo, Cô Út, bé Na (khoá `trinh`, `giang`, `thu`, `tam`, `thao`, `ut`, `na1`) |
 | Giọng | Lan: Thảo Võ (`OsqRMPy9qCjnbNUxpLur`, eleven_v3), kể chính và lời thoại của Lan. Hùng: Minh Sơn (eleven_v4). Mẹ chồng: Nắng Xuân. Bố chồng: Hùng Phạm, hạ tông 0.96. Có thẻ cảm xúc (`[angry]`, `[crying]`, `[sighs]`…). Tốc độ cả tập `"tempo": 1.1` |
 | Âm thanh nhận diện | `remotion/public/fx/signature_sting.wav`: 3 nốt chuông ấm ở màn kết (`"sting"` trong spec) |
 | Câu chào cuối | Lan đọc: "Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau." |
 | Màn kết 4 giây | Logo, thẻ bài học, Lan và Hùng hai bên, hai thẻ **A / B**, "Bình luận A hoặc B 👇", "Theo dõi để xem tập sau" (Phần 1: "CÒN TIẾP… Xem tiếp Phần 2") |
 | Phụ đề | Chữ trắng đậm, tô vàng chữ đang đọc, nhãn người nói ("LAN KỂ", "HÙNG", "MẸ", "BỐ") |
 | Chân video | "Câu chuyện minh hoạ · Voice by ITERA · giọng đọc tạo bằng AI" |
+
+## 1b. Bộ ảnh kênh (trong `cast/signature/`, vẽ bằng `remotion/src/ChannelKit.tsx`)
+
+| File | Dùng cho | Composition |
+|---|---|---|
+| `ChannelAvatar.png` (1080×1080) | Ảnh đại diện TikTok, YouTube, Facebook | `ChannelAvatar` |
+| `ChannelBanner.png` (2560×1440, chữ nằm trong vùng an toàn giữa) | Ảnh bìa YouTube, Facebook | `ChannelBanner` |
+| `CoverTemplate.png` (1080×1920) | Ảnh thu nhỏ mỗi tập: tiêu đề 2 dòng, 2 nhân vật phản ứng, đồ vật, A/B | `CoverTemplate` với props `title`, `left`, `right`, `prop` |
 
 ## 2. Hai định dạng cho mỗi tập
 

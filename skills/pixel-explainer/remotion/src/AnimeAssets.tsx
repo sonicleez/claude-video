@@ -12,7 +12,7 @@ const SW = 5;
 type Who = 'hung' | 'lan' | 'nam' | 'binh' | 'tre' | 'bin' | 'na' | 'lanp' | 'lk1' | 'lk2' | 'lk3' | 'lk4' | 'lk5' | 'lk6' | 'bo' | 'mc';
 const LK = ['lk1', 'lk2', 'lk3', 'lk4', 'lk5', 'lk6'];
 const isLan = (w: string) => w === 'lan' || w === 'lanp' || LK.includes(w);
-type Expr = 'neutral' | 'angry' | 'shocked' | 'nervous' | 'smug' | 'closed' | 'cry';
+export type Expr = 'neutral' | 'angry' | 'shocked' | 'nervous' | 'smug' | 'closed' | 'cry';
 
 export const SPRITES: [Who, Expr, 0 | 1][] = [];
 for (const w of ['hung', 'lan'] as Who[]) for (const e of ['neutral', 'angry', 'shocked', 'nervous', 'smug', 'closed'] as Expr[]) {
