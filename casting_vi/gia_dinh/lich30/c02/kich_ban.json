@@ -10,8 +10,8 @@
    ],
    "speaker": "bo",
    "line": "Năm nay bố sẽ chạy bộ mỗi sáng!",
-   "scene": "Living room morning, the father in his blue shirt with new running shoes, heroic pose.",
-   "action": "He stretches one leg, determined.",
+   "scene": "Living room morning, the father stands in his blue shirt and dark trousers, wearing plain white running shoes, hands on his hips like a hero, full body visible.",
+   "action": "He lifts one knee and punches the air, determined.",
    "name": "c1"
   },
   {
@@ -43,8 +43,8 @@
    ],
    "speaker": "me",
    "line": "Ai vẽ lên tường thế này hả?!",
-   "scene": "Living room, the mother points at a crayon drawing on the wall; both children freeze.",
-   "action": "She gasps, then remembers and forces a smile.",
+   "scene": "Living room, big messy crayon scribbles drawn directly on the painted wall; the mother stands with her mouth open in shock, angry eyebrows, pointing at the wall; both children stand frozen and guilty, a crayon in the girl's hand.",
+   "action": "She shouts, then remembers and forces a tight smile.",
    "name": "c4"
   },
   {
@@ -54,8 +54,8 @@
    ],
    "speaker": "con_trai",
    "line": "Bố ơi, bố chạy xong chưa ạ?",
-   "scene": "Same living room, the father asleep on the sofa with running shoes on; the boy leans over him.",
-   "action": "The boy lifts the father's arm; it flops down.",
+   "scene": "Same living room, the father asleep on the sofa with his mouth open, plain white running shoes still on his feet; the boy leans over him; no other people.",
+   "action": "The boy lifts the father's arm; it flops down. The father stays asleep.",
    "name": "c5"
   }
  ]

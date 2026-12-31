@@ -20,12 +20,16 @@ def main():
         else:
             place, base = "", s["scene"]
         who = " ".join(f"The {ORDINAL[i]} reference is {cast[c]['look']}." for i, c in enumerate(s["cast"]))
+        prop = s.get("prop")    # an object that must look the same in several shots: {"ref": path from this folder, "look": "..."}
+        if prop:
+            who += f" The {ORDINAL[len(s['cast'])]} reference is {prop['look']}; copy it exactly."
         stills.append({"name": s["name"], "kind": "image", "aspect": "9:16",
-                       "refs": [up + cast[c]["ref"] for c in s["cast"]],
+                       "refs": [up + cast[c]["ref"] for c in s["cast"]] + ([up + prop["ref"]] if prop else []),
                        "prompt": f"Photorealistic vertical film still of a Vietnamese family. {who} Keep every face, hairstyle and outfit exactly "
                                  f"like the references. Exactly {len(s['cast'])} people. {s['scene']} {place}"
                                  f"{'' if s.get('to_camera') else 'Candid moment: they look at each other, nobody looks at the camera. '}Modest, lived-in Vietnamese setting, faces clearly "
-                                 "visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."})
+                                 "visible in the middle of the frame, medium shot, warm natural light, real skin. "
+                                 f"No {'other ' if prop else ''}text, no watermark."})
         if s.get("line"):
             talk = (f"{cast[s['speaker']]['look'].split(':')[0].capitalize()} says in Vietnamese, in {cast[s['speaker']]['voice']}: "
                     f"\"{s['line']}\" Natural lip sync; nobody else speaks.")

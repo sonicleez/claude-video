@@ -11,6 +11,9 @@ c14 08b|c16 c20|c10 04b|c15 c26|09a c23|c11 c25|08a c22|c07 14b|13a 10b|c12 09b|
 OLD = {"phim01": ("../phim01", "Tình huống", "Con làm sai, câu đầu tiên bạn nói là gì?"),
        "tet02": ("../tet2027/tet02", "Tết", "Bố mẹ bảo \"bận thì thôi\", nhưng đã mua sẵn bát cho cả nhà. Tết này bạn về ngày nào?")}
 
+CAL = {"ref": "lich30/dao_cu/lich_thang_2.jpg", "look": "the paper wall calendar: red header, four rows of dates, one hand-drawn red circle around the 6 in the first row"}
+PROPS = {("c03", 1): CAL, ("c03", 2): CAL, ("c03", 5): CAL}   # (film, scene) -> object kept the same across shots
+
 
 def read():
     films, cur = {}, None
@@ -28,6 +31,8 @@ def read():
 
 def main():
     films, plan = read(), []
+    for (k, n), p in PROPS.items():
+        films[k]["scenes"][n - 1]["prop"] = p
     for k, x in films.items():
         d = HERE / k; d.mkdir(exist_ok=True)
         (d / "kich_ban.json").write_text(json.dumps({"title": x["title"], "scenes": x["scenes"]}, ensure_ascii=False, indent=1) + "\n")

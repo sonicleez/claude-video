@@ -5,9 +5,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/ba_B.jpg",
-   "../../casting/con_gai_A.jpg"
+   "../../casting/con_gai_A.jpg",
+   "../../lich30/dao_cu/lich_thang_2.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Village house, a paper wall calendar with one red circle, the girl points at it, the grandmother beside her. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. The third reference is the paper wall calendar: red header, four rows of dates, one hand-drawn red circle around the 6 in the first row; copy it exactly. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Village house living room in daylight, the paper wall calendar hangs flat on the wall between them, facing the camera, large and fully visible; the girl on the right points at the red circle, the grandmother on the left. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No other text, no watermark."
  },
  {
   "name": "c2",
@@ -15,9 +16,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/ba_B.jpg",
-   "../../casting/con_gai_A.jpg"
+   "../../casting/con_gai_A.jpg",
+   "../../lich30/dao_cu/lich_thang_2.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same place, the grandmother smiling shyly, a red pen in her hand. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village house, a paper wall calendar with one red circle, the girl points at it, the grandmother beside her.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. The third reference is the paper wall calendar: red header, four rows of dates, one hand-drawn red circle around the 6 in the first row; copy it exactly. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same place, the same calendar hangs flat on the wall behind them; the grandmother smiles shyly with a red pen in her hand, the girl looks up at her. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village house living room in daylight, the paper wall calendar hangs flat on the wall between them, facing the camera, large and fully visible; the girl on the right points at the red circle, the grandmother on the left.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No other text, no watermark."
  },
  {
   "name": "c3",
@@ -27,7 +29,7 @@
    "../../casting/ba_B.jpg",
    "../../casting/con_gai_A.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Close on the two, the girl curious. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village house, a paper wall calendar with one red circle, the girl points at it, the grandmother beside her.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Wooden bench by the window of an old village house, plain bare wall, an empty yard outside. The girl holds the grandmother's arm with both hands and asks, curious; the grandmother's smile fades. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c4",
@@ -37,7 +39,7 @@
    "../../casting/ba_B.jpg",
    "../../casting/con_gai_A.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same place, window light on the grandmother's face. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village house, a paper wall calendar with one red circle, the girl points at it, the grandmother beside her.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same wooden bench by the window, closer: soft window light on the grandmother's lonely, tender face, she looks out at the empty yard; the girl looks at her. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Wooden bench by the window of an old village house, plain bare wall, an empty yard outside. The girl holds the grandmother's arm with both hands and asks, curious; the grandmother's smile fades.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c5",
@@ -45,8 +47,9 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/bo_B.jpg",
-   "../../casting/con_gai_A.jpg"
+   "../../casting/con_gai_A.jpg",
+   "../../lich30/dao_cu/lich_thang_2.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The father crouches by the girl in front of the wall calendar, holding the red pen, moved. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village house, a paper wall calendar with one red circle, the girl points at it, the grandmother beside her.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. The third reference is the paper wall calendar: red header, four rows of dates, one hand-drawn red circle around the 6 in the first row; copy it exactly. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The same village house, the paper wall calendar hangs flat on the wall behind them, facing the camera; the father crouches beside the girl, moved, the girl hands him a red pen. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Wooden bench by the window of an old village house, plain bare wall, an empty yard outside. The girl holds the grandmother's arm with both hands and asks, curious; the grandmother's smile fades.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No other text, no watermark."
  }
 ]

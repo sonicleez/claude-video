@@ -5,17 +5,17 @@ BG G: Con được bố đón đúng giờ... ba lần. // Same balcony, the gir
 BG B: Sang năm bố đón con nhiều hơn. Bố hứa. // Same balcony, close, the father faces the girl, sincere. // He offers his pinky; she hooks it with hers.
 BMTG M: Mẹ thì được cả nhà ngồi đây, đủ bốn người. // Same balcony at night, the four wrapped in one large blanket, distant glow of fireworks in the sky. // The mother pulls the blanket around everyone; they lean in.
 c02|Hài|MỤC TIÊU NĂM MỚI|SỐNG ĐƯỢC MẤY PHÚT?|Mục tiêu năm mới của bạn sống được mấy ngày?
-B B: Năm nay bố sẽ chạy bộ mỗi sáng! // Living room morning, the father in his blue shirt with new running shoes, heroic pose. // He stretches one leg, determined.
+B B: Năm nay bố sẽ chạy bộ mỗi sáng! // Living room morning, the father stands in his blue shirt and dark trousers, wearing plain white running shoes, hands on his hips like a hero, full body visible. // He lifts one knee and punches the air, determined.
 M M: Năm nay mẹ sẽ không cáu nữa. // Kitchen, the mother with eyes closed, breathing calmly, hands together. // She exhales slowly, serene.
 TG T: Con sẽ không trêu em nữa ạ. // Sofa, the boy with a hand on his heart, the girl looks at him with doubt. // The girl squints at him.
-MTG M: Ai vẽ lên tường thế này hả?! // Living room, the mother points at a crayon drawing on the wall; both children freeze. // She gasps, then remembers and forces a smile.
-BT T: Bố ơi, bố chạy xong chưa ạ? // Same living room, the father asleep on the sofa with running shoes on; the boy leans over him. // The boy lifts the father's arm; it flops down.
+MTG M: Ai vẽ lên tường thế này hả?! // Living room, big messy crayon scribbles drawn directly on the painted wall; the mother stands with her mouth open in shock, angry eyebrows, pointing at the wall; both children stand frozen and guilty, a crayon in the girl's hand. // She shouts, then remembers and forces a tight smile.
+BT T: Bố ơi, bố chạy xong chưa ạ? // Same living room, the father asleep on the sofa with his mouth open, plain white running shoes still on his feet; the boy leans over him; no other people. // The boy lifts the father's arm; it flops down. The father stays asleep.
 c03|Đồng cảm|TỜ LỊCH NHÀ BÀ|KHOANH ĐÚNG MỘT NGÀY|Bao giờ bạn về với bố mẹ?
-AG G: Bà ơi, sao bà khoanh đỏ ngày này? // Village house, a paper wall calendar with one red circle, the girl points at it, the grandmother beside her. // The girl puts her finger on the red circle.
-AG A: Ngày đấy cả nhà cháu về ăn Tết. // Same place, the grandmother smiling shyly, a red pen in her hand. // She strokes the page.
-AG G: Thế các ngày khác bà làm gì ạ? // Close on the two, the girl curious. // The grandmother pauses and looks out of the window.
-AG A: Các ngày khác bà đợi ngày này. // Same place, window light on the grandmother's face. // She smiles, eyes shining; the girl takes her hand.
-BG B: Con đưa bố cái bút. Mình khoanh thêm mấy ngày nữa. // The father crouches by the girl in front of the wall calendar, holding the red pen, moved. // He draws a circle on the page; the girl claps.
+AG G: Bà ơi, sao bà khoanh đỏ ngày này? // Village house living room in daylight, the paper wall calendar hangs flat on the wall between them, facing the camera, large and fully visible; the girl on the right points at the red circle, the grandmother on the left. // The girl keeps pointing at the red circle; the calendar page does not change.
+AG A: Ngày đấy cả nhà cháu về ăn Tết. // Same place, the same calendar hangs flat on the wall behind them; the grandmother smiles shyly with a red pen in her hand, the girl looks up at her. // She lowers her eyes shyly; the calendar page does not change.
+AG G: Thế các ngày khác bà làm gì ạ? // Wooden bench by the window of an old village house, plain bare wall, an empty yard outside. The girl holds the grandmother's arm with both hands and asks, curious; the grandmother's smile fades. // The grandmother pauses and looks out of the window.
+AG A: Các ngày khác bà đợi ngày này. // Same wooden bench by the window, closer: soft window light on the grandmother's lonely, tender face, she looks out at the empty yard; the girl looks at her. // She smiles faintly, eyes wet; the girl takes her hand.
+BG B: Con đưa bố cái bút. Mình khoanh thêm mấy ngày nữa. // The same village house, the paper wall calendar hangs flat on the wall behind them, facing the camera; the father crouches beside the girl, moved, the girl hands him a red pen. // He takes the pen from the girl and nods, eyes wet; the girl smiles. The calendar page does not change.
 c04|Tình huống|CON SỢ BÓNG TỐI|BỐ KHÔNG CHÊ CON NHÁT|Con bạn sợ gì nhất khi đi ngủ?
 BG G: Bố ơi, trong tủ có con gì ấy! // Dark bedroom, the girl clutches a blanket, the father at the door. // She points at the wardrobe.
 BG B: Để bố hỏi nó xem nó cần gì. // The father crouches seriously in front of the wardrobe, the girl peeks from behind him. // He knocks politely on the wardrobe door.

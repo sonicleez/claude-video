@@ -7,7 +7,7 @@
   "refs": [
    "c1.jpg"
   ],
-  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He stretches one leg, determined. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Năm nay bố sẽ chạy bộ mỗi sáng!\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He lifts one knee and punches the air, determined. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Năm nay bố sẽ chạy bộ mỗi sáng!\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
  },
  {
   "name": "c2",
@@ -37,7 +37,7 @@
   "refs": [
    "c4.jpg"
   ],
-  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. She gasps, then remembers and forces a smile. The mother says in Vietnamese, in a soft, gentle Northern Vietnamese woman's voice, mid thirties: \"Ai vẽ lên tường thế này hả?!\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. She shouts, then remembers and forces a tight smile. The mother says in Vietnamese, in a soft, gentle Northern Vietnamese woman's voice, mid thirties: \"Ai vẽ lên tường thế này hả?!\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
  },
  {
   "name": "c5",
@@ -47,6 +47,6 @@
   "refs": [
    "c5.jpg"
   ],
-  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The boy lifts the father's arm; it flops down. The son says in Vietnamese, in a 9-year-old Northern Vietnamese boy's voice: \"Bố ơi, bố chạy xong chưa ạ?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The boy lifts the father's arm; it flops down. The father stays asleep. The son says in Vietnamese, in a 9-year-old Northern Vietnamese boy's voice: \"Bố ơi, bố chạy xong chưa ạ?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
  }
 ]

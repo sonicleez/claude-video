@@ -11,9 +11,13 @@
    ],
    "speaker": "con_gai",
    "line": "Bà ơi, sao bà khoanh đỏ ngày này?",
-   "scene": "Village house, a paper wall calendar with one red circle, the girl points at it, the grandmother beside her.",
-   "action": "The girl puts her finger on the red circle.",
-   "name": "c1"
+   "scene": "Village house living room in daylight, the paper wall calendar hangs flat on the wall between them, facing the camera, large and fully visible; the girl on the right points at the red circle, the grandmother on the left.",
+   "action": "The girl keeps pointing at the red circle; the calendar page does not change.",
+   "name": "c1",
+   "prop": {
+    "ref": "lich30/dao_cu/lich_thang_2.jpg",
+    "look": "the paper wall calendar: red header, four rows of dates, one hand-drawn red circle around the 6 in the first row"
+   }
   },
   {
    "cast": [
@@ -22,9 +26,13 @@
    ],
    "speaker": "ba",
    "line": "Ngày đấy cả nhà cháu về ăn Tết.",
-   "scene": "Same place, the grandmother smiling shyly, a red pen in her hand.",
-   "action": "She strokes the page.",
-   "name": "c2"
+   "scene": "Same place, the same calendar hangs flat on the wall behind them; the grandmother smiles shyly with a red pen in her hand, the girl looks up at her.",
+   "action": "She lowers her eyes shyly; the calendar page does not change.",
+   "name": "c2",
+   "prop": {
+    "ref": "lich30/dao_cu/lich_thang_2.jpg",
+    "look": "the paper wall calendar: red header, four rows of dates, one hand-drawn red circle around the 6 in the first row"
+   }
   },
   {
    "cast": [
@@ -33,7 +41,7 @@
    ],
    "speaker": "con_gai",
    "line": "Thế các ngày khác bà làm gì ạ?",
-   "scene": "Close on the two, the girl curious.",
+   "scene": "Wooden bench by the window of an old village house, plain bare wall, an empty yard outside. The girl holds the grandmother's arm with both hands and asks, curious; the grandmother's smile fades.",
    "action": "The grandmother pauses and looks out of the window.",
    "name": "c3"
   },
@@ -44,8 +52,8 @@
    ],
    "speaker": "ba",
    "line": "Các ngày khác bà đợi ngày này.",
-   "scene": "Same place, window light on the grandmother's face.",
-   "action": "She smiles, eyes shining; the girl takes her hand.",
+   "scene": "Same wooden bench by the window, closer: soft window light on the grandmother's lonely, tender face, she looks out at the empty yard; the girl looks at her.",
+   "action": "She smiles faintly, eyes wet; the girl takes her hand.",
    "name": "c4"
   },
   {
@@ -55,9 +63,13 @@
    ],
    "speaker": "bo",
    "line": "Con đưa bố cái bút. Mình khoanh thêm mấy ngày nữa.",
-   "scene": "The father crouches by the girl in front of the wall calendar, holding the red pen, moved.",
-   "action": "He draws a circle on the page; the girl claps.",
-   "name": "c5"
+   "scene": "The same village house, the paper wall calendar hangs flat on the wall behind them, facing the camera; the father crouches beside the girl, moved, the girl hands him a red pen.",
+   "action": "He takes the pen from the girl and nods, eyes wet; the girl smiles. The calendar page does not change.",
+   "name": "c5",
+   "prop": {
+    "ref": "lich30/dao_cu/lich_thang_2.jpg",
+    "look": "the paper wall calendar: red header, four rows of dates, one hand-drawn red circle around the 6 in the first row"
+   }
   }
  ]
 }

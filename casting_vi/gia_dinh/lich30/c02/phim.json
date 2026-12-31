@@ -1,0 +1,11 @@
+{
+ "title": ["MỤC TIÊU NĂM MỚI", "SỐNG ĐƯỢC MẤY PHÚT?"],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {"clip": "c1.mp4", "start": 0.3, "end": 4.3, "subs": [[0.5, 3.4, "Năm nay bố sẽ\nchạy bộ mỗi sáng!"]]},
+  {"clip": "c2.mp4", "start": 1.0, "end": 5.6, "subs": [[1.5, 5.2, "Năm nay mẹ sẽ không cáu nữa."]]},
+  {"clip": "c3.mp4", "start": 1.2, "end": 5.4, "subs": [[1.6, 4.6, "Con sẽ không trêu em nữa ạ."]]},
+  {"clip": "c4.mp4", "subs": [[0, 2.6, "Ai vẽ lên tường thế này hả?!"]]},
+  {"clip": "c5.mp4", "subs": [[0.5, 3.6, "Bố ơi, bố chạy xong chưa ạ?"]]}
+ ]
+}
