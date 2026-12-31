@@ -62,12 +62,14 @@ def wrap(t):
 def film(k, model):
     import subprocess as sp, numpy as np
     d = HERE / k
-    (script, _), clip = script_of(k), d / "lien.mp4"
+    (script, one), clip = script_of(k), d / "lien.mp4"
     raw = sp.run(["ffmpeg", "-v", "error", "-i", clip, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
     a = np.frombuffer(raw, np.float32)
     seg, _ = model.transcribe(a, language="vi", word_timestamps=True, beam_size=5, condition_on_previous_text=False)
     w = [(x.word.strip(), x.start, x.end) for g in seg for x in g.words]
     dur = float(sp.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", clip], capture_output=True, text=True).stdout)
+    dur = one.get("end", dur)       # stop before a flaw in the last seconds
+    w = [x for x in w if x[1] < dur]
     print(k, f"{dur:.1f}s heard:", " ".join(f"{x}@{s:.1f}" for x, s, _ in w))
     # split the heard words over the script lines: best total likeness, in order
     lines = [s["line"] for s in script["scenes"]]

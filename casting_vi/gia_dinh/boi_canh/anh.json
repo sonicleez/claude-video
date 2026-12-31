@@ -12,9 +12,7 @@
   "name": "cho_hoa_tet",
   "kind": "image",
   "aspect": "9:16",
-  "refs": [
-   "../lich30/12a/c1.jpg"
-  ],
-  "prompt": "Remove every person from this photo and show the same place completely empty, seen a little wider, as a clean location plate for a film. Keep the architecture, objects, plants, colours and light exactly the same. Photorealistic vertical photo. No people, no text, no watermark. Vietnamese Tet flower market lane: a stall of pink peach blossom branches on the left, baskets of vegetables and red lanterns behind, an open walking lane on the right."
+  "refs": [],
+  "prompt": "Photorealistic vertical photo, eye level: an empty lane of a Vietnamese Tet flower market in Hanoi on a soft sunny morning. On the left a stall full of pink peach blossom branches in red buckets; behind, baskets of fresh vegetables, yellow chrysanthemum pots, red lanterns and faded awnings; on the right an open lane with trees. Clear free space in the foreground. Warm natural light. No people, no text, no watermark."
  }
 ]

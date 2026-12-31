@@ -36,3 +36,8 @@ Lessons from `tet2027/tet02` (finished film): a prop the story turns on must be 
 **Delivery.** `python3 dong_goi.py OUT 5 6` packs days 5 and 6 as `ngayNN/block1|2/video.mp4` + `caption.txt`, under the 7 MB per-file limit of the Drive connector. Upload to the Drive folder of that day and block (Block 1 = 10:00, Block 2 = 15:00) and give the user the day's link. Films and stills are not in git; approved stills are backed up in the Drive folder "Tư liệu dựng phim".
 
 **Quota.** Muse video has a quota shared by its accounts. "All video accounts are cooling down, earliest recovery in ~Nm" means stop the clip stage and wait for that time; stills keep working.
+
+## One long clip per film (user's preferred way, "element to video")
+- One Muse clip of 25-30 s per film, not five short ones joined. References = each character's casting picture + ONE empty picture of the place (`boi_canh/`, no people). The prompt names every image (CHARACTER / LOCATION), says the whole film stays in that one place, one continuous take, who sits where, and a timeline with one line per slot.
+- `KEY/lien_canh.json` holds place, look (describe what the location picture really shows), set_up, beats, changed lines, optional `end`. Then `lien_mach.py jobs KEY`, `muse.py batch lich30/KEY/lien.json lich30/KEY`, `lien_mach.py phim KEY`.
+- Write scripts that happen in one place at one time of day. Avoid actions the clothes cannot do (short sleeves wiping eyes). Check the last seconds for flaws in hands and sleeves.
