@@ -25,7 +25,8 @@
    "line": "Đồ chơi mẹ giữ. Hai con nghĩ ra cách rồi lấy.",
    "scene": "The mother stands calmly holding the toy robot; both children look up at her.",
    "action": "The mother sits down, holding the toy on her lap.",
-   "name": "c2"
+   "name": "c2",
+   "like": "c1"
   },
   {
    "cast": [
@@ -34,9 +35,10 @@
    ],
    "speaker": "con_trai",
    "line": "Hay anh chơi trước, đếm một trăm rồi tới em?",
-   "scene": "The siblings sit face to face on the floor, thinking.",
+   "scene": "The siblings sit face to face on the empty rug with empty hands, no toys and no games anywhere, thinking hard.",
    "action": "The boy counts on his fingers.",
-   "name": "c3"
+   "name": "c3",
+   "like": "c1"
   },
   {
    "cast": [
@@ -45,9 +47,10 @@
    ],
    "speaker": "con_gai",
    "line": "Không, đếm hai mươi thôi!",
-   "scene": "Same place, the girl crosses her arms, bargaining.",
+   "scene": "Same place, empty rug, no toys: the girl crosses her arms, chin up, bargaining; the boy scratches his head.",
    "action": "The boy sighs, then offers a pinky; she hooks it.",
-   "name": "c4"
+   "name": "c4",
+   "like": "c3"
   },
   {
    "cast": [

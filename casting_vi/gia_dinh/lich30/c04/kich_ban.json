@@ -46,7 +46,9 @@
    "line": "Bạn đừng sợ. Có tớ đây rồi.",
    "scene": "Bed, the girl hugs the teddy bear, brave face; the father sits on the edge.",
    "action": "She tucks the teddy under her blanket.",
-   "name": "c4"
+   "name": "c4",
+   "like": "c3",
+   "like_what": "the small old teddy bear"
   },
   {
    "cast": [

@@ -31,9 +31,10 @@
    ],
    "speaker": "bo",
    "line": "\"Con thương bố, nhưng con ngại nói.\"",
-   "scene": "Close on the father reading the paper, lips pressed.",
+   "scene": "Same bedroom at night, close on the father sitting on the bed reading the small folded letter paper, lips pressed.",
    "action": "He takes off his glasses and wipes his eyes.",
-   "name": "c3"
+   "name": "c3",
+   "like": "c1"
   },
   {
    "cast": [
@@ -42,9 +43,10 @@
    ],
    "speaker": "me",
    "line": "Hai bố con giống nhau y đúc.",
-   "scene": "The mother leans at the bedroom door, smiling.",
+   "scene": "Same bedroom at night, the mother leans at the bedroom door, smiling at the father who sits on the bed with the small letter; only these two people.",
    "action": "The father folds the paper into his shirt pocket.",
-   "name": "c4"
+   "name": "c4",
+   "like": "c1"
   },
   {
    "cast": [

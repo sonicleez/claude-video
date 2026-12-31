@@ -15,9 +15,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/me_A.jpg",
-   "../../casting/con_trai_A.jpg"
+   "../../casting/con_trai_A.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same street, the boy holds the mother's hand with both hands, worried. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Windy street at dusk, winter. The mother in only a thin cotton blouse drapes a thick grey coat over the son.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same street, the boy holds the mother's hand with both hands, worried. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Windy street at dusk, winter. The mother in only a thin cotton blouse drapes a thick grey coat over the son.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c3",
@@ -25,9 +26,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/me_A.jpg",
-   "../../casting/con_trai_A.jpg"
+   "../../casting/con_trai_A.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same street, close. The mother forces a smile, wind in her hair. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Windy street at dusk, winter. The mother in only a thin cotton blouse drapes a thick grey coat over the son.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same street, close. The mother forces a smile, wind in her hair. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Windy street at dusk, winter. The mother in only a thin cotton blouse drapes a thick grey coat over the son.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c4",
@@ -45,8 +47,9 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/me_A.jpg",
-   "../../casting/con_trai_A.jpg"
+   "../../casting/con_trai_A.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Living room, the boy on tiptoe puts the grey coat on the mother's shoulders. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The third reference is only for the thick grey coat: copy that object exactly, ignore its people and place. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Living room, the boy on tiptoe puts the grey coat on the mother's shoulders. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  }
 ]

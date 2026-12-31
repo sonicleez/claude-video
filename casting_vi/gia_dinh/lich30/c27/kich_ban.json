@@ -61,7 +61,9 @@
    "line": "Mẹ ơi, nó nở rồi! Nở đúng nhà mình!",
    "scene": "Living room, the small peach branch in a vase now covered with pink blossoms, the family around it.",
    "action": "The boy points; everyone leans in.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c3",
+   "like_what": "the very small peach branch"
   }
  ]
 }

@@ -27,7 +27,7 @@
   "refs": [
    "c3.jpg"
   ],
-  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The girl shakes her head at the mirror. The daughter says in Vietnamese, in a 7-year-old Northern Vietnamese girl's voice: \"Bố buộc tóc con như cái chổi ấy.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The girl shakes her head; the messy ponytail wobbles. The daughter says in Vietnamese, in a 7-year-old Northern Vietnamese girl's voice: \"Bố buộc tóc con như cái chổi ấy.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
  },
  {
   "name": "c4",

@@ -26,44 +26,44 @@ MT M: Năm: Mẹ xin lỗi con. // Bedroom at night, the mother sits on the bed 
 03b|Đồng cảm|BỐ BẢO BỐ ĂN RỒI|HỘP CƠM CÒN NGUYÊN|Ngày bé, bạn có từng tin câu "bố ăn rồi" không?
 BG B: Con ăn đi, bố ăn ở cơ quan rồi. // Small kitchen at night. One last fried chicken leg on a plate; the father pushes it to the daughter. // He slides the plate over and swallows.
 BG G: Thế sao bụng bố kêu to thế ạ? // Same table, the girl leans her ear toward the father's belly, suspicious. // She puts her ear to his belly; he freezes.
-MB M: Anh ơi, hộp cơm trưa còn nguyên này. // Kitchen counter, the mother holds an open lunch box still full of rice, looks at the father. // The father scratches his head, caught.
+MB M: Anh ơi, hộp cơm trưa còn nguyên này. // The kitchen counter at night, dark window, the mother holds an open lunch box still full of rice, looks at the father. // The father scratches his head, caught.
 BM B: Chiều họp gấp quá, anh quên mất. // Same counter, the father tired, loosened collar, a guilty smile. // The mother says nothing and turns on the stove.
-BG G: Bố một miếng, con một miếng. Con canh đấy nhé. // Table, the girl holds a piece of chicken with chopsticks to the father's mouth. // The father takes the bite, eyes wet, laughing.
+BG G: Bố một miếng, con một miếng. Con canh đấy nhé. // The same table at night, the girl holds a piece of chicken with chopsticks to the father's mouth. // The father takes the bite, eyes wet, laughing.
 04a|Hài|HÔM NAY AI RỬA BÁT?|CẢ NHÀ BIẾN MẤT|Ở nhà bạn, ai là người "biến mất" nhanh nhất?
 M M: Ăn xong rồi, hôm nay ai rửa bát nào? // Dining table after dinner, dirty bowls everywhere, the mother stands with hands on hips. // She looks around the empty chairs.
 BT B: Suỵt, nằm im, mẹ không thấy đâu. // Behind a sofa, the father and son crouch hiding, funny serious faces. // The father puts a finger to his lips; the boy covers his mouth.
 MG G: Mẹ ơi, bố với anh trốn sau ghế ạ! // Living room, the girl points at the sofa, the mother grins. // The girl points with a straight arm.
-BT T: Bố ơi, mình bị lộ rồi. // Same place behind the sofa, both look up, caught. // They raise their hands slowly in surrender.
+BT T: Bố ơi, mình bị lộ rồi. // Same place, the father and son still crouch behind the sofa, only heads and shoulders above its back, both look up at someone standing over them, caught and embarrassed. // They raise their hands slowly in surrender.
 BTM M: Hai người rửa, mẹ với con gái ăn dưa hấu. // Kitchen, the father and son wash dishes at the sink in the background; the mother in front eats watermelon. // The father splashes foam on the boy; both laugh.
 04b|Đồng cảm|3 CUỘC GỌI NHỠ|CỦA BÀ NỘI|Hôm nay bạn đã gọi cho mẹ chưa?
 B B: Bà gọi ba cuộc, chắc có chuyện gì rồi. // Office at evening, the father stares at his phone, worried. // He quickly dials and puts the phone to his ear.
 A A: À, không có gì. Mẹ bấm nhầm thôi. // Village house at dusk, the grandmother alone at a table with a phone at her ear, food for two untouched. // She smiles and turns her face away.
-BM M: Bấm nhầm một lần, chứ ai nhầm ba lần hả anh? // Apartment, the mother folds laundry and looks at the father. // The father stops, realising.
+BM M: Bấm nhầm một lần, chứ ai nhầm ba lần hả anh? // Apartment in the evening, dark window, lamp light, the mother folds laundry and looks at the father. // The father stops, realising.
 AB B: Mẹ ơi, con cũng vừa bấm nhầm đường về đây. // Village gate at night, the father stands with a small bag, the grandmother opens the gate, astonished. // She covers her mouth, then grabs his arm.
-AB A: Cơm mẹ vẫn để phần đấy. // Warm kitchen, the grandmother places a full bowl of rice before the father. // He eats a big mouthful; she watches him, content.
+AB A: Cơm mẹ vẫn để phần đấy. // Village kitchen at night, black dark window, one warm bulb, the grandmother places a full bowl of rice before the father. // He eats a big mouthful; she watches him, content.
 05a|Tình huống|HAI ANH EM TRANH ĐỒ|MẸ KHÔNG PHÂN XỬ|Khi con cãi nhau, bạn phân xử hay để con tự giải quyết?
 TG G: Mẹ ơi, anh giành của con! // Living room floor, the boy and the girl pull on the same toy robot, both angry. // They tug the toy back and forth.
 MTG M: Đồ chơi mẹ giữ. Hai con nghĩ ra cách rồi lấy. // The mother stands calmly holding the toy robot; both children look up at her. // The mother sits down, holding the toy on her lap.
-TG T: Hay anh chơi trước, đếm một trăm rồi tới em? // The siblings sit face to face on the floor, thinking. // The boy counts on his fingers.
-TG G: Không, đếm hai mươi thôi! // Same place, the girl crosses her arms, bargaining. // The boy sighs, then offers a pinky; she hooks it.
+TG T: Hay anh chơi trước, đếm một trăm rồi tới em? // The siblings sit face to face on the empty rug with empty hands, no toys and no games anywhere, thinking hard. // The boy counts on his fingers.
+TG G: Không, đếm hai mươi thôi! // Same place, empty rug, no toys: the girl crosses her arms, chin up, bargaining; the boy scratches his head. // The boy sighs, then offers a pinky; she hooks it.
 MB M: Đấy, toà nhà mình tự hoà giải xong rồi. // Sofa, the parents watch from a distance, amused and relieved. // The father gives her a small thumbs-up.
 05b|Đồng cảm|MẸ NGHỈ MỘT NGÀY|CẢ NHÀ NHỚ RA MỌI THỨ|Nếu mẹ nghỉ một ngày, nhà bạn sẽ thế nào?
 M M: Hôm nay mẹ ốm, cả nhà tự lo nhé. // Bedroom morning, the mother in bed under a blanket, pale, a cloth on her forehead. // She closes her eyes, exhausted.
 BT T: Bố ơi, tất của con ở đâu ạ? // Messy hallway, the boy with one bare foot, the father holding a burnt slice of toast, panicked. // The father opens a drawer and clothes spill out.
-BG G: Bố buộc tóc con như cái chổi ấy. // Mirror, the girl with a messy lopsided ponytail, the father with hair ties between his lips. // The girl shakes her head at the mirror.
+BG G: Bố buộc tóc con như cái chổi ấy. // Bathroom mirror light, the girl stands with her arms down and one messy lopsided ponytail sticking up, annoyed; the father stands behind her holding a comb in one hand. // The girl shakes her head; the messy ponytail wobbles.
 B B: Một buổi sáng mà anh đã muốn khóc rồi. // Kitchen full of dirty dishes, the father sits on a low stool, defeated. // He looks at the mess, then toward the bedroom.
 BMTG G: Mẹ mau khoẻ, nhưng mẹ cứ nghỉ thêm nhé. // Bedroom, the father carries a tray with a bowl of porridge; both children sit on the bed beside the mother. // The mother laughs and hugs the girl.
 06a|Hài|SÁNG THỨ HAI|NHÀ NÀO CŨNG THẾ NÀY|Gắn tên người dậy muộn nhất nhà bạn vào đây.
 MT M: Dậy đi con, bảy giờ rồi! // Bedroom, the boy buried under a blanket, the mother pulls the curtain open; early light, clock out of view. // She pulls the blanket; he pulls it back.
 MT T: Mẹ ơi, mẹ bảo bảy giờ từ lúc sáu giờ. // The boy pokes his sleepy head out of the blanket, hair messy. // He squints at her, unimpressed.
-BG G: Bố ơi, bố mặc áo trái rồi kìa. // Hallway, the father hurries with his shirt inside out, the girl neatly dressed with a school bag. // The girl points; he looks down at his shirt.
+BG G: Bố ơi, bố mặc áo trái rồi kìa. // Hallway, the father hurries with his blue shirt worn inside out, rough seams and the collar label showing on the outside, the girl neatly dressed with a school bag. // The girl points; he looks down at his shirt.
 BTG B: Đủ cặp, đủ mũ, đủ con. Đi! // Front door, the father counts the two children wearing helmets. // He pats each helmet while counting.
 M M: Yên tĩnh rồi. Ơ, hộp cơm! // Kitchen, the mother about to sip coffee, sees three lunch boxes left on the table. // She freezes, grabs the boxes and runs.
 06b|Đồng cảm|CON ĐƯỢC 7 ĐIỂM|BỐ HỎI MỘT CÂU|Bạn thường hỏi con câu gì khi xem điểm?
 BT T: Bố đừng giận. Con được có bảy điểm. // Front step at late afternoon, the boy with his school bag holds a test paper behind his back, scared. // He slowly brings the paper forward.
-BT B: Lần trước con được mấy? // The father sits on the step at eye level with the boy, calm. // He takes the paper and pats the step beside him.
-BT T: Dạ, năm ạ. // They sit side by side on the step, the boy looking at his shoes. // The boy glances up nervously.
-BT B: Thế là con vừa thắng chính con hai điểm. // Close, the father smiling warmly at the boy. // The boy's face slowly lights up.
+BT B: Lần trước con được mấy? // The father, sitting on the step, now holds the test paper in both hands and reads it calmly; the boy stands in front of him with empty hands, seen from the side. // The father looks up from the paper and pats the step beside him.
+BT T: Dạ, năm ạ. // They now sit side by side on the step, front view; the school bag lies on the ground, the paper is on the father's knee, the boy looks at his shoes. // The boy glances up nervously.
+BT B: Thế là con vừa thắng chính con hai điểm. // Close-up of the two faces side by side, the father smiling warmly with an arm around the boy's shoulder. // The boy's face slowly lights up.
 MT T: Mẹ ơi! Con thắng con hai điểm! // Kitchen, the boy runs in waving the paper; the mother turns from the stove. // The mother opens her arms, laughing.
 07a|Tình huống|CON NÓI DỐI|MẸ KHÔNG QUÁT|Lần đầu con nói dối, bạn đã làm gì?
 MG M: Ai làm vỡ lọ hoa của mẹ thế này? // Living room, a broken vase and scattered flowers on the floor, the mother stands looking at it, the girl stiff beside her. // The girl hides her hands behind her back.
@@ -87,12 +87,12 @@ MG G: Con khóc xong rồi. Mẹ ôm thêm tí nữa nhé. // Bedroom, the girl 
 MT M: Trời ơi, con làm gì cái bếp thế này? // Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked. // She drops her bag.
 MT T: Con nấu mì cho mẹ. Mà nó cháy mất rồi. // The boy holds out a bowl of burnt noodles with both hands, ashamed. // He lowers his head.
 MT M: Sao tự dưng con lại nấu cho mẹ? // The mother crouches, softened, flour on the floor. // She wipes flour from his cheek.
-MT T: Tại hôm qua mẹ ăn mỗi cơm nguội. // Same kitchen, close on the two faces. // The mother goes still, eyes wet.
+MT T: Tại hôm qua mẹ ăn mỗi cơm nguội. // Same kitchen, close on the two faces: the mother listens tenderly with her mouth closed and moist eyes, a hand on the boy's cheek; the boy speaks softly, eyes down. // The mother goes still, eyes wet.
 MT M: Mì ngon lắm. Mẹ ăn hết luôn. // Table, the mother eats the burnt noodles, the boy watches with his chin on his hands. // She chews with a crunch and gives a thumbs-up.
 09a|Hài|CON HỎI BỐ|"NHÀ MÌNH GIÀU KHÔNG?"|Con bạn đã từng hỏi câu này chưa?
 BG G: Bố ơi, nhà mình có giàu không ạ? // Balcony at evening, the father and daughter sit eating oranges. // The girl tilts her head, curious.
 BG B: Giàu chứ. Bố có hẳn hai cục vàng. // Same balcony, the father leans in, mysterious. // He holds up two fingers.
-TG G: Anh ơi! Nhà mình có vàng! Đi tìm mau! // Living room, the girl shakes her brother's arm, excited. // The boy jumps up from his book.
+TG G: Anh ơi! Nhà mình có vàng! Đi tìm mau! // Living room at night, dark window, lamp light, the girl shakes her brother's arm, excited. // The boy jumps up from his book.
 TG T: Tìm cả nhà rồi, chỉ thấy tất bẩn của bố. // Living room with cushions thrown everywhere, the boy holds a dirty sock away from his nose. // The girl pinches her nose.
 BTG B: Vàng đây này. Mà vàng này ăn khoẻ lắm. // The father hugs both children, one on each side. // He squeezes them; both giggle.
 09b|Đồng cảm|SINH NHẬT MẸ|KHÔNG AI NHỚ?|Bạn có nhớ sinh nhật mẹ là ngày nào không?
@@ -141,8 +141,8 @@ BM B: Chuông của ai đấy? Thôi, bát này anh rửa. // The parents look a
 B B: Mười một giờ rồi, chắc cả nhà ngủ hết. // Dark alley at night, the father walks home with his work bag, exhausted. // He looks up at a window and stops.
 BM M: Em có chờ đâu, em xem nốt phim. // Living room, the mother on the sofa under a blanket, sleepy, TV off; the father at the door. // She rubs her eyes and stands up.
 BM B: Tivi tắt mà em. // Same room, the father smiles, touched. // The mother looks at the black TV and laughs.
-BM M: Canh em hâm ba lần rồi, ăn đi. // Kitchen, the mother puts a steaming soup bowl in front of the father. // Steam rises; he holds the bowl with both hands.
-B B: Đi làm mệt mấy, thấy đèn sáng là hết. // Close on the father at the table under a warm lamp. // He takes a spoonful and closes his eyes.
+BM M: Canh em hâm ba lần rồi, ăn đi. // Kitchen late at night, black dark window, one warm lamp, the mother puts a steaming soup bowl in front of the father. // Steam rises; he holds the bowl with both hands.
+B B: Đi làm mệt mấy, thấy đèn sáng là hết. // Same kitchen late at night, black dark window, close on the father at the table under a warm lamp. // He takes a spoonful and closes his eyes.
 14a|Danh sách|VIỆC NHÀ CHO CON|7 TUỔI VÀ 9 TUỔI|Con bạn đang làm được việc nào rồi?
 MG M: Bảy tuổi: tự gấp quần áo của mình. // Bedroom, the girl folds a small shirt, the mother beside her. // The girl presses the fold flat with both hands.
 AG A: Bảy tuổi: nhặt rau cùng bà. // Porch, the grandmother and the girl pick vegetables into a basket. // The girl holds up a leaf for approval.
@@ -166,4 +166,4 @@ BM B: Em ơi, năm nay thưởng ít hơn năm ngoái. // Kitchen at night, the 
 BM M: Anh có gầy hơn năm ngoái đâu, thế là được rồi. // Same table, the mother puts her hand over his, a gentle joke. // He lets out a breath and half laughs.
 BM B: Anh sợ các con thiệt với bạn bè. // Close on the father, tired eyes. // He looks toward the children's room.
 TG T: Em ơi, năm nay mình không xin quần áo mới nhé. // Dark hallway, both children listen by the door, whispering. // The girl nods seriously.
-BMTG M: Đủ bốn người ngồi đây, bố con mang về đủ cả rồi. // The whole family of four hugs at the kitchen table under the lamp. // The children run in and hug the father.
+BMTG M: Đủ bốn người ngồi đây, bố con mang về đủ cả rồi. // Same kitchen late at night, black dark window, the whole family of four hugs at the kitchen table under the lamp. // The children run in and hug the father.

@@ -31,7 +31,7 @@
    ],
    "speaker": "me",
    "line": "Bấm nhầm một lần, chứ ai nhầm ba lần hả anh?",
-   "scene": "Apartment, the mother folds laundry and looks at the father.",
+   "scene": "Apartment in the evening, dark window, lamp light, the mother folds laundry and looks at the father.",
    "action": "The father stops, realising.",
    "name": "c3"
   },
@@ -53,7 +53,7 @@
    ],
    "speaker": "ba",
    "line": "Cơm mẹ vẫn để phần đấy.",
-   "scene": "Warm kitchen, the grandmother places a full bowl of rice before the father.",
+   "scene": "Village kitchen at night, black dark window, one warm bulb, the grandmother places a full bowl of rice before the father.",
    "action": "He eats a big mouthful; she watches him, content.",
    "name": "c5"
   }

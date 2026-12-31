@@ -23,9 +23,10 @@
   "kind": "image",
   "aspect": "9:16",
   "refs": [
-   "../../casting/bo_B.jpg"
+   "../../casting/bo_B.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. Keep every face, hairstyle and outfit exactly like the references. Exactly 1 people. Close on the father reading the paper, lips pressed. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Bedroom, the boy at his desk writes with a pencil, seen from the side, the father blurred at the door.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 1 people. Same bedroom at night, close on the father sitting on the bed reading the small folded letter paper, lips pressed. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Bedroom, the boy at his desk writes with a pencil, seen from the side, the father blurred at the door.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c4",
@@ -33,9 +34,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/bo_B.jpg",
-   "../../casting/me_A.jpg"
+   "../../casting/me_A.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The mother leans at the bedroom door, smiling. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Bedroom, the boy at his desk writes with a pencil, seen from the side, the father blurred at the door.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same bedroom at night, the mother leans at the bedroom door, smiling at the father who sits on the bed with the small letter; only these two people. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Bedroom, the boy at his desk writes with a pencil, seen from the side, the father blurred at the door.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c5",

@@ -26,7 +26,8 @@
    "line": "Con ơi, mở mắt ra!",
    "scene": "Sofa, the boy with eyes shut and a silly face, the mother poses stiffly.",
    "action": "The boy opens one eye.",
-   "name": "c2"
+   "name": "c2",
+   "like": "c1"
   },
   {
    "cast": [

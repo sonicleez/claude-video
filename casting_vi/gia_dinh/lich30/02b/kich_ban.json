@@ -57,7 +57,9 @@
    "line": "Mẹ mặc đi. Giờ tới lượt con không lạnh.",
    "scene": "Living room, the boy on tiptoe puts the grey coat on the mother's shoulders.",
    "action": "The mother's eyes fill; she pulls him into the coat with her.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c1",
+   "like_what": "the thick grey coat"
   }
  ]
 }

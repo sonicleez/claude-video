@@ -58,7 +58,9 @@
    "line": "Áo năm kia để năm kia. Tết này mặc cái này.",
    "scene": "Bedroom, the father holds a red dress in front of the mother.",
    "action": "She presses the dress to her chest, eyes wet.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c3",
+   "like_what": "the red dress"
   }
  ]
 }

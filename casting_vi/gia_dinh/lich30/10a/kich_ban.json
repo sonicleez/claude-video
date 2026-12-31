@@ -57,7 +57,8 @@
    "line": "Mười ba! Con đùa bố tí thôi mà.",
    "scene": "Desk, the boy grins at the mother and holds up his notebook.",
    "action": "The mother bursts out laughing.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c1"
   }
  ]
 }

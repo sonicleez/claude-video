@@ -57,7 +57,9 @@
    "line": "Bố ơi, mẹ giảm được hai chục, xong mua thêm ba trăm!",
    "scene": "Home doorway, the boy and the mother loaded with bags and a peach branch.",
    "action": "The boy laughs; the mother pretends not to hear.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c2",
+   "like_what": "the small peach blossom branch"
   }
  ]
 }

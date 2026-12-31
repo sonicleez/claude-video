@@ -1,0 +1,69 @@
+{
+ "title": [
+  "HÔM NAY AI RỬA BÁT?",
+  "CẢ NHÀ BIẾN MẤT"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 1.43,
+   "end": 6.02,
+   "subs": [
+    [
+     1.73,
+     5.96,
+     "Ăn xong rồi,\nhôm nay ai rửa bát nào?"
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.85,
+   "end": 4.8,
+   "subs": [
+    [
+     1.15,
+     4.2,
+     "Suỵt, nằm im,\nmẹ không thấy đâu."
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0,
+   "end": 5.38,
+   "subs": [
+    [
+     0,
+     4.78,
+     "Mẹ ơi, bố với anh\ntrốn sau ghế ạ!"
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.85,
+   "end": 5.22,
+   "subs": [
+    [
+     1.15,
+     4.62,
+     "Bố ơi, mình bị lộ rồi."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0.65,
+   "end": 5.32,
+   "subs": [
+    [
+     0.95,
+     4.72,
+     "Hai người rửa,\nmẹ với con gái ăn dưa hấu."
+    ]
+   ]
+  }
+ ]
+}

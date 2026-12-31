@@ -15,9 +15,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/bo_B.jpg",
-   "../../casting/con_gai_A.jpg"
+   "../../casting/con_gai_A.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The girl sits between, holding the phone close, concentrating. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Sofa at night, the parents look at one phone together, puzzled.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The girl sits between, holding the phone close, concentrating. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Sofa at night, the parents look at one phone together, puzzled.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c3",
@@ -34,17 +35,19 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/ba_B.jpg",
-   "../../casting/con_gai_A.jpg"
+   "../../casting/con_gai_A.jpg",
+   "c3.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The girl hugs the grandmother on the village porch, daytime. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village house at night, the grandmother with reading glasses, holding a phone far from her face, a small notebook beside her.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The girl hugs the grandmother on the village porch, daytime. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village house at night, the grandmother with reading glasses, holding a phone far from her face, a small notebook beside her.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c5",
   "kind": "image",
   "aspect": "9:16",
   "refs": [
-   "../../casting/bo_B.jpg"
+   "../../casting/bo_B.jpg",
+   "c3.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. Keep every face, hairstyle and outfit exactly like the references. Exactly 1 people. The father alone on the porch step at dusk, looking at his phone, regretful. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village house at night, the grandmother with reading glasses, holding a phone far from her face, a small notebook beside her.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 1 people. The father alone on the porch step at dusk, looking at his phone, regretful. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village house at night, the grandmother with reading glasses, holding a phone far from her face, a small notebook beside her.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  }
 ]

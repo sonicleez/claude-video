@@ -1,0 +1,74 @@
+{
+ "title": [
+  "CON ĐƯỢC 7 ĐIỂM",
+  "BỐ HỎI MỘT CÂU"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 6.02,
+   "subs": [
+    [
+     0,
+     1.91,
+     "Bố đừng giận."
+    ],
+    [
+     1.91,
+     5.74,
+     "Con được có bảy điểm."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0.95,
+   "end": 5.14,
+   "subs": [
+    [
+     1.25,
+     4.54,
+     "Lần trước con được mấy?"
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.55,
+   "end": 5.35,
+   "subs": [
+    [
+     1.85,
+     4.54,
+     "Dạ, năm ạ."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0,
+   "end": 5.26,
+   "subs": [
+    [
+     0,
+     4.66,
+     "Thế là con vừa thắng\nchính con hai điểm."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 1.67,
+   "end": 6.02,
+   "subs": [
+    [
+     1.97,
+     5.62,
+     "Mẹ ơi! Con thắng con hai điểm!"
+    ]
+   ]
+  }
+ ]
+}

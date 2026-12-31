@@ -15,9 +15,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/me_A.jpg",
-   "../../casting/con_trai_A.jpg"
+   "../../casting/con_trai_A.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The boy holds out a bowl of burnt noodles with both hands, ashamed. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The boy holds out a bowl of burnt noodles with both hands, ashamed. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c3",
@@ -25,9 +26,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/me_A.jpg",
-   "../../casting/con_trai_A.jpg"
+   "../../casting/con_trai_A.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The mother crouches, softened, flour on the floor. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The mother crouches, softened, flour on the floor. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c4",
@@ -35,9 +37,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/me_A.jpg",
-   "../../casting/con_trai_A.jpg"
+   "../../casting/con_trai_A.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same kitchen, close on the two faces. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same kitchen, close on the two faces: the mother listens tenderly with her mouth closed and moist eyes, a hand on the boy's cheek; the boy speaks softly, eyes down. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Kitchen covered in flour and egg shells, the boy with flour on his face; the mother at the door, shocked.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c5",

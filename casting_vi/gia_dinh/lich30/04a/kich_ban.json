@@ -43,9 +43,10 @@
    ],
    "speaker": "con_trai",
    "line": "Bố ơi, mình bị lộ rồi.",
-   "scene": "Same place behind the sofa, both look up, caught.",
+   "scene": "Same place, the father and son still crouch behind the sofa, only heads and shoulders above its back, both look up at someone standing over them, caught and embarrassed.",
    "action": "They raise their hands slowly in surrender.",
-   "name": "c4"
+   "name": "c4",
+   "like": "c2"
   },
   {
    "cast": [

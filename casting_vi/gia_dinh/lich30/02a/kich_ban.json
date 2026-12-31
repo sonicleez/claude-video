@@ -35,7 +35,9 @@
    "line": "Con canh á? Thế con tự tắt luôn ạ?",
    "scene": "The boy sits up, timer in one hand, phone in the other, curious.",
    "action": "He turns the dial of the timer.",
-   "name": "c3"
+   "name": "c3",
+   "like": "c2",
+   "like_what": "the small round kitchen timer"
   },
   {
    "cast": [
@@ -46,7 +48,9 @@
    "line": "Hết giờ rồi! Con tắt đúng giờ nhé!",
    "scene": "The boy holds the timer up, the phone lies face down on the sofa, proud face.",
    "action": "He raises both arms in triumph.",
-   "name": "c4"
+   "name": "c4",
+   "like": "c2",
+   "like_what": "the small round kitchen timer"
   },
   {
    "cast": [

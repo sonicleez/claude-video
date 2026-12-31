@@ -57,9 +57,10 @@
    ],
    "speaker": "me",
    "line": "Đủ bốn người ngồi đây, bố con mang về đủ cả rồi.",
-   "scene": "The whole family of four hugs at the kitchen table under the lamp.",
+   "scene": "Same kitchen late at night, black dark window, the whole family of four hugs at the kitchen table under the lamp.",
    "action": "The children run in and hug the father.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c1"
   }
  ]
 }

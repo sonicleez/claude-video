@@ -34,9 +34,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/bo_B.jpg",
-   "../../casting/con_trai_A.jpg"
+   "../../casting/con_trai_A.jpg",
+   "c2.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same place behind the sofa, both look up, caught. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Living room, the girl points at the sofa, the mother grins.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same place, the father and son still crouch behind the sofa, only heads and shoulders above its back, both look up at someone standing over them, caught and embarrassed. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Living room, the girl points at the sofa, the mother grins.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c5",

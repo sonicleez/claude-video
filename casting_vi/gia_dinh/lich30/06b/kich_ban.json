@@ -22,8 +22,8 @@
    ],
    "speaker": "bo",
    "line": "Lần trước con được mấy?",
-   "scene": "The father sits on the step at eye level with the boy, calm.",
-   "action": "He takes the paper and pats the step beside him.",
+   "scene": "The father, sitting on the step, now holds the test paper in both hands and reads it calmly; the boy stands in front of him with empty hands, seen from the side.",
+   "action": "The father looks up from the paper and pats the step beside him.",
    "name": "c2"
   },
   {
@@ -33,7 +33,7 @@
    ],
    "speaker": "con_trai",
    "line": "Dạ, năm ạ.",
-   "scene": "They sit side by side on the step, the boy looking at his shoes.",
+   "scene": "They now sit side by side on the step, front view; the school bag lies on the ground, the paper is on the father's knee, the boy looks at his shoes.",
    "action": "The boy glances up nervously.",
    "name": "c3"
   },
@@ -44,7 +44,7 @@
    ],
    "speaker": "bo",
    "line": "Thế là con vừa thắng chính con hai điểm.",
-   "scene": "Close, the father smiling warmly at the boy.",
+   "scene": "Close-up of the two faces side by side, the father smiling warmly with an arm around the boy's shoulder.",
    "action": "The boy's face slowly lights up.",
    "name": "c4"
   },
@@ -57,7 +57,9 @@
    "line": "Mẹ ơi! Con thắng con hai điểm!",
    "scene": "Kitchen, the boy runs in waving the paper; the mother turns from the stove.",
    "action": "The mother opens her arms, laughing.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c1",
+   "like_what": "the test paper"
   }
  ]
 }

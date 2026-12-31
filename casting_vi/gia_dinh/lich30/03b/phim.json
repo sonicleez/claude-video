@@ -1,0 +1,74 @@
+{
+ "title": [
+  "BỐ BẢO BỐ ĂN RỒI",
+  "HỘP CƠM CÒN NGUYÊN"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0.07,
+   "end": 3.87,
+   "subs": [
+    [
+     0.37,
+     3.24,
+     "Con ăn đi, bố ăn ở cơ quan rồi."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 2.47,
+   "end": 6.02,
+   "subs": [
+    [
+     2.77,
+     5.96,
+     "Thế sao bụng bố kêu to thế ạ?"
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 0.03,
+   "end": 3.92,
+   "subs": [
+    [
+     0.33,
+     3.32,
+     "Anh ơi, hộp cơm trưa\ncòn nguyên này."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.35,
+   "end": 4.15,
+   "subs": [
+    [
+     0.65,
+     3.3,
+     "Chiều họp gấp quá,\nanh quên mất."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0.57,
+   "end": 5.44,
+   "subs": [
+    [
+     0.87,
+     2.91,
+     "Bố một miếng, con một miếng."
+    ],
+    [
+     2.91,
+     4.84,
+     "Con canh đấy nhé."
+    ]
+   ]
+  }
+ ]
+}

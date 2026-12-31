@@ -1,0 +1,79 @@
+{
+ "title": [
+  "MẸ BẢO MẸ KHÔNG LẠNH",
+  "CON TIN SUỐT 9 NĂM"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "c1.mp4",
+   "start": 0,
+   "end": 3.8,
+   "subs": [
+    [
+     0,
+     3.02,
+     "Con mặc vào đi, mẹ không lạnh."
+    ]
+   ]
+  },
+  {
+   "clip": "c2.mp4",
+   "start": 0,
+   "end": 4.12,
+   "subs": [
+    [
+     0,
+     3.52,
+     "Mẹ ơi, sao tay mẹ lạnh thế?"
+    ]
+   ]
+  },
+  {
+   "clip": "c3.mp4",
+   "start": 1.05,
+   "end": 4.85,
+   "subs": [
+    [
+     1.35,
+     3.9,
+     "Tại mẹ vừa rửa bát xong ấy mà."
+    ]
+   ]
+  },
+  {
+   "clip": "c4.mp4",
+   "start": 0.67,
+   "end": 6.02,
+   "subs": [
+    [
+     0.97,
+     3.03,
+     "Bố ơi, mẹ nói dối."
+    ],
+    [
+     3.03,
+     5.72,
+     "Mình đang ở ngoài đường mà."
+    ]
+   ]
+  },
+  {
+   "clip": "c5.mp4",
+   "start": 0,
+   "end": 4.54,
+   "subs": [
+    [
+     0,
+     1.79,
+     "Mẹ mặc đi."
+    ],
+    [
+     1.79,
+     3.94,
+     "Giờ tới lượt con không lạnh."
+    ]
+   ]
+  }
+ ]
+}

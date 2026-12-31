@@ -14,6 +14,14 @@ OLD = {"phim01": ("../phim01", "Tình huống", "Con làm sai, câu đầu tiên
 CAL = {"ref": "lich30/dao_cu/lich_thang_2.jpg", "look": "the paper wall calendar: red header, four rows of dates, one hand-drawn red circle around the 6 in the first row"}
 PROPS = {("c03", 1): CAL, ("c03", 2): CAL, ("c03", 5): CAL}   # (film, scene) -> object kept the same across shots
 
+# (film, scene): (earlier scene, object). Object None = same room
+LIKE = {("c25", 3): (1, None), ("c25", 4): (1, None), ("09a", 5): (3, None), ("15b", 5): (1, None), ("04a", 4): (2, None), ("03b", 3): (1, None), ("03b", 5): (1, None), ("06b", 5): (1, "the test paper"),
+        ("02a", 3): (2, "the small round kitchen timer"), ("02a", 4): (2, "the small round kitchen timer"), ("02b", 5): (1, "the thick grey coat"),
+        ("05a", 2): (1, None), ("05a", 4): (3, None), ("05a", 3): (1, None), ("12a", 5): (2, "the small peach blossom branch"), ("12b", 5): (3, "the red dress"),
+        ("15a", 4): (3, "the glass jars"), ("c04", 4): (3, "the small old teddy bear"), ("c13", 4): (3, "the boy's new uneven haircut"),
+        ("c13", 5): (3, None), ("c21", 2): (1, "the blue raincoat"), ("c21", 5): (1, "the blue raincoat"),
+        ("c27", 5): (3, "the very small peach branch"), ("c29", 2): (1, None), ("10a", 5): (1, None), ("09a", 4): (3, None)}
+
 
 def read():
     films, cur = {}, None
@@ -33,6 +41,8 @@ def main():
     films, plan = read(), []
     for (k, n), p in PROPS.items():
         films[k]["scenes"][n - 1]["prop"] = p
+    for (k, n), (m, what) in LIKE.items():
+        films[k]["scenes"][n - 1].update(like=f"c{m}", **({"like_what": what} if what else {}))
     for k, x in films.items():
         d = HERE / k; d.mkdir(exist_ok=True)
         (d / "kich_ban.json").write_text(json.dumps({"title": x["title"], "scenes": x["scenes"]}, ensure_ascii=False, indent=1) + "\n")

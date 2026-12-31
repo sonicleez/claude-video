@@ -33,7 +33,7 @@
    ],
    "speaker": "bo",
    "line": "Bên này hơi ngắn. Để bố sửa bên kia.",
-   "scene": "The father squints, tilting his head; tufts of hair on the towel.",
+   "scene": "The father squints, tilting his head; tufts of hair on the towel. IMPORTANT exception to the reference: the boy's hair is now cut very badly, a big nearly bald patch above his left ear and a jagged crooked fringe.",
    "action": "He trims a little more, then winces.",
    "name": "c3"
   },
@@ -44,9 +44,11 @@
    ],
    "speaker": "me",
    "line": "Trời ơi, ai gặm đầu con tôi thế này?",
-   "scene": "The mother at the doorway sees the boy with an uneven haircut, hand on her mouth.",
+   "scene": "The mother stands close to the boy in the yard, shocked, one hand on her mouth, staring at his head. IMPORTANT exception to the reference: the boy's hair is cut very badly, a big nearly bald patch above his left ear and a jagged crooked fringe, clearly visible.",
    "action": "She turns his head left and right.",
-   "name": "c4"
+   "name": "c4",
+   "like": "c3",
+   "like_what": "the boy's new uneven haircut"
   },
   {
    "cast": [
@@ -55,9 +57,10 @@
    ],
    "speaker": "con_trai",
    "line": "Bố ơi, giờ tới lượt con cắt cho bố.",
-   "scene": "The boy holds the scissors with an evil grin; the father sits on the stool wearing the towel.",
+   "scene": "The boy holds the scissors with an evil grin; the father sits on the stool wearing the towel, nervous. IMPORTANT exception to the reference: the boy's hair is cut very badly, a big nearly bald patch above his left ear and a jagged crooked fringe.",
    "action": "The father gulps.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c3"
   }
  ]
 }

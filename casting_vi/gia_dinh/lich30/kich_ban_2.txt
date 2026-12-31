@@ -73,9 +73,9 @@ MT T: Mẹ đứng cạnh con. Con tự nói với bạn. // School gate in the 
 c13|Hài|BỐ CẮT TÓC CHO CON|TIẾT KIỆM 50 NGHÌN|Bố bạn đã từng cắt tóc cho bạn chưa?
 BT B: Ra tiệm làm gì, để bố cắt cho. // Yard, the boy on a stool with a towel around his neck, the father with scissors, confident. // The father snips the air twice.
 BT T: Bố đã cắt cho ai bao giờ chưa? // Same yard, the boy looks up nervously. // The father looks away, whistling.
-BT B: Bên này hơi ngắn. Để bố sửa bên kia. // The father squints, tilting his head; tufts of hair on the towel. // He trims a little more, then winces.
-MT M: Trời ơi, ai gặm đầu con tôi thế này? // The mother at the doorway sees the boy with an uneven haircut, hand on her mouth. // She turns his head left and right.
-BT T: Bố ơi, giờ tới lượt con cắt cho bố. // The boy holds the scissors with an evil grin; the father sits on the stool wearing the towel. // The father gulps.
+BT B: Bên này hơi ngắn. Để bố sửa bên kia. // The father squints, tilting his head; tufts of hair on the towel. IMPORTANT exception to the reference: the boy's hair is now cut very badly, a big nearly bald patch above his left ear and a jagged crooked fringe. // He trims a little more, then winces.
+MT M: Trời ơi, ai gặm đầu con tôi thế này? // The mother stands close to the boy in the yard, shocked, one hand on her mouth, staring at his head. IMPORTANT exception to the reference: the boy's hair is cut very badly, a big nearly bald patch above his left ear and a jagged crooked fringe, clearly visible. // She turns his head left and right.
+BT T: Bố ơi, giờ tới lượt con cắt cho bố. // The boy holds the scissors with an evil grin; the father sits on the stool wearing the towel, nervous. IMPORTANT exception to the reference: the boy's hair is cut very badly, a big nearly bald patch above his left ear and a jagged crooked fringe. // The father gulps.
 c14|Tình huống|"ĐỂ ANH GIÚP EM"|SAI TỪ CHỮ ĐẦU TIÊN|Nhà bạn chia việc nhà thế nào?
 BM B: Em ơi, để anh giúp em rửa bát. // Kitchen, the mother at the sink with a tired face, the father walks in proudly. // She turns her head slowly toward him.
 BM M: Anh ăn cơm là anh giúp em ăn à? // Same kitchen, the mother with a raised eyebrow, foam on her hands. // The father's smile freezes.
@@ -85,14 +85,14 @@ BM M: Không phải giúp mẹ. Nhà mình cùng làm. // Living room, the mothe
 c15|Hài|BÀ LÊN PHỐ CHƠI|LUẬT CỦA MẸ HẾT HIỆU LỰC|Ở nhà bạn, bà có bênh cháu không?
 MG M: Trước bữa cơm không ăn kẹo nhé con. // Kitchen, the mother wags a finger gently at the girl. // The girl nods sadly.
 AG A: Há miệng ra bà xem răng nào. // Living room corner, the grandmother slips a candy into the girl's mouth, conspiring. // The girl's cheeks bulge with joy.
-MG M: Con đang ăn gì đấy? // The mother stands before the girl, whose cheek bulges. // The girl shakes her head, lips tight.
+MG M: Con đang ăn gì đấy? // The mother stands before the girl with her arms crossed, holding nothing, suspicious; the girl's lips are shut and one cheek bulges. // The girl shakes her head, lips tight.
 AG G: Bà ơi, mẹ hỏi răng nào ngọt nhất ạ! // The girl runs and hides behind the grandmother. // The grandmother tries not to laugh.
 AM A: Ngày xưa mẹ cũng cấm bố nó. Mà bà nội nó cũng thế. // The grandmother and the mother face each other, both laughing. // The mother gives up and shakes her head.
 c16|Hài|CON RỤNG CÁI RĂNG ĐẦU TIÊN|CẢ NHÀ HỌP KHẨN|Ngày xưa bạn ném răng lên mái hay xuống gầm giường?
 BG G: Bố ơi, răng con rơi rồi! Con hỏng rồi! // Bathroom, the girl holds something tiny in her palm, panicked; the father rushes in. // She shows her palm.
 OG O: Răng trên ném gầm giường, răng dưới ném lên mái. // Yard, the grandfather explains with a finger pointing up, the girl listens seriously. // He points up at the roof.
 BG B: Khoan, răng này là răng trên hay răng dưới? // The father crouches, looking at the girl's open mouth. // He counts teeth with his finger in the air.
-TG T: Một, hai, ba, ném! // Yard, the boy and the girl throw something toward the tiled roof. // They throw together and look up.
+TG T: Một, hai, ba, ném! // Yard, the boy and the girl have just thrown a tiny baby tooth up toward the tiled roof, arms raised, empty hands, nothing visible in the air. // They throw together and look up.
 AG G: Bà ơi, bà cũng mới rụng răng ạ? // The girl grins with a gap in her teeth at the grandmother, who covers her mouth. // The grandmother laughs heartily behind her hand.
 c17|Đồng cảm|HỌP PHỤ HUYNH|BỐ NGỒI BÀN CUỐI|Họp phụ huynh cho con, bạn nhớ nhất câu nào?
 B B: Cả lớp được khen, chưa thấy tên con mình. // Classroom, the father squeezed into a small wooden desk in the last row, listening. // He sits up straight, hopeful, then sinks.
@@ -110,7 +110,7 @@ c19|Đồng cảm|QUÁT CON XONG|MẸ NGỒI KHÓC MỘT MÌNH|Bạn đã từng
 MT M: Mẹ nói bao nhiêu lần rồi hả! // Living room at evening, spilled milk on a notebook, the mother at the end of her patience, the boy with his head down. // She raises her voice, then stops suddenly.
 M M: Mình vừa làm cái gì thế này. // Dark kitchen, the mother sits on the floor against a cupboard, crying. // She covers her face.
 BM B: Em mệt cả ngày rồi. Em không phải mẹ tồi đâu. // The father sits down on the kitchen floor next to her. // He puts her head on his shoulder.
-MT M: Mẹ xin lỗi. Mẹ mệt, nhưng mẹ không nên quát con. // The boy's bedroom, the mother kneels by the bed. // The boy sits up.
+MT M: Mẹ xin lỗi. Mẹ mệt, nhưng mẹ không nên quát con. // Bedroom of the boy at night, the mother kneels by the bed. // The boy sits up.
 MT T: Con hết buồn rồi. Mẹ hết mệt chưa? // Same bedroom, the boy holds the mother's face with both hands. // She laughs through tears and hugs him.
 c20|Đồng cảm|ÔNG HAY QUÊN|NHƯNG KHÔNG QUÊN ĐIỀU NÀY|Ông bà bạn hay quên gì nhất?
 OT O: Ông để cái kính ở đâu rồi nhỉ? // Village living room, the grandfather searches a table, his glasses pushed up on his head; the boy watches. // He pats his pockets.
@@ -128,7 +128,7 @@ c22|Đồng cảm|2 GIỜ SÁNG|AI ĐẮP CHĂN CHO CON?|Nhà bạn, ai hay dậ
 MT M: Lại đạp chăn rồi, lạnh thế này. // Dark bedroom at night, the boy asleep uncovered, the mother pulls the blanket up. // She covers him and touches his forehead.
 BM B: Em ngủ đi, để anh xem con cho. // Dark hallway, the sleepy father meets the mother. // He pats her back and goes toward the room.
 A A: Đắp thêm cái này cho ấm. // Dark bedroom, the grandmother carries a small wool blanket, tiptoeing. // She lays the blanket down gently.
-MT T: Sao đêm qua con mơ bị cái bánh chưng đè ạ? // Morning bedroom, the boy sits up under a mountain of blankets, sweaty, the mother at the door. // He pushes off one blanket after another.
+MT T: Sao đêm qua con mơ bị cái bánh chưng đè ạ? // Morning bedroom, the boy sits up buried under a huge comical pile of five thick folded wool blankets and quilts in different colours stacked up to his chest, sweaty, the mother at the door. // He pushes off one blanket after another.
 BMA M: Thì ra ai cũng dậy. // Kitchen morning, the father, the mother and the grandmother yawn over tea, then look at each other. // They burst out laughing.
 c23|Đồng cảm|3 GIỜ TAN HỌC|2 GIỜ ÔNG ĐÃ ĐỨNG ĐÂY|Ngày xưa ai là người đón bạn tan học?
 OM M: Ba rưỡi cháu mới tan mà bố. // Apartment door, the grandfather puts on his cap, the mother looks at him, amused. // He picks up a small bag of cakes.
@@ -145,8 +145,8 @@ BM M: Hôm nay xe đạp. Mai kia con đi xa hơn đấy anh. // Park bench, the
 c25|Đồng cảm|LÁ THƯ DƯỚI GỐI|CON VIẾT CHO BỐ|Con bạn đã từng viết thư cho bạn chưa?
 B B: Sao dưới gối lại có tờ giấy thế này? // Bedroom at night, the father sits on the bed holding a folded paper, tired after work. // He unfolds the paper.
 BT T: "Bố ơi, con xin lỗi vì hôm qua con cãi bố." // Bedroom, the boy at his desk writes with a pencil, seen from the side, the father blurred at the door. // The boy writes carefully, tongue out.
-B B: "Con thương bố, nhưng con ngại nói." // Close on the father reading the paper, lips pressed. // He takes off his glasses and wipes his eyes.
-BM M: Hai bố con giống nhau y đúc. // The mother leans at the bedroom door, smiling. // The father folds the paper into his shirt pocket.
+B B: "Con thương bố, nhưng con ngại nói." // Same bedroom at night, close on the father sitting on the bed reading the small folded letter paper, lips pressed. // He takes off his glasses and wipes his eyes.
+BM M: Hai bố con giống nhau y đúc. // Same bedroom at night, the mother leans at the bedroom door, smiling at the father who sits on the bed with the small letter; only these two people. // The father folds the paper into his shirt pocket.
 BT B: Bố nhận được thư rồi. Bố cũng ngại nói, bố ôm nhé. // Morning, breakfast table, the father opens his arms to the boy. // They hug tightly.
 c26|Đồng cảm|BÁT CANH MẶN CỦA CON DÂU|MẸ CHỒNG ĂN HẾT|Mẹ chồng bạn đã từng nói câu nào làm bạn nhớ mãi?
 BM B: Em ơi, canh hôm nay... hơi đậm nhỉ. // Dinner table, the father makes a face with a spoon at his lips, the mother worried. // He reaches for a glass of water.

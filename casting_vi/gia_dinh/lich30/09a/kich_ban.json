@@ -33,7 +33,7 @@
    ],
    "speaker": "con_gai",
    "line": "Anh ơi! Nhà mình có vàng! Đi tìm mau!",
-   "scene": "Living room, the girl shakes her brother's arm, excited.",
+   "scene": "Living room at night, dark window, lamp light, the girl shakes her brother's arm, excited.",
    "action": "The boy jumps up from his book.",
    "name": "c3"
   },
@@ -46,7 +46,8 @@
    "line": "Tìm cả nhà rồi, chỉ thấy tất bẩn của bố.",
    "scene": "Living room with cushions thrown everywhere, the boy holds a dirty sock away from his nose.",
    "action": "The girl pinches her nose.",
-   "name": "c4"
+   "name": "c4",
+   "like": "c3"
   },
   {
    "cast": [
@@ -58,7 +59,8 @@
    "line": "Vàng đây này. Mà vàng này ăn khoẻ lắm.",
    "scene": "The father hugs both children, one on each side.",
    "action": "He squeezes them; both giggle.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c3"
   }
  ]
 }

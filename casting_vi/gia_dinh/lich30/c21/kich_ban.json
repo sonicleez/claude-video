@@ -24,7 +24,9 @@
    "line": "Con khô rồi. Thế còn bố?",
    "scene": "Under a shop awning, the boy in the big raincoat, the father's shirt soaking wet.",
    "action": "The boy looks at his father's dripping sleeves.",
-   "name": "c2"
+   "name": "c2",
+   "like": "c1",
+   "like_what": "the blue raincoat"
   },
   {
    "cast": [
@@ -57,7 +59,9 @@
    "line": "Mai con cho bố mặc. Con chui sau lưng bố.",
    "scene": "Living room, the boy holds out the folded raincoat to the father.",
    "action": "The father ruffles his hair, moved.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c1",
+   "like_what": "the blue raincoat"
   }
  ]
 }

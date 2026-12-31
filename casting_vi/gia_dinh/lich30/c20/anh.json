@@ -15,9 +15,10 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/ong_A.jpg",
-   "../../casting/con_trai_A.jpg"
+   "../../casting/con_trai_A.jpg",
+   "c1.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandfather: 68, short silver hair, white short-sleeve shirt. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The boy points at the grandfather's head, giggling. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village living room, the grandfather searches a table, his glasses pushed up on his head; the boy watches.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandfather: 68, short silver hair, white short-sleeve shirt. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The boy points at the grandfather's head, giggling. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Village living room, the grandfather searches a table, his glasses pushed up on his head; the boy watches.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  },
  {
   "name": "c3",
@@ -45,8 +46,9 @@
   "aspect": "9:16",
   "refs": [
    "../../casting/ong_A.jpg",
-   "../../casting/con_trai_A.jpg"
+   "../../casting/con_trai_A.jpg",
+   "c4.jpg"
   ],
-  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandfather: 68, short silver hair, white short-sleeve shirt. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The boy hugs the grandfather around the waist. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Table, the grandfather puts a plate with a fried egg in front of the boy.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandfather: 68, short silver hair, white short-sleeve shirt. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The third reference is an earlier shot of the same film: same room, furniture, light and objects. This is the NEXT shot, so do not copy its composition: clearly different camera distance and angle, people moved to the new positions and poses described below, and none of its extra people. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. The boy hugs the grandfather around the waist. Same place, time of day and light as this earlier shot, unless said otherwise (do not add its other people): \"Table, the grandfather puts a plate with a fried egg in front of the boy.\" Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese setting, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
  }
 ]

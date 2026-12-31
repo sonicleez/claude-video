@@ -33,9 +33,10 @@
    ],
    "speaker": "me",
    "line": "Anh ơi, hộp cơm trưa còn nguyên này.",
-   "scene": "Kitchen counter, the mother holds an open lunch box still full of rice, looks at the father.",
+   "scene": "The kitchen counter at night, dark window, the mother holds an open lunch box still full of rice, looks at the father.",
    "action": "The father scratches his head, caught.",
-   "name": "c3"
+   "name": "c3",
+   "like": "c1"
   },
   {
    "cast": [
@@ -55,9 +56,10 @@
    ],
    "speaker": "con_gai",
    "line": "Bố một miếng, con một miếng. Con canh đấy nhé.",
-   "scene": "Table, the girl holds a piece of chicken with chopsticks to the father's mouth.",
+   "scene": "The same table at night, the girl holds a piece of chicken with chopsticks to the father's mouth.",
    "action": "The father takes the bite, eyes wet, laughing.",
-   "name": "c5"
+   "name": "c5",
+   "like": "c1"
   }
  ]
 }

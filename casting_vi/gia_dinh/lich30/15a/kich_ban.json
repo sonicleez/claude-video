@@ -46,7 +46,9 @@
    "line": "Hai tháng nữa là anh đủ tiền rồi!",
    "scene": "Bedroom, the boy shakes a jar with coins, the girl watches with big eyes.",
    "action": "The coins rattle; the girl claps.",
-   "name": "c4"
+   "name": "c4",
+   "like": "c3",
+   "like_what": "the glass jars"
   },
   {
    "cast": [
