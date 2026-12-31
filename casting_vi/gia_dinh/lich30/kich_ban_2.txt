@@ -63,7 +63,7 @@ BT T: Tại con mà đội thua, bố ạ. // Edge of a schoolyard football pitc
 BT B: Ừ. Thua thì buồn thật. // The father sits on the grass next to him, looking at the pitch too. // The father stretches out his legs, quiet.
 BT T: Bố không bảo con cố lên à? // The boy looks at his father, surprised. // The father shakes his head.
 BT B: Con cố rồi mà. Bố đứng xem từ đầu trận. // Close on both, golden light. // The boy's eyes get wet; he leans on his father.
-BT T: Ngày mai bố đá bóng với con nhé? // They walk home side by side, the boy carries the ball. // The boy bounces the ball to the father.
+BT T: Ngày mai bố ra sân cùng con nhé? // They walk home side by side, the boy carries the ball. // The boy bounces the ball to the father.
 c12|Tình huống|CON BỊ BẠN TRÊU|MẸ HỎI 3 CÂU|Nếu con kể bị bạn trêu, bạn sẽ hỏi gì trước?
 MT T: Mẹ ơi, bạn gọi con là đồ lùn. // Kitchen at late afternoon, the boy stands with his school bag still on, eyes down; the mother turns to him. // The mother puts down the knife and dries her hands.
 MT M: Lúc đấy con thấy thế nào? // The mother and the boy sit at the table facing each other. // She takes the heavy bag off his shoulders.
