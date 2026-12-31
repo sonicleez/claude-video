@@ -27,7 +27,9 @@ const Both: React.FC<{d: string; f: string; w?: number}> = ({d, f, w}) => <><P d
 // ---------- head (centre 200,130)
 const HairBack: React.FC<{s: Spec}> = ({s}) => {
   if (s.style === 'wavy') return <P f={s.hair} d="M 126 128 C 118 52 166 28 204 30 C 250 30 286 60 280 132 C 290 170 296 206 288 236 C 296 258 282 284 262 290 C 266 268 256 252 252 236 L 150 236 C 146 254 136 270 140 292 C 116 284 104 258 112 236 C 104 204 112 168 126 128 Z" />;
-  if (s.style === 'bun') return (<g><P f={s.hair} d="M 168 26 C 168 6 232 6 232 26 C 236 44 220 54 200 54 C 180 54 164 44 168 26 Z" /><P f={s.hair} d="M 132 130 C 126 70 160 44 200 44 C 242 44 276 70 270 130 C 270 150 264 160 256 166 L 146 166 C 138 160 132 150 132 130 Z" /></g>);
+  if (s.style === 'bun') return (<g><ellipse cx={200} cy={22} rx={46} ry={34} fill={s.hair} stroke={O} strokeWidth={SW} /><ellipse cx={200} cy={-14} rx={30} ry={24} fill={s.hair} stroke={O} strokeWidth={SW} />
+    <L d="M 166 16 Q 200 -2 234 16" c={s.hairHl} w={2.4} /><L d="M 182 -22 Q 200 -32 218 -22" c={s.hairHl} w={2.2} />
+    <L d="M 226 2 L 256 -18" c="#c9a24c" w={3.6} /><circle cx={258} cy={-20} r={5} fill="#e8d08a" stroke={O} strokeWidth={1.6} /><P f={s.hair} d="M 132 130 C 126 70 160 44 200 44 C 242 44 276 70 270 130 C 270 150 264 160 256 166 L 146 166 C 138 160 132 150 132 130 Z" /></g>);
   return null;
 };
 const Face: React.FC<{s: Spec; e: FE}> = ({s, e}) => {
@@ -76,8 +78,8 @@ const HairFront: React.FC<{s: Spec}> = ({s}) => {
     <L d="M 222 80 C 236 96 250 112 262 132" c={s.hairHl} w={2.4} /><L d="M 176 70 Q 196 62 214 66" c={s.hairHl} w={2.4} />
     <P f={s.hair} d="M 136 132 C 130 170 140 196 132 226 C 128 244 134 262 146 270 C 140 246 152 232 150 210 C 148 186 146 160 152 130 Z" />
     <P f={s.hair} d={mx('M 136 132 C 130 170 140 196 132 226 C 128 244 134 262 146 270 C 140 246 152 232 150 210 C 148 186 146 160 152 130 Z')} /></g>);
-  if (s.style === 'bun') return (<g><P f={s.hair} d="M 140 124 C 136 70 166 48 200 48 C 236 48 264 70 260 124 C 252 96 236 80 206 76 C 186 80 160 92 148 120 Z" />
-    <L d="M 160 96 Q 182 78 206 76" c={s.hairHl} w={2.2} /><L d="M 210 78 Q 238 84 252 104" c={s.hairHl} w={2.2} /></g>);
+  if (s.style === 'bun') return (<g><P f={s.hair} d="M 140 124 C 136 70 166 48 200 48 C 236 48 264 70 260 124 C 254 98 234 74 200 70 C 166 74 146 98 140 124 Z" />
+    <L d="M 152 106 Q 170 70 200 62" c={s.hairHl} w={2.2} /><L d="M 248 106 Q 230 70 200 62" c={s.hairHl} w={2.2} /><L d="M 170 100 Q 182 76 200 70" c={s.hairHl} w={1.8} /><L d="M 230 100 Q 218 76 200 70" c={s.hairHl} w={1.8} /></g>);
   if (s.style === 'short') return (<g><P f={s.hair} d="M 138 126 C 130 66 166 36 204 38 C 246 40 274 70 264 128 C 258 108 252 96 244 86 C 220 92 184 90 158 80 C 150 94 144 110 138 126 Z" />
     <L d="M 170 60 Q 200 50 236 60" c={s.hairHl} w={2.4} /></g>);
   return (<g><P f={s.hair} d="M 140 118 C 134 74 162 50 200 50 C 238 50 266 74 260 118 C 254 100 250 92 244 86 C 236 76 222 72 214 74 C 196 70 178 74 166 82 C 154 92 146 104 140 118 Z" />
@@ -144,9 +146,9 @@ export const FlatCastBoard: React.FC = () => (
     <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 120, background: '#2a1f2e', color: '#fff', padding: '22px 50px', fontSize: 50, fontWeight: 900}}>BẢN B · Hoạt hình phẳng vẽ bằng code <span style={{color: '#e2bb4e', fontSize: 34}}>· miễn phí</span></div>
     {Object.keys(CAST).map((w, i) => (
       <div key={w} style={{position: 'absolute', left: 30 + i * 470, top: 150, width: 440, height: 1000}}>
-        <svg width={440} height={800} viewBox="0 20 400 940" style={{position: 'absolute', left: 0, top: 0}}><ellipse cx={200} cy={930} rx={90} ry={12} fill="rgba(0,0,0,.12)" /><FlatChar who={w} /></svg>
+        <svg width={440} height={800} viewBox="0 -40 400 1000" style={{position: 'absolute', left: 0, top: 0}}><ellipse cx={200} cy={930} rx={90} ry={12} fill="rgba(0,0,0,.12)" /><FlatChar who={w} /></svg>
         <div style={{position: 'absolute', left: 0, top: 790, width: 440, display: 'flex', justifyContent: 'center', gap: 6}}>
-          {EX[w].map((e, j) => <svg key={j} width={140} height={140} viewBox="120 20 160 200" style={{background: '#efe3d2', borderRadius: 20}}><Head s={CAST[w]} e={e} /></svg>)}</div>
+          {EX[w].map((e, j) => <svg key={j} width={140} height={140} viewBox="110 -40 180 260" style={{background: '#efe3d2', borderRadius: 20}}><Head s={CAST[w]} e={e} /></svg>)}</div>
         <div style={{position: 'absolute', left: 0, top: 942, width: 440, textAlign: 'center'}}><span style={{background: '#c8464f', color: '#fff', fontWeight: 900, fontSize: 32, padding: '2px 18px', borderRadius: 12}}>{N[w][0]}</span> <span style={{fontSize: 26, fontWeight: 700, color: '#5a4a50'}}>{N[w][1]}</span></div>
       </div>))}
   </AbsoluteFill>
@@ -160,9 +162,9 @@ export const ChibiS1Board: React.FC = () => (
     <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 120, background: '#2a1f2e', color: '#fff', padding: '22px 50px', fontSize: 50, fontWeight: 900}}>BẢN A · Chibi hiện có, trang phục Mùa 1 <span style={{color: '#e2bb4e', fontSize: 34}}>· miễn phí</span></div>
     {NA.map(([w, nm, sub], i) => (
       <div key={w} style={{position: 'absolute', left: 30 + i * 470, top: 150, width: 440, height: 1000}}>
-        <svg width={440} height={800} viewBox="0 200 640 1440" style={{position: 'absolute', left: 0, top: 0}}><ellipse cx={320} cy={1560} rx={150} ry={20} fill="rgba(0,0,0,.12)" /><AnimeChar who={w as any} e="neutral" open={false} s1 /></svg>
+        <svg width={440} height={800} viewBox="0 60 640 1580" style={{position: 'absolute', left: 0, top: 0}}><ellipse cx={320} cy={1560} rx={150} ry={20} fill="rgba(0,0,0,.12)" /><AnimeChar who={w as any} e="neutral" open={false} s1 /></svg>
         <div style={{position: 'absolute', left: 0, top: 790, width: 440, display: 'flex', justifyContent: 'center', gap: 6}}>
-          {EXA[w].map((e, j) => <svg key={j} width={140} height={140} viewBox="170 330 300 300" style={{background: '#efe3d2', borderRadius: 20}}><AnimeChar who={w as any} e={e as any} open={e === 'angry' || e === 'shocked'} s1 /></svg>)}</div>
+          {EXA[w].map((e, j) => <svg key={j} width={140} height={140} viewBox="150 250 340 380" style={{background: '#efe3d2', borderRadius: 20}}><AnimeChar who={w as any} e={e as any} open={e === 'angry' || e === 'shocked'} s1 /></svg>)}</div>
         <div style={{position: 'absolute', left: 0, top: 942, width: 440, textAlign: 'center'}}><span style={{background: '#c8464f', color: '#fff', fontWeight: 900, fontSize: 32, padding: '2px 18px', borderRadius: 12}}>{nm}</span> <span style={{fontSize: 26, fontWeight: 700, color: '#5a4a50'}}>{sub}</span></div>
       </div>))}
   </AbsoluteFill>

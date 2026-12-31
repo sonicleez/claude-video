@@ -102,7 +102,7 @@ const Mouth: React.FC<{e: Expr; open: boolean}> = ({e, open}) => {
 };
 
 // ---------- hair
-const HairBack: React.FC<{who: Who}> = ({who}) => {
+const HairBack: React.FC<{who: Who; hi?: boolean}> = ({who, hi}) => {
   const [c, hl] = HAIR[who];
   if (who === 'bo') return <P d="M 226 210 C 214 112 262 70 322 70 C 384 70 428 112 416 210 Z" f={c} />;
   if (who === 'lk1') return <P d="M 218 214 C 200 96 256 50 320 50 C 384 50 440 96 422 214 L 430 300 Q 420 318 398 314 L 242 314 Q 220 318 210 300 Z" f={c} />;
@@ -117,6 +117,12 @@ const HairBack: React.FC<{who: Who}> = ({who}) => {
   if (who === 'lanp') return (<g>
     <P d="M 216 214 C 194 96 254 46 322 46 C 390 46 448 96 426 214 C 452 260 438 300 456 340 C 470 376 446 410 422 420 C 430 392 410 372 414 350 L 228 350 C 232 372 212 392 220 420 C 196 410 172 376 186 340 C 204 300 190 260 216 214 Z" f={c} />
     <path d="M 428 250 Q 448 290 432 330 Q 446 360 430 396" fill="none" stroke={hl} strokeWidth={6} strokeLinecap="round" /><path d="M 212 250 Q 192 290 208 330 Q 194 360 210 396" fill="none" stroke={hl} strokeWidth={6} strokeLinecap="round" /></g>);
+  if (hi) {const [c2, h2] = HAIR[who]; return (<g>
+    <ellipse cx={320} cy={22} rx={70} ry={60} fill={c2} stroke={OUT} strokeWidth={SW} />
+    <ellipse cx={320} cy={-36} rx={44} ry={36} fill={c2} stroke={OUT} strokeWidth={SW} />
+    <L d="M 268 10 Q 320 -24 372 10" c={h2} w={4.3} /><L d="M 262 40 Q 320 4 378 40" c={h2} w={3.7} /><L d="M 292 -48 Q 320 -64 348 -48" c={h2} w={3.7} />
+    <L d="M 366 -10 L 412 -44" c="#c9a24c" w={6} /><circle cx={414} cy={-46} r={8} fill="#e8d08a" stroke={OUT} strokeWidth={2.5} />
+    <path d="M 226 214 C 208 104 258 64 320 64 C 382 64 432 104 414 214 Z" fill={c2} stroke={OUT} strokeWidth={SW} /></g>);}
   if (who === 'lan' || who === 'lanp' || who === 'mc') return (<g><circle cx={320} cy={58} r={52} fill={c} stroke={OUT} strokeWidth={SW} /><L d="M 290 40 Q 320 22 350 40" c={HAIR.lan[1]} w={4.3} />
     <path d="M 226 214 C 208 104 258 58 320 58 C 382 58 432 104 414 214 Z" fill={c} stroke={OUT} strokeWidth={SW} />
     <path d="M 282 100 L 358 100 L 352 116 L 288 116 Z" fill="#e8869e" stroke={OUT} strokeWidth={3.1} /></g>);
@@ -125,7 +131,7 @@ const HairBack: React.FC<{who: Who}> = ({who}) => {
   if (who === 'binh' || who === 'tre') return <path d="M 226 230 C 214 150 240 110 320 110 C 400 110 426 150 414 230 Z" fill={c} stroke={OUT} strokeWidth={SW} />;
   return <path d="M 224 214 C 208 100 258 56 322 56 C 388 56 434 102 416 214 Z" fill={c} stroke={OUT} strokeWidth={SW} />;
 };
-const HairFront: React.FC<{who: Who}> = ({who}) => {
+const HairFront: React.FC<{who: Who; hi?: boolean}> = ({who, hi}) => {
   const [c, hl] = HAIR[who];
   if (who === 'bo') return (<g><P d="M 230 206 C 222 118 266 76 322 74 C 382 76 422 118 412 206 L 402 170 C 392 142 372 126 346 120 C 316 132 282 140 252 150 C 242 166 236 184 234 206 Z" f={c} />
     <path d="M 270 108 Q 320 90 370 104" fill="none" stroke={hl} strokeWidth={8} strokeLinecap="round" /><path d="M 300 120 L 296 146" fill="none" stroke={OUT} strokeWidth={2.5} /></g>);
@@ -159,6 +165,11 @@ const HairFront: React.FC<{who: Who}> = ({who}) => {
     <path d="M 276 96 Q 320 78 366 92" fill="none" stroke={hl} strokeWidth={9} strokeLinecap="round" />
     <path d="M 262 170 Q 300 126 352 100" fill="none" stroke={hl} strokeWidth={5} strokeLinecap="round" />
   </g>);
+  if (hi) {const [c2, h2] = HAIR[who]; return (<g>
+    <P d="M 230 214 C 220 116 262 66 320 64 C 380 66 422 116 410 214 L 404 196 C 398 150 372 112 320 104 C 268 112 242 150 236 196 Z" f={c2} />
+    <L d="M 250 150 Q 268 96 316 78" c={h2} w={3.7} /><L d="M 390 150 Q 372 96 324 78" c={h2} w={3.7} /><L d="M 272 96 Q 296 80 316 76" c={h2} w={3} /><L d="M 368 96 Q 344 80 324 76" c={h2} w={3} />
+    <P d="M 232 196 C 226 214 228 232 236 244 C 240 230 240 214 238 200 Z" f={c2} w={3.1} /><P d={mx('M 232 196 C 226 214 228 232 236 244 C 240 230 240 214 238 200 Z')} f={c2} w={3.1} />
+  </g>);}
   if (who === 'lan' || who === 'lanp' || who === 'mc') return (<g>
     <P d="M 228 214 C 218 118 262 66 320 64 C 380 66 424 118 412 214 L 400 262 C 398 210 390 160 366 128 C 356 160 336 176 310 186 C 324 160 326 136 320 118 C 300 150 276 170 246 180 C 240 204 238 234 242 264 Z" f={c} />
     <P d="M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z" f={c} w={3.7} />
@@ -193,7 +204,7 @@ const HairFront: React.FC<{who: Who}> = ({who}) => {
 };
 
 // ---------- outfits (torso, arms, legs)
-type Fit = {noTie?: boolean; pearls?: boolean; rectGlasses?: boolean; goldGlasses?: boolean; top: string; topSh: string; sleeve: string; sleeveSh: string; cuff: string; pants: string; shoe: string; skirt?: string; shorts?: boolean; shortSleeve?: boolean};
+type Fit = {highBun?: boolean; noTie?: boolean; pearls?: boolean; rectGlasses?: boolean; goldGlasses?: boolean; top: string; topSh: string; sleeve: string; sleeveSh: string; cuff: string; pants: string; shoe: string; skirt?: string; shorts?: boolean; shortSleeve?: boolean};
 const FIT: Record<Who, Fit> = {
   hung: {top: '#a9cbee', topSh: '#86a9cf', sleeve: '#a9cbee', sleeveSh: '#86a9cf', cuff: '#d6e7f8', pants: '#212b45', shoe: '#5a3a2a'},
   lan: {top: '#f19ab6', topSh: '#d77a98', sleeve: '#f19ab6', sleeveSh: '#d77a98', cuff: '#ffffff', pants: '#2b3552', shoe: '#2a2230', skirt: '#2b3552'},
@@ -373,14 +384,14 @@ const Torso: React.FC<{who: Who; f: Fit}> = ({who, f}) => {
 const S1FIT: Partial<Record<Who, Partial<Fit>>> = {
   lanp: {skirt: undefined, pants: '#26222b', shoe: '#1c181f'},
   hung: {pants: '#d8c4a0', shoe: '#6b4128', noTie: true, goldGlasses: true},
-  mc: {top: '#f1e4d4', topSh: '#d9c8b2', sleeve: '#5b2c55', sleeveSh: '#43203f', cuff: '#43203f', skirt: undefined, pants: '#2b2630', pearls: true},
+  mc: {top: '#f1e4d4', topSh: '#d9c8b2', sleeve: '#5b2c55', sleeveSh: '#43203f', cuff: '#43203f', skirt: undefined, pants: '#2b2630', pearls: true, highBun: true},
   bo: {top: '#6a4630', topSh: '#523422', sleeve: '#6a4630', sleeveSh: '#523422', cuff: '#523422', rectGlasses: true},
 };
 export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean; s1?: boolean}> = ({who, e, open, s1}) => {
   const f: Fit = {...FIT[who], ...(s1 ? S1FIT[who] : {})};
   const kid = who === 'bin' || who === 'na';
   return (<g transform={`translate(0 ${kid ? 498 : 330})`}>
-    <g transform="translate(320 300) scale(1.42) translate(-320 -300)"><HairBack who={who} /></g>
+    <g transform="translate(320 300) scale(1.42) translate(-320 -300)"><HairBack who={who} hi={f.highBun} /></g>
     <g transform={`translate(320 340) scale(${kid ? 0.8 : 0.9} ${kid ? 0.66 : 0.84}) translate(-320 -340)`}>
     <Legs f={f} who={who} />
     <g transform="translate(320 390) scale(1.04 0.8) translate(-320 -390)"><Arm f={f} side={-1} who={who} /><Arm f={f} side={1} who={who} /></g>
@@ -408,7 +419,7 @@ export const AnimeChar: React.FC<{who: Who; e: Expr; open: boolean; s1?: boolean
     {who === 'lanp' || who === 'hung' ? <L d="M 318 248 L 322 250" c="#d99a80" w={3} /> : <L d="M 324 236 L 318 252 L 327 254" c={SKIN_SH} w={2.5} />}
     {(who === 'binh' || who === 'bo') && <P d="M 288 262 C 300 248 316 252 320 258 C 324 252 340 248 352 262 C 340 266 330 264 320 266 C 310 264 300 266 288 262 Z" f="#d8d8de" w={2.5} />}
     <Mouth e={e} open={open} />
-    <HairFront who={who} />
+    <HairFront who={who} hi={f.highBun} />
     {f.rectGlasses && <g fill="rgba(255,255,255,.12)" stroke="#55505a" strokeWidth={3.4}><rect x={240} y={184} width={74} height={46} rx={12} /><rect x={326} y={184} width={74} height={46} rx={12} /><path d="M 314 200 L 326 200" fill="none" /></g>}
     {who === 'hung' && <g fill="rgba(255,255,255,.12)" stroke={f.goldGlasses ? '#b08a3a' : '#2a2030'} strokeWidth={3.7}>
       {f.goldGlasses ? <><circle cx={276} cy={206} r={40} /><circle cx={364} cy={206} r={40} /></> : <><rect x={234} y={170} width={84} height={72} rx={30} /><rect x={322} y={170} width={84} height={72} rx={30} /></>}
