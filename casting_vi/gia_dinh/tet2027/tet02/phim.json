@@ -1,6 +1,6 @@
 {
  "title": ["TẾT NÀY CON BẬN", "ÔNG BÀ TRẢ LỜI SAO?"],
- "note": "Nhân vật và giọng nói tạo bằng AI", "note_y": 1660,
+ "note": "Nhân vật và giọng nói tạo bằng AI",
  "scenes": [
   {"clip": "c1.mp4", "start": 2.2, "end": 5.4, "subs": [[2.2, 5.3, "Bố ơi, Tết này con bận,\nchắc không về được."]]},
   {"clip": "c2.mp4", "start": 0.4, "end": 6.0, "subs": [[0.8, 3.0, "Ừ, bận thì thôi."], [3.3, 5.4, "Ở nhà có gì đâu."]]},

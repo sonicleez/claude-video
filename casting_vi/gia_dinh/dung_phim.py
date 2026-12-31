@@ -3,7 +3,7 @@
 
   dung_phim.py phim.json OUT.mp4
 
-phim.json: {"title": ["line 1", "line 2"], "note": "small line at the bottom", "note_y"?: 1560,
+phim.json: {"title": ["line 1", "line 2"], "note": "small line at the bottom", "note_y"?: 1850,
             "scenes": [{"clip": "canh_01.mp4", "start"?: 0.5, "end"?: 5.5,
                         "subs_y"?: 1400, "subs": [[0.0, 2.6, "text"], ...]}]}
 Times are seconds in the original clip. Paths are relative to phim.json.
@@ -46,7 +46,7 @@ def main():
         if len(spec["title"]) > 1:
             over.append(text(spec["title"][1], 58, 285, "0x1c1c1c", "0xF2B33D"))
         if spec.get("note"):
-            over.append(text(spec["note"], 28, spec.get("note_y", 1560), "white@0.85"))
+            over.append(text(spec["note"], 28, spec.get("note_y", 1850), "white@0.85"))
         graph.append(f"[v]{','.join(over)}[vo];[a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[ao]")
         args += ["-filter_complex", ";".join(graph), "-map", "[vo]", "-map", "[ao]", "-c:v", "libx264", "-crf", "19",
                  "-preset", "fast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)]

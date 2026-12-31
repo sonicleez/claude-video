@@ -12,7 +12,7 @@ Work in `casting_vi/gia_dinh/`. Muse needs no key in this environment (the proxy
 3. **Stills** (`kind: image`, 9:16). `refs` = the casting portraits of everyone in the scene (2-3 at most). Name in the prompt which reference is who, and repeat clothes and hair. Look at every still before animating: faces, hands, number of people. Without "nobody looks at the camera" people pose like a photo; `phim.py` adds it unless the scene sets `to_camera`.
 4. **Clips** (`kind: video`, `refs: [still]`). Start with "Animate this exact image as the first frame; keep faces, clothes and room unchanged", then one camera move, one action, the exact Vietnamese line, who speaks, "no music, no subtitles, no on-screen text". Output is 720x1280, 24 fps, with voice.
 5. **Check** each clip: contact sheet for face drift, speech-to-text for the line. Regenerate with `--only NAME --force`.
-6. **Film.** `python3 dung_phim.py phim.json out.mp4` adds the fixed title, subtitles and the AI note, and outputs 1080x1920.
+6. **Film.** `python3 dung_phim.py phim.json out.mp4` adds the fixed title, subtitles and the AI note, and outputs 1080x1920. The note sits at the very bottom (y 1850), as the user asked; do not raise it.
 
 `phim01/` is a complete 6-scene film (34 s). Chosen by the user on 2026-12-31: Bố B, Mẹ A, Ông A, Bà B, Con trai A, Con gái A.
 
