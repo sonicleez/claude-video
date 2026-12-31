@@ -1,6 +1,43 @@
 {
  "_note": "Season-1 voice cast for Chuyện nhà Lan & Hùng. Copy these into a new episode spec's \"voices\".",
- "narr": {"name": "Thảo Võ (Lan kể)", "voice_id": "OsqRMPy9qCjnbNUxpLur", "provider": "elevenlabs", "model_id": "eleven_v3", "language_code": "vi"},
- "lan": {"name": "Thảo Võ (Lan)", "voice_id": "OsqRMPy9qCjnbNUxpLur", "provider": "elevenlabs", "model_id": "eleven_v3", "language_code": "vi"},
- "bo": {"name": "Trung Caha (bố chồng)", "voice_id": "ueSxRO0nLF1bj93J2hVt", "provider": "elevenlabs", "model_id": "eleven_v3", "language_code": "vi", "voice_settings": {"stability": 0.5, "similarity_boost": 0.85, "speed": 0.95}, "pitch": 0.97}
+ "narr": {
+  "name": "Thảo Võ (Lan kể)",
+  "voice_id": "OsqRMPy9qCjnbNUxpLur",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi"
+ },
+ "lan": {
+  "name": "Thảo Võ (Lan)",
+  "voice_id": "OsqRMPy9qCjnbNUxpLur",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi"
+ },
+ "bo": {
+  "name": "Trung Caha (bố chồng)",
+  "voice_id": "ueSxRO0nLF1bj93J2hVt",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.85,
+   "speed": 0.95
+  },
+  "pitch": 0.97
+ },
+ "mc": {
+  "name": "An (mẹ chồng)",
+  "voice_id": "Q7XJO40lrbzqrkrnlA7V",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.85,
+   "speed": 0.95
+  },
+  "pitch": 0.93
+ }
 }
