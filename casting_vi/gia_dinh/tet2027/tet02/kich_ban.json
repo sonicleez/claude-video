@@ -1,0 +1,77 @@
+{
+ "title": [
+  "TẾT NÀY CON BẬN",
+  "ÔNG BÀ TRẢ LỜI SAO?"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "bo"
+   ],
+   "speaker": "bo",
+   "line": "Bố ơi, Tết này con bận, chắc không về được.",
+   "scene": "City apartment at night, the father alone at a desk with papers, a phone at his ear.",
+   "action": "He rubs his forehead while talking on the phone.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ong",
+    "ba"
+   ],
+   "speaker": "ong",
+   "line": "Ừ, bận thì thôi. Ở nhà có gì đâu.",
+   "scene": "Old village house, the grandfather holds a phone to his ear, the grandmother sits beside him wrapping square rice cakes in green leaves.",
+   "action": "The grandfather keeps smiling while the grandmother stops wrapping and looks down.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "con_gai",
+    "bo"
+   ],
+   "speaker": "con_gai",
+   "line": "Bố, sao ông bà mua sáu cái bát mới?",
+   "scene": "City apartment, the daughter shows the father a phone she is holding; both look at the phone.",
+   "action": "The girl points at the phone; the father leans in and goes still.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "me"
+   ],
+   "speaker": "me",
+   "line": "Hai ông bà thì cần gì sáu cái bát hả anh?",
+   "scene": "City apartment, the mother stands behind the father's chair with a hand on his shoulder.",
+   "action": "The father closes his laptop and looks up at her.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "ba",
+   "line": "Bảo bận cơ mà!",
+   "scene": "Village gate at dusk, the grandmother stands with her hands on the father's arms, he carries a travel bag.",
+   "action": "The grandmother slaps his arm lightly, then hugs him.",
+   "name": "c5"
+  },
+  {
+   "cast": [
+    "ong",
+    "ba",
+    "bo",
+    "me",
+    "con_trai",
+    "con_gai"
+   ],
+   "speaker": "ong",
+   "line": "Đủ sáu cái bát là đủ Tết.",
+   "scene": "New Year's Eve dinner, the whole family around a round tray with six bowls. Tet decorations: a branch of pink peach blossoms, no yellow flowers, red envelopes, a plate of five fruits.",
+   "action": "The grandfather sets down the sixth bowl; everyone smiles at each other.",
+   "name": "c6"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "title": [
+  "MÙNG 1 TẾT NỘI",
+  "MÙNG 2 TẾT AI?"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "ba"
+   ],
+   "speaker": "ba",
+   "line": "Mùng hai con đừng rửa bát nữa.",
+   "scene": "Kitchen after a Tet meal, a stack of bowls in the sink. The mother is washing up, the grandmother stands beside her. Tet decorations: a branch of pink peach blossoms, no yellow flowers, red envelopes, a plate of five fruits.",
+   "action": "The grandmother takes the sponge from the mother's hand.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "me",
+    "ba"
+   ],
+   "speaker": "me",
+   "line": "Dạ, con làm gì sai hả mẹ?",
+   "scene": "Same kitchen, closer. The mother holds wet hands in the air, worried; the grandmother looks at her calmly.",
+   "action": "The mother lowers her hands and searches the grandmother's face.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "me"
+   ],
+   "speaker": "ba",
+   "line": "Sai. Cưới mười năm, chưa mùng hai nào con về ngoại.",
+   "scene": "Living room, the grandmother holds a large red gift bag out to the mother. Tet decorations: a branch of pink peach blossoms, no yellow flowers, red envelopes, a plate of five fruits.",
+   "action": "The grandmother puts the bag into the mother's hands and pats them.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "bo",
+    "ong"
+   ],
+   "speaker": "ong",
+   "line": "Xe bố rửa rồi. Chở vợ con về ngoại đi.",
+   "scene": "Front yard, a clean motorbike, the grandfather hands a key to the father.",
+   "action": "The grandfather drops the key into the father's palm; the father smiles, moved.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "ba"
+   ],
+   "speaker": "me",
+   "line": "Thế mùng hai mẹ ăn cơm với ai?",
+   "scene": "At the front door, the mother holds the gift bag and turns back to the grandmother.",
+   "action": "The mother's eyes get wet; the grandmother tidies her collar.",
+   "name": "c5"
+  },
+  {
+   "cast": [
+    "ba",
+    "ong"
+   ],
+   "speaker": "ba",
+   "line": "Mẹ cũng từng là con gái, mẹ biết bên ấy đang chờ.",
+   "scene": "Doorstep, the grandparents stand side by side looking toward the gate, warm morning light.",
+   "action": "The grandmother waves toward the gate; the grandfather puts a hand on her shoulder.",
+   "name": "c6"
+  }
+ ]
+}

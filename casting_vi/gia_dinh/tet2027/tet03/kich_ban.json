@@ -1,0 +1,74 @@
+{
+ "title": [
+  "MẸ GIỮ HỘ LÌ XÌ",
+  "BAO GIỜ TRẢ?"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Đưa đây mẹ giữ hộ cho.",
+   "scene": "Living room, the mother holds out an open palm; the son hugs a bundle of red envelopes to his chest. Tet decorations: a branch of pink peach blossoms, no yellow flowers, red envelopes, a plate of five fruits.",
+   "action": "The boy hugs the envelopes tighter and leans back.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "bo"
+   ],
+   "speaker": "con_trai",
+   "line": "Bố ơi, mẹ giữ hộ là bao giờ trả ạ?",
+   "scene": "Corner of the living room, the boy whispers to the father, who is peeling a pomelo.",
+   "action": "The father freezes and glances sideways.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Tiền bố, mẹ giữ hộ từ hồi cưới tới giờ.",
+   "scene": "Same corner, the father leans close to the boy with a serious funny face.",
+   "action": "The father nods slowly; the boy's mouth falls open.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_trai"
+   ],
+   "speaker": "ba",
+   "line": "Ngày xưa bố cháu cũng khóc đòi bà y thế này.",
+   "scene": "Kitchen, the grandmother laughs, the boy looks up at her with the envelopes.",
+   "action": "The grandmother laughs and strokes his hair.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "me",
+    "con_trai"
+   ],
+   "speaker": "me",
+   "line": "Sổ của con đây. Mẹ chưa tiêu đồng nào.",
+   "scene": "Table, the mother opens a small plain notebook in front of the boy.",
+   "action": "The mother turns a page; the boy leans in, surprised.",
+   "name": "c5"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "me"
+   ],
+   "speaker": "con_trai",
+   "line": "Thế mẹ giữ tiếp đi. Giữ cả của bố nữa.",
+   "scene": "Same table, the boy pushes the envelopes to the mother, both smiling.",
+   "action": "The boy pushes the envelopes over; the mother bursts out laughing.",
+   "name": "c6"
+  }
+ ]
+}

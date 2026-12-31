@@ -1,0 +1,62 @@
+[
+ {
+  "name": "c1",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c1.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. He rubs his forehead while talking on the phone. The father says in Vietnamese, in a warm, calm Northern Vietnamese man's voice, late thirties: \"Bố ơi, Tết này con bận, chắc không về được.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c2",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c2.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The grandfather keeps smiling while the grandmother stops wrapping and looks down. The grandfather says in Vietnamese, in a slow, kind Northern Vietnamese elderly man's voice: \"Ừ, bận thì thôi. Ở nhà có gì đâu.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c3",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c3.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The girl points at the phone; the father leans in and goes still. The daughter says in Vietnamese, in a 7-year-old Northern Vietnamese girl's voice: \"Bố, sao ông bà mua sáu cái bát mới?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c4",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c4.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The father closes his laptop and looks up at her. The mother says in Vietnamese, in a soft, gentle Northern Vietnamese woman's voice, mid thirties: \"Hai ông bà thì cần gì sáu cái bát hả anh?\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c5",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c5.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The grandmother slaps his arm lightly, then hugs him. The grandmother says in Vietnamese, in a cheerful, loving Northern Vietnamese elderly woman's voice: \"Bảo bận cơ mà!\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ },
+ {
+  "name": "c6",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 6,
+  "refs": [
+   "c6.jpg"
+  ],
+  "prompt": "Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, slow gentle push-in. The grandfather sets down the sixth bowl; everyone smiles at each other. The grandfather says in Vietnamese, in a slow, kind Northern Vietnamese elderly man's voice: \"Đủ sáu cái bát là đủ Tết.\" Natural lip sync; nobody else speaks. Quiet room ambience, no music, no subtitles, no on-screen text."
+ }
+]

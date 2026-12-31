@@ -1,0 +1,74 @@
+{
+ "title": [
+  "28 TẾT DỌN NHÀ",
+  "ĐỪNG VỨT CÁI NÀY!"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "me",
+    "ong"
+   ],
+   "speaker": "me",
+   "line": "Bố ơi, cái ghế gãy này mình bỏ nhé?",
+   "scene": "Storage corner, the mother holds a small broken wooden stool; the grandfather turns around.",
+   "action": "The mother lifts the stool; the grandfather raises a hand to stop her.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "ong",
+    "bo"
+   ],
+   "speaker": "ong",
+   "line": "Đừng. Ghế thằng bố tập đứng đấy.",
+   "scene": "The grandfather holds the small wooden stool, the adult father stands behind him.",
+   "action": "The grandfather strokes the stool; the father looks at it, surprised.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "me",
+    "ba"
+   ],
+   "speaker": "me",
+   "line": "Thế cái áo rách này thì bỏ mẹ nhé?",
+   "scene": "Bedroom, the mother holds up a tiny old baby shirt; the grandmother sits on the bed.",
+   "action": "The grandmother reaches out quickly and takes the shirt.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Áo bà may cho bố cháu, đêm ba mươi năm ấy.",
+   "scene": "Bedroom, the grandmother shows the tiny old shirt to the granddaughter beside her.",
+   "action": "The girl touches the shirt gently.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "con_gai",
+    "me"
+   ],
+   "speaker": "con_gai",
+   "line": "Mẹ có giữ cái gì của con không?",
+   "scene": "Living room, the girl looks up at the mother, who holds a cardboard box.",
+   "action": "The mother smiles and opens the box.",
+   "name": "c5"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Mẹ giữ hết. Nhà chật cũng giữ.",
+   "scene": "The mother and daughter sit on the floor by an open box of tiny baby shoes and clothes.",
+   "action": "The girl holds up a tiny shoe; the mother hugs her.",
+   "name": "c6"
+  }
+ ]
+}

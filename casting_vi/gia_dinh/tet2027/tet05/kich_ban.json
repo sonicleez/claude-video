@@ -1,0 +1,74 @@
+{
+ "title": [
+  "MÙNG 6 TẾT",
+  "TÚI ĐỒ CỦA BÀ"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "ba",
+    "bo"
+   ],
+   "speaker": "ba",
+   "line": "Mang ít rau thôi, nhẹ ấy mà.",
+   "scene": "Village yard, morning. The grandmother ties a bulging sack; the father stands beside her with a travel bag.",
+   "action": "The grandmother pulls the knot tight; the father looks at the huge sack.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "ba"
+   ],
+   "speaker": "bo",
+   "line": "Mẹ ơi, trên phố cái gì cũng có.",
+   "scene": "Same yard, the father gently holds the grandmother's wrist over the sack.",
+   "action": "The father smiles helplessly; the grandmother shakes her head.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Có, nhưng không phải của bà trồng.",
+   "scene": "Yard, the grandfather hands the boy a carton of eggs packed in rice husks.",
+   "action": "The boy takes the carton with both hands, very carefully.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "bo"
+   ],
+   "speaker": "me",
+   "line": "Anh ơi, trong túi gạo có cái này.",
+   "scene": "City kitchen at night, the mother pulls a red envelope out of a bag of rice; the father turns to her.",
+   "action": "The mother opens the envelope slowly; the father steps closer.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "con_gai",
+    "bo"
+   ],
+   "speaker": "con_gai",
+   "line": "Tiền mình biếu ông bà mà bố?",
+   "scene": "City kitchen, the girl looks at the red envelope in the father's hands.",
+   "action": "The father stares at the envelope and presses his lips together.",
+   "name": "c5"
+  },
+  {
+   "cast": [
+    "ba",
+    "ong"
+   ],
+   "speaker": "ba",
+   "line": "Nó giận cũng được, miễn là nó có.",
+   "scene": "Village doorstep at dusk, the grandparents sit side by side on wooden stools, the yard empty.",
+   "action": "The grandmother looks toward the empty gate; the grandfather holds her hand.",
+   "name": "c6"
+  }
+ ]
+}

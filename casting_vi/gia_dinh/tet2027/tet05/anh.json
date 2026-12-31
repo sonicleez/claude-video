@@ -1,0 +1,62 @@
+[
+ {
+  "name": "c1",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/ba_B.jpg",
+   "../../casting/bo_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Village yard, morning. The grandmother ties a bulging sack; the father stands beside her with a travel bag. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c2",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg",
+   "../../casting/ba_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the grandmother: 63, short permed greying hair, flower-print blouse. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same yard, the father gently holds the grandmother's wrist over the sack. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c3",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/ong_A.jpg",
+   "../../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandfather: 68, short silver hair, white short-sleeve shirt. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Yard, the grandfather hands the boy a carton of eggs packed in rice husks. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c4",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/bo_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. City kitchen at night, the mother pulls a red envelope out of a bag of rice; the father turns to her. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c5",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/con_gai_A.jpg",
+   "../../casting/bo_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. The second reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. City kitchen, the girl looks at the red envelope in the father's hands. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c6",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/ba_B.jpg",
+   "../../casting/ong_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the grandfather: 68, short silver hair, white short-sleeve shirt. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Village doorstep at dusk, the grandparents sit side by side on wooden stools, the yard empty. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ }
+]

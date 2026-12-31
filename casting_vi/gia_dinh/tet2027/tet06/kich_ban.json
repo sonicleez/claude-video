@@ -1,0 +1,74 @@
+{
+ "title": [
+  "HỌ HÀNG HỎI ĐIỂM",
+  "BỐ TRẢ LỜI THAY"
+ ],
+ "scenes": [
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Năm nay cháu xếp thứ mấy lớp?",
+   "scene": "Living room, the grandfather holds a red envelope, the boy stands in front of him with his head down. Tet decorations: a branch of pink peach blossoms, no yellow flowers, red envelopes, a plate of five fruits.",
+   "action": "The boy twists the hem of his hoodie.",
+   "name": "c1"
+  },
+  {
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Cháu xếp thứ nhất khoản thương em đấy bố.",
+   "scene": "Same room, the father puts an arm around the boy's shoulders.",
+   "action": "The boy looks up at his father in surprise.",
+   "name": "c2"
+  },
+  {
+   "cast": [
+    "ba",
+    "con_gai"
+   ],
+   "speaker": "ba",
+   "line": "Còn con bé này, sao gầy thế?",
+   "scene": "Living room, the grandmother holds the granddaughter's cheeks.",
+   "action": "The girl puffs out her cheeks.",
+   "name": "c3"
+  },
+  {
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Dạ, gầy mà chạy nhanh nhất xóm đấy mẹ.",
+   "scene": "The mother kneels beside the daughter with an arm around her.",
+   "action": "The girl grins and strikes a proud pose.",
+   "name": "c4"
+  },
+  {
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Thế ông hỏi lại. Năm nay cháu có vui không?",
+   "scene": "The grandfather leans down to the boy's eye level and offers the red envelope.",
+   "action": "The grandfather smiles; the boy slowly smiles back.",
+   "name": "c5"
+  },
+  {
+   "cast": [
+    "con_trai",
+    "ong"
+   ],
+   "speaker": "con_trai",
+   "line": "Dạ vui. Vì có ông hỏi câu này ạ.",
+   "scene": "The boy hugs the grandfather in the armchair, warm light.",
+   "action": "The boy hugs him tightly; the grandfather laughs and pats his back.",
+   "name": "c6"
+  }
+ ]
+}

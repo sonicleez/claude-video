@@ -22,3 +22,6 @@ Work in `casting_vi/gia_dinh/`. Muse needs no key in this environment (the proxy
 - Never use a real person's face as a reference unless the user confirms they have that person's consent.
 - Muse runs on a pool of accounts. "Session expired" or "disabled on this account" means that account needs a new sign-in in the Muse admin page; `muse.py` retries those on another account. Never resend after a timeout: check the task id first.
 - Generated media stays out of git, except the casting portraits.
+
+## Tết 2027 scripts
+`tet2027/viet.py` holds six original 6-scene scripts (`tet01`-`tet06`) and writes their `kich_ban.json`; edit lines there, rerun it, then `python3 phim.py tet2027/tetNN`. The cast speaks Northern Vietnamese: use peach blossoms (hoa đào), not yellow apricot (hoa mai).

@@ -1,0 +1,62 @@
+[
+ {
+  "name": "c1",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/ba_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the grandmother: 63, short permed greying hair, flower-print blouse. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Kitchen after a Tet meal, a stack of bowls in the sink. The mother is washing up, the grandmother stands beside her. Tet decorations: a branch of pink peach blossoms, no yellow flowers, red envelopes, a plate of five fruits. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c2",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/ba_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the grandmother: 63, short permed greying hair, flower-print blouse. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Same kitchen, closer. The mother holds wet hands in the air, worried; the grandmother looks at her calmly. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c3",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/ba_B.jpg",
+   "../../casting/me_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Living room, the grandmother holds a large red gift bag out to the mother. Tet decorations: a branch of pink peach blossoms, no yellow flowers, red envelopes, a plate of five fruits. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c4",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/bo_B.jpg",
+   "../../casting/ong_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the grandfather: 68, short silver hair, white short-sleeve shirt. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Front yard, a clean motorbike, the grandfather hands a key to the father. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c5",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/me_A.jpg",
+   "../../casting/ba_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the grandmother: 63, short permed greying hair, flower-print blouse. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. At the front door, the mother holds the gift bag and turns back to the grandmother. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c6",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../../casting/ba_B.jpg",
+   "../../casting/ong_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the grandfather: 68, short silver hair, white short-sleeve shirt. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Doorstep, the grandparents stand side by side looking toward the gate, warm morning light. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ }
+]
