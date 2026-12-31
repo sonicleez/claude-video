@@ -1,0 +1,16 @@
+[
+ {
+  "name": "lien",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 28,
+  "refs": [
+   "c1.jpg",
+   "c2.jpg",
+   "c3.jpg",
+   "c4.jpg",
+   "c5.jpg"
+  ],
+  "prompt": "A complete 28-second vertical short film about a Vietnamese family, photorealistic, in 5 shots with clean cuts. The reference images are the storyboard, in order: keep the same faces, hair, clothes, places and light in every shot. Characters: the grandmother: 63, short permed greying hair, flower-print blouse; speaks in a cheerful, loving Northern Vietnamese elderly woman's voice. the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves; speaks in a warm, calm Northern Vietnamese man's voice, late thirties.\nShot 1 (0s-6s), looks like reference image 1: Village porch, daytime, the father sits beside the grandmother who shells beans. He takes out a notebook and pen. The father says in Vietnamese: \"Mẹ ơi, Tết này mẹ thích gì để con mua?\"\nShot 2 (6s-11s), looks like reference image 2: Same porch, the grandmother keeps shelling beans. She shakes her head, smiling. The grandmother says in Vietnamese: \"Mẹ có thiếu gì đâu. Nhà chật rồi.\"\nShot 3 (11s-17s), looks like reference image 3: Same porch, the father leans in, insisting. He clicks the pen. The father says in Vietnamese: \"Mẹ cứ nói đi. Đắt con cũng mua.\"\nShot 4 (17s-22s), looks like reference image 4: Close on the grandmother, hesitant, hands still. She looks down at the beans. The grandmother says in Vietnamese: \"Thế... mua cho mẹ thêm hai ngày nữa nhé.\"\nShot 5 (22s-28s), looks like reference image 5: Evening at the same porch, the father holds a phone, the grandmother drops the beans in surprise. She laughs and wipes her eyes with her sleeve. The father says in Vietnamese: \"Con xin nghỉ được rồi. Con về hẳn một tuần.\"\nEach line is spoken exactly once, word for word, clearly and naturally, by the named person only, with lip sync and a short pause after it. No other words at all. The same voice for the same person throughout. Natural ambience, no music, no subtitles, no on-screen text."
+ }
+]

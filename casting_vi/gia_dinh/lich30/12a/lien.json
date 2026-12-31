@@ -1,0 +1,16 @@
+[
+ {
+  "name": "lien",
+  "kind": "video",
+  "aspect": "9:16",
+  "seconds": 28,
+  "refs": [
+   "c1.jpg",
+   "c2.jpg",
+   "c3.jpg",
+   "c4.jpg",
+   "c5.jpg"
+  ],
+  "prompt": "A complete 28-second vertical short film about a Vietnamese family, photorealistic, in 5 shots with clean cuts. The reference images are the storyboard, in order: keep the same faces, hair, clothes, places and light in every shot. Characters: the mother: 36, black hair in a low bun, dusty pink cotton blouse; speaks in a soft, gentle Northern Vietnamese woman's voice, mid thirties. the son: 9, short black hair, mustard yellow hoodie, navy trousers; speaks in a 9-year-old Northern Vietnamese boy's voice.\nShot 1 (0s-6s), looks like reference image 1: Crowded Vietnamese Tet market, the mother with a basket, confident, the boy beside her. Peach blossom branches for sale around. She rolls up a sleeve like a fighter. The mother says in Vietnamese: \"Con nhìn mẹ học này.\"\nShot 2 (6s-11s), looks like reference image 2: The mother inspects a small peach branch with a critical face; the boy watches in awe. She turns the branch around, shaking her head. The mother says in Vietnamese: \"Đẹp đấy, mà hơi ít nụ nhỉ.\"\nShot 3 (11s-17s), looks like reference image 3: The mother pulls the boy away from the stall, both walking. She walks slowly, listening behind her. The son says in Vietnamese: \"Mẹ ơi, sao mình lại bỏ đi ạ?\"\nShot 4 (17s-22s), looks like reference image 4: Same lane, the mother whispers to the boy, sly. She holds up three fingers, one at a time. The mother says in Vietnamese: \"Đếm đến ba là người ta gọi lại.\"\nShot 5 (22s-28s), looks like reference image 5: Home doorway, the boy and the mother loaded with bags and a peach branch. The boy laughs; the mother pretends not to hear. The son says in Vietnamese: \"Bố ơi, mẹ giảm được hai chục, xong mua thêm ba trăm!\"\nEach line is spoken exactly once, word for word, clearly and naturally, by the named person only, with lip sync and a short pause after it. No other words at all. The same voice for the same person throughout. Natural ambience, no music, no subtitles, no on-screen text."
+ }
+]
