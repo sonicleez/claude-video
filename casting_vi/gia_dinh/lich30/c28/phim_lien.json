@@ -1,0 +1,41 @@
+{
+ "title": [
+  "TẾT NÀY BIẾU ÔNG BÀ GÌ?",
+  "BÀ ĐÒI MỘT THỨ LẠ"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {
+   "clip": "lien.mp4",
+   "start": 0,
+   "end": 28.0,
+   "subs": [
+    [
+     0.97,
+     5.34,
+     "Mẹ ơi, Tết này mẹ\nthích gì để con mua?"
+    ],
+    [
+     6.31,
+     10.36,
+     "Mẹ có thiếu gì\nđâu. Nhà chật rồi."
+    ],
+    [
+     10.99,
+     14.6,
+     "Mẹ cứ nói đi.\nĐắt con cũng mua."
+    ],
+    [
+     17.77,
+     21.64,
+     "Thế... mua cho mẹ\nthêm hai ngày nữa nhé."
+    ],
+    [
+     24.71,
+     28.0,
+     "Con xin nghỉ được rồi.\nCon về hẳn một tuần."
+    ]
+   ]
+  }
+ ]
+}

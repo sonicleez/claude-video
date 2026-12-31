@@ -20,11 +20,12 @@ def jobs(k):
     step, shots = SECONDS / len(scenes), []
     for i, s in enumerate(scenes):
         shots.append(f"Shot {i + 1} ({i * step:.0f}s-{(i + 1) * step:.0f}s), looks like reference image {i + 1}: {s['scene']} {s['action']} "
-                     f"{role[s['speaker']].capitalize()} says in Vietnamese: \"{s['line']}\"")
+                     f"Only {role[s['speaker']]} speaks in this shot, starting about one second after the cut and finishing before the next cut: "
+                     f"\"{s['line']}\" Then silence until the cut.")
     prompt = (f"A complete {SECONDS}-second vertical short film about a Vietnamese family, photorealistic, in {len(scenes)} shots with clean cuts. "
               "The reference images are the storyboard, in order: keep the same faces, hair, clothes, places and light in every shot. "
               "Characters: " + " ".join(f"{CAST[c]['look']}; speaks in {CAST[c]['voice']}." for c in who) + "\n" + "\n".join(shots) +
-              "\nEach line is spoken exactly once, word for word, clearly and naturally, by the named person only, with lip sync and a short "
+              "\nEach shot has only its own one line. Never say a line in an earlier or later shot and never repeat one. Each line is spoken exactly once, word for word, clearly and naturally, by the named person only, with lip sync and a short "
               "pause after it. No other words at all. The same voice for the same person throughout. Natural ambience, no music, "
               "no subtitles, no on-screen text.")
     (d / "lien.json").write_text(json.dumps([{"name": "lien", "kind": "video", "aspect": "9:16", "seconds": SECONDS,
