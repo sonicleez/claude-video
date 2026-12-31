@@ -5,7 +5,7 @@
 
 phim.json: {"title": ["line 1", "line 2"], "note": "small line at the bottom", "note_y"?: 1850,
             "scenes": [{"clip": "canh_01.mp4", "start"?: 0.5, "end"?: 5.5,
-                        "subs_y"?: 1400, "subs": [[0.0, 2.6, "text"], ...]}]}
+                        "subs_y"?: 1400, "hide_title"?: true, "subs": [[0.0, 2.6, "text"], ...]}]}
 Times are seconds in the original clip. Paths are relative to phim.json.
 """
 import json, subprocess, sys, tempfile
@@ -38,13 +38,15 @@ def main():
             chain = ["scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos", "crop=1080:1920",
                      "fps=30", "setsar=1"]
             chain += [text(t, 54, sc.get("subs_y", 1400), when=(max(0, a - start), b - start)) for a, b, t in sc.get("subs", [])]
+            if not sc.get("hide_title"):
+                chain.append(text(spec["title"][0], 58, 190))
+                if len(spec["title"]) > 1:
+                    chain.append(text(spec["title"][1], 58, 285, "0x1c1c1c", "0xF2B33D"))
             graph.append(f"[{i}:v]{','.join(chain)}[v{i}]")
             graph.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}]")
         n = len(spec["scenes"])
         graph.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]")
-        over = [text(spec["title"][0], 58, 190)]
-        if len(spec["title"]) > 1:
-            over.append(text(spec["title"][1], 58, 285, "0x1c1c1c", "0xF2B33D"))
+        over = ["null"]
         if spec.get("note"):
             over.append(text(spec["note"], 28, spec.get("note_y", 1850), "white@0.85"))
         graph.append(f"[v]{','.join(over)}[vo];[a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[ao]")
