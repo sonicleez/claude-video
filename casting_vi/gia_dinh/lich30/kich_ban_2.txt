@@ -79,7 +79,7 @@ BT T: Bố ơi, giờ tới lượt con cắt cho bố. // The boy holds the sci
 c14|Tình huống|"ĐỂ ANH GIÚP EM"|SAI TỪ CHỮ ĐẦU TIÊN|Nhà bạn chia việc nhà thế nào?
 BM B: Em ơi, để anh giúp em rửa bát. // Kitchen, the mother at the sink with a tired face, the father walks in proudly. // She turns her head slowly toward him.
 BM M: Anh ăn cơm là anh giúp em ăn à? // Same kitchen, the mother with a raised eyebrow, foam on her hands. // The father's smile freezes.
-BM B: Ờ nhỉ. Bát anh ăn mà. // The father looks at the pile of bowls, enlightened. // He rolls up his sleeves.
+BM B: Ờ nhỉ. Bát của anh mà. // The father looks at the pile of bowls, enlightened. // He rolls up his sleeves.
 BT T: Bố ơi, con cũng ăn. Con tráng cho. // The father and the boy at the sink together. // The boy climbs onto a stool and rinses a bowl.
 BM M: Không phải giúp mẹ. Nhà mình cùng làm. // Living room, the mother finally sits down with tea, smiling at the father who dries his hands. // She lifts her tea cup to him.
 c15|Hài|BÀ LÊN PHỐ CHƠI|LUẬT CỦA MẸ HẾT HIỆU LỰC|Ở nhà bạn, bà có bênh cháu không?
@@ -101,7 +101,7 @@ BT T: Bố ơi, cô có nói gì con không ạ? // School gate, the boy waits a
 BT B: Có. Cô nói bố có đứa con tử tế. // The father crouches at the gate, both hands on the boy's arms. // The boy blinks, not believing.
 BT T: Tử tế thì được mấy điểm hả bố? // They walk hand in hand on a tree-lined street. // The father laughs and lifts him onto his back.
 c18|Đồng cảm|TAY BÀ XẤU LẮM|CHÁU ĐỪNG NHÌN|Lần cuối bạn nắm tay mẹ là khi nào?
-AG G: Bà ơi, sao tay bà nhăn thế? // Porch, the girl holds the grandmother's wrinkled hand. // The girl traces a wrinkle with her finger.
+AG G: Bà ơi, sao tay bà nhăn nheo thế? // Porch, the girl holds the grandmother's wrinkled hand. // The girl traces a wrinkle with her finger.
 AG A: Tay bà già rồi, xấu lắm, đừng nhìn. // The grandmother pulls her hand away and hides it under a cloth. // She smiles, embarrassed.
 AB B: Tay này bế bố, rồi bế cả hai đứa đấy con. // The father sits down beside the grandmother on the porch. // He takes her hand out from under the cloth.
 AG G: Thế đây là tay đẹp nhất nhà mình rồi. // The girl presses the grandmother's hand against her own cheek. // The grandmother's lips tremble.
