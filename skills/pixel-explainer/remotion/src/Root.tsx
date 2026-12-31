@@ -30,7 +30,7 @@ import {FourLessons} from './FourLessons';
 import {MotherInLaw} from './MotherInLaw';
 import {WeddingMoney} from './WeddingMoney';
 import {SharedHome} from './SharedHome';
-import {SalaryP1, SalaryP2} from './SalaryEp';
+import {SalaryP1, SalaryP2, AtmEp, GoldEp} from './SalaryEp';
 import {ParentFight} from './ParentFight';
 import {AnimeSprite, AnimeBg, SPRITES, BGS} from './AnimeAssets';
 import {PixelfxSkit, fxSkitDuration} from './PixelfxSkit';
@@ -102,6 +102,10 @@ export const RemotionRoot = () => (
       <Composition id="SalaryP1" component={SalaryP1 as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
       <Composition id="SalaryP2" component={SalaryP2 as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+      <Composition id="AtmEp" component={AtmEp as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+      <Composition id="GoldEp" component={GoldEp as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
     <Composition id="AnimeSprite" component={AnimeSprite} durationInFrames={SPRITES.length} fps={30} width={320} height={800} />
     <Composition id="AnimeBg" component={AnimeBg} durationInFrames={BGS.length} fps={30} width={720} height={1280} />

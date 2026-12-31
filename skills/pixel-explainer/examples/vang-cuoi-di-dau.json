@@ -1,0 +1,170 @@
+{
+ "voice": {
+  "name": "Thảo Võ",
+  "voice_id": "OsqRMPy9qCjnbNUxpLur",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.0,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.05,
+    "similarity_boost": 0.8,
+    "style": 0.85,
+    "speed": 1.0
+   }
+  },
+  "lan": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "mc": {
+   "name": "Nắng Xuân (mẹ chồng)",
+   "voice_id": "rEvzjbRl5jRhZdVEX9vl",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.85,
+    "speed": 1.0
+   }
+  },
+  "bo": {
+   "name": "Hùng Phạm (bố chồng)",
+   "voice_id": "M1eOJnaNVAbMVhDoXfRb",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.96
+  }
+ },
+ "sting": "remotion/public/fx/signature_sting.wav",
+ "tempo": 1.1,
+ "id": "vang-cuoi-di-dau",
+ "template": "GoldEp",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/day2/vang-cuoi-di-dau",
+ "series": {
+  "name": "CHUYỆN NHÀ LAN & HÙNG",
+  "a": "LAN SAI",
+  "b": "MẸ LÀM QUÁ"
+ },
+ "lines": [
+  {
+   "who": "mc",
+   "text": "[shouting] Vàng cưới đâu? Bộ vàng nhà tôi trao hôm cưới, cô để đâu rồi?"
+  },
+  {
+   "who": "narr",
+   "text": "[nervous] Tôi biết sớm muộn gì ngày này cũng đến. Ba tháng trước, tôi đã mang bộ vàng cưới đi bán. [whispers] Không nói với ai, kể cả chồng."
+  },
+  {
+   "who": "narr",
+   "text": "Thảo, bạn thân của tôi, rủ góp vốn mở một quán cà phê nhỏ. Tôi góp hai trăm triệu, một nửa là tiền bán vàng."
+  },
+  {
+   "who": "narr",
+   "text": "[hopeful] Tôi nghĩ: vàng của tôi, tôi có quyền. Quán mà lãi, tôi mua lại bộ khác, đẹp hơn."
+  },
+  {
+   "who": "narr",
+   "text": "[sad] Nhưng quán mở được hai tháng thì vắng khách. Và hôm nay, mẹ chồng mở tủ tìm chiếc nhẫn để đi đám cưới họ hàng."
+  },
+  {
+   "who": "mc",
+   "text": "[furious] Đấy là vàng ông bà nội để lại, đeo qua ba đời dâu nhà này! [shouting] Cô bán đi mà không hỏi ai một câu?"
+  },
+  {
+   "who": "lan",
+   "text": "[crying] Con xin lỗi mẹ… Con định khi nào quán có lãi sẽ chuộc lại…"
+  },
+  {
+   "who": "mc",
+   "text": "[bitter] Chuộc? [shouting] Cô có biết tiệm vàng nấu chảy hết rồi không?"
+  },
+  {
+   "who": "narr",
+   "text": "[voice breaking] Câu đó làm tôi chết lặng. Tôi chỉ nghĩ đó là vàng. Còn với nhà chồng… đó là kỷ vật."
+  },
+  {
+   "who": "narr",
+   "text": "[sad] Hùng về đến cửa, nghe hết. Anh không quát. Anh chỉ hỏi, giọng rất nhỏ."
+  },
+  {
+   "who": "hung",
+   "text": "[hurt] Sao em không nói với anh? Hai trăm triệu… mình là vợ chồng mà."
+  },
+  {
+   "who": "lan",
+   "text": "[crying] Vì em sợ anh hỏi mẹ. Mà hỏi mẹ thì chắc chắn không được."
+  },
+  {
+   "who": "hung",
+   "text": "[disappointed] Em giận chuyện mẹ giữ thẻ của anh. Giờ em lại giấu anh chuyện vàng. [sighs] Em thấy có khác gì không?"
+  },
+  {
+   "who": "narr",
+   "text": "[ashamed] Tôi không trả lời được. Tôi từng trách nhà chồng không minh bạch… vậy mà chính tôi lại là người giấu."
+  },
+  {
+   "who": "bo",
+   "text": "[sighs] Thôi. Vàng thì mất rồi. Nhưng con dâu biết nhận sai là được. Bà cũng đừng nói nặng nữa."
+  },
+  {
+   "who": "narr",
+   "text": "[softly] Tối đó, tôi viết ra giấy: số tiền góp vốn, lời lãi từng tháng, và hẹn mỗi tháng trích ra một phần, mua lại cho mẹ một chiếc nhẫn."
+  },
+  {
+   "who": "narr",
+   "text": "[emotional] Mẹ chồng không nhận tờ giấy. Nhưng sáng hôm sau, bà hỏi: quán đó ở đâu, hôm nào mẹ ghé xem."
+  },
+  {
+   "who": "narr",
+   "text": "[thoughtful] Tôi sai vì đã giấu. Nhưng tôi không thấy sai khi muốn dùng tài sản của mình để làm ăn."
+  },
+  {
+   "who": "narr",
+   "text": "Còn bạn thấy sao: tôi sai thật, hay mẹ chồng làm quá? Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau."
+  }
+ ],
+ "notes": "Chuyện nhà Lan & Hùng: Vàng cưới đi đâu?. Day 2 of the 60-episode plan, original story."
+}

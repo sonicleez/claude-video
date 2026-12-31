@@ -1,0 +1,170 @@
+{
+ "voice": {
+  "name": "Thảo Võ",
+  "voice_id": "OsqRMPy9qCjnbNUxpLur",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.0,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.05,
+    "similarity_boost": 0.8,
+    "style": 0.85,
+    "speed": 1.0
+   }
+  },
+  "lan": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "mc": {
+   "name": "Nắng Xuân (mẹ chồng)",
+   "voice_id": "rEvzjbRl5jRhZdVEX9vl",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.85,
+    "speed": 1.0
+   }
+  },
+  "bo": {
+   "name": "Hùng Phạm (bố chồng)",
+   "voice_id": "M1eOJnaNVAbMVhDoXfRb",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.96
+  }
+ },
+ "sting": "remotion/public/fx/signature_sting.wav",
+ "tempo": 1.1,
+ "id": "the-atm-trong-vi-me",
+ "template": "AtmEp",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/day2/the-atm-trong-vi-me",
+ "series": {
+  "name": "CHUYỆN NHÀ LAN & HÙNG",
+  "a": "ĐÒI LẠI THẺ",
+  "b": "ĐỂ MẸ GIỮ"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "[frustrated] Đi siêu thị, tôi quẹt thẻ của chồng để trả tiền. Máy báo… [shocked] thẻ đã bị khóa."
+  },
+  {
+   "who": "narr",
+   "text": "[embarrassed] Cô thu ngân nhìn tôi. Người xếp hàng phía sau thở dài. Còn tôi đứng đó, mặt nóng bừng, với cả xe hàng mua cho nhà chồng."
+  },
+  {
+   "who": "hung",
+   "text": "[hesitant] À… thẻ đó mẹ giữ từ hồi anh mới đi làm. [sighs] Chắc mẹ đổi mã PIN rồi em."
+  },
+  {
+   "who": "narr",
+   "text": "[sad] Hóa ra, thẻ lương của chồng tôi nằm trong ví mẹ chồng suốt sáu năm. Mỗi tháng mẹ rút tiền, rồi đưa lại cho anh… một khoản tiêu vặt."
+  },
+  {
+   "who": "narr",
+   "text": "[nervous] Tối đó, ngân hàng gọi cho tôi để xác minh: ba lần nhập sai mã PIN, lúc hai giờ chiều. [whispers] Đúng giờ mẹ đi chợ."
+  },
+  {
+   "who": "lan",
+   "text": "[softly] Mẹ ơi, thẻ của anh Hùng bị khóa rồi. Mẹ có đổi mã không ạ?"
+  },
+  {
+   "who": "mc",
+   "text": "[angry] Thẻ của con trai tôi, tôi đổi thì sao? [shouting] Cô cầm thẻ của nó đi siêu thị làm gì?"
+  },
+  {
+   "who": "lan",
+   "text": "[voice trembling] Con mua đồ cho cả nhà mà mẹ… Hóa đơn đây ạ."
+  },
+  {
+   "who": "mc",
+   "text": "[shouting] Đồ cho cả nhà thì đưa danh sách, mẹ đi mua! Tiền nhà này phải qua tay mẹ, nghe chưa!"
+  },
+  {
+   "who": "narr",
+   "text": "[sad] Hùng ngồi im, tay xoay xoay cốc trà. Bố chồng thì bật to tivi lên. Không ai nhìn tôi."
+  },
+  {
+   "who": "narr",
+   "text": "[sighs] Tôi không cãi. Tôi nuốt nước mắt, đợi hai đứa về phòng, rồi hỏi chồng đúng một câu."
+  },
+  {
+   "who": "lan",
+   "text": "[crying] Anh ba mươi tuổi rồi… Anh có muốn tự cầm thẻ lương của mình không?"
+  },
+  {
+   "who": "hung",
+   "text": "[ashamed] Anh… chưa từng nghĩ tới. [sighs] Từ bé đến giờ, tiền nong mẹ lo hết."
+  },
+  {
+   "who": "narr",
+   "text": "[determined] Sáng hôm sau, Hùng ra ngân hàng làm thẻ mới. Anh tự đặt mã, rồi mang thẻ cũ về, đặt lên bàn trước mặt mẹ."
+  },
+  {
+   "who": "hung",
+   "text": "[gently] Mẹ ơi, từ tháng này con tự giữ thẻ. Mỗi tháng con vẫn gửi mẹ đều… mẹ yên tâm."
+  },
+  {
+   "who": "mc",
+   "text": "[shouting] Được! Có vợ rồi thì mẹ thành người ngoài! [crying] Lấy cả cái ví này đi!"
+  },
+  {
+   "who": "narr",
+   "text": "[sad] Bà ném chiếc ví xuống bàn rồi vào phòng. Nhưng tối đó, tôi thấy bà ngồi một mình, cầm tấm thẻ cũ… nhìn rất lâu."
+  },
+  {
+   "who": "narr",
+   "text": "[softly] Có lẽ với mẹ, giữ tấm thẻ là giữ cảm giác… con trai vẫn cần mình."
+  },
+  {
+   "who": "narr",
+   "text": "[warm] Còn bạn, nếu là tôi, bạn sẽ bảo chồng đòi lại thẻ, hay cứ để mẹ giữ cho êm nhà? Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau."
+  }
+ ],
+ "notes": "Chuyện nhà Lan & Hùng: Thẻ ATM của chồng nằm trong ví mẹ. Day 2 of the 60-episode plan, original story."
+}
