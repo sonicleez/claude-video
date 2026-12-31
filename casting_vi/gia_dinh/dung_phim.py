@@ -49,7 +49,12 @@ def main():
         over = ["null"]
         if spec.get("note"):
             over.append(text(spec["note"], 28, spec.get("note_y", 1850), "white@0.85"))
-        graph.append(f"[v]{','.join(over)}[vo];[a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[ao]")
+        sound = "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000"
+        if spec.get("fade"):        # soft ending: seconds of picture and sound fading out (every scene needs "end")
+            f, total = spec["fade"], sum(sc["end"] - sc.get("start", 0) for sc in spec["scenes"])
+            over.append(f"fade=t=out:st={total - f / 2:.2f}:d={f / 2:.2f}")
+            sound += f",afade=t=out:st={total - f:.2f}:d={f:.2f}"
+        graph.append(f"[v]{','.join(over)}[vo];[a]{sound}[ao]")
         args += ["-filter_complex", ";".join(graph), "-map", "[vo]", "-map", "[ao]", "-c:v", "libx264", "-crf", "19",
                  "-preset", "fast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)]
         subprocess.run(args, check=True)

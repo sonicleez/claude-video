@@ -9,7 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 CAST = json.loads((HERE.parent / "cast_da_chon.json").read_text())
-SECONDS = 28
+SECONDS, ENDING = 30, 5     # the last ENDING seconds have no words: the story settles, the camera pulls back
 
 
 def script_of(k):
@@ -18,6 +18,7 @@ def script_of(k):
     script, one = json.loads((d / "kich_ban.json").read_text()), json.loads((d / "lien_canh.json").read_text())
     for i, s in enumerate(script["scenes"], 1):
         s["line"] = one["lines"].get(str(i), s["line"])
+    script["scenes"] += one.get("more", [])         # closing answer: {"cast": [], "speaker": "ba", "line": "..."}
     return script, one
 
 
@@ -27,10 +28,10 @@ def jobs(k):
     scenes = script["scenes"]
     who = list(dict.fromkeys(c for s in scenes for c in s["cast"]))
     role = {c: CAST[c]["look"].split(":")[0] for c in who}
-    step, n = SECONDS / len(scenes), len(who)
+    step, n = (SECONDS - ENDING) / len(scenes), len(who)
     refs = "\n".join(f"- Image {i}: CHARACTER, {CAST[c]['look']}. Take the face, hair, body and clothes from it; ignore its background. "
                      f"Speaks in {CAST[c]['voice']}." for i, c in enumerate(who, 1))
-    beats = "\n".join(f"{i * step:.0f}-{(i + 1) * step:.0f}s: {b} Only {role[s['speaker']]} speaks: \"{s['line']}\""
+    beats = "\n".join(f"{i * step:.1f}-{(i + 1) * step:.1f}s: {b} Only {role[s['speaker']]} speaks: \"{s['line']}\""
                       for i, (s, b) in enumerate(zip(scenes, one["beats"])))
     prompt = (f"Photorealistic vertical {SECONDS}-second film scene of a Vietnamese family.\nREFERENCES\n{refs}\n"
               f"- Image {n + 1}: LOCATION, {one['look']}. This is the only place in the film. Put the characters inside it.\n"
@@ -39,7 +40,8 @@ def jobs(k):
               f"SCENE: {one['set_up']} Exactly these {n} people in the foreground, always the same faces and clothes.\n"
               "CAMERA: one single continuous take, no cuts. Medium shot at eye level with both people in frame, faces clearly visible; very slow, "
               "gentle camera movement that keeps the location recognisable behind them.\n"
-              f"TIMELINE\n{beats}\n"
+              f"TIMELINE\n{beats}\n{SECONDS - ENDING}-{SECONDS}s, ENDING, nobody speaks: {one['ending']} The camera very slowly pulls back to show both people and the "
+              "whole place, then rests. Calm, complete, unhurried; the film ends on a still, warm picture, not in the middle of a movement.\n"
               "SOUND: Vietnamese speech with accurate lip sync. Each line is said once, word for word, by the named person only, in its own time "
               "slot, with a short pause after it. No line is repeated, no other words. Natural ambience, no music. No subtitles, no on-screen text.")
     up = "../../"
@@ -85,7 +87,7 @@ def film(k, model):
             subs.append([round(max(0, w[i][1] - 0.05), 2), w[j - 1][2] + 0.7, wrap(t)])
     for x, y in zip(subs, subs[1:] + [[dur]]):
         x[1] = round(min(x[1], y[0]), 2)
-    (d / "phim_lien.json").write_text(json.dumps({"title": script["title"], "note": "Nhân vật và giọng nói tạo bằng AI",
+    (d / "phim_lien.json").write_text(json.dumps({"title": script["title"], "note": "Nhân vật và giọng nói tạo bằng AI", "fade": 1.6,
         "scenes": [{"clip": "lien.mp4", "start": 0, "end": round(dur, 2), "subs": subs}]}, ensure_ascii=False, indent=1) + "\n")
     subprocess.run([sys.executable, HERE.parent / "dung_phim.py", d / "phim_lien.json", d / "film_lien.mp4"], check=True)
 

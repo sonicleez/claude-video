@@ -7,10 +7,18 @@
   "The grandmother keeps shelling beans, shakes her head and smiles.",
   "The father leans in, insisting, and clicks his pen.",
   "The grandmother's hands stop; she looks down at the beans, hesitant and shy.",
-  "The father is moved; he closes the notebook and takes both her hands. She laughs with wet eyes; their hands stay together."
+  "The father is moved; he closes the notebook, puts it down and takes her hands.",
+  "The grandmother laughs softly with wet, happy eyes and pats his hand."
  ],
  "lines": {
   "5": "Vâng. Con xin nghỉ, con về với mẹ một tuần."
  },
- "end": 26.0
+ "more": [
+  {
+   "cast": [],
+   "speaker": "ba",
+   "line": "Thế thì mẹ phải gói thêm bánh rồi."
+  }
+ ],
+ "ending": "She gives him a small handful of green beans; they lean shoulder to shoulder and shell the beans together over the tray, smiling quietly, in the same sunny porch."
 }

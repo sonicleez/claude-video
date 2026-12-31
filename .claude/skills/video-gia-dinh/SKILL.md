@@ -39,5 +39,6 @@ Lessons from `tet2027/tet02` (finished film): a prop the story turns on must be 
 
 ## One long clip per film (user's preferred way, "element to video")
 - One Muse clip of 25-30 s per film, not five short ones joined. References = each character's casting picture + ONE empty picture of the place (`boi_canh/`, no people). The prompt names every image (CHARACTER / LOCATION), says the whole film stays in that one place, one continuous take, who sits where, and a timeline with one line per slot.
-- `KEY/lien_canh.json` holds place, look (describe what the location picture really shows), set_up, beats, changed lines, optional `end`. Then `lien_mach.py jobs KEY`, `muse.py batch lich30/KEY/lien.json lich30/KEY`, `lien_mach.py phim KEY`.
+- `KEY/lien_canh.json` holds place, look (describe what the location picture really shows), set_up, beats, changed lines, optional `end`. `ending` = what happens in the last 5 wordless seconds, `more` = an extra closing line. Then `lien_mach.py jobs KEY`, `muse.py batch lich30/KEY/lien.json lich30/KEY`, `lien_mach.py phim KEY`.
 - Write scripts that happen in one place at one time of day. Avoid actions the clothes cannot do (short sleeves wiping eyes). Check the last seconds for flaws in hands and sleeves.
+- The ending must feel complete and unhurried (user decision): 30 s in all, last line done by second 25 and it answers the story, then about 5 s without words where the two do something small together and the camera pulls back and rests, then a soft fade. Never stop right after a line.
