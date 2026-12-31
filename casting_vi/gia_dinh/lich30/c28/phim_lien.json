@@ -4,36 +4,42 @@
   "BÀ ĐÒI MỘT THỨ LẠ"
  ],
  "note": "Nhân vật và giọng nói tạo bằng AI",
+ "fade": 1.6,
  "scenes": [
   {
    "clip": "lien.mp4",
    "start": 0,
-   "end": 26.0,
+   "end": 30.0,
    "subs": [
     [
-     1.31,
-     5.04,
+     0.22,
+     3.85,
      "Mẹ ơi, Tết này mẹ\nthích gì để con mua?"
     ],
     [
-     5.93,
-     9.38,
+     4.14,
+     7.91,
      "Mẹ có thiếu gì\nđâu. Nhà chật rồi."
     ],
     [
-     10.87,
-     14.22,
+     8.36,
+     11.77,
      "Mẹ cứ nói đi.\nĐắt con cũng mua."
     ],
     [
-     16.27,
-     19.44,
+     14.02,
+     16.96,
      "Thế... mua cho mẹ\nthêm hai ngày nữa nhé."
     ],
     [
-     20.83,
-     25.42,
+     16.96,
+     21.03,
      "Vâng. Con xin nghỉ,\ncon về với mẹ một tuần."
+    ],
+    [
+     21.54,
+     24.75,
+     "Thế thì mẹ phải\ngói thêm bánh rồi."
     ]
    ]
   }
