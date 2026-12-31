@@ -1,0 +1,79 @@
+{
+ "title": [
+  "CON LÀM SAI",
+  "CẢ NHÀ NÓI THẾ NÀY"
+ ],
+ "scenes": [
+  {
+   "name": "c1",
+   "cast": [
+    "bo",
+    "con_trai"
+   ],
+   "speaker": "bo",
+   "line": "Ba điểm à? Câu nào khó nhất, chỉ bố xem.",
+   "scene": "Evening at a wooden study desk with a lamp. The son sits with his head low, a crumpled test paper on the desk. The father sits beside him, leaning in with a kind, curious look.",
+   "action": "The father smooths the paper flat and looks at his son; the boy slowly raises his head, surprised."
+  },
+  {
+   "name": "c2",
+   "cast": [
+    "me",
+    "con_gai"
+   ],
+   "speaker": "me",
+   "line": "Tranh đẹp đấy. Giờ hai mẹ con mình cùng lau nhé.",
+   "scene": "Living room. Childish crayon scribbles are drawn directly on the bare painted wall itself, with no paper and no posters anywhere. The daughter hides a crayon behind her back, looking guiltily at her mother. The mother kneels facing her, holding a damp cloth and smiling.",
+   "action": "The mother looks at the drawing, then at her daughter and offers her the cloth; the girl starts to smile."
+  },
+  {
+   "name": "c3",
+   "cast": [
+    "ba",
+    "con_trai"
+   ],
+   "speaker": "ba",
+   "line": "Canh đổ thì bà nấu nồi khác. Cháu có sao không?",
+   "scene": "Dinner table in a Vietnamese kitchen, a soup bowl tipped over and vegetable soup spread on the table. The son stands frozen and worried. The grandmother gently holds his hands.",
+   "action": "The grandmother pats the boy's hands; he shakes his head and relaxes."
+  },
+  {
+   "name": "c4",
+   "cast": [
+    "ong",
+    "con_trai"
+   ],
+   "speaker": "ong",
+   "line": "Cây gãy cành thì mình ươm lại. Lại đây ông chỉ cho.",
+   "scene": "Small front yard with many potted plants in morning light. A clay pot has fallen and a branch is broken. The son holds a football, looking sorry. The grandfather squats beside the plant holding the broken branch, smiling.",
+   "action": "The grandfather lifts the branch and beckons; the boy puts the ball down and squats next to him."
+  },
+  {
+   "name": "c5",
+   "cast": [
+    "bo",
+    "con_gai"
+   ],
+   "speaker": "bo",
+   "line": "Về cuối mà vẫn chạy tới đích, bố phục con lắm.",
+   "scene": "Vietnamese primary school yard after a running race, late afternoon. The daughter looks sad and tired, eyes down. The father crouches facing her, seen from the side, hand on her shoulder, looking into her eyes.",
+   "action": "The father smiles and gives a small thumbs-up; the girl looks up and hugs him."
+  },
+  {
+   "name": "c6",
+   "cast": [
+    "me",
+    "bo",
+    "con_trai",
+    "con_gai",
+    "ong",
+    "ba"
+   ],
+   "speaker": "me",
+   "line": "Nhà là nơi con được sai, rồi được làm lại.",
+   "scene": "The whole family sits around a round low dinner tray with rice and home-cooked dishes in the evening, everybody smiling, the mother in the centre facing the camera.",
+   "action": "The family passes bowls and laughs softly; the mother looks warmly at the children while she speaks.",
+   "to_camera": true
+  }
+ ]
+}

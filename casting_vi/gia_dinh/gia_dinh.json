@@ -1,0 +1,16 @@
+[
+ {
+  "name": "gia_dinh",
+  "kind": "image",
+  "aspect": "4:3",
+  "refs": [
+   "casting/bo_B.jpg",
+   "casting/me_A.jpg",
+   "casting/ong_A.jpg",
+   "casting/ba_B.jpg",
+   "casting/con_trai_A.jpg",
+   "casting/con_gai_A.jpg"
+  ],
+  "prompt": "Photorealistic family portrait, exactly six people from the six reference portraits, full bodies visible. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The third reference is the grandfather: 68, short silver hair, white short-sleeve shirt. The fourth reference is the grandmother: 63, short permed greying hair, flower-print blouse. The fifth reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The sixth reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Grandparents seated on a wooden bench in a modest Vietnamese living room, parents standing behind, children in front. Friendly natural smiles, soft daylight. No text, no watermark."
+ }
+]

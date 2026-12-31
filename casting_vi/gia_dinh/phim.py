@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""Turn kich_ban.json into Muse jobs: phim.py FOLDER -> FOLDER/anh.json, FOLDER/clip.json"""
+import json, sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ORDINAL = ["first", "second", "third", "fourth", "fifth", "sixth"]
+
+
+def main():
+    folder = Path(sys.argv[1]).resolve()
+    script = json.loads((folder / "kich_ban.json").read_text())
+    cast = json.loads((HERE / "cast_da_chon.json").read_text())
+    up = "../" * len(folder.relative_to(HERE).parts)
+    stills, clips = [], []
+    for s in script["scenes"]:
+        who = " ".join(f"The {ORDINAL[i]} reference is {cast[c]['look']}." for i, c in enumerate(s["cast"]))
+        stills.append({"name": s["name"], "kind": "image", "aspect": "9:16",
+                       "refs": [up + cast[c]["ref"] for c in s["cast"]],
+                       "prompt": f"Photorealistic vertical film still of a Vietnamese family. {who} Keep every face, hairstyle and outfit exactly "
+                                 f"like the references. Exactly {len(s['cast'])} people. {s['scene']} "
+                                 f"{'' if s.get('to_camera') else 'Candid moment: they look at each other, nobody looks at the camera. '}Modest, lived-in Vietnamese home, faces clearly "
+                                 "visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."})
+        if s.get("line"):
+            talk = (f"{cast[s['speaker']]['look'].split(':')[0].capitalize()} says in Vietnamese, in {cast[s['speaker']]['voice']}: "
+                    f"\"{s['line']}\" Natural lip sync; nobody else speaks.")
+        else:
+            talk = "Nobody speaks."
+        clips.append({"name": s["name"], "kind": "video", "aspect": "9:16", "seconds": s.get("seconds", 6), "refs": [s["name"] + ".jpg"],
+                      "prompt": f"Animate this exact image as the first frame; keep all faces, clothes and the room unchanged. One continuous shot, "
+                                f"slow gentle push-in. {s['action']} {talk} Quiet room ambience, no music, no subtitles, no on-screen text."})
+    for name, jobs in (("anh", stills), ("clip", clips)):
+        (folder / f"{name}.json").write_text(json.dumps(jobs, ensure_ascii=False, indent=1) + "\n")
+
+
+if __name__ == "__main__":
+    main()

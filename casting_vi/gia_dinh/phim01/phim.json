@@ -1,0 +1,12 @@
+{
+ "title": ["CON LÀM SAI", "CẢ NHÀ NÓI THẾ NÀY"],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "scenes": [
+  {"clip": "c1.mp4", "end": 5.8, "subs": [[0, 5.3, "Ba điểm à? Câu nào khó nhất,\nchỉ bố xem."]]},
+  {"clip": "c2.mp4", "end": 4.9, "subs": [[0, 4.0, "Tranh đẹp đấy. Giờ hai mẹ con\nmình cùng lau nhé."]]},
+  {"clip": "c3.mp4", "end": 5.2, "subs": [[0, 2.4, "Canh đổ thì bà nấu nồi khác."], [2.4, 4.4, "Cháu có sao không?"]]},
+  {"clip": "c4.mp4", "end": 5.9, "subs": [[0.3, 2.5, "Cây gãy cành thì mình ươm lại."], [2.5, 5.1, "Lại đây ông chỉ cho."]]},
+  {"clip": "c5.mp4", "end": 5.8, "subs": [[0, 2.7, "Về cuối mà vẫn chạy tới đích,"], [2.7, 4.8, "bố phục con lắm."]]},
+  {"clip": "c6.mp4", "end": 5.9, "subs": [[0, 4.8, "Nhà là nơi con được sai,\nrồi được làm lại."]]}
+ ]
+}

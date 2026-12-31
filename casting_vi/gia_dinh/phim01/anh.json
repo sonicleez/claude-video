@@ -1,0 +1,66 @@
+[
+ {
+  "name": "c1",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../casting/bo_B.jpg",
+   "../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Evening at a wooden study desk with a lamp. The son sits with his head low, a crumpled test paper on the desk. The father sits beside him, leaning in with a kind, curious look. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c2",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../casting/me_A.jpg",
+   "../casting/con_gai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Living room. Childish crayon scribbles are drawn directly on the bare painted wall itself, with no paper and no posters anywhere. The daughter hides a crayon behind her back, looking guiltily at her mother. The mother kneels facing her, holding a damp cloth and smiling. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c3",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../casting/ba_B.jpg",
+   "../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandmother: 63, short permed greying hair, flower-print blouse. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Dinner table in a Vietnamese kitchen, a soup bowl tipped over and vegetable soup spread on the table. The son stands frozen and worried. The grandmother gently holds his hands. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c4",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../casting/ong_A.jpg",
+   "../casting/con_trai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the grandfather: 68, short silver hair, white short-sleeve shirt. The second reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Small front yard with many potted plants in morning light. A clay pot has fallen and a branch is broken. The son holds a football, looking sorry. The grandfather squats beside the plant holding the broken branch, smiling. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c5",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../casting/bo_B.jpg",
+   "../casting/con_gai_A.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The second reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. Keep every face, hairstyle and outfit exactly like the references. Exactly 2 people. Vietnamese primary school yard after a running race, late afternoon. The daughter looks sad and tired, eyes down. The father crouches facing her, seen from the side, hand on her shoulder, looking into her eyes. Candid moment: they look at each other, nobody looks at the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ },
+ {
+  "name": "c6",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [
+   "../casting/me_A.jpg",
+   "../casting/bo_B.jpg",
+   "../casting/con_trai_A.jpg",
+   "../casting/con_gai_A.jpg",
+   "../casting/ong_A.jpg",
+   "../casting/ba_B.jpg"
+  ],
+  "prompt": "Photorealistic vertical film still of a Vietnamese family. The first reference is the mother: 36, black hair in a low bun, dusty pink cotton blouse. The second reference is the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves. The third reference is the son: 9, short black hair, mustard yellow hoodie, navy trousers. The fourth reference is the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers. The fifth reference is the grandfather: 68, short silver hair, white short-sleeve shirt. The sixth reference is the grandmother: 63, short permed greying hair, flower-print blouse. Keep every face, hairstyle and outfit exactly like the references. Exactly 6 people. The whole family sits around a round low dinner tray with rice and home-cooked dishes in the evening, everybody smiling, the mother in the centre facing the camera. Modest, lived-in Vietnamese home, faces clearly visible in the middle of the frame, medium shot, warm natural light, real skin. No text, no watermark."
+ }
+]

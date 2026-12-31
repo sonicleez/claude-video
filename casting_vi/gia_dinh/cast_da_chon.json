@@ -1,0 +1,8 @@
+{
+ "bo": {"ref": "casting/bo_B.jpg", "look": "the father: 38, clean-shaven, thin-framed glasses, light blue button shirt with rolled sleeves", "voice": "a warm, calm Northern Vietnamese man's voice, late thirties"},
+ "me": {"ref": "casting/me_A.jpg", "look": "the mother: 36, black hair in a low bun, dusty pink cotton blouse", "voice": "a soft, gentle Northern Vietnamese woman's voice, mid thirties"},
+ "ong": {"ref": "casting/ong_A.jpg", "look": "the grandfather: 68, short silver hair, white short-sleeve shirt", "voice": "a slow, kind Northern Vietnamese elderly man's voice"},
+ "ba": {"ref": "casting/ba_B.jpg", "look": "the grandmother: 63, short permed greying hair, flower-print blouse", "voice": "a cheerful, loving Northern Vietnamese elderly woman's voice"},
+ "con_trai": {"ref": "casting/con_trai_A.jpg", "look": "the son: 9, short black hair, mustard yellow hoodie, navy trousers", "voice": "a 9-year-old Northern Vietnamese boy's voice"},
+ "con_gai": {"ref": "casting/con_gai_A.jpg", "look": "the daughter: 7, two low pigtails, straight fringe, red T-shirt, denim trousers", "voice": "a 7-year-old Northern Vietnamese girl's voice"}
+}

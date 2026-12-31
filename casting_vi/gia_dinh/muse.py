@@ -8,7 +8,7 @@ jobs.json is a list of {"name", "kind": "image"|"video", "prompt", "aspect"?,
 skipped, so a failed batch can simply be run again. Auth is added by the
 environment's proxy; set MUSE_API_KEY only when running somewhere else.
 """
-import argparse, base64, json, mimetypes, os, sys, time, urllib.error, urllib.request
+import argparse, base64, json, mimetypes, os, subprocess, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -59,6 +59,10 @@ def run(job, root, out, force=False):
             data = call(f"{path}/{tid}/content", raw=True)
             tmp = dest.with_suffix(".part")
             tmp.write_bytes(data)
+            if not video and not data.startswith(b"\xff\xd8"):   # Muse sometimes returns WebP or PNG
+                jpg = dest.with_name(dest.stem + ".tmp.jpg")
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(tmp), "-frames:v", "1", "-q:v", "2", str(jpg)], check=True)
+                jpg.replace(tmp)
             tmp.rename(dest)
             return f"ok {dest.name} {len(data) // 1024}KB"
         if state["status"] in ("failed", "error", "cancelled"):
