@@ -10,7 +10,7 @@
    ],
    "speaker": "bo",
    "line": "Bố ơi, Tết này con bận, chắc không về được.",
-   "scene": "City apartment at night, the father alone at a desk with papers, a phone at his ear.",
+   "scene": "City apartment at night, the father alone at a desk with papers and a laptop, a phone at his ear, tired and guilty, not smiling. There is only one phone in the picture.",
    "action": "He rubs his forehead while talking on the phone.",
    "name": "c1"
   },
@@ -21,8 +21,8 @@
    ],
    "speaker": "ong",
    "line": "Ừ, bận thì thôi. Ở nhà có gì đâu.",
-   "scene": "Old village house, the grandfather holds a phone to his ear, the grandmother sits beside him wrapping square rice cakes in green leaves.",
-   "action": "The grandfather keeps smiling while the grandmother stops wrapping and looks down.",
+   "scene": "Old village house at night, one warm lamp. In front, on the wooden table, a neat stack of six brand-new white porcelain bowls with a blue rim, clearly visible. The grandfather holds a phone to his ear with a forced small smile. The grandmother sits beside him, a cloth in her hand, sad, looking down at the bowls, not smiling.",
+   "action": "The grandfather keeps smiling while the grandmother slowly stops wiping a bowl and lowers her eyes.",
    "name": "c2"
   },
   {
@@ -32,7 +32,7 @@
    ],
    "speaker": "con_gai",
    "line": "Bố, sao ông bà mua sáu cái bát mới?",
-   "scene": "City apartment, the daughter shows the father a phone she is holding; both look at the phone.",
+   "scene": "City apartment at night, dark window, lamp light. The daughter holds up a phone whose screen faces the viewer and shows a photo of a stack of six white bowls with a blue rim. The father looks at the screen, his smile gone, struck. The girl looks at him, puzzled.",
    "action": "The girl points at the phone; the father leans in and goes still.",
    "name": "c3"
   },
@@ -43,7 +43,7 @@
    ],
    "speaker": "me",
    "line": "Hai ông bà thì cần gì sáu cái bát hả anh?",
-   "scene": "City apartment, the mother stands behind the father's chair with a hand on his shoulder.",
+   "scene": "City apartment at night, dark window with city lights, lamp light, an open laptop on the desk. The father sits at the desk, eyes wet, looking down. The mother stands behind his chair with a hand on his shoulder, looking at him with gentle concern, not smiling.",
    "action": "The father closes his laptop and looks up at her.",
    "name": "c4"
   },
@@ -69,7 +69,7 @@
    ],
    "speaker": "ong",
    "line": "Đủ sáu cái bát là đủ Tết.",
-   "scene": "New Year's Eve dinner, the whole family around a round tray with six bowls. Tet decorations: a branch of pink peach blossoms, no yellow flowers, red envelopes, a plate of five fruits.",
+   "scene": "New Year's Eve dinner at night in the old village house. The whole family sits around one low round tray. On the tray only six matching white bowls with a blue rim, one in front of each person, and two square green rice cakes in the centre; nothing else on the tray. The grandfather is placing the last bowl. A branch of pink peach blossoms behind them.",
    "action": "The grandfather sets down the sixth bowl; everyone smiles at each other.",
    "name": "c6"
   }

@@ -25,3 +25,5 @@ Work in `casting_vi/gia_dinh/`. Muse needs no key in this environment (the proxy
 
 ## Tết 2027 scripts
 `tet2027/viet.py` holds six original 6-scene scripts (`tet01`-`tet06`) and writes their `kich_ban.json`; edit lines there, rerun it, then `python3 phim.py tet2027/tetNN`. The cast speaks Northern Vietnamese: use peach blossoms (hoa đào), not yellow apricot (hoa mai).
+
+Lessons from `tet2027/tet02` (finished film): a prop the story turns on must be visible in the stills and counted at full zoom; to fix a count, edit the still with itself as the reference. State the time of day and the emotion ("not smiling") in every scene, or people grin in daylight. In `phim.json` use `start` to cut silence before the first line and `subs_y` to keep subtitles off the prop.

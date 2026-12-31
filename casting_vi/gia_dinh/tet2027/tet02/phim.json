@@ -1,0 +1,12 @@
+{
+ "title": ["TẾT NÀY CON BẬN", "ÔNG BÀ TRẢ LỜI SAO?"],
+ "note": "Nhân vật và giọng nói tạo bằng AI", "note_y": 1660,
+ "scenes": [
+  {"clip": "c1.mp4", "start": 2.2, "end": 5.4, "subs": [[2.2, 5.3, "Bố ơi, Tết này con bận,\nchắc không về được."]]},
+  {"clip": "c2.mp4", "start": 0.4, "end": 6.0, "subs": [[0.8, 3.0, "Ừ, bận thì thôi."], [3.3, 5.4, "Ở nhà có gì đâu."]]},
+  {"clip": "c3.mp4", "end": 5.2, "subs_y": 415, "subs": [[0, 3.8, "Bố, sao ông bà mua sáu cái bát mới?"]]},
+  {"clip": "c4.mp4", "start": 0.5, "end": 5.9, "subs": [[0.8, 5.0, "Hai ông bà thì cần gì\nsáu cái bát hả anh?"]]},
+  {"clip": "c5.mp4", "start": 0.6, "end": 5.9, "subs": [[3.8, 5.3, "Bảo bận cơ mà!"]]},
+  {"clip": "c6.mp4", "start": 0.4, "end": 6.0, "subs": [[2.1, 5.4, "Đủ sáu cái bát là đủ Tết."]]}
+ ]
+}

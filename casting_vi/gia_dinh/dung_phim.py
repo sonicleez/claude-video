@@ -3,10 +3,10 @@
 
   dung_phim.py phim.json OUT.mp4
 
-phim.json: {"title": ["line 1", "line 2"], "note": "small line at the bottom",
-            "scenes": [{"clip": "canh_01.mp4", "end"?: 5.5,
-                        "subs": [[0.0, 2.6, "text"], ...]}]}
-Paths are relative to phim.json.
+phim.json: {"title": ["line 1", "line 2"], "note": "small line at the bottom", "note_y"?: 1560,
+            "scenes": [{"clip": "canh_01.mp4", "start"?: 0.5, "end"?: 5.5,
+                        "subs_y"?: 1400, "subs": [[0.0, 2.6, "text"], ...]}]}
+Times are seconds in the original clip. Paths are relative to phim.json.
 """
 import json, subprocess, sys, tempfile
 from pathlib import Path
@@ -32,10 +32,12 @@ def main():
 
         args, graph = ["ffmpeg", "-v", "error", "-y"], []
         for i, sc in enumerate(spec["scenes"]):
-            args += (["-t", str(sc["end"])] if sc.get("end") else []) + ["-i", str(root / sc["clip"])]
+            start = sc.get("start", 0)
+            args += ["-ss", str(start)] + (["-t", str(sc["end"] - start)] if sc.get("end") else [])
+            args += ["-i", str(root / sc["clip"])]
             chain = ["scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos", "crop=1080:1920",
                      "fps=30", "setsar=1"]
-            chain += [text(t, 54, 1400, when=(a, b)) for a, b, t in sc.get("subs", [])]
+            chain += [text(t, 54, sc.get("subs_y", 1400), when=(max(0, a - start), b - start)) for a, b, t in sc.get("subs", [])]
             graph.append(f"[{i}:v]{','.join(chain)}[v{i}]")
             graph.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}]")
         n = len(spec["scenes"])
@@ -44,7 +46,7 @@ def main():
         if len(spec["title"]) > 1:
             over.append(text(spec["title"][1], 58, 285, "0x1c1c1c", "0xF2B33D"))
         if spec.get("note"):
-            over.append(text(spec["note"], 28, 1560, "white@0.85"))
+            over.append(text(spec["note"], 28, spec.get("note_y", 1560), "white@0.85"))
         graph.append(f"[v]{','.join(over)}[vo];[a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[ao]")
         args += ["-filter_complex", ";".join(graph), "-map", "[vo]", "-map", "[ao]", "-c:v", "libx264", "-crf", "19",
                  "-preset", "fast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)]
