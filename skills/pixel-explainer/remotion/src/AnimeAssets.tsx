@@ -130,7 +130,7 @@ const HairBack: React.FC<{who: Who; hi?: boolean; hc?: [string, string]}> = ({wh
   if (who === 'binh' || who === 'tre') return <path d="M 226 230 C 214 150 240 110 320 110 C 400 110 426 150 414 230 Z" fill={c} stroke={OUT} strokeWidth={SW} />;
   return <path d="M 224 214 C 208 100 258 56 322 56 C 388 56 434 102 416 214 Z" fill={c} stroke={OUT} strokeWidth={SW} />;
 };
-const HairFront: React.FC<{who: Who; hi?: boolean; hc?: [string, string]; noHat?: boolean}> = ({who, hi, hc, noHat}) => {
+const HairFront: React.FC<{who: Who; hi?: boolean; hc?: [string, string]; noHat?: boolean; noLocks?: boolean}> = ({who, hi, hc, noHat, noLocks}) => {
   const [c, hl] = hc ?? HAIR[who];
   if (who === 'bo') return (<g><P d="M 230 206 C 222 118 266 76 322 74 C 382 76 422 118 412 206 L 402 170 C 392 142 372 126 346 120 C 316 132 282 140 252 150 C 242 166 236 184 234 206 Z" f={c} />
     <path d="M 270 108 Q 320 90 370 104" fill="none" stroke={hl} strokeWidth={8} strokeLinecap="round" /><path d="M 300 120 L 296 146" fill="none" stroke={OUT} strokeWidth={2.5} /></g>);
@@ -171,8 +171,8 @@ const HairFront: React.FC<{who: Who; hi?: boolean; hc?: [string, string]; noHat?
   </g>);}
   if (who === 'lan' || who === 'lanp' || who === 'mc') return (<g>
     <P d="M 228 214 C 218 118 262 66 320 64 C 380 66 424 118 412 214 L 400 262 C 398 210 390 160 366 128 C 356 160 336 176 310 186 C 324 160 326 136 320 118 C 300 150 276 170 246 180 C 240 204 238 234 242 264 Z" f={c} />
-    <P d="M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z" f={c} w={3.7} />
-    <P d={mx('M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z')} f={c} w={3.7} />
+    {!noLocks && <><P d="M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z" f={c} w={3.7} />
+    <P d={mx('M 230 180 C 220 240 224 300 238 336 C 246 300 248 240 248 196 Z')} f={c} w={3.7} /></>}
     <path d="M 262 100 Q 320 80 378 100 L 374 112 Q 320 94 266 112 Z" fill={hl} />
     <path d="M 234 230 L 240 214 L 242 260 Z" fill={hl} />
   </g>);
@@ -203,7 +203,7 @@ const HairFront: React.FC<{who: Who; hi?: boolean; hc?: [string, string]; noHat?
 };
 
 // ---------- outfits (torso, arms, legs)
-type Fit = {noHat?: boolean; highBun?: boolean; noTie?: boolean; pearls?: boolean; rectGlasses?: boolean; goldGlasses?: boolean; top: string; topSh: string; sleeve: string; sleeveSh: string; cuff: string; pants: string; shoe: string; skirt?: string; shorts?: boolean; shortSleeve?: boolean};
+type Fit = {noLocks?: boolean; noHat?: boolean; highBun?: boolean; noTie?: boolean; pearls?: boolean; rectGlasses?: boolean; goldGlasses?: boolean; top: string; topSh: string; sleeve: string; sleeveSh: string; cuff: string; pants: string; shoe: string; skirt?: string; shorts?: boolean; shortSleeve?: boolean};
 const FIT: Record<Who, Fit> = {
   hung: {top: '#a9cbee', topSh: '#86a9cf', sleeve: '#a9cbee', sleeveSh: '#86a9cf', cuff: '#d6e7f8', pants: '#212b45', shoe: '#5a3a2a'},
   lan: {top: '#f19ab6', topSh: '#d77a98', sleeve: '#f19ab6', sleeveSh: '#d77a98', cuff: '#ffffff', pants: '#2b3552', shoe: '#2a2230', skirt: '#2b3552'},
@@ -389,7 +389,7 @@ const S1FIT: Partial<Record<Who, Partial<Fit>>> = {
 export const S1ALIAS: Record<string, {body: Who; hair: Who; fit: Partial<Fit>; hc?: [string, string]; hi?: boolean}> = {
   trinh: {body: 'lk1', hair: 'lk1', hc: ['#18141c', '#463c4e'], fit: {top: '#7d808a', topSh: '#62656e', sleeve: '#7d808a', sleeveSh: '#62656e', cuff: '#62656e', pants: '#7d808a', skirt: '#7d808a', shoe: '#8a6a58'}},
   giang: {body: 'nam', hair: 'nam', hc: ['#1c1820', '#423a4a'], fit: {top: '#9a9ca4', topSh: '#7e8088', sleeve: '#9a9ca4', sleeveSh: '#7e8088', cuff: '#7e8088', pants: '#1f1f26', shoe: '#f2efe8'}},
-  thu: {body: 'lk4', hair: 'mc', hc: ['#3a3236', '#7a7076'], fit: {top: '#a9c8e6', topSh: '#88abcf', sleeve: '#a9c8e6', sleeveSh: '#88abcf', cuff: '#88abcf', pants: '#1f1c22', shoe: '#6a4a38'}},
+  thu: {body: 'lk4', hair: 'mc', hc: ['#3a3236', '#7a7076'], fit: {noLocks: true, top: '#a9c8e6', topSh: '#88abcf', sleeve: '#a9c8e6', sleeveSh: '#88abcf', cuff: '#88abcf', pants: '#1f1c22', shoe: '#6a4a38'}},
   tam: {body: 'bo', hair: 'bo', hc: ['#5e5a60', '#9a969c'], fit: {top: '#f3f1ec', topSh: '#d9d5cc', sleeve: '#f3f1ec', sleeveSh: '#d9d5cc', cuff: '#d9d5cc', pants: '#2e3038', shoe: '#3a2a22'}},
   thao: {body: 'lk2', hair: 'lk2', hc: ['#2a1e1c', '#5a4440'], fit: {sleeve: '#7d9fcc', sleeveSh: '#6386b4', cuff: '#6386b4', pants: '#4f74a8', shorts: false, shortSleeve: false, shoe: '#f2efe8'}},
   ut: {body: 'mc', hair: 'lk6', hc: ['#1e1a20', '#4a4250'], fit: {top: '#f2c46a', topSh: '#d9a84e', sleeve: '#d9608a', sleeveSh: '#b8486e', cuff: '#b8486e', skirt: undefined, pants: '#2b2630', shoe: '#7a3a3a'}},
@@ -429,7 +429,7 @@ export const AnimeChar: React.FC<{who: Who | string; e: Expr; open: boolean; s1?
     {who === 'lanp' || who === 'hung' ? <L d="M 318 248 L 322 250" c="#d99a80" w={3} /> : <L d="M 324 236 L 318 252 L 327 254" c={SKIN_SH} w={2.5} />}
     {(who === 'binh' || who === 'bo') && <P d="M 288 262 C 300 248 316 252 320 258 C 324 252 340 248 352 262 C 340 266 330 264 320 266 C 310 264 300 266 288 262 Z" f="#d8d8de" w={2.5} />}
     <Mouth e={e} open={open} />
-    <HairFront who={hairWho} hi={f.highBun} hc={hc} noHat={f.noHat} />
+    <HairFront who={hairWho} hi={f.highBun} hc={hc} noHat={f.noHat} noLocks={f.noLocks} />
     {f.rectGlasses && <g fill="rgba(255,255,255,.12)" stroke="#55505a" strokeWidth={3.4}><rect x={240} y={184} width={74} height={46} rx={12} /><rect x={326} y={184} width={74} height={46} rx={12} /><path d="M 314 200 L 326 200" fill="none" /></g>}
     {who === 'hung' && <g fill="rgba(255,255,255,.12)" stroke={f.goldGlasses ? '#b08a3a' : '#2a2030'} strokeWidth={3.7}>
       {f.goldGlasses ? <><circle cx={276} cy={206} r={40} /><circle cx={364} cy={206} r={40} /></> : <><rect x={234} y={170} width={84} height={72} rx={30} /><rect x={322} y={170} width={84} height={72} rx={30} /></>}
