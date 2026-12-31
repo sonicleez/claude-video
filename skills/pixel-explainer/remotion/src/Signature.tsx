@@ -33,7 +33,7 @@ export const SeriesBadge: React.FC<{ep?: number; label?: string; t: number; titl
       {tag && <div style={{marginLeft: 6, background: SIG.red, color: '#fff', borderRadius: 12, fontFamily: T.sans, fontWeight: 900, fontSize: 28, padding: '4px 12px'}}>{tag}</div>}</div></div>);
 };
 
-export const Outro: React.FC<{ep?: number; t: number; a: string; b: string; next?: boolean; lesson?: string}> = ({ep, t, a, b, next, lesson}) => {
+export const Outro: React.FC<{ep?: number; t: number; a: string; b: string; next?: boolean; lesson?: string; s1?: boolean}> = ({ep, t, a, b, next, lesson, s1}) => {
   const card = (k: 'A' | 'B', txt: string, x: number, bg: string, d: number) => (
     <div style={{position: 'absolute', left: x, top: 1060, width: 400, height: 260, transform: `scale(${pop(t - d)})`, background: bg, border: `7px solid ${SIG.ink}`, borderRadius: 30, textAlign: 'center', fontFamily: T.sans, boxShadow: '0 10px 0 rgba(0,0,0,.25)'}}>
       <div style={{fontWeight: 900, fontSize: 110, color: '#fff', lineHeight: '140px', WebkitTextStroke: `4px ${SIG.ink}`}}>{k}</div><div style={{fontWeight: 900, fontSize: 46, color: SIG.ink}}>{txt}</div></div>);
@@ -48,8 +48,8 @@ export const Outro: React.FC<{ep?: number; t: number; a: string; b: string; next
     <div style={{position: 'absolute', left: 0, right: 0, top: 220, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${pop(t)})`}}>
       <HouseMark s={3} /><div style={{fontFamily: T.sans, fontWeight: 900, fontSize: 96, color: SIG.ink, lineHeight: 1, marginTop: 10}}>{SIG.name1}</div>
       <div style={{fontFamily: T.sans, fontWeight: 900, fontSize: 110, color: SIG.red, lineHeight: 1.05, WebkitTextStroke: `3px ${SIG.ink}`}}>{SIG.name2}</div></div>)}
-    <Img src={staticFile('cast/anime/lanp_neutral_1.png')} style={{position: 'absolute', left: 90, top: 640, width: 180, height: 450}} />
-    <Img src={staticFile('cast/anime/hung_smug_1.png')} style={{position: 'absolute', left: 810, top: 640, width: 180, height: 450}} />
+    <Img src={staticFile(s1 ? 'cast/s1/lanp_neutral_0.png' : 'cast/anime/lanp_neutral_1.png')} style={{position: 'absolute', left: 90, top: 640, width: 180, height: 450}} />
+    <Img src={staticFile(s1 ? 'cast/s1/hung_smug_0.png' : 'cast/anime/hung_smug_1.png')} style={{position: 'absolute', left: 810, top: 640, width: 180, height: 450}} />
     <div style={{position: 'absolute', left: 0, right: 0, top: 900, textAlign: 'center', fontFamily: T.sans, fontWeight: 900, fontSize: 54, color: next ? SIG.red : SIG.ink, opacity: interpolate(t, [0.4, 0.7], [0, 1], clamp)}}>{next ? 'CÒN TIẾP… Nếu là bạn?' : 'Bạn chọn bên nào?'}</div>
     {card('A', a, 110, '#4f9a6a', 0.6)}{card('B', b, 570, SIG.red, 0.8)}
     <div style={{position: 'absolute', left: 0, right: 0, top: 1400, textAlign: 'center', fontFamily: T.sans, fontWeight: 900, fontSize: 48, color: SIG.ink, opacity: interpolate(t, [1.0, 1.3], [0, 1], clamp)}}>Bình luận A hoặc B 👇</div>

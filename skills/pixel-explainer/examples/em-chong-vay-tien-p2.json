@@ -1,0 +1,184 @@
+{
+ "voice": {
+  "name": "Thảo Võ",
+  "voice_id": "OsqRMPy9qCjnbNUxpLur",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.0,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "lan": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.05,
+    "similarity_boost": 0.8,
+    "style": 0.85,
+    "speed": 1.0
+   }
+  },
+  "mc": {
+   "name": "An (mẹ chồng)",
+   "voice_id": "Q7XJO40lrbzqrkrnlA7V",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.93
+  },
+  "bo": {
+   "name": "Trung Caha (bố chồng)",
+   "voice_id": "ueSxRO0nLF1bj93J2hVt",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.97
+  },
+  "giang": {
+   "name": "Vinh (Giang, em chồng)",
+   "voice_id": "pHMSzlSRiVLr5kB4DGOR",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  }
+ },
+ "sting": "remotion/public/fx/signature_sting.wav",
+ "tempo": 1.1,
+ "id": "em-chong-vay-tien-p2",
+ "template": "LoanP2",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/day3/em-chong-vay-tien-p2",
+ "series": {
+  "name": "CHUYỆN NHÀ LAN & HÙNG",
+  "a": "ĐÒI TỚI CÙNG",
+  "b": "BỎ QUA CHO ÊM"
+ },
+ "lines": [
+  {
+   "who": "narr",
+   "text": "[calm] Tôi không khóc. Tôi mở máy tính, in hết tin nhắn vay tiền và giấy chuyển khoản ra giấy."
+  },
+  {
+   "who": "narr",
+   "text": "Rồi tôi xin cả nhà, tối thứ bảy, ngồi lại nói chuyện mười phút."
+  },
+  {
+   "who": "lan",
+   "text": "[calm] Con không làm lớn chuyện. Con chỉ muốn rõ ràng. Đây là tin nhắn Giang hỏi vay, đây là giấy chuyển khoản."
+  },
+  {
+   "who": "giang",
+   "text": "[defensive] Chị in ra làm gì? Em có nói không trả đâu!"
+  },
+  {
+   "who": "lan",
+   "text": "Vậy em cho chị một ngày cụ thể. Và em bỏ chặn chị đi."
+  },
+  {
+   "who": "mc",
+   "text": "[angry] Cô làm như nhà này lừa cô! Cưới về mấy năm mà tính toán với em chồng từng đồng!"
+  },
+  {
+   "who": "narr",
+   "text": "[hurt] Câu đó đau hơn cả ba mươi triệu. Tôi nhìn sang Hùng. Lần này, tôi không biết anh sẽ đứng về phía ai."
+  },
+  {
+   "who": "narr",
+   "text": "Hùng im lặng rất lâu. Rồi anh lấy điện thoại ra."
+  },
+  {
+   "who": "hung",
+   "text": "[firm] Mẹ, con trả thay em ba mươi triệu cho vợ con, ngay bây giờ."
+  },
+  {
+   "who": "narr",
+   "text": "Ting. Điện thoại tôi báo tiền về. Cả nhà sững lại."
+  },
+  {
+   "who": "hung",
+   "text": "[serious] Nhưng từ hôm nay, nhà mình không ai cho Giang vay nữa, kể cả con. Giang, em nợ anh, không phải nợ chị dâu."
+  },
+  {
+   "who": "giang",
+   "text": "[embarrassed] Anh… em xin lỗi chị. Em định để Tết trả, mà ngại quá nên em chặn."
+  },
+  {
+   "who": "mc",
+   "text": "[huffs] Thì… anh em với nhau, nói từ đầu có phải hơn không."
+  },
+  {
+   "who": "bo",
+   "text": "[slowly] Tiền bạc rõ ràng, tình cảm mới bền. Bà đừng bênh nữa."
+  },
+  {
+   "who": "narr",
+   "text": "Đêm đó, Giang bỏ chặn Zalo. Nó nhắn: em sẽ trả anh mỗi tháng ba triệu."
+  },
+  {
+   "who": "narr",
+   "text": "[soft] Tôi không vui vì lấy lại được tiền. Tôi vui vì lần đầu tiên, chồng tôi đứng ra trước cả nhà."
+  },
+  {
+   "who": "narr",
+   "text": "Cho người thân vay, hãy cho số tiền mình có thể mất. Còn đã đòi, thì đòi rõ ràng, đừng để chồng đứng ngoài."
+  },
+  {
+   "who": "narr",
+   "text": "Nếu là bạn, bạn đòi tới cùng, hay bỏ qua cho êm? Bình luận A hoặc B nhé."
+  },
+  {
+   "who": "narr",
+   "text": "Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau."
+  }
+ ],
+ "notes": "Chuyện nhà Lan & Hùng: Cho em chồng vay tiền mua xe, phần 2. Day 3, Season-1 chibi cast and voices."
+}

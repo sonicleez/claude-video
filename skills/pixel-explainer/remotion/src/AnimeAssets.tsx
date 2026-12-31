@@ -688,3 +688,12 @@ export const AnimeBg: React.FC = () => {
     {n === 'rays_red' && <Rays a="#8a3a45" b="#a24c57" />}{n === 'rays_gold' && <Rays a="#9a7038" b="#b48648" />}{n === 'rays_purple' && <Rays a="#44427a" b="#5a5794" />}{n === 'party' && <Party />}{n === 'home' && <Home />}{n === 'dinner' && <Home table />}{n === 'peach' && <Peach />}
   </svg></AbsoluteFill>);
 };
+
+// ---- Season-1 sprite sheet (version A chibi, s1 costumes): rendered to public/cast/s1/<who>_<e>_<0|1>.png
+export const S1WHO = ['lanp', 'hung', 'mc', 'bo', 'trinh', 'giang', 'thu', 'tam', 'thao', 'ut', 'na1'];
+export const S1EXPR: Expr[] = ['neutral', 'angry', 'shocked', 'nervous', 'smug', 'closed', 'cry'];
+export const S1SPRITES: [string, Expr, number][] = S1WHO.flatMap((w) => S1EXPR.flatMap((e) => [[w, e, 0], [w, e, 1]] as [string, Expr, number][]));
+export const AnimeSpriteS1: React.FC = () => {
+  const f = useCurrentFrame(); const s = S1SPRITES[Math.min(f, S1SPRITES.length - 1)];
+  return (<AbsoluteFill><svg width={320} height={800} viewBox="0 0 640 1600"><AnimeChar who={s[0]} e={s[1]} open={!!s[2]} s1 /></svg></AbsoluteFill>);
+};

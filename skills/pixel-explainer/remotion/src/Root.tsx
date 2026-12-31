@@ -30,11 +30,11 @@ import {FourLessons} from './FourLessons';
 import {MotherInLaw} from './MotherInLaw';
 import {WeddingMoney} from './WeddingMoney';
 import {SharedHome} from './SharedHome';
-import {SalaryP1, SalaryP2, AtmEp, GoldEp} from './SalaryEp';
+import {SalaryP1, SalaryP2, AtmEp, GoldEp, LoanP1, LoanP2} from './SalaryEp';
 import {FlatCastBoard, ChibiS1Board, ChibiS1Cast} from './FlatCast';
 import {ChannelAvatar, ChannelBanner, CoverTemplate} from './ChannelKit';
 import {ParentFight} from './ParentFight';
-import {AnimeSprite, AnimeBg, SPRITES, BGS} from './AnimeAssets';
+import {AnimeSprite, AnimeBg, SPRITES, BGS, AnimeSpriteS1, S1SPRITES} from './AnimeAssets';
 import {PixelfxSkit, fxSkitDuration} from './PixelfxSkit';
 const SAMPLE = {scenes: [{start: 0, voiceStart: 0, voiceDur: 1}], endStart: 9, total: 10};
 export const RemotionRoot = () => (
@@ -107,8 +107,13 @@ export const RemotionRoot = () => (
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
       <Composition id="AtmEp" component={AtmEp as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+      <Composition id="LoanP1" component={LoanP1 as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+      <Composition id="LoanP2" component={LoanP2 as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
       <Composition id="GoldEp" component={GoldEp as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+    <Composition id="AnimeSpriteS1" component={AnimeSpriteS1} durationInFrames={S1SPRITES.length} fps={30} width={320} height={800} />
     <Composition id="ChannelAvatar" component={ChannelAvatar} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="ChannelBanner" component={ChannelBanner} durationInFrames={1} fps={30} width={2560} height={1440} />
     <Composition id="CoverTemplate" component={CoverTemplate as any} durationInFrames={1} fps={30} width={1080} height={1920} />
