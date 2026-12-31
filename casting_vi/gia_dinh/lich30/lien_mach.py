@@ -12,24 +12,39 @@ CAST = json.loads((HERE.parent / "cast_da_chon.json").read_text())
 SECONDS = 28
 
 
-def jobs(k):
+def script_of(k):
+    """kich_ban.json plus KEY/lien_canh.json: one place for the whole film, what happens in each beat, changed lines"""
     d = HERE / k
-    scenes = json.loads((d / "kich_ban.json").read_text())["scenes"]
+    script, one = json.loads((d / "kich_ban.json").read_text()), json.loads((d / "lien_canh.json").read_text())
+    for i, s in enumerate(script["scenes"], 1):
+        s["line"] = one["lines"].get(str(i), s["line"])
+    return script, one
+
+
+def jobs(k):
+    """References = the characters + one empty picture of the place, each named in the prompt."""
+    script, one = script_of(k)
+    scenes = script["scenes"]
     who = list(dict.fromkeys(c for s in scenes for c in s["cast"]))
     role = {c: CAST[c]["look"].split(":")[0] for c in who}
-    step, shots = SECONDS / len(scenes), []
-    for i, s in enumerate(scenes):
-        shots.append(f"Shot {i + 1} ({i * step:.0f}s-{(i + 1) * step:.0f}s), looks like reference image {i + 1}: {s['scene']} {s['action']} "
-                     f"Only {role[s['speaker']]} speaks in this shot, starting about one second after the cut and finishing before the next cut: "
-                     f"\"{s['line']}\" Then silence until the cut.")
-    prompt = (f"A complete {SECONDS}-second vertical short film about a Vietnamese family, photorealistic, in {len(scenes)} shots with clean cuts. "
-              "The reference images are the storyboard, in order: keep the same faces, hair, clothes, places and light in every shot. "
-              "Characters: " + " ".join(f"{CAST[c]['look']}; speaks in {CAST[c]['voice']}." for c in who) + "\n" + "\n".join(shots) +
-              "\nEach shot has only its own one line. Never say a line in an earlier or later shot and never repeat one. Each line is spoken exactly once, word for word, clearly and naturally, by the named person only, with lip sync and a short "
-              "pause after it. No other words at all. The same voice for the same person throughout. Natural ambience, no music, "
-              "no subtitles, no on-screen text.")
-    (d / "lien.json").write_text(json.dumps([{"name": "lien", "kind": "video", "aspect": "9:16", "seconds": SECONDS,
-                                              "refs": [s["name"] + ".jpg" for s in scenes], "prompt": prompt}], ensure_ascii=False, indent=1) + "\n")
+    step, n = SECONDS / len(scenes), len(who)
+    refs = "\n".join(f"- Image {i}: CHARACTER, {CAST[c]['look']}. Take the face, hair, body and clothes from it; ignore its background. "
+                     f"Speaks in {CAST[c]['voice']}." for i, c in enumerate(who, 1))
+    beats = "\n".join(f"{i * step:.0f}-{(i + 1) * step:.0f}s: {b} Only {role[s['speaker']]} speaks: \"{s['line']}\""
+                      for i, (s, b) in enumerate(zip(scenes, one["beats"])))
+    prompt = (f"Photorealistic vertical {SECONDS}-second film scene of a Vietnamese family.\nREFERENCES\n{refs}\n"
+              f"- Image {n + 1}: LOCATION, {one['look']}. This is the only place in the film. Put the characters inside it.\n"
+              f"LOCATION RULE: the whole film happens in this one location. Walls, furniture, plants, objects and light stay exactly as in image {n + 1} "
+              "from the first to the last second. Never change to another place, room, house or time of day.\n"
+              f"SCENE: {one['set_up']} Exactly these {n} people in the foreground, always the same faces and clothes.\n"
+              "CAMERA: one single continuous take, no cuts. Medium shot at eye level with both people in frame, faces clearly visible; very slow, "
+              "gentle camera movement that keeps the location recognisable behind them.\n"
+              f"TIMELINE\n{beats}\n"
+              "SOUND: Vietnamese speech with accurate lip sync. Each line is said once, word for word, by the named person only, in its own time "
+              "slot, with a short pause after it. No line is repeated, no other words. Natural ambience, no music. No subtitles, no on-screen text.")
+    up = "../../"
+    (HERE / k / "lien.json").write_text(json.dumps([{"name": "lien", "kind": "video", "aspect": "9:16", "seconds": SECONDS,
+        "refs": [up + CAST[c]["ref"] for c in who] + [up + one["place"]], "prompt": prompt}], ensure_ascii=False, indent=1) + "\n")
 
 
 def plain(t):
@@ -47,7 +62,7 @@ def wrap(t):
 def film(k, model):
     import subprocess as sp, numpy as np
     d = HERE / k
-    script, clip = json.loads((d / "kich_ban.json").read_text()), d / "lien.mp4"
+    (script, _), clip = script_of(k), d / "lien.mp4"
     raw = sp.run(["ffmpeg", "-v", "error", "-i", clip, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"], capture_output=True, check=True).stdout
     a = np.frombuffer(raw, np.float32)
     seg, _ = model.transcribe(a, language="vi", word_timestamps=True, beam_size=5, condition_on_previous_text=False)
