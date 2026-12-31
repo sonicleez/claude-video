@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """dong_goi.py OUT 3 4 ...   collect days of the plan for Drive: OUT/Ngày NN/Block 1|2/<video>.mp4 + caption .txt, prints sha256 lines"""
-import datetime, hashlib, json, re, subprocess, sys, tempfile
+import datetime, hashlib, json, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 FILE = {"phim01": "../phim01/con_lam_sai.mp4", "tet02": "../tet2027/tet02/tet_nay_con_ban.mp4", "c01": "c01/ngay_cuoi_nam.mp4",
@@ -13,9 +13,10 @@ def pack(src, dst):
     n = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src], capture_output=True, text=True).stdout)
     rate = int(LIMIT * 8 / n - 112e3)
     with tempfile.TemporaryDirectory() as t:
-        base = ["ffmpeg", "-v", "error", "-y", "-i", src, "-c:v", "libx264", "-preset", "slow", "-b:v", str(rate), "-passlogfile", t + "/p"]
+        base = ["ffmpeg", "-v", "error", "-y", "-i", src, "-c:v", "libx264", "-preset", "medium", "-b:v", str(rate), "-passlogfile", t + "/p"]
         subprocess.run(base + ["-pass", "1", "-an", "-f", "null", "-"], check=True)
-        subprocess.run(base + ["-pass", "2", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", dst], check=True)
+        subprocess.run(base + ["-pass", "2", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", t + "/v.mp4"], check=True)
+        shutil.move(t + "/v.mp4", dst)          # a stopped run leaves no half file
 
 
 plan, out = json.loads((HERE / "lich.json").read_text()), Path(sys.argv[1])
