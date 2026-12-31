@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-12-31",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "phim01",
   "kind": "Tình huống",
   "title": [
@@ -39,7 +39,7 @@
  },
  {
   "date": "2026-12-31",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c01",
   "kind": "Đồng cảm",
   "title": [
@@ -73,7 +73,7 @@
  },
  {
   "date": "2027-01-01",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c02",
   "kind": "Hài",
   "title": [
@@ -107,7 +107,7 @@
  },
  {
   "date": "2027-01-01",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c03",
   "kind": "Đồng cảm",
   "title": [
@@ -141,7 +141,7 @@
  },
  {
   "date": "2027-01-02",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "04a",
   "kind": "Hài",
   "title": [
@@ -175,7 +175,7 @@
  },
  {
   "date": "2027-01-02",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "03b",
   "kind": "Đồng cảm",
   "title": [
@@ -209,7 +209,7 @@
  },
  {
   "date": "2027-01-03",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c09",
   "kind": "Hài",
   "title": [
@@ -243,7 +243,7 @@
  },
  {
   "date": "2027-01-03",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "05b",
   "kind": "Đồng cảm",
   "title": [
@@ -277,7 +277,7 @@
  },
  {
   "date": "2027-01-04",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "06a",
   "kind": "Hài",
   "title": [
@@ -311,7 +311,7 @@
  },
  {
   "date": "2027-01-04",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "06b",
   "kind": "Đồng cảm",
   "title": [
@@ -345,7 +345,7 @@
  },
  {
   "date": "2027-01-05",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "05a",
   "kind": "Tình huống",
   "title": [
@@ -379,7 +379,7 @@
  },
  {
   "date": "2027-01-05",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "02b",
   "kind": "Đồng cảm",
   "title": [
@@ -413,7 +413,7 @@
  },
  {
   "date": "2027-01-06",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "03a",
   "kind": "Danh sách",
   "title": [
@@ -447,7 +447,7 @@
  },
  {
   "date": "2027-01-06",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c19",
   "kind": "Đồng cảm",
   "title": [
@@ -481,7 +481,7 @@
  },
  {
   "date": "2027-01-07",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "02a",
   "kind": "Tình huống",
   "title": [
@@ -515,7 +515,7 @@
  },
  {
   "date": "2027-01-07",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c21",
   "kind": "Đồng cảm",
   "title": [
@@ -549,7 +549,7 @@
  },
  {
   "date": "2027-01-08",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c05",
   "kind": "Danh sách",
   "title": [
@@ -583,7 +583,7 @@
  },
  {
   "date": "2027-01-08",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "07b",
   "kind": "Đồng cảm",
   "title": [
@@ -617,7 +617,7 @@
  },
  {
   "date": "2027-01-09",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c13",
   "kind": "Hài",
   "title": [
@@ -651,7 +651,7 @@
  },
  {
   "date": "2027-01-09",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c24",
   "kind": "Đồng cảm",
   "title": [
@@ -685,7 +685,7 @@
  },
  {
   "date": "2027-01-10",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "10a",
   "kind": "Hài",
   "title": [
@@ -719,7 +719,7 @@
  },
  {
   "date": "2027-01-10",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c18",
   "kind": "Đồng cảm",
   "title": [
@@ -753,7 +753,7 @@
  },
  {
   "date": "2027-01-11",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "07a",
   "kind": "Tình huống",
   "title": [
@@ -787,7 +787,7 @@
  },
  {
   "date": "2027-01-11",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "13b",
   "kind": "Đồng cảm",
   "title": [
@@ -821,7 +821,7 @@
  },
  {
   "date": "2027-01-12",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c06",
   "kind": "Danh sách",
   "title": [
@@ -855,7 +855,7 @@
  },
  {
   "date": "2027-01-12",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c17",
   "kind": "Đồng cảm",
   "title": [
@@ -889,7 +889,7 @@
  },
  {
   "date": "2027-01-13",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c14",
   "kind": "Tình huống",
   "title": [
@@ -923,7 +923,7 @@
  },
  {
   "date": "2027-01-13",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "08b",
   "kind": "Đồng cảm",
   "title": [
@@ -957,7 +957,7 @@
  },
  {
   "date": "2027-01-14",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c16",
   "kind": "Hài",
   "title": [
@@ -991,7 +991,7 @@
  },
  {
   "date": "2027-01-14",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c20",
   "kind": "Đồng cảm",
   "title": [
@@ -1025,7 +1025,7 @@
  },
  {
   "date": "2027-01-15",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c10",
   "kind": "Tình huống",
   "title": [
@@ -1059,7 +1059,7 @@
  },
  {
   "date": "2027-01-15",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "04b",
   "kind": "Đồng cảm",
   "title": [
@@ -1093,7 +1093,7 @@
  },
  {
   "date": "2027-01-16",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c15",
   "kind": "Hài",
   "title": [
@@ -1127,7 +1127,7 @@
  },
  {
   "date": "2027-01-16",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c26",
   "kind": "Đồng cảm",
   "title": [
@@ -1161,7 +1161,7 @@
  },
  {
   "date": "2027-01-17",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "09a",
   "kind": "Hài",
   "title": [
@@ -1195,7 +1195,7 @@
  },
  {
   "date": "2027-01-17",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c23",
   "kind": "Đồng cảm",
   "title": [
@@ -1229,7 +1229,7 @@
  },
  {
   "date": "2027-01-18",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c11",
   "kind": "Tình huống",
   "title": [
@@ -1263,7 +1263,7 @@
  },
  {
   "date": "2027-01-18",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c25",
   "kind": "Đồng cảm",
   "title": [
@@ -1297,7 +1297,7 @@
  },
  {
   "date": "2027-01-19",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "08a",
   "kind": "Danh sách",
   "title": [
@@ -1331,7 +1331,7 @@
  },
  {
   "date": "2027-01-19",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c22",
   "kind": "Đồng cảm",
   "title": [
@@ -1365,7 +1365,7 @@
  },
  {
   "date": "2027-01-20",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c07",
   "kind": "Danh sách",
   "title": [
@@ -1399,7 +1399,7 @@
  },
  {
   "date": "2027-01-20",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "14b",
   "kind": "Đồng cảm",
   "title": [
@@ -1433,7 +1433,7 @@
  },
  {
   "date": "2027-01-21",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "13a",
   "kind": "Tình huống",
   "title": [
@@ -1467,7 +1467,7 @@
  },
  {
   "date": "2027-01-21",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "10b",
   "kind": "Đồng cảm",
   "title": [
@@ -1501,7 +1501,7 @@
  },
  {
   "date": "2027-01-22",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c12",
   "kind": "Tình huống",
   "title": [
@@ -1535,7 +1535,7 @@
  },
  {
   "date": "2027-01-22",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "09b",
   "kind": "Đồng cảm",
   "title": [
@@ -1569,7 +1569,7 @@
  },
  {
   "date": "2027-01-23",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "11a",
   "kind": "Tết",
   "title": [
@@ -1603,7 +1603,7 @@
  },
  {
   "date": "2027-01-23",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "tet02",
   "kind": "Tết",
   "title": [
@@ -1641,7 +1641,7 @@
  },
  {
   "date": "2027-01-24",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "12a",
   "kind": "Hài",
   "title": [
@@ -1675,7 +1675,7 @@
  },
  {
   "date": "2027-01-24",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c28",
   "kind": "Đồng cảm",
   "title": [
@@ -1709,7 +1709,7 @@
  },
  {
   "date": "2027-01-25",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "14a",
   "kind": "Danh sách",
   "title": [
@@ -1743,7 +1743,7 @@
  },
  {
   "date": "2027-01-25",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "12b",
   "kind": "Đồng cảm",
   "title": [
@@ -1777,7 +1777,7 @@
  },
  {
   "date": "2027-01-26",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "15a",
   "kind": "Tình huống",
   "title": [
@@ -1811,7 +1811,7 @@
  },
  {
   "date": "2027-01-26",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "01b",
   "kind": "Đồng cảm",
   "title": [
@@ -1845,7 +1845,7 @@
  },
  {
   "date": "2027-01-27",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c04",
   "kind": "Tình huống",
   "title": [
@@ -1879,7 +1879,7 @@
  },
  {
   "date": "2027-01-27",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "15b",
   "kind": "Đồng cảm",
   "title": [
@@ -1913,7 +1913,7 @@
  },
  {
   "date": "2027-01-28",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c08",
   "kind": "Danh sách",
   "title": [
@@ -1947,7 +1947,7 @@
  },
  {
   "date": "2027-01-28",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c27",
   "kind": "Tết",
   "title": [
@@ -1981,7 +1981,7 @@
  },
  {
   "date": "2027-01-29",
-  "slot": "trua",
+  "slot": "10:00",
   "key": "c29",
   "kind": "Hài",
   "title": [
@@ -2015,7 +2015,7 @@
  },
  {
   "date": "2027-01-29",
-  "slot": "toi",
+  "slot": "15:00",
   "key": "c30",
   "kind": "Tết",
   "title": [

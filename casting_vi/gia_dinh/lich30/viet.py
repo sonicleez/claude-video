@@ -5,7 +5,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 START = datetime.date(2026, 12, 31)
 WHO = dict(B="bo", M="me", O="ong", A="ba", T="con_trai", G="con_gai")
-# noon, evening. phim01 and tet02 already exist
+# 10:00, 15:00 Vietnam time (all 8 films over 1M views on the studied page went up between 9:00 and 17:00). phim01 and tet02 already exist
 LICH = """phim01 c01|c02 c03|04a 03b|c09 05b|06a 06b|05a 02b|03a c19|02a c21|c05 07b|c13 c24|10a c18|07a 13b|c06 c17|
 c14 08b|c16 c20|c10 04b|c15 c26|09a c23|c11 c25|08a c22|c07 14b|13a 10b|c12 09b|11a tet02|12a c28|14a 12b|15a 01b|c04 15b|c08 c27|c29 c30"""
 OLD = {"phim01": ("../phim01", "Tình huống", "Con làm sai, câu đầu tiên bạn nói là gì?"),
@@ -37,7 +37,7 @@ def main():
     used = [k for d in days for k in d]
     assert len(days) == 30 and len(used) == 60 == len(set(used)) and set(used) == set(films), (len(days), len(used), set(films) ^ set(used))
     for i, d in enumerate(days):
-        for k, slot in zip(d, ("trua", "toi")):
+        for k, slot in zip(d, ("10:00", "15:00")):
             x = films[k]
             plan.append(dict(date=str(START + datetime.timedelta(i)), slot=slot, key=k, kind=x["kind"], title=x["title"], caption=x["caption"], done=k in OLD,
                              lines=[[s["speaker"], s["line"]] for s in x["scenes"]]))
