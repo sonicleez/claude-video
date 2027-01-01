@@ -16,9 +16,9 @@ Kế hoạch dựa trên các video kể chuyện gia đình tiếng Việt đ�
 - Mỗi tập 2 phút 30 đến 3 phút, khoảng 22–26 câu, tạo giọng khoảng 2.400–2.700 credit.
 
 ## Dàn nhân vật
-Đã có: **Lan** (kể chính), **Hùng**, **Mẹ chồng (Bà Hạnh)**, **Bố chồng (Ông Tư)**, **Giang** (em út của Hùng, sinh viên), bé **Bin** và bé **Na**.
+Đã có: **Lan** (kể chính), **Hùng**, **Mẹ chồng (Bà Hạnh)**, **Bố chồng (Ông Phúc)**, **Giang** (em út của Hùng, sinh viên), và bé **Na** (con gái đầu của Lan và Hùng, 5 tuổi). Bé **Na** (em trai) để dành cho mùa sau.
 Cần vẽ thêm (không tốn credit, chỉ tốn thời gian dựng): **Trinh** (chị chồng), **Mẹ Lan**, **Bố Lan**, **Thảo** (bạn thân Lan), **cô Út** (họ hàng nhà chồng).
-Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong câu mở đầu "ba năm sau" để không mâu thuẫn mạch thời gian.
+**Mạch thời gian:** Lan và Hùng cưới được 6 năm, đã có Na 5 tuổi ngay từ đầu mùa. Chủ đề dạy con và khoảng cách thế hệ được rải từ Ngày 4, xen kẽ chủ đề tiền bạc. Hai tập "Đặt tên con" và "Cữ ở nhà nội hay nhà ngoại" là tập hồi tưởng lúc Na chào đời, mở đầu bằng "Sáu năm trước…".
 
 ---
 
@@ -60,10 +60,10 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 - A/B: **Đòi tới cùng / Bỏ qua cho êm**
 
 ### Ngày 4
-**Tập 10 (19:00) · Mẹ chồng chấm điểm con dâu**
-- Mẹ chồng chấm điểm sau 1 năm: nấu ăn 4, dậy sớm 2, tiết kiệm 3. Lan hỏi lại: "Thế con trai mẹ được mấy điểm?"
-- Kết theo hướng hài hước, ai cũng có điểm yếu. Tập nhẹ nhàng.
-- A/B: **Lan khéo / Lan hỗn**
+**Tập 10 (19:00) · Ông bà chiều cháu, mẹ dạy không được**
+- Na khóc là bà cho kẹo, cho xem điện thoại. Lan cấm thì bà bảo "Mày hành con tao à".
+- Lan làm bảng thỏa thuận ba điều cấm, cả nhà ký.
+- A/B: **Ông bà có quyền chiều cháu / Mẹ quyết**
 
 **Tập 11 (21:30) · Tiền phúng viếng bên nội, ai chi?**
 - Đám giỗ họ nhà chồng, mỗi nhà phải góp 5 triệu. Mẹ chồng bảo: "Phần nhà con, con dâu lo."
@@ -86,10 +86,9 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 - Lan quay video đi chợ cùng mẹ, mẹ cũng mua đắt. Hài hước, hai mẹ con làm hòa.
 - A/B: **Lan giận / Lan cho qua**
 
-**Tập 15 (21:30) · Hùng gửi tiền về quê mỗi tháng, giấu vợ**
-- Lan phát hiện mỗi tháng Hùng chuyển 5 triệu về quê. Hùng: "Báo hiếu thì sao phải hỏi?"
-- Lan không phản đối báo hiếu, chỉ phản đối chuyện giấu.
-- A/B: **Báo hiếu không cần hỏi / Phải bàn với vợ**
+**Tập 15 (21:30) · Tiền học thêm, nhà nội bảo phí**
+- Lan cho Na học tiếng Anh 3 triệu một tháng. Bà nội: "Ngày xưa không học thêm vẫn nên người."
+- A/B: **Đầu tư cho con / Phí tiền**
 
 ### Ngày 7 (ngày ấm áp)
 **Tập 16 (19:00) · Mẹ chồng bán rau, cầm quà vặt về cho con dâu**
@@ -118,12 +117,12 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 - A/B: **Hùng đúng / Hùng bất hiếu**
 
 ### Ngày 9
-**Tập 20 (19:00) · Chồng không được rửa bát**
-- Bố chồng: "Đàn ông vào bếp, người ta cười." Hùng lén rửa bát lúc nửa đêm, bị bố bắt gặp.
-- Bố im lặng rồi phụ một tay. Có cảnh hài.
-- A/B: **Chồng nên vào bếp / Việc của vợ**
+**Tập 20 (19:00) · Na bị ông nội đánh**
+- Na làm vỡ bình hoa, ông nội đánh vào tay. Lan phản đối, Hùng bảo "Bố đánh con cũng lớn rồi đấy".
+- Liên hệ chuyện cũ của Tập "Con còn nhỏ thì có lỗi không?".
+- A/B: **Đánh để dạy / Không bao giờ đánh**
 
-**Tập 21 (21:30) · Ngày đầu làm dâu, dậy lúc 7 giờ**
+**Tập 21 (21:30) · Ngày đầu làm dâu, dậy lúc 7 giờ (hồi tưởng)**
 - Lan dậy 7 giờ, cả nhà đã ăn sáng xong. Mẹ chồng: "Nhà này 5 giờ đã quét sân."
 - Lan đề xuất chia lịch việc nhà, dán lên tủ lạnh.
 - A/B: **Dâu phải dậy sớm / Chia việc công bằng**
@@ -134,10 +133,11 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 - Hóa đơn tháng sau: phòng Lan chỉ chiếm 15%.
 - A/B: **Lắp đồng hồ riêng / Quá sòng phẳng**
 
-**Tập 23 (21:30) · Phòng riêng không có khóa**
-- Mẹ chồng tháo khóa phòng ngủ: "Nhà mình có ai lạ đâu mà khóa."
-- Câu gắt: "Cô có gì phải giấu?" Hùng lắp lại khóa và nói thẳng với mẹ.
-- A/B: **Cần khóa / Không cần**
+**Tập 23 (21:30) · Bà nội dạy cháu nói xấu mẹ**
+- Na nói: "Bà bảo mẹ lười." Lan sốc.
+- Lan không cãi, nói chuyện riêng với mẹ chồng. Hóa ra là câu đùa bị Na nghe nhầm.
+- Tập đảo, để xem người xem có vội trách mẹ chồng không.
+- A/B: **Lan nghĩ xấu quá nhanh / Đáng lo**
 
 ### Ngày 11
 **Tập 24 (19:00) · Chị chồng về ở, con dâu thành ô sin (P1)**
@@ -155,10 +155,10 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 - Tập đảo góc nhìn để làm người xem dịu lại.
 - A/B: **Thông cảm cho mẹ / Vẫn là kiểm soát**
 
-**Tập 27 (21:30) · Lan làm online ở nhà, bị coi là thất nghiệp**
-- Họ hàng hỏi "Sao suốt ngày ở nhà?". Mẹ chồng giao việc nhà vì nghĩ Lan rảnh.
-- Lan in bảng thu nhập tháng, kiếm nhiều hơn Hùng.
-- A/B: **Khoe để được tôn trọng / Im lặng cho lành**
+**Tập 27 (21:30) · Gửi con cho bà nội trông, đổi lại là mất quyền**
+- Bà trông Na miễn phí, đổi lại bà quyết mọi chuyện: ăn gì, học gì.
+- Lan cân nhắc thuê người trông trẻ. Mẹ chồng tự ái.
+- A/B: **Gửi bà / Thuê người**
 
 ### Ngày 13
 **Tập 28 (19:00) · Đồ ăn con dâu nấu, mẹ chồng đổ cho chó**
@@ -173,7 +173,7 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 
 ### Ngày 14 (ngày ấm áp)
 **Tập 30 (19:00) · Bố chồng ít nói nhất nhà**
-- Ông Tư cả năm không nói với Lan quá mười câu. Lan đẻ khó, ông là người chạy xe máy 20 cây số mua máu.
+- Ông Phúc cả năm không nói với Lan quá mười câu. Lan đẻ khó, ông là người chạy xe máy 20 cây số mua máu.
 - Tập ấm áp.
 - A/B: **Bố chồng bạn thế nào? (mời kể chuyện)**
 
@@ -186,15 +186,15 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 ## TUẦN 3: NGƯỜI CHỒNG ĐỨNG Ở ĐÂU
 
 ### Ngày 15
-**Tập 32 (19:00) · Chồng nói "Mẹ nói gì em cứ nghe" (P1)**
-- Lan bị mẹ chồng mắng trước mặt khách. Hùng bảo: "Em nhịn đi."
-- Lan đếm: một năm cô đã nghe câu "nhịn đi" 47 lần.
-- Dừng ở: Lan dọn đồ về nhà mẹ đẻ.
+**Tập 32 (19:00) · Phải đẻ con trai (P1)**
+- Câu mở đầu, mẹ chồng: "Đứa đầu con gái thì phải đẻ thêm thằng cu."
+- Mẹ chồng mang thuốc bắc "sinh con trai" về. Lan đổ đi thì bị phát hiện.
+- Dừng ở: mẹ chồng mời thầy bói về nhà.
 
-**Tập 33 (21:30) · Chồng nói "Mẹ nói gì em cứ nghe" (P2)**
-- Mẹ Lan (nhân vật mới) gọi Hùng sang nói chuyện. Bà không mắng mà kể chuyện của chính mình ngày xưa.
-- Hùng về nói chuyện với mẹ mình.
-- A/B: **Vợ về nhà ngoại là đúng / Làm to chuyện**
+**Tập 33 (21:30) · Phải đẻ con trai (P2)**
+- Bác sĩ giải thích bằng hình minh hoạ đơn giản: giới tính do bên nào quyết định.
+- Bố chồng: "Con gái tôi cũng nuôi tôi lúc ốm đấy thôi."
+- A/B: **Sinh thêm / Dừng lại**
 
 ### Ngày 16
 **Tập 34 (19:00) · Đứng giữa vợ và mẹ, chọn ai?**
@@ -208,8 +208,8 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 - A/B: **Chồng nên bênh vợ công khai / Nên nói riêng**
 
 ### Ngày 17
-**Tập 36 (19:00) · Chồng đi nhậu, vợ ở nhà dỗ con (Bin 1 tuổi)**
-- Ba năm sau: Bin thức đêm, Hùng đi nhậu với đồng nghiệp tới 1 giờ sáng. Mẹ chồng bảo "Đàn ông phải có quan hệ".
+**Tập 36 (19:00) · Chồng đi nhậu, vợ ở nhà dỗ con (Na sốt đêm)**
+- Na sốt cao giữa đêm, Hùng đi nhậu với đồng nghiệp tới 1 giờ sáng. Mẹ chồng bảo "Đàn ông phải có quan hệ".
 - Lan chụp ảnh thâm quầng mắt suốt 30 ngày, gửi cho Hùng.
 - A/B: **Nhậu là công việc / Ích kỷ**
 
@@ -229,10 +229,10 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 - A/B: **Chồng con trai mẹ / Chồng của vợ**
 
 ### Ngày 19
-**Tập 40 (19:00) · Vợ kiếm nhiều hơn chồng**
-- Lan được thăng chức, lương gấp đôi Hùng. Mẹ chồng: "Đàn bà giỏi quá, chồng mất mặt."
-- Hùng tự ái, hai vợ chồng chiến tranh lạnh.
-- A/B: **Lan nên giảm việc / Hùng phải vượt qua**
+**Tập 40 (19:00) · Họp phụ huynh, chỉ có mẹ đi**
+- Năm năm liền chỉ Lan đi họp phụ huynh. Cô giáo tưởng Lan làm mẹ đơn thân.
+- Hùng đi họp lần đầu và không biết con học lớp mấy. Tập hài.
+- A/B: **Bố cũng phải đi / Việc của mẹ**
 
 **Tập 41 (21:30) · Chồng đăng ảnh với "bạn thân" (P1)**
 - Hùng đi chơi với bạn nữ thân từ thời đại học, cả hai mặc áo đôi. Lan phát hiện trên mạng.
@@ -258,65 +258,65 @@ Tập có Bin là giai đoạn sau khi hai vợ chồng có con, ghi rõ trong c
 
 ---
 
-## TUẦN 4: CON CÁI VÀ ÔNG BÀ (ba năm sau, đã có Bin)
+## TUẦN 4: CHỒNG, NHÀ CHỒNG VÀ KÝ ỨC NGÀY NA CHÀO ĐỜI
 
 ### Ngày 22
-**Tập 46 (19:00) · Phải đẻ con trai (P1)**
-- Câu mở đầu, mẹ chồng: "Đứa đầu con gái thì phải đẻ thêm thằng cu."
-- Mẹ chồng mang thuốc bắc "sinh con trai" về. Lan đổ đi thì bị phát hiện.
-- Dừng ở: mẹ chồng mời thầy bói về nhà.
+**Tập 46 (19:00) · Chồng nói "Mẹ nói gì em cứ nghe" (P1)**
+- Lan bị mẹ chồng mắng trước mặt khách. Hùng bảo: "Em nhịn đi."
+- Lan đếm: một năm cô đã nghe câu "nhịn đi" 47 lần.
+- Dừng ở: Lan dọn đồ về nhà mẹ đẻ.
 
-**Tập 47 (21:30) · Phải đẻ con trai (P2)**
-- Bác sĩ giải thích bằng hình minh hoạ đơn giản: giới tính do bên nào quyết định.
-- Bố chồng: "Con gái tôi cũng nuôi tôi lúc ốm đấy thôi."
-- A/B: **Sinh thêm / Dừng lại**
+**Tập 47 (21:30) · Chồng nói "Mẹ nói gì em cứ nghe" (P2)**
+- Mẹ Lan (nhân vật mới) gọi Hùng sang nói chuyện. Bà không mắng mà kể chuyện của chính mình ngày xưa.
+- Hùng về nói chuyện với mẹ mình.
+- A/B: **Vợ về nhà ngoại là đúng / Làm to chuyện**
 
 ### Ngày 23
-**Tập 48 (19:00) · Ông bà chiều cháu, mẹ dạy không được**
-- Bin khóc là bà cho kẹo, cho xem điện thoại. Lan cấm thì bà bảo "Mày hành con tao à".
-- Lan làm bảng thỏa thuận ba điều cấm, cả nhà ký.
-- A/B: **Ông bà có quyền chiều cháu / Mẹ quyết**
+**Tập 48 (19:00) · Mẹ chồng chấm điểm con dâu**
+- Mẹ chồng chấm điểm sau 1 năm: nấu ăn 4, dậy sớm 2, tiết kiệm 3. Lan hỏi lại: "Thế con trai mẹ được mấy điểm?"
+- Kết theo hướng hài hước, ai cũng có điểm yếu. Tập nhẹ nhàng.
+- A/B: **Lan khéo / Lan hỗn**
 
-**Tập 49 (21:30) · Đặt tên con, ai quyết?**
+**Tập 49 (21:30) · Đặt tên con, ai quyết? (hồi tưởng)**
 - Ông bà nội đã chọn tên từ trước khi Lan sinh, tên theo bên nội. Lan muốn đặt tên khác.
 - A/B: **Theo ông bà / Bố mẹ quyết**
 
 ### Ngày 24
-**Tập 50 (19:00) · Cữ ở nhà nội hay nhà ngoại? (P1)**
+**Tập 50 (19:00) · Cữ ở nhà nội hay nhà ngoại? (P1) (hồi tưởng)**
 - Lan muốn về nhà mẹ đẻ ở cữ. Mẹ chồng: "Đẻ cháu nội thì phải ở nhà nội."
 - Dừng ở: mẹ chồng và mẹ Lan gặp nhau ở bệnh viện.
 
-**Tập 51 (21:30) · Cữ ở nhà nội hay nhà ngoại? (P2)**
+**Tập 51 (21:30) · Cữ ở nhà nội hay nhà ngoại? (P2) (hồi tưởng)**
 - Hai bà thông gia "đấu nhau" bằng nồi cháo, cảnh hài. Cuối cùng chia: tháng đầu ở nhà ngoại, sau đó về nhà nội.
 - A/B: **Nhà nội / Nhà ngoại**
 
 ### Ngày 25
-**Tập 52 (19:00) · Bin bị ông nội đánh**
-- Bin làm vỡ bình hoa, ông nội đánh vào tay. Lan phản đối, Hùng bảo "Bố đánh con cũng lớn rồi đấy".
-- Liên hệ chuyện cũ của Tập "Con còn nhỏ thì có lỗi không?".
-- A/B: **Đánh để dạy / Không bao giờ đánh**
+**Tập 52 (19:00) · Chồng không được rửa bát**
+- Bố chồng: "Đàn ông vào bếp, người ta cười." Hùng lén rửa bát lúc nửa đêm, bị bố bắt gặp.
+- Bố im lặng rồi phụ một tay. Có cảnh hài.
+- A/B: **Chồng nên vào bếp / Việc của vợ**
 
-**Tập 53 (21:30) · Gửi con cho bà nội trông, đổi lại là mất quyền**
-- Bà trông Bin miễn phí, đổi lại bà quyết mọi chuyện: ăn gì, học gì.
-- Lan cân nhắc thuê người trông trẻ. Mẹ chồng tự ái.
-- A/B: **Gửi bà / Thuê người**
+**Tập 53 (21:30) · Lan làm online ở nhà, bị coi là thất nghiệp**
+- Họ hàng hỏi "Sao suốt ngày ở nhà?". Mẹ chồng giao việc nhà vì nghĩ Lan rảnh.
+- Lan in bảng thu nhập tháng, kiếm nhiều hơn Hùng.
+- A/B: **Khoe để được tôn trọng / Im lặng cho lành**
 
 ### Ngày 26
-**Tập 54 (19:00) · Họp phụ huynh, chỉ có mẹ đi**
-- Năm năm liền chỉ Lan đi họp phụ huynh. Cô giáo tưởng Lan làm mẹ đơn thân.
-- Hùng đi họp lần đầu và không biết con học lớp mấy. Tập hài.
-- A/B: **Bố cũng phải đi / Việc của mẹ**
+**Tập 54 (19:00) · Vợ kiếm nhiều hơn chồng**
+- Lan được thăng chức, lương gấp đôi Hùng. Mẹ chồng: "Đàn bà giỏi quá, chồng mất mặt."
+- Hùng tự ái, hai vợ chồng chiến tranh lạnh.
+- A/B: **Lan nên giảm việc / Hùng phải vượt qua**
 
-**Tập 55 (21:30) · Tiền học thêm, nhà nội bảo phí**
-- Lan cho Bin học tiếng Anh 3 triệu một tháng. Bà nội: "Ngày xưa không học thêm vẫn nên người."
-- A/B: **Đầu tư cho con / Phí tiền**
+**Tập 55 (21:30) · Hùng gửi tiền về quê mỗi tháng, giấu vợ**
+- Lan phát hiện mỗi tháng Hùng chuyển 5 triệu về quê. Hùng: "Báo hiếu thì sao phải hỏi?"
+- Lan không phản đối báo hiếu, chỉ phản đối chuyện giấu.
+- A/B: **Báo hiếu không cần hỏi / Phải bàn với vợ**
 
 ### Ngày 27
-**Tập 56 (19:00) · Bà nội dạy cháu nói xấu mẹ**
-- Bin nói: "Bà bảo mẹ lười." Lan sốc.
-- Lan không cãi, nói chuyện riêng với mẹ chồng. Hóa ra là câu đùa bị Bin nghe nhầm.
-- Tập đảo, để xem người xem có vội trách mẹ chồng không.
-- A/B: **Lan nghĩ xấu quá nhanh / Đáng lo**
+**Tập 56 (19:00) · Phòng riêng không có khóa**
+- Mẹ chồng tháo khóa phòng ngủ: "Nhà mình có ai lạ đâu mà khóa."
+- Câu gắt: "Cô có gì phải giấu?" Hùng lắp lại khóa và nói thẳng với mẹ.
+- A/B: **Cần khóa / Không cần**
 
 **Tập 57 (21:30) · Bố mẹ già yếu, ai chăm? (P1)**
 - Bố chồng đột quỵ. Trinh và Giang đều bận, đẩy hết cho vợ chồng Lan.
