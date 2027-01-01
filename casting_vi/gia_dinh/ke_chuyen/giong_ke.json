@@ -1,11 +1,35 @@
 {
- "_": "Narrator casting, ElevenLabs voices through the ITERA API, eleven_v3, language vi. Choice of the user: pending.",
- "Nữ A": {"name": "Thảo", "voice": "558B1EcdabtcSdleer40"},
- "Nữ B": {"name": "Hiền", "voice": "jdlxsPOZOHdGEfcItXVu"},
- "Nữ C": {"name": "An", "voice": "Q7XJO40lrbzqrkrnlA7V"},
- "Nữ D": {"name": "Minh An", "voice": "1pVpGyneZSgPV1ng2IFM"},
- "Nữ E": {"name": "Mai", "voice": "d5HVupAWCwe4e6GvMCAL"},
- "Nam A": {"name": "Dũng", "voice": "1spX5aWUTJxCVTQHaBi1"},
- "Nam B": {"name": "Tôn", "voice": "4HGP1feHKTQ1DJst6Tk8"},
- "Nam C": {"name": "Tuấn Khang", "voice": "GaEEAHHYlbueVlFfyrPr"}
+ "_": "Narrator casting, ElevenLabs voices through the ITERA API, eleven_v3, language vi, stability 0.5. CHOSEN by the user: Nữ B (Hiền) for stories about the mother, Nam A (Dũng) for stories about the father.",
+ "Nữ A": {
+  "name": "Thảo",
+  "voice": "558B1EcdabtcSdleer40"
+ },
+ "Nữ B": {
+  "name": "Hiền",
+  "voice": "jdlxsPOZOHdGEfcItXVu"
+ },
+ "Nữ C": {
+  "name": "An",
+  "voice": "Q7XJO40lrbzqrkrnlA7V"
+ },
+ "Nữ D": {
+  "name": "Minh An",
+  "voice": "1pVpGyneZSgPV1ng2IFM"
+ },
+ "Nữ E": {
+  "name": "Mai",
+  "voice": "d5HVupAWCwe4e6GvMCAL"
+ },
+ "Nam A": {
+  "name": "Dũng",
+  "voice": "1spX5aWUTJxCVTQHaBi1"
+ },
+ "Nam B": {
+  "name": "Tôn",
+  "voice": "4HGP1feHKTQ1DJst6Tk8"
+ },
+ "Nam C": {
+  "name": "Tuấn Khang",
+  "voice": "GaEEAHHYlbueVlFfyrPr"
+ }
 }
