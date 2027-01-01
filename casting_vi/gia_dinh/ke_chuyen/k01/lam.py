@@ -7,11 +7,11 @@ LOOK = ("LOCATION, a modest Vietnamese kitchen in soft daylight: white tiled wal
         "and a flowered green curtain below, stove on the left, wooden table in the foreground")
 PART = {
  "a": (["me", "con_gai", "bo"], 24,
-  "The mother stands at the sink in front of the window washing bowls, seen in three-quarter view so that her face stays visible. She never stops working.",
+  "The mother stands on the floor in front of the counter, washing bowls in the sink, seen in three-quarter back view with her face in profile. She never stops working.",
   """0-3s: The daughter leans in at the left edge with one bare foot and one sock on. Only the daughter speaks: "Mẹ ơi, tất con đâu?"
-3-4s: The mother, without turning, points with a soapy finger under the table; the daughter bends down, finds the sock and runs out of the picture to the left.
+3-4s: The mother, without turning, points with a soapy finger at the floor on the left; the daughter bends down, picks up a small white sock and runs out of the picture to the left.
 4-7s: The father steps in at the right edge patting his pockets. Only the father speaks: "Em ơi, chìa khóa xe anh đâu?"
-7-9s: The mother takes a key from the hook beside the shelf and hands it over without looking; he smiles and leaves to the right.
+7-9s: The mother takes a motorbike key from the window sill and hands it over without looking; he smiles and leaves to the right.
 9-24s: NOBODY SPEAKS, all mouths closed. The mother is alone. She rinses a bowl and puts it in the rack, wipes the counter, then goes on washing. Her face slowly becomes tired and thoughtful; she looks out of the window for a moment, breathes out, and goes back to the bowls. At the end she stands at the sink with her back half turned to us, hands in the soapy water.""",
   "The camera moves in towards the mother very slowly during the whole take."),
  "b": (["me", "con_trai"], 26,
@@ -24,8 +24,10 @@ PART = {
 }
 k = sys.argv[1]; who, sec, scene, line, cam = PART[k]; n = len(who)
 refs = "\n".join(f"- Image {i}: CHARACTER, {CAST[c]['look']}. Take the face, hair, body and clothes from it; ignore its background. Speaks in {CAST[c]['voice']}." for i, c in enumerate(who, 1))
-paths = [str(G / CAST[c]["ref"]) for c in who] + [str(G / "boi_canh/bep_sang.jpg")]
-refs += f"\n- Image {n+1}: {LOOK}. This is the only place in the film."
+paths = [str(G / CAST[c]["ref"]) for c in who] + [str(D / "mo.jpg")]
+refs += f"\n- Image {n+1}: {LOOK}. This is the only place in the film. It also shows where the mother stands: on the floor IN FRONT of the counter, between the camera and the counter, her whole body in front of it, never behind or inside the counter."
+if k == "a":
+    refs += " Start the film exactly from this picture."
 if k == "b":
     refs += f"\n- Image {n+2}: FIRST FRAME, the last picture of the shot before. Start exactly from this picture: same camera position, same light, same mother at the sink, same objects. The film continues without a break."
     paths.append(str(D / "cuoi_a.jpg"))
