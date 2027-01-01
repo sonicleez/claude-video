@@ -1,0 +1,47 @@
+{
+ "title": [
+  "CẢ NHÀ CÓ ÁO TẾT",
+  "TRỪ MỘT NGƯỜI"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "fade": 1.6,
+ "scenes": [
+  {
+   "clip": "lien.mp4",
+   "start": 0,
+   "end": 30.0,
+   "subs": [
+    [
+     0.45,
+     2.98,
+     "Đủ hết rồi nhé, về thôi."
+    ],
+    [
+     5.71,
+     7.94,
+     "Ơ, thế áo của mẹ đâu?"
+    ],
+    [
+     8.25,
+     11.22,
+     "Mẹ còn cái áo\nnăm kia, mới lắm."
+    ],
+    [
+     12.07,
+     15.76,
+     "Thế sao mẹ cứ sờ\ncái áo đỏ này?"
+    ],
+    [
+     16.37,
+     18.5,
+     "Mẹ ngắm tí thôi mà."
+    ],
+    [
+     20.85,
+     24.98,
+     "Bố dặn con rồi, Tết\nnày phải có áo cho mẹ!"
+    ]
+   ]
+  }
+ ]
+}

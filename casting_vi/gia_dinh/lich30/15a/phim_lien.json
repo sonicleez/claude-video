@@ -1,0 +1,47 @@
+{
+ "title": [
+  "CON XIN TIỀN MUA ĐỒ CHƠI",
+  "BỐ ĐƯA 3 CÁI LỌ"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "fade": 1.6,
+ "scenes": [
+  {
+   "clip": "lien.mp4",
+   "start": 0,
+   "end": 30.0,
+   "subs": [
+    [
+     0,
+     3.79,
+     "Bố ơi, mua cho con\ncon rô bốt này đi!"
+    ],
+    [
+     3.88,
+     8.03,
+     "Bố không mua. Nhưng\nbố giúp con tự mua."
+    ],
+    [
+     8.48,
+     13.39,
+     "Lọ để tiêu, lọ để\ndành, lọ để tặng."
+    ],
+    [
+     13.56,
+     16.83,
+     "Lọ để tặng là\ntặng ai hả bố?"
+    ],
+    [
+     16.9,
+     19.61,
+     "Tặng người mà con thương."
+    ],
+    [
+     20.81,
+     24.04,
+     "Thế con để dành mua\nquà cho em trước ạ."
+    ]
+   ]
+  }
+ ]
+}

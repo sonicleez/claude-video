@@ -1,7 +1,7 @@
 {
  "place": "boi_canh/phong_ngu_san_go.jpg",
  "look": "a modest Vietnamese bedroom in soft afternoon light: wooden floor with a woven mat, a low bed with a floral blanket on the left, an old wooden wardrobe on the right, a window with thin white curtains, an open cardboard box of old things on the mat",
- "set_up": "The mother and the daughter sit side by side on the woven mat next to the open box, mother on the left, daughter on the right. They stay seated there for the whole film. The old photo is small and only its back is seen by the camera.",
+ "set_up": "The mother and the daughter sit side by side on the woven mat next to the open box, mother on the left, daughter on the right. They stay seated there for the whole film. The old photo is small and only its back is seen by the camera. A hairbrush lies on the mat in front of the daughter.",
  "script": [
   {
    "speaker": "con_gai",
@@ -26,7 +26,7 @@
   {
    "speaker": "con_gai",
    "line": "Thế bây giờ mẹ hát cho con nghe đi!",
-   "beat": "The daughter hands her a hairbrush like a microphone, excited."
+   "beat": "The daughter picks up the hairbrush and holds it out to her mother like a microphone, first silently; then she says her line one single time and waits."
   },
   {
    "speaker": "me",

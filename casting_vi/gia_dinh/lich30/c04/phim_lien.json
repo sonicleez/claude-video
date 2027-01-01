@@ -1,0 +1,47 @@
+{
+ "title": [
+  "CON SỢ BÓNG TỐI",
+  "BỐ KHÔNG CHÊ CON NHÁT"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "fade": 1.6,
+ "scenes": [
+  {
+   "clip": "lien.mp4",
+   "start": 0,
+   "end": 30.0,
+   "subs": [
+    [
+     0.8,
+     3.89,
+     "Bố ơi, trong tủ\ncó con gì ấy!"
+    ],
+    [
+     4.32,
+     6.75,
+     "Để bố hỏi xem nó cần gì."
+    ],
+    [
+     9.87,
+     13.16,
+     "Nó bảo nó cũng sợ\ntối, xin ngủ nhờ."
+    ],
+    [
+     13.71,
+     17.12,
+     "Bạn đừng sợ.\nCó tớ đây rồi."
+    ],
+    [
+     17.89,
+     21.43,
+     "Thế đêm nay hai\nbạn trông nhau nhé."
+    ],
+    [
+     21.43,
+     24.98,
+     "Vâng, bố cứ ngủ\nđi ạ. Có con rồi."
+    ]
+   ]
+  }
+ ]
+}

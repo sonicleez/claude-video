@@ -1,0 +1,47 @@
+{
+ "title": [
+  "SƠN LẠI NHÀ ĐÓN TẾT",
+  "CHỪA CHỖ NÀY RA!"
+ ],
+ "note": "Nhân vật và giọng nói tạo bằng AI",
+ "fade": 1.6,
+ "scenes": [
+  {
+   "clip": "lien.mp4",
+   "start": 0,
+   "end": 10.0,
+   "subs": [
+    [
+     0,
+     1.9,
+     "Khoan, anh đừng\nsơn chỗ này!"
+    ],
+    [
+     1.9,
+     4.39,
+     "Có mấy vạch bút\nchì thôi mà em."
+    ],
+    [
+     5.26,
+     7.34,
+     "Vạch này con ba tuổi,\ncòn phải vịn mẹ."
+    ],
+    [
+     7.34,
+     8.7,
+     "Còn vạch này, hôm\ncon vào lớp một."
+    ],
+    [
+     8.7,
+     8.82,
+     "Sơn đi là mất\nhết đấy anh ạ."
+    ],
+    [
+     8.82,
+     9.75,
+     "Thôi, tường này\nđể xấu cũng được."
+    ]
+   ]
+  }
+ ]
+}

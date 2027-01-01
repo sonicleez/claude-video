@@ -88,7 +88,9 @@ def film(k, model):
         said = " ".join(x[0] for x in w[i:j])
         print(f"  {difflib.SequenceMatcher(None, plain(said), plain(t)).ratio():.2f} | {t} | {said}")
         if i < j:
-            subs.append([round(max(0, w[i][1] - 0.05), 2), w[j - 1][2] + 0.7, wrap(t)])
+            # a first word long before the second is a wrong time mark: start just before the second
+            begin = w[i + 1][1] - 0.5 if i + 1 < j and w[i + 1][1] - w[i][1] > 1.2 else w[i][1]
+            subs.append([round(max(0, begin - 0.05), 2), w[j - 1][2] + 0.7, wrap(t)])
     for x, y in zip(subs, subs[1:] + [[dur]]):
         x[1] = round(min(x[1], y[0]), 2)
     (d / "phim_lien.json").write_text(json.dumps({"title": script["title"], "note": "Nhân vật và giọng nói tạo bằng AI", "fade": 1.6,
