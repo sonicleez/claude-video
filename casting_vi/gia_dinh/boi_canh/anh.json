@@ -14,5 +14,82 @@
   "aspect": "9:16",
   "refs": [],
   "prompt": "Photorealistic vertical photo, eye level: an empty lane of a Vietnamese Tet flower market in Hanoi on a soft sunny morning. On the left a stall full of pink peach blossom branches in red buckets; behind, baskets of fresh vegetables, yellow chrysanthemum pots, red lanterns and faded awnings; on the right an open lane with trees. Clear free space in the foreground. Warm natural light. No people, no text, no watermark."
+ },
+ {
+  "name": "phong_ngu_san_go",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a modest Vietnamese bedroom in soft afternoon light: wooden floor with a woven mat, a low bed with a floral blanket on the left, an old wooden wardrobe on the right, a window with thin white curtains, an open cardboard box of old things on the mat. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "bep_sang",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a bright modest Vietnamese kitchen in the morning: white tiled wall, a wooden table in front with a basket of green vegetables and a few bowls and chopsticks, a sink under a sunny window at the back, small plant pots on the sill. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "cua_hang_ao_tet",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a small Vietnamese clothing shop before Tet, warm light: racks of colourful clothes on both sides, one elegant long red dress hanging at the front of the left rack, a mirror and a small pot of yellow apricot blossoms at the back. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "phong_khach_ban_go",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a modest Vietnamese living room in the afternoon: a low wooden table in front with three empty glass jars and a small toy catalogue, a brown wooden sofa behind it, a pale green wall with a bookshelf, a window with light on the right. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "phong_khach_son_lai",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a modest Vietnamese living room being repainted in daylight: a wooden door frame in the middle with several short pencil height marks on the wall beside it, fresh cream paint on the left part of the wall, old faded yellow paint around the marks, a paint bucket and newspapers on the floor, a small ladder on the right. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "phong_ngu_be_dem",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a small child's bedroom at night lit by one warm bedside lamp: a single bed with a yellow blanket on the left, a wooden wardrobe with one door slightly open on the right, soft drawings on the wall, a dark window. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "bep_dem",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a small modest Vietnamese kitchen at night: a square wooden table in front under a warm hanging lamp, two glasses of tea, shelves with bowls and jars on the wall, a dark window at the back. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "san_que_ban_tra",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: the brick courtyard of an old Vietnamese village house in late afternoon sun: a low wooden tea table with a teapot and small cups, two low wooden chairs, a tiled roof house behind, areca palms and a clay water jar on the left. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "vuon_dao",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a peach blossom garden in northern Vietnam in soft winter daylight: rows of pink peach trees, brown earth path, in front several cut peach branches standing in a row of clay pots, one of them very small with few blossoms. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "phong_khach_tet",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a modest Vietnamese living room decorated for Tet in daylight: a long brown wooden sofa in the middle, a big vase of pink peach blossoms on the left, a small kumquat tree on the right, red paper decorations without any writing on the cream wall. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
+ },
+ {
+  "name": "phong_ngu_vali",
+  "kind": "image",
+  "aspect": "9:16",
+  "refs": [],
+  "prompt": "Photorealistic vertical photo at eye level, film location without people: a modest Vietnamese bedroom in warm evening light: a double bed with a light blue blanket in front, a big open dark red suitcase on it half full of folded clothes and a gift box, a wooden wardrobe on the left, a small window with curtains on the right. Real, lived-in, warm natural colours, clear free space where people can be. No people, no text, no letters, no watermark."
  }
 ]

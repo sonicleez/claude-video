@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/phong_khach_tet.jpg",
+ "look": "a modest Vietnamese living room decorated for Tet in daylight: a long brown wooden sofa in the middle, a big vase of pink peach blossoms on the left, a small kumquat tree on the right, red paper decorations without any writing on the cream wall",
+ "set_up": "All four are together on the sofa, facing the camera as if for a family photo: the father on the left, the son, the daughter, the mother on the right. They stay on this sofa for the whole film.",
+ "script": [
+  {
+   "speaker": "bo",
+   "line": "Nhìn đây! Bố hẹn giờ mười giây!",
+   "beat": "The father hurries in from the left and squeezes onto the sofa, out of breath, pointing at the camera."
+  },
+  {
+   "speaker": "me",
+   "line": "Con ơi, mở mắt ra!",
+   "beat": "The son sits with eyes shut and a silly face; the mother poses stiffly and speaks through her smile."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Anh giơ sừng lên đầu con!",
+   "beat": "The son makes finger horns behind the daughter's head; she turns around, protesting."
+  },
+  {
+   "speaker": "con_trai",
+   "line": "Tại bố cứ cười trước đấy ạ!",
+   "beat": "The son points at the father, who is laughing."
+  },
+  {
+   "speaker": "bo",
+   "line": "Bốn mươi sáu tấm rồi đấy nhé!",
+   "beat": "The father wipes his glasses, laughing helplessly."
+  },
+  {
+   "speaker": "me",
+   "line": "Thôi, tấm lộn xộn này đẹp nhất.",
+   "beat": "The mother gives up posing and pulls everybody close."
+  }
+ ],
+ "ending": "All four fall against each other laughing silently, then settle into one warm hug on the sofa and look at the camera with real smiles, completely still like a photograph."
+}

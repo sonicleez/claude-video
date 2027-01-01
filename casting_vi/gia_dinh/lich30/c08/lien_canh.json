@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/san_que_ban_tra.jpg",
+ "look": "the brick courtyard of an old Vietnamese village house in late afternoon sun: a low wooden tea table with a teapot and small cups, two low wooden chairs, a tiled roof house behind, areca palms and a clay water jar on the left",
+ "set_up": "The grandfather sits on the left chair and the father on the right chair at the low tea table, turned to each other. They stay seated there for the whole film.",
+ "script": [
+  {
+   "speaker": "ong",
+   "line": "Một: gọi cho bố, không cần có việc.",
+   "beat": "The grandfather holds up one finger, half joking."
+  },
+  {
+   "speaker": "bo",
+   "line": "Hai: nghe chuyện cũ như mới nghe lần đầu.",
+   "beat": "The father laughs and pours tea for him."
+  },
+  {
+   "speaker": "ong",
+   "line": "Ba: khen món mẹ nấu, xin thêm bát nữa.",
+   "beat": "The grandfather nods towards the house, smiling."
+  },
+  {
+   "speaker": "bo",
+   "line": "Bốn: dạy bố dùng điện thoại, đừng thở dài.",
+   "beat": "The father takes a phone from the table and shows it to him patiently."
+  },
+  {
+   "speaker": "ong",
+   "line": "Năm: về thôi. Không cần mang gì cả.",
+   "beat": "The grandfather puts the cup down and looks at him, sincere."
+  },
+  {
+   "speaker": "bo",
+   "line": "Vâng, cuối tuần này con lại về.",
+   "beat": "The father is moved and puts his hand on the grandfather's hand."
+  }
+ ],
+ "ending": "They lift their small cups, drink slowly and look out at the sunny courtyard together; the grandfather pats the father's knee, content."
+}

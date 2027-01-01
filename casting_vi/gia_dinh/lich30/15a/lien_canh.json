@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/phong_khach_ban_go.jpg",
+ "look": "a modest Vietnamese living room in the afternoon: a low wooden table in front with three empty glass jars and a small toy catalogue, a brown wooden sofa behind it, a pale green wall with a bookshelf, a window with light on the right",
+ "set_up": "The father and the son sit side by side on the sofa behind the low table with the three glass jars, father on the left, son on the right. They stay seated there for the whole film.",
+ "script": [
+  {
+   "speaker": "con_trai",
+   "line": "Bố ơi, mua cho con con rô bốt này đi!",
+   "beat": "The son points at a page of the toy catalogue, begging."
+  },
+  {
+   "speaker": "bo",
+   "line": "Bố không mua. Nhưng bố giúp con tự mua.",
+   "beat": "The father smiles calmly and closes the catalogue."
+  },
+  {
+   "speaker": "bo",
+   "line": "Lọ để tiêu, lọ để dành, lọ để tặng.",
+   "beat": "The father touches the first, the second and the third jar in turn."
+  },
+  {
+   "speaker": "con_trai",
+   "line": "Lọ để tặng là tặng ai hả bố?",
+   "beat": "The son touches the third jar, puzzled."
+  },
+  {
+   "speaker": "bo",
+   "line": "Tặng người mà con thương.",
+   "beat": "The father looks at him warmly."
+  },
+  {
+   "speaker": "con_trai",
+   "line": "Thế con để dành mua quà cho em trước ạ.",
+   "beat": "The son takes a coin from his pocket and holds it over the third jar."
+  }
+ ],
+ "ending": "The son drops the coin into the third jar with a small clink; the father is surprised and touched, puts his arm around him, and both look at the one coin in the jar."
+}

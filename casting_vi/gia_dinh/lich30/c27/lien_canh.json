@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/vuon_dao.jpg",
+ "look": "a peach blossom garden in northern Vietnam in soft winter daylight: rows of pink peach trees, brown earth path, in front several cut peach branches standing in a row of clay pots, one of them very small with few blossoms",
+ "set_up": "The father stands on the left and the daughter on the right of the row of pots with the peach branches. They stay in this spot for the whole film.",
+ "script": [
+  {
+   "speaker": "bo",
+   "line": "Bố thích cành này, dáng rồng bay!",
+   "beat": "The father proudly holds up a crooked branch."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Giống cái móc áo hơn bố ạ.",
+   "beat": "The daughter tilts her head and giggles."
+  },
+  {
+   "speaker": "bo",
+   "line": "Thế con chọn cành nào?",
+   "beat": "The father puts the crooked branch back, pretending to be offended."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Cành bé này ạ. Không ai mua, tội nó lắm.",
+   "beat": "The daughter squats and hugs the pot with the very small branch."
+  },
+  {
+   "speaker": "bo",
+   "line": "Ừ, thế mình đón em nó về.",
+   "beat": "The father crouches beside her, touched."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Về nhà mình, thế nào nó cũng nở!",
+   "beat": "The daughter beams and holds the small branch up to him."
+  }
+ ],
+ "ending": "The father gently touches a tiny bud with one finger; the daughter leans against his arm, hugging the small branch, and both look at it, a few petals drifting down."
+}

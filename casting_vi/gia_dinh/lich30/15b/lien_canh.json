@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/bep_dem.jpg",
+ "look": "a small modest Vietnamese kitchen at night: a square wooden table in front under a warm hanging lamp, two glasses of tea, shelves with bowls and jars on the wall, a dark window at the back",
+ "set_up": "The father sits on the left and the mother on the right of the same corner of the table, close to each other, a thin white envelope on the table between them. They stay seated there for the whole film.",
+ "script": [
+  {
+   "speaker": "bo",
+   "line": "Em ơi, năm nay thưởng ít hơn năm ngoái.",
+   "beat": "The father pushes the thin envelope towards her, ashamed, eyes down."
+  },
+  {
+   "speaker": "me",
+   "line": "Anh có gầy hơn năm ngoái đâu, thế là được rồi.",
+   "beat": "The mother puts her hand on his and smiles, a gentle joke."
+  },
+  {
+   "speaker": "bo",
+   "line": "Anh sợ các con thiệt với bạn bè.",
+   "beat": "The father sighs, tired eyes."
+  },
+  {
+   "speaker": "me",
+   "line": "Con chỉ hỏi Tết bố có ở nhà không thôi.",
+   "beat": "The mother shakes her head softly and looks into his eyes."
+  },
+  {
+   "speaker": "bo",
+   "line": "Có chứ. Tết này anh ở nhà cả tuần.",
+   "beat": "The father looks up, moved, his face brightening."
+  },
+  {
+   "speaker": "me",
+   "line": "Thế thì năm nay nhà mình thưởng to nhất rồi.",
+   "beat": "The mother laughs softly and squeezes his hand."
+  }
+ ],
+ "ending": "The mother moves the envelope aside and pours tea for him; he holds her hand on the table, they lean their heads together, smiling quietly under the lamp."
+}

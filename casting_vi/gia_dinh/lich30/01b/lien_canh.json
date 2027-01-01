@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/phong_khach_son_lai.jpg",
+ "look": "a modest Vietnamese living room being repainted in daylight: a wooden door frame in the middle with several short pencil height marks on the wall beside it, fresh cream paint on the left part of the wall, old faded yellow paint around the marks, a paint bucket and newspapers on the floor, a small ladder on the right",
+ "set_up": "The father with a paint roller stands on the left of the pencil marks, the mother on the right. They stay in front of this same wall for the whole film.",
+ "script": [
+  {
+   "speaker": "me",
+   "line": "Khoan, anh đừng sơn chỗ này!",
+   "beat": "The father lifts the roller towards the pencil marks; the mother hurries half a step in and holds his wrist."
+  },
+  {
+   "speaker": "bo",
+   "line": "Có mấy vạch bút chì thôi mà em.",
+   "beat": "The father looks at the marks, puzzled."
+  },
+  {
+   "speaker": "me",
+   "line": "Vạch này con ba tuổi, còn phải vịn mẹ.",
+   "beat": "The mother bends and puts a finger on the lowest mark, tender."
+  },
+  {
+   "speaker": "bo",
+   "line": "Còn vạch này, hôm con vào lớp một.",
+   "beat": "The father recognises a higher mark and touches it, his face softening."
+  },
+  {
+   "speaker": "me",
+   "line": "Sơn đi là mất hết đấy anh ạ.",
+   "beat": "The mother looks at him, eyes a little wet."
+  },
+  {
+   "speaker": "bo",
+   "line": "Thôi, tường này để xấu cũng được.",
+   "beat": "The father lowers the roller and smiles."
+  }
+ ],
+ "ending": "The father puts the roller down in the bucket; the two stand shoulder to shoulder, looking quietly at the pencil marks; she leans her head on his shoulder."
+}

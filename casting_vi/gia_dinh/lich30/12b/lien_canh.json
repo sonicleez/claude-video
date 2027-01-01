@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/cua_hang_ao_tet.jpg",
+ "look": "a small Vietnamese clothing shop before Tet, warm light: racks of colourful clothes on both sides, one elegant long red dress hanging at the front of the left rack, a mirror and a small pot of yellow apricot blossoms at the back",
+ "set_up": "The mother stands on the left beside the rack with the red dress, paper shopping bags on her arm; the daughter stands on the right, facing her. They stay beside this rack for the whole film.",
+ "script": [
+  {
+   "speaker": "me",
+   "line": "Đủ hết rồi nhé, về thôi.",
+   "beat": "The mother checks the shopping bags, satisfied."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Ơ, thế áo của mẹ đâu?",
+   "beat": "The daughter peeks into a bag, then looks up, puzzled."
+  },
+  {
+   "speaker": "me",
+   "line": "Mẹ còn cái áo năm kia, mới lắm.",
+   "beat": "The mother smiles it away, but her hand touches the sleeve of the red dress."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Thế sao mẹ cứ sờ cái áo đỏ này?",
+   "beat": "The daughter points at her hand on the red sleeve."
+  },
+  {
+   "speaker": "me",
+   "line": "Mẹ ngắm tí thôi mà.",
+   "beat": "The mother quickly lets go of the sleeve, embarrassed."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Bố dặn con rồi, Tết này phải có áo cho mẹ!",
+   "beat": "The daughter takes the sleeve of the red dress and puts it in her mother's hand, determined."
+  }
+ ],
+ "ending": "The mother is moved, her eyes wet; she holds the red dress in front of herself, the daughter claps silently and hugs her waist; the mother strokes her hair."
+}

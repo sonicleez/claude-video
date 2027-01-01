@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/bep_sang.jpg",
+ "look": "a bright modest Vietnamese kitchen in the morning: white tiled wall, a wooden table in front with a basket of green vegetables and a few bowls and chopsticks, a sink under a sunny window at the back, small plant pots on the sill",
+ "set_up": "All three stand behind the wooden table: the daughter on the left, the mother in the middle, the son on the right. They stay around this table for the whole film.",
+ "script": [
+  {
+   "speaker": "me",
+   "line": "Bảy tuổi: nhặt rau, bày bát đũa.",
+   "beat": "The daughter picks leaves from the vegetables into the basket; the mother points at her proudly."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Con còn tự gấp quần áo nữa ạ!",
+   "beat": "The daughter raises her hand, proud."
+  },
+  {
+   "speaker": "me",
+   "line": "Chín tuổi: rửa bát, tưới cây.",
+   "beat": "The mother puts a hand on the son's shoulder; he dries a bowl with a cloth."
+  },
+  {
+   "speaker": "con_trai",
+   "line": "Nhưng con làm vỡ một cái rồi.",
+   "beat": "The son looks down at the bowl, a little guilty."
+  },
+  {
+   "speaker": "me",
+   "line": "Vỡ một cái không sao, con biết làm là quý.",
+   "beat": "The mother bends to him, warm and reassuring."
+  },
+  {
+   "speaker": "con_trai",
+   "line": "Làm xong con thấy mình lớn hẳn ra!",
+   "beat": "The son straightens up, chest out, proud."
+  }
+ ],
+ "ending": "The three go on working side by side, the daughter setting chopsticks, the son stacking bowls; the mother looks at one and then the other and puts her arms around both."
+}

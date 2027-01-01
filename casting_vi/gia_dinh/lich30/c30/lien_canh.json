@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/phong_ngu_vali.jpg",
+ "look": "a modest Vietnamese bedroom in warm evening light: a double bed with a light blue blanket in front, a big open dark red suitcase on it half full of folded clothes and a gift box, a wooden wardrobe on the left, a small window with curtains on the right",
+ "set_up": "The mother stands on the left and the daughter kneels on the bed on the right of the open suitcase. They stay around this suitcase for the whole film.",
+ "script": [
+  {
+   "speaker": "me",
+   "line": "Quần áo, thuốc men, quà cho ông bà.",
+   "beat": "The mother folds a shirt into the suitcase, counting."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Con mang tranh con vẽ ông bà nữa.",
+   "beat": "The daughter holds up a rolled paper tied with a ribbon."
+  },
+  {
+   "speaker": "me",
+   "line": "Va li chật rồi, con bỏ bớt gấu bông nhé.",
+   "beat": "The mother presses the clothes down and points at a teddy bear in the suitcase."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Bỏ gấu cũng được, không bỏ tranh ạ.",
+   "beat": "The daughter takes the teddy bear out and carefully puts the rolled paper in."
+  },
+  {
+   "speaker": "me",
+   "line": "Lúc về lại chật rau với trứng của bà.",
+   "beat": "The mother laughs and shakes her head."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Thế nặng nhất là quà của bà, mẹ nhỉ?",
+   "beat": "The daughter looks up at her, as if she just understood something."
+  }
+ ],
+ "ending": "The mother stops, touched; she closes the lid of the suitcase, both put their hands on it and press it shut together, then she pulls the daughter into a hug, smiling."
+}

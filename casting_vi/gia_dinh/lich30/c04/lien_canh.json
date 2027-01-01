@@ -1,0 +1,38 @@
+{
+ "place": "boi_canh/phong_ngu_be_dem.jpg",
+ "look": "a small child's bedroom at night lit by one warm bedside lamp: a single bed with a yellow blanket on the left, a wooden wardrobe with one door slightly open on the right, soft drawings on the wall, a dark window",
+ "set_up": "The daughter sits up in bed on the left with the blanket around her shoulders; the father is on the right, between the bed and the wardrobe. They stay in this room for the whole film, the lamp light does not change.",
+ "script": [
+  {
+   "speaker": "con_gai",
+   "line": "Bố ơi, trong tủ có con gì ấy!",
+   "beat": "The daughter clutches the blanket and points at the wardrobe."
+  },
+  {
+   "speaker": "bo",
+   "line": "Để bố hỏi xem nó cần gì.",
+   "beat": "The father kneels in front of the wardrobe with a very serious face and puts his ear to the door."
+  },
+  {
+   "speaker": "bo",
+   "line": "Nó bảo nó cũng sợ tối, xin ngủ nhờ.",
+   "beat": "The father takes a small old teddy bear out of the wardrobe and turns to her."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Bạn đừng sợ. Có tớ đây rồi.",
+   "beat": "The daughter takes the teddy bear and hugs it, brave."
+  },
+  {
+   "speaker": "bo",
+   "line": "Thế đêm nay hai bạn trông nhau nhé.",
+   "beat": "The father sits on the edge of the bed, smiling."
+  },
+  {
+   "speaker": "con_gai",
+   "line": "Vâng, bố cứ ngủ đi ạ. Có con rồi.",
+   "beat": "The daughter nods, proud, patting the teddy bear."
+  }
+ ],
+ "ending": "The daughter lies back on the pillow with the teddy bear; the father pulls the yellow blanket up to her chin and strokes her hair; she closes her eyes, he stays sitting beside her, smiling."
+}
