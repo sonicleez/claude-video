@@ -1,0 +1,77 @@
+k01|AI CŨNG HỎI MẸ|CHỈ THIẾU MỘT CÂU|Điệp khúc về mẹ|862 nghìn|Hôm nay bạn đã hỏi mẹ câu này chưa?
+Con gái|Mẹ ơi, tất con đâu?
+Bố|Em ơi, chìa khóa xe anh đâu?
+Lời kể (mẹ)|Trong nhà này, mất cái gì cũng hỏi mẹ.
+Lời kể (mẹ)|Mẹ biết chiếc tất nằm dưới gầm ghế. Mẹ biết thứ mấy con có tiết thể dục.
+Lời kể (mẹ)|Mẹ biết bố uống thuốc lúc mấy giờ, biết trong tủ còn mấy quả trứng.
+Lời kể (mẹ)|Cái gì mẹ cũng trả lời được. Chỉ có một câu, chẳng thấy ai hỏi.
+Con trai|Mẹ ơi...
+Mẹ|Ở ngăn kéo thứ hai ấy con.
+Con trai|Không ạ. Con hỏi là... hôm nay mẹ có mệt không?
+Lời kể (mẹ)|Mẹ quay lại, tay vẫn còn đầy bọt xà phòng.
+Lời kể (mẹ)|Câu này, lần đầu tiên mẹ không biết trả lời thế nào.
+=
+k02|CÁI YÊN SAU XE BỐ|RỒI SẼ CÓ NGÀY TRỐNG|Nhìn trước tương lai|3,1 triệu|Sáng nay con kể bạn nghe chuyện gì?
+Lời kể (bố)|Sẽ có một ngày, yên sau xe bố không còn ai ngồi nữa.
+Lời kể (bố)|Bây giờ sáng nào con cũng ngồi đó, vừa ngáp vừa ôm lưng bố.
+Lời kể (bố)|Con kể đủ thứ. Bạn này mất bút, bạn kia mới có con mèo.
+Lời kể (bố)|Bố mải nhìn đường, chỉ ừ cho qua.
+Lời kể (bố)|Rồi con sẽ tự đạp xe. Rồi con đi học xa.
+Lời kể (bố)|Sáng hôm ấy đường vẫn đông, mà sau lưng bố im lắm.
+Lời kể (bố)|Bố thèm nghe chuyện con mèo, cũng chẳng còn ai kể.
+Lời kể (bố)|May quá, hôm nay con vẫn ngồi đây.
+Bố|Thế con mèo của bạn con, nó tên là gì?
+Con gái|Nó tên là Mướp, bố ạ! Hôm qua nó...
+Lời kể (bố)|Đường đến trường có mười phút thôi. Hôm nay, bố đi chậm lại một chút.
+=
+k03|CON KHÔNG CHỊU ĐÁNH RĂNG|MẸ ĐI KHÁM BÁC SĨ|Một chiêu, kể từng bước|2,9 triệu|Nhà bạn có chiêu nào hay hơn không?
+Lời kể (mẹ)|Nhà tôi tối nào cũng có một trận chiến, tên là đánh răng.
+Lời kể (mẹ)|Giục thì con bảo lát nữa. Quát thì con khóc. Nên tôi không giục nữa.
+Mẹ|Bác sĩ ơi, răng tôi có sạch không ạ?
+Lời kể (mẹ)|Con chạy vào ngay, soi răng mẹ, mặt nghiêm như bác sĩ thật.
+Mẹ|Bác sĩ làm mẫu cho tôi xem được không?
+Lời kể (mẹ)|Thế là con đánh răng. Kỹ lắm, vì bác sĩ thì răng phải sạch.
+Lời kể (mẹ)|Xong tôi ra nói với bố nó, cố tình nói to.
+Mẹ|Nhà mình có bác sĩ đánh răng giỏi lắm anh ạ.
+Lời kể (mẹ)|Con nghe thấy, đứng sau cánh cửa cười tủm tỉm.
+Lời kể (mẹ)|Tối hôm sau tôi chưa kịp nói gì, con đã cầm bàn chải đứng đợi.
+Con gái|Mời bệnh nhân vào ạ!
+Lời kể (mẹ)|Con không thích bị sai bảo. Con thích được cần đến.
+=
+k04|CON ĐANG HỌP VỚI AI?|CUỘC HỌP CĂNG NHẤT NHÀ|Con tự nói với mình, lật ở cuối|2,2 triệu|Phòng con bạn đã họp lần nào chưa?
+Con trai|Phòng bừa thế này, ai chịu trách nhiệm đây?
+Con trai|Tất thì nằm trên bàn học. Vở thì ngủ dưới gầm giường.
+Con trai|Hôm qua tìm cục tẩy mất mười phút. Học có năm phút.
+Con trai|Mẹ dọn thì mẹ đau lưng. Mẹ đau lưng thì ai rán sườn?
+Con trai|Em vào mượn cái bút, còn phải hỏi đường.
+Con trai|Lớn thế này rồi, lại để cái phòng nó bắt nạt à?
+Con trai|Tất, về tủ! Vở, lên giá! Gấu, ra kia ngồi!
+Mẹ|Con đang nói chuyện với ai đấy?
+Con trai|Con đang họp ạ. Họp với người làm bừa.
+Mẹ|Thế họp xong chưa?
+Con trai|Xong rồi ạ. Người ta nhận lỗi rồi.
+=
+k05|ĐỨA CON HAY QUÊN|MÀ NHỚ MỘT CHUYỆN|Tình yêu của con|1,8 triệu|Con bạn nhớ điều gì về bạn?
+Lời kể (mẹ)|Con gái tôi hay quên lắm. Quên mũ, quên bình nước, quên cả dép ở lớp.
+Lời kể (mẹ)|Sáng dặn một câu, trưa con đã hỏi lại.
+Lời kể (mẹ)|Nhưng có những chuyện, con nhớ lạ lắm.
+Lời kể (mẹ)|Con nhớ mẹ không ăn được cay. Nhớ hôm nào mẹ đau lưng để tối còn đấm.
+Lời kể (mẹ)|Nhớ mẹ thích hoa cúc. Mẹ nói đúng một lần, từ năm ngoái.
+Lời kể (mẹ)|Thế mà hôm nay, tôi lại mắng con.
+Mẹ|Sao cái gì con cũng quên thế hả?
+Lời kể (mẹ)|Con cúi mặt, không nói gì. Tối đó, cạnh gối tôi có một bông cúc vẽ bằng bút sáp.
+Con gái|Con quên bình nước. Nhưng con nhớ là mẹ đang buồn.
+Lời kể (mẹ)|Hóa ra con đâu có hay quên. Con chỉ nhớ những thứ quan trọng hơn.
+=
+k06|LẦN ĐẦU Ở NHÀ MỘT MÌNH|BỐ DẶN CON 5 ĐIỀU|Danh sách dặn con|1,8 triệu|Nhà bạn dặn con thêm điều gì?
+Lời kể (bố)|Trước khi để con ở nhà một mình, bố mẹ nhớ dặn đủ năm điều này.
+Lời kể (bố)|Một. Ai gọi cửa cũng không mở, kể cả người đó biết tên con.
+Lời kể (bố)|Hai. Không bật bếp, không nghịch ổ điện. Đói thì đã có bánh và sữa.
+Lời kể (bố)|Ba. Người lạ gọi điện, đừng nói là con đang ở một mình.
+Lời kể (bố)|Bốn. Thấy khói, thấy cháy là chạy ra ngoài trước, rồi mới gọi người lớn.
+Lời kể (bố)|Năm. Số của bố, số của mẹ, con phải thuộc lòng.
+Bố|Con nhớ hết chưa?
+Con trai|Con nhớ rồi ạ. Nhưng nhỡ con làm vỡ cái gì thì sao?
+Bố|Thì con đứng xa chỗ vỡ ra, rồi gọi cho bố.
+Bố|Bố hỏi con có đau không trước. Cái bát tính sau.
+Lời kể (bố)|Dặn con biết sợ nguy hiểm, đừng để con sợ bố mẹ.
