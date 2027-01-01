@@ -14,13 +14,14 @@ PART = {
 7-9s: The mother takes a motorbike key from the window sill and hands it over without looking; he smiles and leaves to the right.
 9-24s: NOBODY SPEAKS, all mouths closed. The mother is alone. She rinses a bowl and puts it in the rack, wipes the counter, then goes on washing. Her face slowly becomes tired and thoughtful; she looks out of the window for a moment, breathes out, and goes back to the bowls. At the end she stands at the sink with her back half turned to us, hands in the soapy water.""",
   "The camera moves in towards the mother very slowly during the whole take."),
- "b": (["me", "con_trai"], 26,
-  "The mother stands at the sink washing bowls with her back half turned to us. The son comes to the left side of the kitchen and stays there.",
-  """0-3s: The son walks in from the left, stops two steps behind his mother and hesitates, holding his own hands. Only the son speaks, shyly: "Mẹ ơi..."
-3-6s: The mother keeps washing and does not turn round. Only the mother speaks, by habit: "Ở ngăn kéo thứ hai ấy con."
-6-12s: The son shakes his head and looks up at her. Only the son speaks, slowly and softly: "Không ạ. Con hỏi là... hôm nay mẹ có mệt không?"
-12-26s: NOBODY SPEAKS, all mouths closed. The mother's hands stop in the water. She turns round slowly, white soap foam on her hands, surprised, and looks at her son; her eyes become wet and she smiles. The son steps closer and wraps his arms around her waist; she holds her wet hands away from his clothes, then rests her cheek on his hair and closes her eyes. They stay like that, still and warm.""",
-  "The camera stays at the same distance, then very slowly pulls back a little at the end and rests."),
+ "b": (["me", "con_trai"], 30,
+  "The mother stands on the floor in front of the sink washing a bowl, back half turned to us. The son comes in from the left and stands two steps behind her.",
+  """0-3s: NOBODY SPEAKS. The mother washes the bowl. The camera glides slowly backwards and reveals the son, who has just come in on the left and hesitates, holding his own hands.
+3-5s: Only the son speaks, shyly: "Mẹ ơi..."
+5-8s: The mother keeps washing and does not turn round. Only the mother speaks, by habit: "Ở ngăn kéo thứ hai ấy con."
+8-14s: The son shakes his head and looks up at her. Only the son speaks, slowly and softly: "Không ạ. Con hỏi là... hôm nay mẹ có mệt không?"
+14-30s: NOBODY SPEAKS, all mouths closed. The mother's hands stop. She puts the bowl down and turns round slowly to face her son and the camera, white soap foam on her hands, surprised; her eyes become wet and she smiles. The son steps closer and wraps his arms around her waist; she holds her foamy hands away from his clothes, then rests her cheek on his hair and closes her eyes. They stay like that, still and warm, until the end.""",
+  "It starts close behind the mother, glides back during the first 3 seconds to a medium-wide shot with both people in frame from the knees up, then stays there and rests."),
 }
 k = sys.argv[1]; who, sec, scene, line, cam = PART[k]; n = len(who)
 refs = "\n".join(f"- Image {i}: CHARACTER, {CAST[c]['look']}. Take the face, hair, body and clothes from it; ignore its background. Speaks in {CAST[c]['voice']}." for i, c in enumerate(who, 1))
