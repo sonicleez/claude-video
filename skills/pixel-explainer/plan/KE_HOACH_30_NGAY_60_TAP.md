@@ -354,7 +354,7 @@ Cần vẽ thêm (không tốn credit, chỉ tốn thời gian dựng): **Trinh*
 - Tập để người xem thương nhân vật.
 - A/B: **Lời dặn của bố mẹ bạn ngày cưới là gì?**
 
-**Tập 63 (21:30) · Tập cuối mùa 1: Ba năm làm dâu, tôi được gì?**
+**Tập 63 (21:30) · Tập cuối mùa 1: Sáu năm làm dâu, tôi được gì?**
 - Lan nhìn lại cả mùa. Gắn lại các khoảnh khắc mạnh nhất của Tập 1–62 bằng hình nhỏ.
 - Bình chọn người xem muốn mùa 2 có chuyện gì.
 - A/B: **Mùa 2: Ra ở riêng / Vẫn ở chung**
