@@ -1427,7 +1427,11 @@
    ],
    [
     "con_gai",
-    "Bố ơi, nhanh lên! Mẹ sắp hát rồi!"
+    "Thế bây giờ mẹ hát cho con nghe đi!"
+   ],
+   [
+    "me",
+    "Ừ, mẹ hát cho con nghe nhé."
    ]
   ]
  },
@@ -1670,6 +1674,10 @@
    [
     "con_trai",
     "Bố ơi, mẹ giảm được hai chục, xong mua thêm ba trăm!"
+   ],
+   [
+    "me",
+    "Tết mà con, nhà phải có hoa chứ."
    ]
   ]
  },
@@ -1703,7 +1711,11 @@
    ],
    [
     "bo",
-    "Con xin nghỉ được rồi. Con về hẳn một tuần."
+    "Vâng. Con xin nghỉ, con về với mẹ một tuần."
+   ],
+   [
+    "ba",
+    "Thế thì mẹ phải gói thêm bánh rồi."
    ]
   ]
  },
@@ -1721,19 +1733,23 @@
   "lines": [
    [
     "me",
-    "Bảy tuổi: tự gấp quần áo của mình."
+    "Bảy tuổi: nhặt rau, bày bát đũa."
    ],
    [
-    "ba",
-    "Bảy tuổi: nhặt rau cùng bà."
+    "con_gai",
+    "Con còn tự gấp quần áo nữa ạ!"
    ],
    [
-    "bo",
-    "Chín tuổi: rửa bát, vỡ một cái cũng không sao."
+    "me",
+    "Chín tuổi: rửa bát, tưới cây."
    ],
    [
-    "ong",
-    "Chín tuổi: tưới cây, nhớ cả hôm trời nắng."
+    "con_trai",
+    "Nhưng con làm vỡ một cái rồi."
+   ],
+   [
+    "me",
+    "Vỡ một cái không sao, con biết làm là quý."
    ],
    [
     "con_trai",
@@ -1767,11 +1783,15 @@
    ],
    [
     "con_gai",
-    "Bố ơi, mẹ sờ cái áo đỏ xong bỏ lại đấy."
+    "Thế sao mẹ cứ sờ cái áo đỏ này?"
    ],
    [
-    "bo",
-    "Áo năm kia để năm kia. Tết này mặc cái này."
+    "me",
+    "Mẹ ngắm tí thôi mà."
+   ],
+   [
+    "con_gai",
+    "Bố dặn con rồi, Tết này phải có áo cho mẹ!"
    ]
   ]
  },
@@ -1789,7 +1809,7 @@
   "lines": [
    [
     "con_trai",
-    "Bố ơi, mua cho con con rô-bốt kia đi!"
+    "Bố ơi, mua cho con con rô bốt này đi!"
    ],
    [
     "bo",
@@ -1797,15 +1817,19 @@
    ],
    [
     "bo",
-    "Lọ này để tiêu, lọ này để dành, lọ này để tặng."
+    "Lọ để tiêu, lọ để dành, lọ để tặng."
    ],
    [
     "con_trai",
-    "Hai tháng nữa là anh đủ tiền rồi!"
+    "Lọ để tặng là tặng ai hả bố?"
+   ],
+   [
+    "bo",
+    "Tặng người mà con thương."
    ],
    [
     "con_trai",
-    "Con mua xe cho em trước ạ. Rô-bốt để sau."
+    "Thế con để dành mua quà cho em trước ạ."
    ]
   ]
  },
@@ -1831,11 +1855,15 @@
    ],
    [
     "me",
-    "Vạch này con ba tuổi, đứng còn phải vịn mẹ."
+    "Vạch này con ba tuổi, còn phải vịn mẹ."
    ],
    [
-    "con_trai",
-    "Giờ con cao gần tới vai mẹ rồi này."
+    "bo",
+    "Còn vạch này, hôm con vào lớp một."
+   ],
+   [
+    "me",
+    "Sơn đi là mất hết đấy anh ạ."
    ],
    [
     "bo",
@@ -1861,7 +1889,7 @@
    ],
    [
     "bo",
-    "Để bố hỏi nó xem nó cần gì."
+    "Để bố hỏi xem nó cần gì."
    ],
    [
     "bo",
@@ -1873,7 +1901,11 @@
    ],
    [
     "bo",
-    "Con hết sợ rồi. Giờ anh hơi sợ cái tủ."
+    "Thế đêm nay hai bạn trông nhau nhé."
+   ],
+   [
+    "con_gai",
+    "Vâng, bố cứ ngủ đi ạ. Có con rồi."
    ]
   ]
  },
@@ -1902,12 +1934,16 @@
     "Anh sợ các con thiệt với bạn bè."
    ],
    [
-    "con_trai",
-    "Em ơi, năm nay mình không xin quần áo mới nhé."
+    "me",
+    "Con chỉ hỏi Tết bố có ở nhà không thôi."
+   ],
+   [
+    "bo",
+    "Có chứ. Tết này anh ở nhà cả tuần."
    ],
    [
     "me",
-    "Đủ bốn người ngồi đây, bố con mang về đủ cả rồi."
+    "Thế thì năm nay nhà mình thưởng to nhất rồi."
    ]
   ]
  },
@@ -1924,24 +1960,28 @@
   "done": false,
   "lines": [
    [
-    "ba",
-    "Một: Gọi mà không cần có việc."
+    "ong",
+    "Một: gọi cho bố, không cần có việc."
    ],
    [
     "bo",
-    "Hai: Nghe lại chuyện cũ như mới nghe lần đầu."
-   ],
-   [
-    "me",
-    "Ba: Khen món mẹ nấu, rồi xin thêm bát nữa."
-   ],
-   [
-    "con_trai",
-    "Bốn: Dạy ông dùng điện thoại, đừng thở dài."
+    "Hai: nghe chuyện cũ như mới nghe lần đầu."
    ],
    [
     "ong",
-    "Năm: Về. Không cần mang gì cả."
+    "Ba: khen món mẹ nấu, xin thêm bát nữa."
+   ],
+   [
+    "bo",
+    "Bốn: dạy bố dùng điện thoại, đừng thở dài."
+   ],
+   [
+    "ong",
+    "Năm: về thôi. Không cần mang gì cả."
+   ],
+   [
+    "bo",
+    "Vâng, cuối tuần này con lại về."
    ]
   ]
  },
@@ -1962,20 +2002,24 @@
     "Bố thích cành này, dáng rồng bay!"
    ],
    [
-    "me",
-    "Rồng nào bay, giống cái móc áo thì có."
+    "con_gai",
+    "Giống cái móc áo hơn bố ạ."
+   ],
+   [
+    "bo",
+    "Thế con chọn cành nào?"
    ],
    [
     "con_gai",
-    "Cành này bé nhất, không ai mua, tội nó lắm."
+    "Cành bé này ạ. Không ai mua, tội nó lắm."
    ],
    [
     "bo",
     "Ừ, thế mình đón em nó về."
    ],
    [
-    "con_trai",
-    "Mẹ ơi, nó nở rồi! Nở đúng nhà mình!"
+    "con_gai",
+    "Về nhà mình, thế nào nó cũng nở!"
    ]
   ]
  },
@@ -2000,15 +2044,19 @@
     "Con ơi, mở mắt ra!"
    ],
    [
-    "ong",
-    "Tôi cười rồi đấy chứ."
-   ],
-   [
     "con_gai",
     "Anh giơ sừng lên đầu con!"
    ],
    [
-    "ba",
+    "con_trai",
+    "Tại bố cứ cười trước đấy ạ!"
+   ],
+   [
+    "bo",
+    "Bốn mươi sáu tấm rồi đấy nhé!"
+   ],
+   [
+    "me",
     "Thôi, tấm lộn xộn này đẹp nhất."
    ]
   ]
@@ -2030,20 +2078,24 @@
     "Quần áo, thuốc men, quà cho ông bà."
    ],
    [
-    "bo",
-    "Va li chật rồi, em bỏ bớt áo của anh ra."
-   ],
-   [
     "con_gai",
     "Con mang tranh con vẽ ông bà nữa."
    ],
    [
     "me",
-    "Lúc đi thì chật quà, lúc về lại chật rau với trứng."
+    "Va li chật rồi, con bỏ bớt gấu bông nhé."
    ],
    [
-    "ba",
-    "Ông ơi, quét sân thêm lượt nữa. Mai chúng nó về."
+    "con_gai",
+    "Bỏ gấu cũng được, không bỏ tranh ạ."
+   ],
+   [
+    "me",
+    "Lúc về lại chật rau với trứng của bà."
+   ],
+   [
+    "con_gai",
+    "Nặng nhất là quà của bà, mẹ nhỉ?"
    ]
   ]
  }
