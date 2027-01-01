@@ -44,8 +44,8 @@ def jobs(k):
               f"SCENE: {one['set_up']} Exactly these {n} people in the foreground, always the same faces and clothes.\n"
               "CAMERA: one single continuous take, no cuts. Medium shot at eye level with everybody in frame, faces clearly visible; very slow, "
               "gentle camera movement that keeps the location recognisable behind them.\n"
-              f"TIMELINE\n{beats}\n{SECONDS - ENDING}-{SECONDS}s, ENDING, nobody speaks: {one['ending']} The camera very slowly pulls back to show everybody and the "
-              "whole place, then rests. Calm, complete, unhurried; the film ends on a still, warm picture, not in the middle of a movement.\n"
+              f"TIMELINE\n{beats}\n{SECONDS - ENDING}-{SECONDS}s, ENDING, nobody speaks: {one['ending']} {one.get('last_camera', 'The camera very slowly pulls back to show everybody and the whole place, then rests.')} "
+              "Calm, complete, unhurried; the film ends on a still, warm picture, not in the middle of a movement.\n"
               "SOUND: Vietnamese speech with accurate lip sync. Each line is said once, word for word, by the named person only, in its own time "
               "slot, with a short pause after it. No line is repeated, no other words. Natural ambience, no music. No subtitles, no on-screen text.")
     up = "../../"

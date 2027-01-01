@@ -1,7 +1,7 @@
 {
- "place": "boi_canh/phong_khach_son_lai.jpg",
- "look": "a modest Vietnamese living room being repainted in daylight: a dark brown wooden door frame in the middle, on the old yellow wall right of it a column of short horizontal pencil lines marking a child's height, the wall left of the door already painted fresh cream, a paint bucket, tray and newspapers on the floor",
- "set_up": "The father with a paint roller stands on the right of the pencil lines, the mother on the left by the door frame, the pencil lines visible between them. They stay in front of this same wall for the whole film.",
+ "place": "boi_canh/tuong_vach_can.jpg",
+ "look": "close view of a wall in a modest Vietnamese living room in daylight: a dark brown wooden door frame on the left, on the old yellow wall right of it a column of short horizontal pencil lines marking a child's height",
+ "set_up": "The father with a paint roller stands on the right of the pencil lines, the mother on the left by the door frame, the pencil lines visible between them. They stay in front of this same wall for the whole film. They are always seen from the waist up; legs and floor are never in the picture.",
  "script": [
   {
    "speaker": "me",
@@ -31,8 +31,9 @@
   {
    "speaker": "bo",
    "line": "Thôi, tường này để xấu cũng được.",
-   "beat": "The father lowers the roller and smiles."
+   "beat": "The father lowers the roller out of the picture and smiles."
   }
  ],
- "ending": "The father puts the roller down in the bucket; the two stand shoulder to shoulder, looking quietly at the pencil marks; she leans her head on his shoulder."
+ "ending": "The two stand close together, looking quietly at the pencil marks; he touches the lowest mark once more with a finger, she leans her head on his shoulder.",
+ "last_camera": "The camera stays at the same waist-up distance and moves in a little towards them and the pencil marks, then rests."
 }
