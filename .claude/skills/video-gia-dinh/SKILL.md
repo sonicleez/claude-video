@@ -42,3 +42,10 @@ Lessons from `tet2027/tet02` (finished film): a prop the story turns on must be 
 - `KEY/lien_canh.json` holds place, look (describe what the location picture really shows), set_up, beats, changed lines, optional `end`. `ending` = what happens in the last 5 wordless seconds, `more` = an extra closing line. Then `lien_mach.py jobs KEY`, `muse.py batch lich30/KEY/lien.json lich30/KEY`, `lien_mach.py phim KEY`.
 - Write scripts that happen in one place at one time of day. Avoid actions the clothes cannot do (short sleeves wiping eyes). Check the last seconds for flaws in hands and sleeves.
 - The ending must feel complete and unhurried (user decision): 30 s in all, last line done by second 25 and it answers the story, then about 5 s without words where the two do something small together and the camera pulls back and rests, then a soft fade. Never stop right after a line.
+
+## Narrated films of about one minute (two joined clips)
+Pattern: `casting_vi/gia_dinh/ke_chuyen/k01` (scripts in `ke_chuyen/kich_ban.txt`).
+1. Opening picture first (Muse image: character + location) so that people stand in the right place, e.g. in front of the counter; check it.
+2. Clip a starts from that picture. Take its last frame (`cuoi_a.jpg`) and give it to clip b as FIRST FRAME; the join is then invisible. Clip b needs about 3 silent seconds at the start.
+3. Clips contain only the spoken lines of the characters; the narrator is one ITERA voice (Thảo, Northern) for the whole film, made with `gen.py`, checked with STT.
+4. `ghep.py KEY/phim.json VOICE_DIR` joins, lowers the clip sound under the narrator, adds subtitles, title and AI note.

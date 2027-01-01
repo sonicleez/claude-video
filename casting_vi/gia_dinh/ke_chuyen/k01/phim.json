@@ -1,0 +1,11 @@
+{"title": ["AI CŨNG HỎI MẸ", "CHỈ THIẾU MỘT CÂU"],
+ "clips": [["clip_a.mp4", 23.96], ["clip_b.mp4", 30.0]],
+ "talk": [[0.3, 2.9, "Mẹ ơi, tất con đâu?"], [4.3, 6.9, "Em ơi, chìa khóa xe anh đâu?"],
+          [26.9, 28.3, "Mẹ ơi..."], [28.5, 31.3, "Ở ngăn kéo thứ hai ấy con."],
+          [31.9, 33.5, "Không ạ."], [33.6, 37.2, "Con hỏi là... hôm nay mẹ có mệt không?"]],
+ "say": [["n1", 7.2, "Trong nhà này, mất cái gì cũng hỏi mẹ."],
+         ["n2", 10.5, "Mẹ biết chiếc tất nằm dưới gầm ghế.|Mẹ biết thứ mấy con có tiết thể dục."],
+         ["n3", 15.6, "Mẹ biết bố uống thuốc lúc mấy giờ,|biết trong tủ còn mấy quả trứng."],
+         ["n4", 20.4, "Cái gì mẹ cũng trả lời được.|Chỉ có một câu, chẳng thấy ai hỏi."],
+         ["n5", 41.3, "Mẹ quay lại, tay vẫn còn đầy bọt xà phòng."],
+         ["n6", 45.6, "Câu này, lần đầu tiên,|mẹ không biết trả lời thế nào."]]}
