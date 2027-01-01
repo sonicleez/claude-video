@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+"""lam.py a|b : Muse jobs for the two joined clips of "Ai cũng hỏi mẹ". b starts from cuoi_a.jpg, the last picture of clip a."""
+import json, sys
+from pathlib import Path
+D = Path(__file__).resolve().parent; G = D.parents[1]; CAST = json.loads((G / "cast_da_chon.json").read_text())
+LOOK = ("LOCATION, a modest Vietnamese kitchen in soft daylight: white tiled wall, big barred window with herb pots, tiled counter with a steel sink "
+        "and a flowered green curtain below, stove on the left, wooden table in the foreground")
+PART = {
+ "a": (["me", "con_gai", "bo"], 24,
+  "The mother stands at the sink in front of the window washing bowls, seen in three-quarter view so that her face stays visible. She never stops working.",
+  """0-3s: The daughter leans in at the left edge with one bare foot and one sock on. Only the daughter speaks: "Mẹ ơi, tất con đâu?"
+3-4s: The mother, without turning, points with a soapy finger under the table; the daughter bends down, finds the sock and runs out of the picture to the left.
+4-7s: The father steps in at the right edge patting his pockets. Only the father speaks: "Em ơi, chìa khóa xe anh đâu?"
+7-9s: The mother takes a key from the hook beside the shelf and hands it over without looking; he smiles and leaves to the right.
+9-24s: NOBODY SPEAKS, all mouths closed. The mother is alone. She rinses a bowl and puts it in the rack, wipes the counter, then goes on washing. Her face slowly becomes tired and thoughtful; she looks out of the window for a moment, breathes out, and goes back to the bowls. At the end she stands at the sink with her back half turned to us, hands in the soapy water.""",
+  "The camera moves in towards the mother very slowly during the whole take."),
+ "b": (["me", "con_trai"], 26,
+  "The mother stands at the sink washing bowls with her back half turned to us. The son comes to the left side of the kitchen and stays there.",
+  """0-3s: The son walks in from the left, stops two steps behind his mother and hesitates, holding his own hands. Only the son speaks, shyly: "Mẹ ơi..."
+3-6s: The mother keeps washing and does not turn round. Only the mother speaks, by habit: "Ở ngăn kéo thứ hai ấy con."
+6-12s: The son shakes his head and looks up at her. Only the son speaks, slowly and softly: "Không ạ. Con hỏi là... hôm nay mẹ có mệt không?"
+12-26s: NOBODY SPEAKS, all mouths closed. The mother's hands stop in the water. She turns round slowly, white soap foam on her hands, surprised, and looks at her son; her eyes become wet and she smiles. The son steps closer and wraps his arms around her waist; she holds her wet hands away from his clothes, then rests her cheek on his hair and closes her eyes. They stay like that, still and warm.""",
+  "The camera stays at the same distance, then very slowly pulls back a little at the end and rests."),
+}
+k = sys.argv[1]; who, sec, scene, line, cam = PART[k]; n = len(who)
+refs = "\n".join(f"- Image {i}: CHARACTER, {CAST[c]['look']}. Take the face, hair, body and clothes from it; ignore its background. Speaks in {CAST[c]['voice']}." for i, c in enumerate(who, 1))
+paths = [str(G / CAST[c]["ref"]) for c in who] + [str(G / "boi_canh/bep_sang.jpg")]
+refs += f"\n- Image {n+1}: {LOOK}. This is the only place in the film."
+if k == "b":
+    refs += f"\n- Image {n+2}: FIRST FRAME, the last picture of the shot before. Start exactly from this picture: same camera position, same light, same mother at the sink, same objects. The film continues without a break."
+    paths.append(str(D / "cuoi_a.jpg"))
+p = (f"Photorealistic vertical {sec}-second film scene of a Vietnamese family.\nREFERENCES\n{refs}\n"
+     f"LOCATION RULE: everything happens in this one kitchen. Walls, window, counter, objects and daylight stay as in image {n+1} from the first to the last second.\n"
+     f"SCENE: {scene} Always the same faces and clothes.\nCAMERA: one single continuous take, no cuts, medium shot at eye level. {cam}\nTIMELINE\n{line}\n"
+     "SOUND: Vietnamese speech with accurate lip sync for the quoted lines only, each said once, word for word, by the named person. No narrator, no voice-over, no other words, no humming. "
+     "Natural kitchen sounds: water, bowls. No music. No subtitles, no on-screen text.")
+(D / f"{k}.json").write_text(json.dumps([{"name": f"clip_{k}", "kind": "video", "aspect": "9:16", "seconds": sec, "refs": paths, "prompt": p}], ensure_ascii=False, indent=1))
