@@ -1,7 +1,7 @@
 {
  "place": "boi_canh/vuon_dao.jpg",
- "look": "a peach blossom garden in northern Vietnam in soft winter daylight: rows of pink peach trees, brown earth path, in front several cut peach branches standing in a row of clay pots, one of them very small with few blossoms",
- "set_up": "The father stands on the left and the daughter on the right of the row of pots with the peach branches. They stay in this spot for the whole film.",
+ "look": "a peach blossom garden in northern Vietnam in soft winter daylight: a row of pink peach trees in clay pots on the left, a brown earth path in the middle, more peach trees and misty hills behind",
+ "set_up": "The father stands on the left and the daughter on the right, on the earth path beside the row of pots. Three cut peach branches for sale lean against the nearest pot: a big crooked one, a full one, and a very small one with few blossoms. They stay in this spot for the whole film.",
  "script": [
   {
    "speaker": "bo",
@@ -21,7 +21,7 @@
   {
    "speaker": "con_gai",
    "line": "Cành bé này ạ. Không ai mua, tội nó lắm.",
-   "beat": "The daughter squats and hugs the pot with the very small branch."
+   "beat": "The daughter squats and hugs the very small branch."
   },
   {
    "speaker": "bo",
