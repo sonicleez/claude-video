@@ -1,0 +1,10 @@
+{"title": ["CON GÁI À, MẸ DẶN NÀY", "MỖI VÒNG DÂY MỘT LỜI"],
+ "title_until": 7,
+ "clips": [["clip_a.mp4", 30.0], ["clip_b.mp4", 30.0]],
+ "talk": [[8.1, 10.4, "Ai rủ con làm gì con không thích,"], [10.5, 12.3, "con cứ nói không nhé."], [13.5, 14.6, "Vâng ạ."],
+          [18.2, 19.5, "Người lạ cho gì,"], [19.6, 21.5, "đẹp mấy con cũng không cầm."], [22.6, 25.7, "Con nhớ rồi ạ."],
+          [33.3, 36.0, "Nhỡ con làm sai thì sao hả mẹ?"], [39.8, 41.4, "Sai thì con cứ gọi mẹ."], [41.6, 44.0, "Mẹ đến đón trước, nói chuyện sau."]],
+ "say": [["n1", 0.8, "Ngày đầu năm học, một bên tóc của con bị tuột.|Tôi ngồi buộc lại, tiện dặn con mấy điều."],
+         ["n2", 15.3, "Mỗi vòng dây,|một lời dặn."],
+         ["n3", 46.2, "Dặn con trăm điều,|tôi chỉ mong con nhớ một điều."],
+         ["n4", 50.9, "Có chuyện gì,|người đầu tiên con gọi, là mẹ."]]}
