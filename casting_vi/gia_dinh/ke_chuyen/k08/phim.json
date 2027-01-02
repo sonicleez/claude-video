@@ -1,0 +1,9 @@
+{"title": ["XE BUÝT ĐÔNG NGHỊT", "CON GIỮ CHỖ CHO AI?"],
+ "title_until": 7,
+ "clips": [["clip_a.mp4", 30.0], ["clip_b.mp4", 30.0]],
+ "talk": [[9.2, 10.2, "Mẹ ơi!"], [10.5, 12.1, "Chỗ của mẹ đây này!"], [17.4, 20.2, "Con ngồi đi, mẹ đứng được mà."], [21.5, 23.8, "Không, con giữ cho mẹ mà!"],
+          [36.1, 37.9, "Con đứng thế có mỏi không?"], [39.3, 41.7, "Con lớn rồi, con đứng được!"]],
+ "say": [["n1", 0.8, "Tan làm, tôi đón con rồi lên xe buýt.|Xe đông, chân tôi mỏi rã rời."],
+         ["n2", 25.0, "Bao năm nay,|toàn là tôi giữ chỗ cho con."],
+         ["n3", 45.0, "Hôm nay tôi mới biết,|mình cũng có người giữ chỗ cho rồi."],
+         ["n4", 50.4, "Con lớn lên không phải lúc con cao thêm.|Mà là lúc con biết thương mẹ."]]}

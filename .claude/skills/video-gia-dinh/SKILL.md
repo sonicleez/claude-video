@@ -57,3 +57,7 @@ Pattern: `casting_vi/gia_dinh/ke_chuyen/k01` (scripts in `ke_chuyen/kich_ban.txt
    Travelling shots (motorbike): `noi_xe.py KEY [MUTE_FROM MUTE_TO]` aligns the people, hides the join, lowers engine noise and can mute babble (see k02v2).
    Title covers a face: set `"title_until": 5` in phim.json so that it only shows at the start (see k11).
 4. `ghep.py KEY/phim.json VOICE_DIR` joins, lowers the clip sound under the narrator, adds subtitles, title and AI note.
+
+### No line said twice; films from pictures we already have
+- User rule: a line spoken twice must go. After each clip listen for repeats; remove with `ke_chuyen/bo_lap.py` (still camera), or replace only the sound when the background moves (motorbike). The narrator must not repeat a character's line either.
+- `ke_chuyen/ghep_canh.py KEY/canh.json VOICE_DIR`: narrated montage from existing clips and stills (no new Muse jobs), one picture per sentence, short dissolves, example `k12`. When the user sends a reel to "do the same", keep topic and storytelling form, write new wording and use our own family pictures.

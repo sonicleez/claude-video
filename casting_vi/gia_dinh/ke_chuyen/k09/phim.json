@@ -1,0 +1,65 @@
+{
+ "title": [
+  "9 GIỜ TỐI, MÁY ĐI NGỦ",
+  "BỐ GIẤU MỘT CHIẾC"
+ ],
+ "clips": [
+  [
+   "clip_a.mp4",
+   30.0
+  ],
+  [
+   "clip_b.mp4",
+   30.0
+  ]
+ ],
+ "talk": [
+  [
+   8.1,
+   10.4,
+   "Mời quý khách gửi máy ạ!"
+  ],
+  [
+   14.7,
+   16.3,
+   "Chúc máy ngủ ngon ạ!"
+  ],
+  [
+   22.9,
+   25.2,
+   "Bố để máy ở cơ quan rồi."
+  ],
+  [
+   34.3,
+   36.5,
+   "Thế cái gì đang sáng kia ạ?"
+  ],
+  [
+   39.2,
+   41.4,
+   "Thôi, bố xin lỗi."
+  ],
+  [
+   43.0,
+   45.0,
+   "Phạt bố kể hai chuyện!"
+  ]
+ ],
+ "say": [
+  [
+   "n1",
+   0.8,
+   "Nhà tôi có luật mới. Chín giờ tối, điện thoại phải đi ngủ.|Con gái tôi làm lễ tân."
+  ],
+  [
+   "n2b",
+   47.3,
+   "Tôi kể một mạch đến chuyện thứ tư.|Chẳng ai nhớ tới cái điện thoại nữa."
+  ],
+  [
+   "n3",
+   53.4,
+   "Muốn con đặt máy xuống,|bố mẹ phải đặt xuống trước."
+  ]
+ ]
+}

@@ -1,9 +1,71 @@
-{"title": ["GỌI BA LẦN KHÔNG AI NGHE", "MẸ THÌ THẦM MỘT CÂU"],
+{
+ "title": [
+  "GỌI BA LẦN KHÔNG AI NGHE",
+  "MẸ THÌ THẦM MỘT CÂU"
+ ],
  "title_until": 5.2,
- "clips": [["clip_a.mp4", 30.0], ["clip_b.mp4", 30.0]],
- "talk": [[5.9, 8.3, "Hai bố con ơi, ăn cơm!"], [12.5, 14.0, "Ăn cơm thôi!"], [19.8, 21.8, "Cơm nguội hết rồi đây này!"],
-          [36.0, 37.8, "(thì thầm) Có gà rán đấy."], [39.7, 42.2, "Gà đâu ạ?"], [42.4, 44.0, "Gà đâu em?"]],
- "say": [["n1", 0.8, "Nhà tôi có hai người điếc.|Một to, một nhỏ."],
-         ["n2", 24.2, "Gọi ba lần,|không ai nghe thấy gì."],
-         ["n3", 46.0, "Hóa ra tai vẫn tốt.|Chỉ là chọn kênh thôi."],
-         ["n4", 52.2, "Bữa cơm ngon nhất,|là bữa không ai phải ngồi đợi ai."]]}
+ "clips": [
+  [
+   "clip_a.mp4",
+   30.0
+  ],
+  [
+   "clip_b.mp4",
+   28.833
+  ]
+ ],
+ "talk": [
+  [
+   5.9,
+   8.3,
+   "Hai bố con ơi, ăn cơm!"
+  ],
+  [
+   12.5,
+   14.0,
+   "Ăn cơm thôi!"
+  ],
+  [
+   19.8,
+   21.8,
+   "Cơm nguội hết rồi đây này!"
+  ],
+  [
+   36.0,
+   37.8,
+   "(thì thầm) Có gà rán đấy."
+  ],
+  [
+   39.7,
+   41.0,
+   "Gà đâu ạ?"
+  ],
+  [
+   41.23,
+   42.83,
+   "Gà đâu em?"
+  ]
+ ],
+ "say": [
+  [
+   "n1",
+   0.8,
+   "Nhà tôi có hai người điếc.|Một to, một nhỏ."
+  ],
+  [
+   "n2",
+   24.2,
+   "Gọi ba lần,|không ai nghe thấy gì."
+  ],
+  [
+   "n3",
+   44.83,
+   "Hóa ra tai vẫn tốt.|Chỉ là chọn kênh thôi."
+  ],
+  [
+   "n4",
+   51.03,
+   "Bữa cơm ngon nhất,|là bữa không ai phải ngồi đợi ai."
+  ]
+ ]
+}
