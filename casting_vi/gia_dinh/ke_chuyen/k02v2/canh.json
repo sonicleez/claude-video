@@ -1,0 +1,35 @@
+{
+ "place": "a tree-lined street in a Vietnamese town in soft early morning light: old trees, yellow walls with shuttered windows, pavement, a few motorbikes and bicycles far behind",
+ "sound": "A motorbike engine running at steady speed, wind, light morning traffic.",
+ "cast_extra": {
+  "bo": ", wearing a plain white half-shell motorbike helmet with the strap closed, face fully visible",
+  "con_gai": ", wearing a small plain pink half-shell motorbike helmet with the strap closed over her pigtails, and a small blue school backpack"
+ },
+ "mo": {
+  "who": [
+   "bo",
+   "con_gai"
+  ],
+  "prompt": "Action photo taken from a vehicle driving just ahead: the father rides an ordinary dark blue underbone motorbike forward along the street, coming towards the camera in three-quarter front view, both hands on the handlebar. His daughter sits right behind him, holding his waist, leaning out a little to the side so that her face is fully visible, mouth open, telling him something excitedly. Obvious speed: panning shot, strong horizontal motion blur on the road, trees and walls, wheel spokes blurred from spinning, sleeves and pigtails blown back by the wind; both faces sharp. The whole motorbike is in the picture. Correct anatomy."
+ },
+ "a": {
+  "who": [
+   "bo",
+   "con_gai"
+  ],
+  "sec": 30,
+  "scene": "The father takes his daughter to school on the motorbike. She tells him something exciting, he is lost in his own thoughts and only mutters. She stops telling. The motorbike is clearly DRIVING FORWARD from the very first frame to the last, at normal town speed: wheels spinning fast, trees, walls and road markings stream past quickly with motion blur, shirt sleeves and pigtails flutter in the wind. It never stands still.",
+  "camera": "The camera drives ahead of them at the same speed, three-quarter front view, both faces always visible, with the slight natural shake of a real travelling shot; it comes slowly closer to a medium shot of both.",
+  "timeline": "0-6s: NOBODY SPEAKS. They drive along the street. The daughter looks around happily, holding his waist.\n6-10s: The daughter leans forward to his ear. Only the daughter speaks, excited: \"Bố ơi, bạn con mới có con mèo đấy!\"\n10-12s: The father keeps staring at the road, absent. Only the father speaks, flat: \"Ừ.\"\n12-16s: She shows with one hand how small it is. Only the daughter speaks, happy: \"Nó bé tí, biết bắt tay nữa!\"\n16-19s: He does not look at her, frowning about his own worries. Only the father speaks, distracted: \"Ừ, ngồi yên đi con.\"\n19-30s: NOBODY SPEAKS, mouths closed. Her smile fades. She slowly lowers her hand, looks down, lays her cheek on his back and looks away to the side, sad and silent. He still looks only at the road. They drive on in silence."
+ },
+ "b": {
+  "who": [
+   "bo",
+   "con_gai"
+  ],
+  "sec": 30,
+  "scene": "They drive on. The father notices that his daughter has become silent, is sorry and asks her to go on telling. She lights up. The motorbike is clearly DRIVING FORWARD from the very first frame to the last, at normal town speed: wheels spinning fast, trees, walls and road markings stream past quickly with motion blur, shirt sleeves and pigtails flutter in the wind. It never stands still.",
+  "camera": "The camera drives ahead of them at the same speed, three-quarter front view, both faces always visible; medium shot, and in the last 6 seconds it lets them come a little closer, smiling.",
+  "timeline": "0-10s: NOBODY SPEAKS, mouths closed. The daughter keeps her cheek on his back, silent and sad. The father notices the silence, looks into the left mirror at her, and his face changes: he becomes thoughtful, then sorry.\n10-15s: He turns his head a little towards her and slows down slightly. Only the father speaks, warm and gentle: \"Bố xin lỗi. Con mèo của bạn con tên là gì?\"\n15-20s: The daughter lifts her head, surprised, then beams. Only the daughter speaks, excited: \"Tên là Mướp, bố ạ! Nó hay ngủ trong cặp sách!\"\n20-30s: NOBODY SPEAKS audibly. The father laughs heartily; she goes on telling with lively gestures of one hand, he listens, nods and smiles. Then she hugs him tightly with both arms, happy. They drive on together until the end."
+ }
+}

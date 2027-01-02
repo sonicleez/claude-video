@@ -53,4 +53,5 @@ Pattern: `casting_vi/gia_dinh/ke_chuyen/k01` (scripts in `ke_chuyen/kich_ban.txt
    Seam check: SSIM of `cuoi_a.jpg` and the first picture of clip b (`clip.sh` prints it). Good joins are about 0.98; 0.2 means clip b started from the location picture. Then make b again, or dissolve (0.6 s) into it when the action allows.
    Jump inside clip a (scene score > 0.12): stop clip a just before it if the line is finished, and continue clip b from that picture.
    Clip b starts a little closer than clip a ends (same view): `noi_may.py KEY END SCALE X Y` pushes in and blends, no visible join (see k04).
+   User feedback 2/1/2027: the meaning must be clear from what people do and say (cause, turn, result); no imagined scenes where a person vanishes; the last narrator line states the message plainly. Vehicles must visibly drive forward from the first frame (opening picture with motion blur, camera driving ahead).
 4. `ghep.py KEY/phim.json VOICE_DIR` joins, lowers the clip sound under the narrator, adds subtitles, title and AI note.

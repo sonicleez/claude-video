@@ -11,18 +11,18 @@ Con trai|Không ạ. Con hỏi là... hôm nay mẹ có mệt không?
 Lời kể (mẹ)|Mẹ quay lại, tay vẫn còn đầy bọt xà phòng.
 Lời kể (mẹ)|Câu này, lần đầu tiên mẹ không biết trả lời thế nào.
 =
-k02|CÁI YÊN SAU XE BỐ|RỒI SẼ CÓ NGÀY TRỐNG|Nhìn trước tương lai|3,1 triệu|Sáng nay con kể bạn nghe chuyện gì?
-Lời kể (bố)|Sẽ có một ngày, yên sau xe bố không còn ai ngồi nữa.
-Lời kể (bố)|Bây giờ sáng nào con cũng ngồi đó, vừa ngáp vừa ôm lưng bố.
-Lời kể (bố)|Con kể đủ thứ. Bạn này mất bút, bạn kia mới có con mèo.
-Lời kể (bố)|Bố mải nhìn đường, chỉ ừ cho qua.
-Lời kể (bố)|Rồi con sẽ tự đạp xe. Rồi con đi học xa.
-Lời kể (bố)|Sáng hôm ấy đường vẫn đông, mà sau lưng bố im lắm.
-Lời kể (bố)|Bố thèm nghe chuyện con mèo, cũng chẳng còn ai kể.
-Lời kể (bố)|May quá, hôm nay con vẫn ngồi đây.
-Bố|Thế con mèo của bạn con, nó tên là gì?
-Con gái|Nó tên là Mướp, bố ạ! Hôm qua nó...
-Lời kể (bố)|Đường đến trường có mười phút thôi. Hôm nay, bố đi chậm lại một chút.
+k02|CON KỂ, BỐ CHỈ Ừ|RỒI CON KHÔNG KỂ NỮA|Nhìn trước tương lai|3,1 triệu|Hôm nay con kể bạn nghe chuyện gì?
+Lời kể (bố)|Sáng nào tôi cũng chở con đi học. Đường đến trường chỉ có mười phút.
+Con gái|Bố ơi, bạn con mới có con mèo đấy!
+Bố|Ừ.
+Con gái|Nó bé tí, biết bắt tay nữa!
+Bố|Ừ, ngồi yên đi con.
+Lời kể (bố)|Con có bao nhiêu chuyện muốn kể. Còn tôi mải nghĩ việc, chỉ ừ cho qua.
+Lời kể (bố)|Rồi con im. Không kể nữa.
+Lời kể (bố)|Tự nhiên tôi thấy sợ. Mai này con lớn, tự đi một mình, tôi muốn nghe cũng chẳng còn ai ngồi sau mà kể.
+Bố|Bố xin lỗi. Con mèo của bạn con tên là gì?
+Con gái|Tên là Mướp, bố ạ! Nó hay ngủ trong cặp sách!
+Lời kể (bố)|Hãy nghe con kể, khi con vẫn còn ngồi sau lưng mình.
 =
 k03|CON KHÔNG CHỊU ĐÁNH RĂNG|MẸ ĐI KHÁM BÁC SĨ|Một chiêu, kể từng bước|2,9 triệu|Nhà bạn có chiêu nào hay hơn không?
 Lời kể (mẹ)|Nhà tôi tối nào cũng có một trận chiến, tên là đánh răng.
