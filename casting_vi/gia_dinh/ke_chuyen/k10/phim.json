@@ -1,0 +1,9 @@
+{"title": ["BÀI NÀY KHÓ QUÁ", "BỐ KHÔNG GIẢNG CHO CON"],
+ "title_until": 5.2,
+ "clips": [["clip_a.mp4", 30.0], ["clip_b.mp4", 30.0]],
+ "talk": [[9.0, 11.5, "Khó quá, con bỏ câu này đây."], [15.7, 17.6, "Bố cũng đang có cái khó đây."],
+          [34.1, 36.0, "Bố có định bỏ không ạ?"], [37.4, 38.3, "Chưa."], [38.7, 40.2, "Bố thử thêm lần nữa."], [47.5, 49.1, "Con ra rồi!"]],
+ "say": [["n1", 0.8, "Bài toán số bảy.|Con ngồi nửa tiếng vẫn chưa ra."],
+         ["n2", 20.5, "Tôi không giảng. Tôi chỉ ngồi xuống cạnh con,|sửa cái quạt hỏng đã ba hôm."],
+         ["n3", 52.0, "Con không cần thấy bố giỏi."],
+         ["n4", 54.1, "Con cần thấy bố gặp khó,|mà không bỏ cuộc."]]}
