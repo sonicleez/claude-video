@@ -1,0 +1,188 @@
+{
+ "voice": {
+  "name": "Thảo Võ",
+  "voice_id": "OsqRMPy9qCjnbNUxpLur",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.0,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "lan": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.05,
+    "similarity_boost": 0.8,
+    "style": 0.85,
+    "speed": 1.0
+   }
+  },
+  "mc": {
+   "name": "An (mẹ chồng)",
+   "voice_id": "Q7XJO40lrbzqrkrnlA7V",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.93
+  },
+  "bo": {
+   "name": "Trung Caha (bố chồng)",
+   "voice_id": "ueSxRO0nLF1bj93J2hVt",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.97
+  },
+  "ut": {
+   "name": "Nhuan Nguyen (cô Út)",
+   "voice_id": "rHgEo7QBIJi3LUb7TuFF",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "speed": 1.05
+   },
+   "pitch": 0.97
+  }
+ },
+ "sting": "remotion/public/fx/signature_sting.wav",
+ "tempo": 1.1,
+ "id": "tien-gop-gio",
+ "template": "GioEp",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/day4/tien-gop-gio",
+ "series": {
+  "name": "CHUYỆN NHÀ LAN & HÙNG",
+  "a": "CHỒNG GIẤU ĐÚNG",
+  "b": "PHẢI NÓI TRƯỚC"
+ },
+ "lines": [
+  {
+   "who": "ut",
+   "text": "[gossipy] Năm nay giỗ cụ, mỗi nhà góp năm triệu nhé. Nhà thằng Hùng là cháu đích tôn, góp đầu tiên đấy!"
+  },
+  {
+   "who": "narr",
+   "text": "[sighs] Đó là cô Út, em gái út của bố chồng tôi. Cô gọi lúc cả nhà đang ăn cơm, bật loa ngoài."
+  },
+  {
+   "who": "narr",
+   "text": "Năm triệu. Đúng tháng tôi vừa nghỉ việc, đang chờ chỗ làm mới."
+  },
+  {
+   "who": "mc",
+   "text": "[firm] Phần nhà con thì con dâu lo nhé. Dâu trưởng phải biết giữ thể diện cho nhà chồng."
+  },
+  {
+   "who": "lan",
+   "text": "[hesitant] Dạ… tháng này con chưa có lương. Để con bàn với anh Hùng ạ."
+  },
+  {
+   "who": "narr",
+   "text": "Tối đó, tôi hỏi Hùng. Anh chỉ cười: em đừng lo, anh xoay được."
+  },
+  {
+   "who": "narr",
+   "text": "Một tuần sau, tôi mở ứng dụng ngân hàng để đóng học phí cho Na."
+  },
+  {
+   "who": "narr",
+   "text": "[shocked] Tài khoản tiết kiệm chung, khoản hai vợ chồng để dành mua nhà, hụt đúng năm triệu."
+  },
+  {
+   "who": "lan",
+   "text": "[hurt] Anh rút tiền tiết kiệm chung đi góp giỗ, sao không nói với em một câu?"
+  },
+  {
+   "who": "hung",
+   "text": "[defensive] Anh sợ em lo. Em đang không đi làm, anh không muốn em nghĩ ngợi."
+  },
+  {
+   "who": "lan",
+   "text": "[upset] Em không lo vì năm triệu. Em buồn vì anh quyết một mình, bằng tiền của cả hai."
+  },
+  {
+   "who": "narr",
+   "text": "Hôm giỗ, cô Út đứng giữa sân, đọc to danh sách góp tiền."
+  },
+  {
+   "who": "ut",
+   "text": "[loud] Nhà Hùng năm triệu! Dâu trưởng có khác, chu đáo quá!"
+  },
+  {
+   "who": "narr",
+   "text": "[sad] Cả họ khen tôi. Chỉ mình tôi biết, tôi còn chẳng được hỏi một câu."
+  },
+  {
+   "who": "mc",
+   "text": "[pleased] Thấy chưa, giữ thể diện cho nhà mình thế là phải."
+  },
+  {
+   "who": "narr",
+   "text": "Tối về, tôi không cãi. Tôi mở cuốn sổ chi tiêu chung, đặt trước mặt Hùng."
+  },
+  {
+   "who": "lan",
+   "text": "[calm] Từ giờ, khoản nào trên hai triệu lấy từ tiền chung, mình nói với nhau trước. Em không cần anh xin phép. Em chỉ cần được biết."
+  },
+  {
+   "who": "hung",
+   "text": "[softly] Anh xin lỗi. Anh tưởng giấu đi là thương em. Hóa ra lại coi em như người ngoài."
+  },
+  {
+   "who": "narr",
+   "text": "Giữ thể diện cho nhà chồng không sai. Nhưng tiền chung, thì phải có cả hai người cùng quyết."
+  },
+  {
+   "who": "narr",
+   "text": "Nếu là bạn, chồng giấu để vợ đỡ lo là đúng, hay phải nói trước? Bình luận A hoặc B nhé. Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau."
+  }
+ ],
+ "notes": "Chuyện nhà Lan & Hùng: Tiền góp giỗ họ, ai chi? Day 4 (21:30), Season-1 cast."
+}
