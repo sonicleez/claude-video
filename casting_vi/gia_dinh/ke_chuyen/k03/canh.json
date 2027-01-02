@@ -1,0 +1,31 @@
+{
+ "place": "the washing corner of a modest Vietnamese home in the evening, warm ceiling light: wall with small pale green tiles, a white wash basin on the right with a tap, a plastic cup with two toothbrushes (one blue, one small pink) and a tube of toothpaste on a wooden shelf above it, a towel on a hook, no mirror anywhere, a low blue plastic stool on the floor, patterned floor tiles",
+ "sound": "Quiet evening room sounds, a little water from the tap, soft brushing.",
+ "mo": {
+  "who": [
+   "me",
+   "con_gai"
+  ],
+  "prompt": "The mother stands on the right beside the wash basin and holds a small pink toothbrush out towards her daughter, patient and tired. The daughter stands on the left with her arms crossed, turned half away, lips pressed together, pouting, stubborn. Both are seen from the knees up with their faces visible, the low blue plastic stool stands on the floor between them. Eye level, camera about two and a half metres away. There is no mirror in the picture. Correct anatomy."
+ },
+ "a": {
+  "who": [
+   "me",
+   "con_gai"
+  ],
+  "sec": 30,
+  "scene": "Evening, before bed. The mother stands on the right beside the wash basin with the pink toothbrush; the daughter stands on the left with crossed arms and refuses.",
+  "camera": "Medium shot at eye level on both people, almost still, with a very slow move closer.",
+  "timeline": "0-12s: NOBODY SPEAKS, mouths closed. The mother holds out the toothbrush, the daughter shakes her head and turns away. The mother looks at the toothbrush, sighs, then has an idea and smiles to herself. She puts the toothbrush on the edge of the basin and sits down on the low blue stool, now lower than her daughter.\n12-16s: The mother lays a hand on her cheek like a patient with toothache and looks up at her daughter. Only the mother speaks, playful and polite: \"Bác sĩ ơi, răng tôi có sạch không ạ?\"\n16-23s: NOBODY SPEAKS. The daughter turns round, surprised, uncrosses her arms and comes close. The mother opens her mouth wide; the daughter bends forward and looks at her teeth with a very serious face, like a real doctor, one hand on the mother's chin, and nods slowly.\n23-27s: The mother closes her mouth, takes the pink toothbrush and offers it with both hands. Only the mother speaks: \"Bác sĩ làm mẫu cho tôi xem được không?\"\n27-30s: NOBODY SPEAKS. The daughter takes the toothbrush, proud and serious. The mother still sits on the stool and watches her."
+ },
+ "b": {
+  "who": [
+   "me",
+   "con_gai"
+  ],
+  "sec": 30,
+  "scene": "The mother sits on the low blue stool like a patient, the daughter stands beside her with the pink toothbrush like a doctor.",
+  "camera": "Medium shot at eye level on both people, almost still; in the last ten seconds it moves slowly a little closer to both faces and rests.",
+  "timeline": "0-12s: NOBODY SPEAKS. The daughter puts the pink toothbrush into her mouth and brushes her teeth carefully, up and down, a little white foam on her lips, showing the mother how it is done. The mother watches with big attentive eyes and nods like a good pupil.\n12-15s: The daughter takes the toothbrush out of her mouth and wipes her lips with the back of her hand. NOBODY SPEAKS. She takes the blue toothbrush from the cup on the shelf and holds it out to her mother.\n15-19s: Only the daughter speaks, strict and proud: \"Bây giờ đến lượt bệnh nhân ạ!\"\n19-30s: NOBODY SPEAKS. The mother laughs silently, takes the blue toothbrush and begins to brush her own teeth; the daughter brushes again beside her. They brush side by side in the same rhythm, look at each other with foam on their lips, and their eyes laugh. The daughter leans her shoulder against her mother. They stay like that until the end."
+ }
+}

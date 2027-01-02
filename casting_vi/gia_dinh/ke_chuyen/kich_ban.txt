@@ -26,17 +26,14 @@ Lời kể (bố)|Đường đến trường có mười phút thôi. Hôm nay, 
 =
 k03|CON KHÔNG CHỊU ĐÁNH RĂNG|MẸ ĐI KHÁM BÁC SĨ|Một chiêu, kể từng bước|2,9 triệu|Nhà bạn có chiêu nào hay hơn không?
 Lời kể (mẹ)|Nhà tôi tối nào cũng có một trận chiến, tên là đánh răng.
-Lời kể (mẹ)|Giục thì con bảo lát nữa. Quát thì con khóc. Nên tôi không giục nữa.
+Lời kể (mẹ)|Giục thì con bảo lát nữa. Quát thì con khóc. Nên hôm nay, tôi không giục nữa.
 Mẹ|Bác sĩ ơi, răng tôi có sạch không ạ?
-Lời kể (mẹ)|Con chạy vào ngay, soi răng mẹ, mặt nghiêm như bác sĩ thật.
+Lời kể (mẹ)|Con chạy lại ngay, soi răng mẹ, mặt nghiêm như bác sĩ thật.
 Mẹ|Bác sĩ làm mẫu cho tôi xem được không?
 Lời kể (mẹ)|Thế là con đánh răng. Kỹ lắm, vì bác sĩ thì răng phải sạch.
-Lời kể (mẹ)|Xong tôi ra nói với bố nó, cố tình nói to.
-Mẹ|Nhà mình có bác sĩ đánh răng giỏi lắm anh ạ.
-Lời kể (mẹ)|Con nghe thấy, đứng sau cánh cửa cười tủm tỉm.
-Lời kể (mẹ)|Tối hôm sau tôi chưa kịp nói gì, con đã cầm bàn chải đứng đợi.
-Con gái|Mời bệnh nhân vào ạ!
-Lời kể (mẹ)|Con không thích bị sai bảo. Con thích được cần đến.
+Con gái|Bây giờ đến lượt bệnh nhân ạ!
+Lời kể (mẹ)|Hóa ra con không ghét đánh răng. Con chỉ không thích bị sai bảo.
+Lời kể (mẹ)|Con thích được cần đến.
 =
 k04|CON ĐANG HỌP VỚI AI?|CUỘC HỌP CĂNG NHẤT NHÀ|Con tự nói với mình, lật ở cuối|2,2 triệu|Phòng con bạn đã họp lần nào chưa?
 Con trai|Phòng bừa thế này, ai chịu trách nhiệm đây?
