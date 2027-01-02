@@ -44,6 +44,8 @@ Lessons from `tet2027/tet02` (finished film): a prop the story turns on must be 
 - The ending must feel complete and unhurried (user decision): 30 s in all, last line done by second 25 and it answers the story, then about 5 s without words where the two do something small together and the camera pulls back and rests, then a soft fade. Never stop right after a line.
 
 ## Narrated films of about one minute (two joined clips)
+**Fixed format since 2/1/2027 (user decision): every new episode is a long one of about 50-60 s, made of exactly 2 continuous clips (up to 30 s each) that join without a visible cut.** No more single 30 s clips or films cut from short clips.
+`ke_chuyen/lam.py KEY a|b` writes the Muse job from `KEY/canh.json`.
 Pattern: `casting_vi/gia_dinh/ke_chuyen/k01` (scripts in `ke_chuyen/kich_ban.txt`).
 1. Opening picture first (Muse image: character + location) so that people stand in the right place, e.g. in front of the counter; check it.
 2. Clip a starts from that picture. Take its last frame (`cuoi_a.jpg`) and give it to clip b as FIRST FRAME; the join is then invisible. Clip b needs about 3 silent seconds at the start.
