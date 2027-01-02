@@ -1,0 +1,9 @@
+{"title": ["CON KỂ, BỐ CHỈ Ừ", "RỒI CON KHÔNG KỂ NỮA"],
+ "clips": [["clip_a.mp4", 30.0], ["clip_b.mp4", 29.6667]],
+ "talk": [[6.0, 9.3, "Bố ơi, bạn con mới có con mèo đấy!"], [9.7, 10.9, "Ừ."], [11.9, 13.2, "Nó bé tí,"], [13.3, 15.4, "biết bắt tay nữa!"], [16.1, 17.9, "Ừ, ngồi yên đi con."], [18.1, 19.4, "Ngồi yên đi con."],
+          [38.5, 39.9, "Bố xin lỗi."], [40.0, 42.1, "Con mèo của bạn con tên là gì?"], [45.4, 47.5, "Tên là Mướp, bố ạ!"], [47.55, 49.5, "Nó hay ngủ trong cặp sách!"]],
+ "say": [["n1", 0.3, "Sáng nào tôi cũng chở con đi học.|Đường đến trường chỉ có mười phút."],
+         ["n2", 19.9, "Con có bao nhiêu chuyện muốn kể.|Còn tôi mải nghĩ việc, chỉ ừ cho qua."],
+         ["n3", 26.0, "Rồi con im. Không kể nữa."],
+         ["n4", 31.2, "Tự nhiên tôi thấy sợ. Mai này con lớn, tự đi một mình,|tôi muốn nghe cũng chẳng còn ai ngồi sau mà kể."],
+         ["n5", 50.0, "Hãy nghe con kể,|khi con vẫn còn ngồi sau lưng mình."]]}
