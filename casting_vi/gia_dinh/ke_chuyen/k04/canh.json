@@ -1,0 +1,29 @@
+{
+ "place": "a small bedroom of a schoolboy in a modest Vietnamese home, daylight from a window on the right: wooden bed on the left with a crumpled blanket, wooden desk with a chair and an empty bookshelf in the middle, an open door on the far left, patterned floor tiles; the room is very messy: white socks on the desk, exercise books on the floor half under the bed, a big brown teddy bear sitting on the desk chair, pencils and a T-shirt on the floor",
+ "sound": "Quiet natural room sounds, soft steps, cloth, books being put on a shelf.",
+ "mo": {
+  "who": [
+   "con_trai"
+  ],
+  "prompt": "The boy stands in the middle of his very messy room like the chairman of a meeting, hands on his hips, very serious face, looking sternly at the big brown teddy bear that sits on the desk chair opposite him. The boy is on the left half of the picture, the bear on the right. The boy is seen from the knees up, his face clearly visible in three-quarter view. Eye level, camera about two and a half metres away. Funny because he is so serious. Correct anatomy."
+ },
+ "a": {
+  "who": [
+   "con_trai"
+  ],
+  "sec": 30,
+  "scene": "The boy holds a very serious meeting with himself and the teddy bear about his messy room. He is completely alone.",
+  "camera": "Medium shot at eye level, moving gently with the boy as he walks up and down.",
+  "timeline": "0-4s: Hands on his hips, he looks around the room. Only the son speaks, stern like a boss: \"Phòng bừa thế này, ai chịu trách nhiệm đây?\"\n4-10s: He picks up a white sock from the desk with two fingers, disgusted, then points under the bed. Only the son speaks: \"Tất thì nằm trên bàn học. Vở thì ngủ dưới gầm giường.\"\n10-17s: He walks up and down with his hands behind his back. Only the son speaks, shaking his head: \"Hôm qua tìm cục tẩy mất mười phút. Học có năm phút.\"\n17-24s: He stops and raises one finger at the bear. Only the son speaks, worried: \"Mẹ dọn thì mẹ đau lưng. Mẹ đau lưng thì ai rán sườn?\"\n24-30s: NOBODY SPEAKS. He stares at the silent bear, sighs deeply, then pushes up his sleeves, determined."
+ },
+ "b": {
+  "who": [
+   "con_trai",
+   "me"
+  ],
+  "sec": 30,
+  "scene": "The boy commands his things and tidies up. His mother appears quietly in the open door on the left and watches him; he notices her late.",
+  "camera": "Medium-wide shot at eye level, moving gently back so that the boy and the door with the mother are both visible, then resting on both.",
+  "timeline": "0-7s: Only the son speaks, like an officer, pointing and doing it at once: \"Tất, về tủ! Vở, lên giá! Gấu, ra kia ngồi!\" He throws the sock into the drawer, puts two books on the shelf and carries the bear to the bed.\n7-9s: NOBODY SPEAKS. The mother leans at the door frame on the left, holding back a laugh.\n9-12s: Only the mother speaks, amused: \"Con đang nói chuyện với ai đấy?\"\n12-16s: The son turns round, startled, stands straight. Only the son speaks, serious: \"Con đang họp ạ. Họp với người làm bừa.\"\n16-18s: Only the mother speaks: \"Thế họp xong chưa?\"\n18-22s: The son looks down and scratches his head, a little embarrassed. Only the son speaks: \"Xong rồi ạ. Người ta nhận lỗi rồi.\"\n22-30s: NOBODY SPEAKS, mouths closed. The mother laughs silently, comes in, strokes his hair, picks up the T-shirt from the floor and gives it to him; he folds it proudly and both look at the room, smiling, until the end."
+ }
+}

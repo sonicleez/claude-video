@@ -1,0 +1,9 @@
+{"title": ["CON KHÔNG CHỊU ĐÁNH RĂNG", "MẸ ĐI KHÁM BÁC SĨ"],
+ "clips": [["clip_a.mp4", 30.0], ["clip_b.mp4", 30.0]],
+ "talk": [[12.4, 15.5, "Bác sĩ ơi, răng tôi có sạch không ạ?"], [20.5, 23.2, "Bác sĩ làm mẫu cho tôi xem được không?"], [44.5, 47.4, "Bây giờ đến lượt bệnh nhân ạ!"]],
+ "say": [["n1", 0.4, "Nhà tôi tối nào cũng có một trận chiến,|tên là đánh răng."],
+         ["n2", 4.6, "Giục thì con bảo lát nữa. Quát thì con khóc.|Nên hôm nay, tôi không giục nữa."],
+         ["n3", 16.0, "Con chạy lại ngay, soi răng mẹ,|mặt nghiêm như bác sĩ thật."],
+         ["n4", 32.0, "Thế là con đánh răng.|Kỹ lắm, vì bác sĩ thì răng phải sạch."],
+         ["n5", 49.5, "Hóa ra con không ghét đánh răng.|Con chỉ không thích bị sai bảo."],
+         ["n6", 54.6, "Con thích được cần đến."]]}
