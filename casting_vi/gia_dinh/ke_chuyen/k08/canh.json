@@ -1,5 +1,5 @@
 {
- "place": "inside a busy Vietnamese city bus in warm late-afternoon light: blue plastic seats, yellow handrails and hanging straps, big windows on the right side with the street streaming past outside, several ordinary adult passengers standing and sitting out of focus behind; no readable signs",
+ "place": "inside a very crowded Vietnamese city bus in warm late-afternoon light, packed with ordinary adult passengers: every blue seat is taken by a seated passenger and many young adult passengers stand close together in the aisle, all elderly passengers are seated, holding yellow poles and hanging straps; big windows on the right side with the street streaming past outside; only ONE single seat is empty, the one in the foreground on the right beside the window; no readable signs",
  "sound": "Voices loud and clear in front; the bus engine only soft and low in the background.",
  "cast_extra": {
   "con_trai": ", wearing a small grey school backpack"
@@ -9,7 +9,7 @@
    "me",
    "con_trai"
   ],
-  "prompt": "In the foreground on the right an EMPTY blue seat beside the window. The son stands in front of it with both hands firmly on its backrest, guarding it, proud and serious. The mother stands a few steps behind him on the left in the aisle, holding a yellow pole, a heavy cloth bag of vegetables on her arm, tired. Both faces fully visible. Street outside the window with motion blur, the bus is driving. Eye level. Correct anatomy."
+  "prompt": "Seen from the front of the bus. In the foreground on the right one single EMPTY blue seat facing the camera, its seat and backrest clearly visible. The son stands next to it on the left, one arm stretched across the empty seat like a barrier to keep it free, proud and serious. The mother stands behind him in the packed aisle, squeezed between other standing passengers, holding a yellow pole, a cloth bag of vegetables on her arm, tired. Behind them the bus is completely full of sitting and standing people, no other empty seat anywhere. Both main faces fully visible. Street outside the window with motion blur. Eye level. Correct anatomy."
  },
  "a": {
   "who": [
@@ -17,9 +17,9 @@
    "con_trai"
   ],
   "sec": 30,
-  "scene": "The bus is driving through the city, the street streams past the windows all the time, everybody sways slightly. The son guards an empty seat for his tired mother. The seat stays empty for the whole clip.",
+  "scene": "The bus is driving through the city, the street streams past the windows all the time, everybody sways slightly. The bus is packed: all other seats are taken and the aisle is full of standing people from the first to the last second. The son guards an empty seat for his tired mother. The seat stays empty for the whole clip.",
   "camera": "Medium shot at eye level from the aisle, both faces visible, with a slight natural bus shake.",
-  "timeline": "0-10s: NOBODY SPEAKS, mouths closed. The mother holds the pole, closes her tired eyes for a moment, changes the heavy bag from one arm to the other. The son holds the backrest of the empty seat with both hands and looks around for her, then sees her.\n10-13s: Only the son speaks, calling out happily: \"Mẹ ơi! Chỗ của mẹ đây này!\"\n13-17s: NOBODY SPEAKS, mouths closed. The mother looks up, surprised, and comes two steps closer to him.\n17-20s: Only the mother speaks, gently: \"Con ngồi đi, mẹ đứng được mà.\"\n20-23s: He shakes his head and keeps hold of the seat. Only the son speaks, firmly: \"Không, con giữ cho mẹ mà!\"\n23-30s: NOBODY SPEAKS, mouths closed. The mother looks at him, moved, her tired face softens into a smile. She stands beside the seat; the seat is still empty."
+  "timeline": "0-10s: NOBODY SPEAKS, mouths closed. The mother holds the pole, closes her tired eyes for a moment, changes the heavy bag from one arm to the other. The son keeps his arm across the empty seat, shakes his head politely at a standing passenger who looks at the seat, then looks round for his mother and sees her.\n10-13s: Only the son speaks, calling out happily: \"Mẹ ơi! Chỗ của mẹ đây này!\"\n13-17s: NOBODY SPEAKS, mouths closed. The mother looks up, surprised, and comes two steps closer to him.\n17-20s: Only the mother speaks, gently: \"Con ngồi đi, mẹ đứng được mà.\"\n20-23s: He shakes his head and keeps hold of the seat. Only the son speaks, firmly: \"Không, con giữ cho mẹ mà!\"\n23-30s: NOBODY SPEAKS, mouths closed. The mother looks at him, moved, her tired face softens into a smile. She stands beside the seat; the seat is still empty."
  },
  "b": {
   "who": [
@@ -27,7 +27,7 @@
    "con_trai"
   ],
   "sec": 30,
-  "scene": "The bus drives on, the street streams past the windows all the time. The mother sits down on the seat her son has kept for her; he stands beside her.",
+  "scene": "The bus drives on, the street streams past the windows all the time. The bus is packed: all other seats are taken and the aisle is full of standing people from the first to the last second. The mother sits down on the seat her son has kept for her; he stands beside her.",
   "camera": "Starts as in the first frame, then a closer two-shot of the seated mother and the standing son, slight natural bus shake.",
   "timeline": "0-6s: NOBODY SPEAKS, mouths closed. The mother sits down on the blue seat, puts the bag on her lap and breathes out with relief. The son stands beside her, holding the backrest.\n6-9s: Only the mother speaks, softly: \"Con đứng thế có mỏi không?\"\n9-12s: He stands up very straight. Only the son speaks, proudly: \"Con lớn rồi, con đứng được!\"\n12-17s: NOBODY SPEAKS, mouths closed. The bus sways, he wobbles and quickly grabs his mother's arm. Both look at each other and laugh silently.\n17-30s: NOBODY SPEAKS, mouths closed. She puts her arm round his waist to hold him. He leans his head on her shoulder. She looks out of the window, then at him, with wet eyes and a quiet smile. They stay like that until the end."
  }
