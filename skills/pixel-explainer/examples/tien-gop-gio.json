@@ -121,7 +121,7 @@
   },
   {
    "who": "lan",
-   "text": "[hesitant] Dạ… tháng này con chưa có lương. Để con bàn với anh Hùng ạ."
+   "text": "[annoyed] Dạ? Tháng này con còn chưa có lương, mẹ bảo con lấy đâu ra năm triệu ạ?"
   },
   {
    "who": "narr",
@@ -137,7 +137,7 @@
   },
   {
    "who": "lan",
-   "text": "[hurt] Anh rút tiền tiết kiệm chung đi góp giỗ, sao không nói với em một câu?"
+   "text": "[angry] Anh rút tiền mua nhà đi góp giỗ á? Năm triệu đấy anh! Sao anh không nói với em một câu?"
   },
   {
    "who": "hung",
@@ -145,7 +145,7 @@
   },
   {
    "who": "lan",
-   "text": "[upset] Em không lo vì năm triệu. Em buồn vì anh quyết một mình, bằng tiền của cả hai."
+   "text": "[furious] Em không tiếc năm triệu! Em tức vì anh quyết một mình, bằng tiền của cả hai, như em là người ngoài!"
   },
   {
    "who": "narr",
@@ -157,11 +157,15 @@
   },
   {
    "who": "narr",
-   "text": "[sad] Cả họ khen tôi. Chỉ mình tôi biết, tôi còn chẳng được hỏi một câu."
+   "text": "[bitter] Cả họ khen tôi. Khen tôi chu đáo. Trong khi tôi còn chẳng được hỏi lấy một câu."
   },
   {
    "who": "mc",
    "text": "[pleased] Thấy chưa, giữ thể diện cho nhà mình thế là phải."
+  },
+  {
+   "who": "lan",
+   "text": "[sarcastic] Vâng, thể diện nhà mình. Bằng tiền mua nhà của con đấy ạ."
   },
   {
    "who": "narr",
@@ -169,7 +173,7 @@
   },
   {
    "who": "lan",
-   "text": "[calm] Từ giờ, khoản nào trên hai triệu lấy từ tiền chung, mình nói với nhau trước. Em không cần anh xin phép. Em chỉ cần được biết."
+   "text": "[cold] Từ giờ, khoản nào trên hai triệu lấy từ tiền chung, anh phải nói trước với em. Em không cần anh xin phép. Nhưng em phải được biết. Anh rõ chưa?"
   },
   {
    "who": "hung",
