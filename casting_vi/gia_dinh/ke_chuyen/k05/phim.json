@@ -1,0 +1,10 @@
+{"title": ["ĐỨA CON HAY QUÊN", "MÀ NHỚ MỘT CHUYỆN"],
+ "clips": [["clip_a.mp4", 30.0], ["clip_b.mp4", 30.0]],
+ "talk": [[5.8, 8.2, "Sao cái gì con cũng quên thế hả?"], [35.0, 37.6, "Mẹ ơi, con tặng mẹ."], [40.4, 42.3, "Con quên bình nước."], [42.4, 45.2, "Nhưng con nhớ là mẹ đang buồn."]],
+ "say": [["n1", 0.3, "Con gái tôi hay quên lắm. Quên mũ,|quên dép, hôm nay lại quên bình nước."],
+         ["n2", 9.3, "Con cúi mặt, không nói gì,|lẳng lặng ra bàn ngồi."],
+         ["n3", 15.0, "Thật ra có những chuyện,|con nhớ lạ lắm."],
+         ["n4", 19.0, "Con nhớ mẹ không ăn được cay.|Nhớ hôm nào mẹ đau lưng để tối còn đấm."],
+         ["n5", 24.6, "Nhớ cả mẹ thích hoa cúc.|Mẹ nói đúng một lần, từ năm ngoái."],
+         ["n6", 47.5, "Hóa ra con đâu có hay quên."],
+         ["n7", 50.3, "Con chỉ nhớ những thứ quan trọng hơn."]]}

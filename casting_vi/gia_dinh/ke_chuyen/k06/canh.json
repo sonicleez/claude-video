@@ -1,0 +1,34 @@
+{
+ "place": "the front room of a modest Vietnamese home in soft morning light: cream wall, a closed brown wooden front door with a metal latch on the left, a wooden cabinet against the wall with a white telephone, a pencil and a small notebook, a square wooden dining table on the right with a loaf of bread, a carton of milk and two bowls on it, a doorway behind through which a small kitchen with a gas stove is seen, patterned floor tiles",
+ "sound": "Quiet morning room sounds, birds outside, steps on tiles.",
+ "cast_extra": {
+  "bo": ", dark trousers, a brown work bag on his shoulder"
+ },
+ "mo": {
+  "who": [
+   "bo",
+   "con_trai"
+  ],
+  "prompt": "The father squats down in front of his son in the middle of the room so that their eyes are at the same height, one hand on the boy's shoulder, calm and serious, ready to go out. The son stands facing him, attentive. The closed front door is on the left behind the father, the cabinet with the telephone in the middle background, the dining table with bread and milk on the right behind the son. Both people fully in the picture, faces visible. Eye level, camera about three metres away. Correct anatomy."
+ },
+ "a": {
+  "who": [
+   "bo",
+   "con_trai"
+  ],
+  "sec": 30,
+  "scene": "Morning. The father is about to go out and shows his son what to do when he is at home alone. The father explains with gestures only, as in a silent film; the son watches and nods.",
+  "camera": "Medium-wide shot at eye level; the camera follows the two gently as they walk through the room, always both in the picture.",
+  "timeline": "NOBODY SPEAKS in the whole take, mouths closed.\n0-4s: The father squats in front of his son with a hand on his shoulder and looks at him seriously; the son nods.\n4-9s: They go to the front door. The father closes the metal latch and wags one finger: do not open. The son tries the latch himself and nods.\n9-15s: They turn to the kitchen doorway. The father points at the gas stove and crosses his forearms: no. Then he points at the bread and the milk on the table; the son smiles.\n15-20s: The father picks up the receiver of the white telephone, holds it to his ear, lays one finger on his lips: say nothing; he puts it back.\n20-25s: The father points at the front door and makes a quick running gesture with two fingers: run outside; the son copies it with his own fingers, serious.\n25-30s: The father writes in the small notebook on the cabinet and gives the page to his son. The son reads it and moves his finger along the line. The father squats down in front of him again."
+ },
+ "b": {
+  "who": [
+   "bo",
+   "con_trai"
+  ],
+  "sec": 30,
+  "scene": "The father squats in front of his son beside the cabinet, the son holds the little page. They talk quietly before the father goes out.",
+  "camera": "Medium shot on both people at eye level, moving slowly closer until a close two-shot, then resting.",
+  "timeline": "0-3s: NOBODY SPEAKS. The son looks at the page.\n3-5s: Only the father speaks, kindly: \"Con nhớ hết chưa?\"\n5-11s: The son nods, then hesitates and looks at the bowls on the table. Only the son speaks, a little worried: \"Con nhớ rồi ạ. Nhưng nhỡ con làm vỡ cái gì thì sao?\"\n11-15s: The father smiles gently. Only the father speaks, calmly: \"Thì con đứng xa chỗ vỡ ra, rồi gọi cho bố.\"\n15-20s: Only the father speaks, warm and slow: \"Bố hỏi con có đau không trước. Cái bát tính sau.\"\n20-30s: NOBODY SPEAKS, mouths closed. The son's face relaxes into a smile; he puts his arms around his father's neck. The father holds him with one hand on his back and one on his head, closes his eyes for a moment. They stay like that, calm and warm, until the end."
+ }
+}
