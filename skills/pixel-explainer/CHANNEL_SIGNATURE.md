@@ -103,3 +103,7 @@ Các tập làm trước bản 2 chưa có băng tiêu đề và thẻ bài họ
 2. Trong `remotion/src/SalaryEp.tsx` thêm một đối tượng `Ep` (SPEAKER, CAPS, SEQ, FACE, ASK, **TITLE**, **LESSON**) rồi `export const X = make(ep, 0, 'A', 'B')`; đăng ký trong `Root.tsx`.
 3. `python3 scripts/make_explainer.py examples/<tap>.json`
 4. Cắt bản ngắn: `python3 scripts/cut_short.py <work>/<id>.mp4 <work>/props.json <ra>_ngan.mp4 0,2,3,...`
+
+## Quyết định hình ảnh (02/01/2027)
+- Giữ **chibi vẽ code (bản A)** cho mọi tập. Đây là kiểu dựng chính của kênh.
+- Bản B (2D mềm, ảnh AI tách nền) bị loại cho video vì chuyển động còn cứng: chỉ một dáng, không cử động tay chân. Có thể dùng ảnh B cho ảnh bìa hoặc thumbnail nếu cần (`remotion/public/cast/ai2/`).
