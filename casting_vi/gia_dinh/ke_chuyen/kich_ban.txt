@@ -52,16 +52,16 @@ Mẹ|Thế họp xong chưa?
 Con trai|Xong rồi ạ. Người ta nhận lỗi rồi.
 =
 k05|ĐỨA CON HAY QUÊN|MÀ NHỚ MỘT CHUYỆN|Tình yêu của con|1,8 triệu|Con bạn nhớ điều gì về bạn?
-Lời kể (mẹ)|Con gái tôi hay quên lắm. Quên mũ, quên bình nước, quên cả dép ở lớp.
-Lời kể (mẹ)|Sáng dặn một câu, trưa con đã hỏi lại.
-Lời kể (mẹ)|Nhưng có những chuyện, con nhớ lạ lắm.
-Lời kể (mẹ)|Con nhớ mẹ không ăn được cay. Nhớ hôm nào mẹ đau lưng để tối còn đấm.
-Lời kể (mẹ)|Nhớ mẹ thích hoa cúc. Mẹ nói đúng một lần, từ năm ngoái.
-Lời kể (mẹ)|Thế mà hôm nay, tôi lại mắng con.
+Lời kể (mẹ)|Con gái tôi hay quên lắm. Quên mũ, quên dép, hôm nay lại quên bình nước.
 Mẹ|Sao cái gì con cũng quên thế hả?
-Lời kể (mẹ)|Con cúi mặt, không nói gì. Tối đó, cạnh gối tôi có một bông cúc vẽ bằng bút sáp.
+Lời kể (mẹ)|Con cúi mặt, không nói gì, lẳng lặng ra bàn ngồi.
+Lời kể (mẹ)|Thật ra có những chuyện, con nhớ lạ lắm.
+Lời kể (mẹ)|Con nhớ mẹ không ăn được cay. Nhớ hôm nào mẹ đau lưng để tối còn đấm.
+Lời kể (mẹ)|Nhớ cả mẹ thích hoa cúc. Mẹ nói đúng một lần, từ năm ngoái.
+Con gái|Mẹ ơi, con tặng mẹ.
 Con gái|Con quên bình nước. Nhưng con nhớ là mẹ đang buồn.
-Lời kể (mẹ)|Hóa ra con đâu có hay quên. Con chỉ nhớ những thứ quan trọng hơn.
+Lời kể (mẹ)|Hóa ra con đâu có hay quên.
+Lời kể (mẹ)|Con chỉ nhớ những thứ quan trọng hơn.
 =
 k06|LẦN ĐẦU Ở NHÀ MỘT MÌNH|BỐ DẶN CON 5 ĐIỀU|Danh sách dặn con|1,8 triệu|Nhà bạn dặn con thêm điều gì?
 Lời kể (bố)|Trước khi để con ở nhà một mình, bố mẹ nhớ dặn đủ năm điều này.
