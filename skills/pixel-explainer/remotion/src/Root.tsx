@@ -30,7 +30,7 @@ import {FourLessons} from './FourLessons';
 import {MotherInLaw} from './MotherInLaw';
 import {WeddingMoney} from './WeddingMoney';
 import {SharedHome} from './SharedHome';
-import {SalaryP1, SalaryP2, AtmEp, GoldEp, LoanP1, LoanP2, SpoilEp, GioEp} from './SalaryEp';
+import {SalaryP1, SalaryP2, AtmEp, GoldEp, LoanP1, LoanP2, SpoilEp, GioEp, GioB} from './SalaryEp';
 import {FlatCastBoard, ChibiS1Board, ChibiS1Cast} from './FlatCast';
 import {Cartoon2DBoard, CastingSoftBoard, AiDirectionsPreview} from './Cartoon2D';
 import {AiBScene1, AiBScene2, AiBScene3} from './AiBPreview';
@@ -116,6 +116,8 @@ export const RemotionRoot = () => (
       <Composition id="SpoilEp" component={SpoilEp as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
       <Composition id="GioEp" component={GioEp as any} durationInFrames={300} fps={FPS} width={W} height={H}
+      defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
+      <Composition id="GioB" component={GioB as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
       <Composition id="GoldEp" component={GoldEp as any} durationInFrames={300} fps={FPS} width={W} height={H}
       defaultProps={SAMPLE as any} calculateMetadata={({props}) => ({durationInFrames: exDuration(props as any)})} />
