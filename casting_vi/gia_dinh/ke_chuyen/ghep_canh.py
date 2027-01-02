@@ -13,11 +13,12 @@ def wrap(t):
 t, subs, say, seg = .3, [], [], []
 for n, s in enumerate(J["shots"]):
     a = 0 if n == 0 else t
-    if "say" in s:
-        f = V/f"{s['say']}.mp3"; d = ln(f); say.append((f, t)); pp = s["text"].split("|"); z = sum(map(len, pp)); u = t
+    lines = [[s["say"], s["text"]]] if isinstance(s.get("say"), str) else s.get("say", [])      # "say" may also be [[voice, text], ..]
+    for v, x in lines:
+        f = V/f"{v}.mp3"; d = ln(f); say.append((f, t)); pp = x.split("|"); z = sum(map(len, pp)); u = t
         for q in pp: e = d*len(q)/z; subs.append([round(u,2), round(u+e,2), wrap(q)]); u += e
-        t += d + GAP
-    else: t += J.get("tail", 4)
+        t += d + J.get("gap", GAP)
+    if s.get("tail") or not lines: t += s.get("tail", J.get("tail", 4))
     for m, c in enumerate(s["pics"]): seg.append((c, (t-a)/len(s["pics"])))
 def cut(x):
     i, ((f, st, sd), d) = x; o = D/f"_s{i:02d}.mp4"; d += X; sz = "scale=720:1280:force_original_aspect_ratio=increase,crop=720:1280,setsar=1"

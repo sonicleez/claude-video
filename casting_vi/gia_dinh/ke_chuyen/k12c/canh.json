@@ -1,0 +1,209 @@
+{
+ "title": [
+  "NHÀ GỌN GÀNG RỒI",
+  "LÀ CON ĐÃ LỚN"
+ ],
+ "gap": 0.25,
+ "shots": [
+  {
+   "say": [
+    [
+     "m1",
+     "Hôm nào nhà cửa ngăn nắp tinh tươm,|hôm ấy con đã lớn mất rồi."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/c25/c1.mp4",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m2",
+     "Hãy thương lấy cái dáng nhỏ|đang đi bên mình."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/c23/c5.mp4",
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m3",
+     "Mới ngoảnh đi một chút,|con đã cao thêm một đoạn."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/01b/lien.mp4",
+     10.5,
+     1
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m4",
+     "Chục năm nữa thôi,|mâm cơm vắng người, căn nhà lặng im."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/13b/c5.mp4",
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m5",
+     "Sàn nhà chẳng còn món đồ chơi nào."
+    ]
+   ],
+   "pics": [
+    [
+     "boi_canh/phong_khach_ban_go.jpg",
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m6",
+     "Cũng hết cảnh chí chóe giành nhau."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/05a/c1.mp4",
+     0.8,
+     1
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m7",
+     "Trong tủ, không còn|chiếc váy nào bé tí teo."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/12b/c5.jpg",
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m8",
+     "Chiều chiều ngóng ra cổng,|chẳng nghe ai gọi: Con về rồi đây!"
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/c23/c2.mp4",
+     0,
+     0.9
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m9",
+     "Cái đuôi nhỏ hôm nay|còn bám lấy bạn,"
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/c24/c2.mp4",
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m10",
+     "rồi sẽ buông tay,|đi con đường của riêng mình."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/c24/c3.mp4",
+     4.2,
+     0.48
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m11",
+     "Mỗi đứa trẻ|chỉ có một tuổi thơ,|qua rồi là thôi."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/c24/c4.mp4",
+     3.9,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m12",
+     "Nên hôm nay,|hãy cứ ở bên con thật nhiều."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/09a/c5.mp4",
+     0.3,
+     1
+    ]
+   ]
+  },
+  {
+   "say": [
+    [
+     "m13",
+     "Khi cái dáng nhỏ|còn ở ngay bên cạnh,"
+    ],
+    [
+     "m14",
+     "khi bàn tay bé xíu|vẫn còn tìm tay bạn."
+    ]
+   ],
+   "pics": [
+    [
+     "lich30/c17/c5.mp4",
+     0,
+     0.66
+    ]
+   ],
+   "tail": 3.4
+  }
+ ]
+}
