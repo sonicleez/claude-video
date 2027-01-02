@@ -189,3 +189,37 @@ export const CastingSoftBoard: React.FC = () => (
     </React.Fragment>)}
   </AbsoluteFill>
 );
+
+// ---------- free code preview of the 3 animated-AI directions (H1 3D film, H2 soft 2D anime, H3 chibi 3D)
+const Puffy: React.FC<{id: string; k?: number}> = ({id, k = 1}) => (
+  <filter id={id} x="-10%" y="-10%" width="120%" height="120%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation={9 * k} result="b" />
+    <feSpecularLighting in="b" surfaceScale={10} specularConstant={1.1} specularExponent={18} lightingColor="#fff6ea" result="s"><fePointLight x={-600} y={-900} z={900} /></feSpecularLighting>
+    <feComposite in="s" in2="SourceAlpha" operator="in" result="sh" />
+    <feGaussianBlur in="SourceAlpha" stdDeviation={14 * k} result="b2" /><feOffset in="b2" dx={-6} dy={-8} result="o" />
+    <feComposite in="SourceAlpha" in2="o" operator="out" result="rim" /><feFlood floodColor="#3a2030" floodOpacity={0.35} /><feComposite in2="rim" operator="in" result="dark" />
+    <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="dark" /><feMergeNode in="sh" /></feMerge>
+  </filter>
+);
+const FOUR = ['lan', 'hung', 'me', 'bo'];
+const DIRS: {t: string; sub: string; bg: string; mode: 'h1' | 'h2' | 'h3'}[] = [
+  {t: 'H1 · 3D hoạt hình phim', sub: 'khối tròn, ánh sáng điện ảnh', bg: 'linear-gradient(180deg,#e9d3bb,#c9a587)', mode: 'h1'},
+  {t: 'H2 · 2D anime mềm', sub: 'nét mảnh, màu pastel ấm', bg: 'linear-gradient(180deg,#fbeee4,#f3d9cf)', mode: 'h2'},
+  {t: 'H3 · Chibi 3D dễ thương', sub: 'đầu to, mắt bóng, chất liệu mềm', bg: 'linear-gradient(180deg,#fff1dc,#f6d7b8)', mode: 'h3'},
+];
+export const AiDirectionsPreview: React.FC = () => (
+  <AbsoluteFill style={{background: '#241a22', fontFamily: 'Be Vietnam Pro, sans-serif'}}>
+    <div style={{position: 'absolute', left: 50, top: 26, fontWeight: 900, fontSize: 48, color: '#f6e6c8'}}>Casting hoạt hình AI · bản phác miễn phí (vẽ code)</div>
+    <div style={{position: 'absolute', left: 52, top: 88, fontWeight: 700, fontSize: 24, color: '#c9b3a6'}}>Chỉ để chọn hướng. Ảnh AI thật sẽ mịn và chi tiết hơn nhiều.</div>
+    {DIRS.map((d, i) => <div key={d.t} style={{position: 'absolute', left: 40 + i * 630, top: 140, width: 610, height: 900, borderRadius: 30, background: d.bg, overflow: 'hidden', border: '4px solid #5a4050'}}>
+      <svg width={610} height={780} viewBox={d.mode === 'h3' ? '0 180 1600 2040' : '0 0 1600 2040'} style={{position: 'absolute', left: 0, top: 10}}>
+        <defs><Puffy id={`pf${i}`} k={d.mode === 'h3' ? 1.2 : 1} /></defs>
+        <rect x={0} y={1560} width={1600} height={600} fill="#000" opacity={0.07} />
+        <g filter={d.mode === 'h2' ? undefined : `url(#pf${i})`}>
+          {FOUR.map((w, j) => <Toon2D key={w} who={w} e={w === 'lan' ? 'smile' : w === 'me' ? 'angry' : 'neutral'} x={d.mode === 'h3' ? j * 380 - 110 : j * 380 - 70} y={d.mode === 'h3' ? 300 : 380} k={d.mode === 'h3' ? 1.45 : 1.3} soft={d.mode !== 'h1'} chibi={d.mode === 'h3'} />)}
+        </g>
+      </svg>
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 26, textAlign: 'center'}}><div style={{fontWeight: 900, fontSize: 38, color: '#2e2228'}}>{d.t}</div><div style={{fontWeight: 700, fontSize: 24, color: '#6e5560'}}>{d.sub}</div></div>
+    </div>)}
+  </AbsoluteFill>
+);

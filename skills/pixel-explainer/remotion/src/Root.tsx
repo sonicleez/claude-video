@@ -32,7 +32,7 @@ import {WeddingMoney} from './WeddingMoney';
 import {SharedHome} from './SharedHome';
 import {SalaryP1, SalaryP2, AtmEp, GoldEp, LoanP1, LoanP2, SpoilEp, GioEp} from './SalaryEp';
 import {FlatCastBoard, ChibiS1Board, ChibiS1Cast} from './FlatCast';
-import {Cartoon2DBoard, CastingSoftBoard} from './Cartoon2D';
+import {Cartoon2DBoard, CastingSoftBoard, AiDirectionsPreview} from './Cartoon2D';
 import {ChannelAvatar, ChannelBanner, CoverTemplate} from './ChannelKit';
 import {ParentFight} from './ParentFight';
 import {AnimeSprite, AnimeBg, SPRITES, BGS, AnimeSpriteS1, S1SPRITES} from './AnimeAssets';
@@ -124,6 +124,7 @@ export const RemotionRoot = () => (
     <Composition id="CoverTemplate" component={CoverTemplate as any} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="ChibiS1Cast" component={ChibiS1Cast} durationInFrames={1} fps={30} width={1920} height={1990} />
     <Composition id="ChibiS1Board" component={ChibiS1Board} durationInFrames={1} fps={30} width={1910} height={1180} />
+    <Composition id="AiDirectionsPreview" component={AiDirectionsPreview} durationInFrames={1} fps={30} width={1940} height={1080} />
     <Composition id="CastingSoftBoard" component={CastingSoftBoard} durationInFrames={1} fps={30} width={1940} height={1880} />
     <Composition id="Cartoon2DBoard" component={Cartoon2DBoard} durationInFrames={1} fps={30} width={1920} height={1220} />
     <Composition id="FlatCastBoard" component={FlatCastBoard} durationInFrames={1} fps={30} width={1910} height={1180} />
