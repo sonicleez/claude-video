@@ -3,7 +3,9 @@ import React from 'react';
 import {Img, interpolate, staticFile} from 'remotion';
 import {LivelyRoom} from './LivelyRoom';
 
-export type AiPlan = {room?: 'living' | 'kitchen' | 'bedroom' | 'yard'; cast?: string[]; talk?: string; close?: string; card?: string; cardC?: string; mood?: 'angry' | 'sad' | 'shock' | 'warm'};
+export type AiPlan = {room?: 'living' | 'kitchen' | 'bedroom' | 'yard'; cast?: string[]; talk?: string; close?: string; card?: string; cardC?: string; mood?: 'angry' | 'sad' | 'shock' | 'warm'; ex?: Record<string, string>};
+const MOODEX: Record<string, string> = {angry: 'angry', sad: 'sad', shock: 'shock'};
+const file = (p: AiPlan, w: string) => { const e = p.ex?.[w] ?? ((p.talk === w || p.close === w) && p.mood ? MOODEX[p.mood] : undefined); return `cast/ai2/${w}${e ? '_' + e : ''}.png`; };
 const H0: Record<string, number> = {lan: 1060, hung: 1110, me: 1060, bo: 1110};
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
@@ -11,13 +13,13 @@ export const AiBShot: React.FC<{p: AiPlan; t: number; d: number}> = ({p, t, d}) 
   const cast = p.cast ?? []; const n = cast.length;
   const zoom = interpolate(t, [0, Math.max(d, 1)], [1, p.mood === 'shock' ? 1.12 : 1.05], clamp);
   const people = p.close
-    ? [<div key="c" style={{position: 'absolute', left: 540, bottom: -1000, transform: `translateX(-50%) translateY(${-Math.abs(Math.sin(t * 7)) * 8}px)`}}><Img src={staticFile(`cast/ai2/${p.close}.png`)} style={{height: 2600}} /></div>]
+    ? [<div key="c" style={{position: 'absolute', left: 540, bottom: -1000, transform: `translateX(-50%) translateY(${-Math.abs(Math.sin(t * 7)) * 8}px)`}}><Img src={staticFile(file(p, p.close))} style={{height: 2600}} /></div>]
     : cast.map((w, i) => {
       const talking = p.talk === w; const slot = n === 1 ? 540 : n === 2 ? [300, 780][i] : n === 3 ? [200, 540, 880][i] : [150, 400, 680, 930][i];
       const h = (H0[w] ?? 1080) * (n >= 4 ? 0.82 : n === 3 ? 0.92 : 1);
       const bob = talking ? Math.abs(Math.sin(t * 7)) * 7 : Math.sin(t * 1.6 + i) * 2;
       return (<div key={w} style={{position: 'absolute', left: slot, bottom: 330, transform: `translateX(-50%) translateY(${-bob}px) scale(${talking ? 1.03 : 1})`, transformOrigin: 'bottom center', filter: p.talk && !talking ? 'brightness(0.78) saturate(0.85)' : 'drop-shadow(0 18px 24px rgba(0,0,0,.28))', zIndex: talking ? 2 : 1}}>
-        <Img src={staticFile(`cast/ai2/${w}.png`)} style={{height: h}} /></div>);
+        <Img src={staticFile(file(p, w))} style={{height: h}} /></div>);
     });
   const tint = p.mood === 'angry' ? 'radial-gradient(circle at 50% 45%, rgba(0,0,0,0) 35%, rgba(170,20,30,.6) 100%)' : p.mood === 'sad' ? 'linear-gradient(180deg, rgba(40,60,110,.28), rgba(20,30,60,.35))' : p.mood === 'warm' ? 'linear-gradient(180deg, rgba(255,200,120,.18), rgba(255,170,90,.12))' : 'none';
   const pop = interpolate(t, [0.1, 0.45], [0.6, 1], clamp);
