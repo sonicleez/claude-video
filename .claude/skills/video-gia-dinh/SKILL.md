@@ -50,4 +50,6 @@ Pattern: `casting_vi/gia_dinh/ke_chuyen/k01` (scripts in `ke_chuyen/kich_ban.txt
 1. Opening picture first (Muse image: character + location) so that people stand in the right place, e.g. in front of the counter; check it.
 2. Clip a starts from that picture. Take its last frame (`cuoi_a.jpg`) and give it to clip b as FIRST FRAME; the join is then invisible. Clip b needs about 3 silent seconds at the start.
 3. Clips contain only the spoken lines of the characters; the narrator is one ITERA voice for the whole film, chosen by the user: Nữ B Hiền (mother stories) or Nam A Dũng (father stories), ids in `ke_chuyen/giong_ke.json`, made with `gen.py`, checked with STT.
+   Seam check: SSIM of `cuoi_a.jpg` and the first picture of clip b (`clip.sh` prints it). Good joins are about 0.98; 0.2 means clip b started from the location picture. Then make b again, or dissolve (0.6 s) into it when the action allows.
+   Jump inside clip a (scene score > 0.12): stop clip a just before it if the line is finished, and continue clip b from that picture.
 4. `ghep.py KEY/phim.json VOICE_DIR` joins, lowers the clip sound under the narrator, adds subtitles, title and AI note.

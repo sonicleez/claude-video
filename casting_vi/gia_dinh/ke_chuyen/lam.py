@@ -17,7 +17,7 @@ else:
     refs += f"\n- Image {n+1}: LOCATION, {C['place']}. This is the only place in the film; it also shows the right positions, objects and sizes." + (" Start the film exactly from this picture." if k == "a" else "")
     paths.append(str(D / "mo.jpg"))
     if k == "b":
-        refs += f"\n- Image {n+2}: FIRST FRAME, the last picture of the shot before. Start exactly from this picture: same camera position, light, people and objects. The film continues without a break."
+        refs += f"\n- Image {n+2}: FIRST FRAME, the last picture of the shot before. Start exactly from this picture: same camera position, light, people and objects. The film continues without a break. Do NOT start from image {n+1}: its camera distance is different."
         paths.append(str(D / "cuoi_a.jpg"))
     p = (f"Photorealistic vertical {P['sec']}-second film scene of a Vietnamese family.\nREFERENCES\n{refs}\n"
          f"LOCATION RULE: everything happens in this one place. Background, objects and daylight stay as in image {n+1} from the first to the last second.\n"
