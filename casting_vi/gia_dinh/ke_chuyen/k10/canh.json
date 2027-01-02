@@ -1,0 +1,31 @@
+{
+ "place": "a modest Vietnamese living room in the evening, warm lamp light: cream wall, a wooden cabinet with a small plant, a window with a dark evening outside, a brown wooden dining table with a desk lamp in the middle",
+ "sound": "Quiet evening room sounds: pencil on paper, a screwdriver.",
+ "mo": {
+  "who": [
+   "bo",
+   "con_trai"
+  ],
+  "prompt": "The son sits at the wooden table on the right, an open exercise book and a rubber in front of him, pencil in his hand, head resting on his other hand, frustrated. The father stands on the left beside the table, holding an old light green table fan with a wire guard and a screwdriver, looking at his son kindly. Both faces fully visible, seen from the waist up, eye level, camera two and a half metres away. The writing in the book is not readable. Correct hands, exactly one fan."
+ },
+ "a": {
+  "who": [
+   "bo",
+   "con_trai"
+  ],
+  "sec": 30,
+  "scene": "The son wants to give up a difficult exercise. The father does not lecture him; he sits down next to him with a broken table fan and struggles with his own difficult task.",
+  "camera": "Medium shot at eye level on both, moving in very slowly.",
+  "timeline": "0-8s: NOBODY SPEAKS, mouths closed. The son writes, rubs it out hard, sighs and drops his head on his hand. The father watches him quietly with the fan in his arm.\n8-11s: The son pushes the book away. Only the son speaks, frustrated: \"Khó quá, con bỏ câu này đây.\"\n11-15s: NOBODY SPEAKS, mouths closed. The father puts the old fan on the table and sits down on the left next to him.\n15-18s: Only the father speaks, calm, with a small smile: \"Bố cũng đang có cái khó đây.\"\n18-30s: NOBODY SPEAKS, mouths closed. The father unscrews the back of the fan, tries the blade with one finger: it does not turn. He scratches his head and tries again. The son watches him with curiosity, then slowly pulls his exercise book back and picks up the pencil."
+ },
+ "b": {
+  "who": [
+   "bo",
+   "con_trai"
+  ],
+  "sec": 30,
+  "scene": "Father and son sit side by side at the table, each with a difficult task: the father repairs the fan, the son solves his exercise. Neither gives up.",
+  "camera": "Starts as in the first frame, medium shot on both; stays steady and comes a little closer at the end.",
+  "timeline": "0-5s: NOBODY SPEAKS, mouths closed. The father turns the screwdriver, a small screw falls on the table, he sighs and picks it up.\n5-8s: The son looks at him. Only the son speaks, curious: \"Bố có định bỏ không ạ?\"\n8-11s: Only the father speaks, quietly, still working: \"Chưa. Bố thử thêm lần nữa.\"\n11-17s: NOBODY SPEAKS, mouths closed. The son bends over his book and writes, first slowly, then quickly, his face brightens.\n17-20s: He throws both arms up. Only the son speaks, overjoyed: \"Con ra rồi!\"\n20-30s: NOBODY SPEAKS, mouths closed. The father presses the switch: the fan starts to spin, the wind blows through their hair and lifts a sheet of paper. Both look at the fan, then at each other, laugh and clap their hands together. The father puts his arm round his son. They stay like that in the wind until the end."
+ }
+}

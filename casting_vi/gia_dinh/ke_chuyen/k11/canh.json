@@ -1,0 +1,34 @@
+{
+ "place": "a modest Vietnamese living and dining room in warm evening light: in the foreground a brown wooden sofa with flat cushions, behind it a wooden dining table with four stools, bowls, chopsticks, a pot of rice and a large plate under a pink plastic mesh food cover, cream wall, a kitchen doorway at the back on the left",
+ "sound": "Quiet evening room sounds.",
+ "mo": {
+  "who": [
+   "me",
+   "bo",
+   "con_trai"
+  ],
+  "prompt": "In the foreground the father sits on the left and the son on the right of the sofa, facing the camera: the father is deep in a newspaper, the son deep in a comic book, both completely absorbed. Behind the sofa, in the middle between them, the mother stands beside the laid dining table, wearing a plain apron, looking at their backs. All three faces fully visible. Eye level, camera about three metres away. No readable text on paper. Correct hands."
+ },
+ "a": {
+  "who": [
+   "me",
+   "bo",
+   "con_trai"
+  ],
+  "sec": 30,
+  "scene": "Comedy: the mother calls her husband and son to dinner three times; the two on the sofa do not react at all.",
+  "camera": "Steady medium-wide shot at eye level, all three people visible all the time.",
+  "timeline": "0-6s: NOBODY SPEAKS, mouths closed. The mother puts the last bowl on the table, wipes her hands on the apron and looks at the two on the sofa. They read without moving.\n6-9s: Only the mother speaks, friendly, calling: \"Hai bố con ơi, ăn cơm!\"\n9-13s: NOBODY SPEAKS, mouths closed. No reaction. The father turns a page, the son scratches his nose.\n13-15s: Only the mother speaks, louder: \"Ăn cơm thôi!\"\n15-19s: NOBODY SPEAKS, mouths closed. No reaction at all, father and son turn a page at the same moment.\n19-22s: She puts her hands on her hips. Only the mother speaks, louder, annoyed: \"Cơm nguội hết rồi đây này!\"\n22-30s: NOBODY SPEAKS, mouths closed. Still no reaction. The mother looks at them in disbelief, crosses her arms and shakes her head. Father and son keep reading."
+ },
+ "b": {
+  "who": [
+   "me",
+   "bo",
+   "con_trai"
+  ],
+  "sec": 30,
+  "scene": "Comedy: the mother only whispers two words about fried chicken and both jump up at once. Then the family sits at the table together.",
+  "camera": "Starts as in the first frame, steady; after they have run to the dining table it moves slowly towards the table over the empty sofa.",
+  "timeline": "0-5s: NOBODY SPEAKS, mouths closed. The mother stands behind the sofa with crossed arms, thinks, then gets a sly smile. Father and son keep reading.\n5-8s: She holds one hand beside her mouth. Only the mother speaks, in a very soft whisper: \"Có gà rán đấy.\"\n8-10s: NOBODY SPEAKS, mouths closed. Father and son lift their heads at exactly the same moment, eyes wide.\n10-12s: Only the son speaks, excited: \"Gà đâu ạ?\"\n12-14s: Only the father speaks, just as excited: \"Gà đâu em?\"\n14-19s: NOBODY SPEAKS, mouths closed. They drop newspaper and comic and hurry round the sofa to the dining table. The mother laughs and lifts the pink cover: a plate of golden fried chicken.\n19-30s: NOBODY SPEAKS, mouths closed. All three sit at the table. Father and son both put the best piece into the mother's bowl at the same time, a little guilty. She laughs, moved. They begin to eat together, happy, until the end."
+ }
+}

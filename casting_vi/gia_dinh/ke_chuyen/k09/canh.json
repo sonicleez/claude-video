@@ -1,0 +1,34 @@
+{
+ "place": "a modest Vietnamese living room in the evening, warm lamp light: cream wall, a brown wooden sofa with flat cushions, a low square wooden table in front of it, a window with closed curtains on the left, patterned floor tiles",
+ "sound": "Quiet evening room sounds.",
+ "mo": {
+  "who": [
+   "bo",
+   "me",
+   "con_gai"
+  ],
+  "prompt": "The father sits on the left end and the mother on the right end of the wooden sofa, each holding a dark smartphone. Their daughter stands between them behind the low table, like a hotel receptionist, very serious; on the table in front of her stands a small open wicker basket lined with a folded towel like a little bed. All three faces fully visible, everyone seen from the knees up, eye level, camera about three metres away. Phone screens not readable. Correct hands."
+ },
+ "a": {
+  "who": [
+   "bo",
+   "me",
+   "con_gai"
+  ],
+  "sec": 30,
+  "scene": "Every evening the phones of the family go to sleep in a basket. The daughter plays hotel receptionist. The father cheats and hides his phone.",
+  "camera": "Medium-wide shot at eye level, steady, all three people visible all the time.",
+  "timeline": "0-9s: NOBODY SPEAKS, mouths closed. The daughter smooths the towel in the basket like a little bed, puts her hands on the table and looks strictly at both parents. They both still look at their phones.\n9-12s: Only the daughter speaks, like a receptionist: \"Mời quý khách gửi máy ạ!\"\n12-15s: NOBODY SPEAKS, mouths closed. The mother smiles and lays her phone in the basket; the daughter covers it with a corner of the towel.\n15-18s: Only the daughter speaks, politely: \"Chúc máy ngủ ngon ạ!\"\n18-22s: NOBODY SPEAKS, mouths closed. While the daughter looks at the basket, the father secretly pushes his phone behind the cushion at his side, clearly visible for the camera.\n22-26s: He shows two empty hands with an innocent face. Only the father speaks: \"Bố để máy ở cơ quan rồi.\"\n26-30s: NOBODY SPEAKS, mouths closed. The daughter narrows her eyes and looks at him with suspicion; the mother holds back a laugh. The father looks at the ceiling."
+ },
+ "b": {
+  "who": [
+   "bo",
+   "me",
+   "con_gai"
+  ],
+  "sec": 30,
+  "scene": "The phone the father has hidden behind his cushion lights up, the daughter catches him; then the family enjoys an evening without phones.",
+  "camera": "Starts as in the first frame, steady; then it moves in slowly to a warm shot of all three on the sofa.",
+  "timeline": "0-5s: NOBODY SPEAKS, mouths closed. Behind the father's cushion a bright light glows and a phone vibrates softly. The father freezes. The daughter and the mother turn their heads to the light.\n5-8s: The daughter points at it. Only the daughter speaks: \"Thế cái gì đang sáng kia ạ?\"\n8-12s: The father pulls out his phone, embarrassed, laughing at himself. Only the father speaks: \"Thôi, bố xin lỗi.\"\n12-15s: He lays the phone in the basket. Only the daughter speaks, strict and delighted: \"Phạt bố kể hai chuyện!\"\n15-30s: NOBODY SPEAKS, mouths closed. No audible talking. The daughter climbs onto the sofa between her parents. The father tells a story only with big funny gestures and faces, a giant, a tiny mouse; mother and daughter laugh silently and lean against him. The basket with the sleeping phones stays on the table in front. Warm and quiet until the end."
+ }
+}

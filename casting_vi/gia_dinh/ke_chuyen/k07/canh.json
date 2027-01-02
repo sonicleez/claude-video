@@ -1,0 +1,34 @@
+{
+ "place": "the pavement in front of a small Vietnamese primary school in soft early morning light: an open green iron gate on the right with a cream wall, a big flame tree, a stone bench in the middle, a school yard behind the gate, a few pupils far behind out of focus; no readable signs",
+ "sound": "Quiet morning street sounds, birds, children far away.",
+ "cast_extra": {
+  "con_gai": ", wearing a small blue school backpack"
+ },
+ "mo": {
+  "who": [
+   "me",
+   "con_gai"
+  ],
+  "prompt": "The daughter stands facing the camera, her left pigtail tied, the hair on the other side loose over her shoulder. The mother sits on the stone bench right behind her and gathers the loose hair with both hands, a red hair band round her wrist. Both faces fully visible, seen from the knees up, eye level, camera about two and a half metres away. Correct hands."
+ },
+ "a": {
+  "who": [
+   "me",
+   "con_gai"
+  ],
+  "sec": 30,
+  "scene": "First school day of the year. The mother sits on the stone bench behind her daughter and ties her loose hair into a pigtail, giving her advice.",
+  "camera": "Medium shot at eye level on both faces, moving in very slowly.",
+  "timeline": "0-11s: NOBODY SPEAKS, mouths closed. The mother combs the loose hair gently with her fingers. The daughter looks at the school gate, a little nervous.\n11-15s: The mother winds the red band once round the hair. Only the mother speaks, warm and calm: \"Ai rủ con làm gì con không thích, con cứ nói không nhé.\"\n15-17s: Only the daughter speaks: \"Vâng ạ.\"\n17-19s: NOBODY SPEAKS, mouths closed. The mother winds the band a second time.\n19-23s: Only the mother speaks, warm: \"Người lạ cho gì, đẹp mấy con cũng không cầm.\"\n23-25s: The daughter nods firmly. Only the daughter speaks: \"Con nhớ rồi ạ.\"\n25-30s: NOBODY SPEAKS, mouths closed. The mother smiles and straightens the finished pigtail; the daughter keeps looking ahead, then becomes thoughtful."
+ },
+ "b": {
+  "who": [
+   "me",
+   "con_gai"
+  ],
+  "sec": 30,
+  "scene": "The mother has just finished tying the pigtail; the daughter worries and asks a question; the mother calms her; the daughter goes to school.",
+  "camera": "It starts on both as in the first frame; at the end it stays behind with the mother and sees the daughter walk to the gate.",
+  "timeline": "0-4s: NOBODY SPEAKS, mouths closed. The daughter thinks, looking down.\n4-8s: She turns round to her mother, worried. Only the daughter speaks: \"Nhỡ con làm sai thì sao hả mẹ?\"\n8-10s: NOBODY SPEAKS, mouths closed. The mother is moved, takes both of her daughter's hands.\n10-15s: Only the mother speaks, slowly and lovingly: \"Sai thì con cứ gọi mẹ. Mẹ đến đón trước, nói chuyện sau.\"\n15-20s: NOBODY SPEAKS, mouths closed. The daughter smiles, relieved, and hugs her mother tightly.\n20-30s: NOBODY SPEAKS, mouths closed. The daughter walks a few steps to the open gate, turns round, touches her new pigtail and waves with a big smile. The mother on the bench waves back, moved. They stay like that until the end."
+ }
+}
