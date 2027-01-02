@@ -1,4 +1,4 @@
-# Quy trình tạo ảnh và video AI (Muse Video 2) cho Chuyện nhà Lan & Hùng
+# Quy trình tạo ảnh và video AI (Muse Video 2) cho Chuyện nhà Lan & Hùng · bản 2 (02/01/2027)
 
 Mục tiêu: nâng hình ảnh từ chibi vẽ code lên **hoạt hình 3D chất lượng phim** cho các cảnh quan trọng, giữ chi phí thấp. Giọng vẫn dùng ITERA, dựng vẫn bằng Remotion + `make_explainer.py`.
 
@@ -60,3 +60,48 @@ voiceover: off_not_suited (giọng ITERA ghép sau), duration 5, aspectRatio 9:1
 - Mặt, tóc, quần áo khớp ảnh casting ở mọi cảnh.
 - Không chữ lạ, không logo, không tay chân dị dạng (tạo lại cảnh lỗi).
 - Chân video giữ: "Câu chuyện minh hoạ · Voice by ITERA · hình và giọng tạo bằng AI".
+
+
+---
+
+## 6. Bản 2: hoạt hình AI cho drama gia đình (cập nhật 02/01/2027)
+
+### 6.1 Chọn hướng hình
+Kênh có 3 lớp hình, chọn theo ngân sách từng tập:
+
+| Lớp | Dùng cho | Chi phí |
+|---|---|---|
+| **Chibi vẽ code** (bộ Mùa 1) | Toàn bộ tập thường ngày | 0 |
+| **Ảnh tĩnh hoạt hình AI** | 6–8 cảnh then chốt mỗi tập (mở đầu, cú lật, đỉnh điểm, kết ấm) | AVIS ≈ 0,20 USD/ảnh · vidIQ 12 credit/ảnh |
+| **Clip Muse Video 2** | 1–2 khoảnh khắc đắt nhất (câu móc, đỉnh điểm) | 65 credit vidIQ / 5 giây |
+
+### 6.2 STYLE LOCK hoạt hình (chọn một sau casting)
+- **H1 · 3D hoạt hình phim:** `premium 3D animated feature film style, soft subsurface skin, expressive but natural faces, warm cinematic lighting, modern Vietnamese home, clean and trustworthy look, no text, no logo`
+- **H2 · 2D anime mềm:** `soft 2D anime drama style, clean thin lineart, gentle cel shading, warm pastel palette, expressive eyes, modern Vietnamese home, clean and trustworthy look, no text, no logo`
+- **H3 · Chibi 3D dễ thương:** `cute chibi 3D style, big heads, small bodies, glossy eyes, soft clay-like materials, warm lighting, modern Vietnamese home, no text, no logo`
+
+LOCK từng nhân vật giữ nguyên ở `cast/CHARACTER_BIBLE.md` (trang phục Mùa 1: Lan blazer và váy đỏ rượu; Hùng kính tròn vàng, sơ mi xanh nhạt, gile xanh than; bà Hạnh búi vừa, cardigan tím mận, ngọc trai; ông Phúc tóc bạc, kính chữ nhật, áo len nâu; bé Na váy trắng, nơ đỏ).
+
+### 6.3 Casting hoạt hình (mỗi mùa một lần)
+1. **Vòng 1 (3 ảnh):** mỗi STYLE LOCK một ảnh dàn 4 người (Lan, Hùng, bà Hạnh, ông Phúc) → chọn hướng.
+2. **Vòng 2 (4 ảnh):** 2 phương án Lan + 2 phương án Hùng theo hướng đã chọn → chọn gương mặt.
+3. **Vòng 3 (9 ảnh):** bảng nhân vật cho 9 vai còn lại, dùng ảnh Lan/Hùng đã chọn làm tham chiếu để cùng nét vẽ.
+4. Lưu vào `remotion/public/cast/ai2/<nhan_vat>.png`, ghim trong AVIS workspace "Chuyện nhà Lan & Hùng".
+
+### 6.4 "Giao diện uy tín" cho mỗi tập
+- Băng tiêu đề 2 dòng trên cùng, chữ trắng trên nền tối, dòng 2 là cú lật (màu vàng).
+- Nhãn người nói nhỏ ngay trên phụ đề; phụ đề 1 dòng, tô vàng từ khoá.
+- Chân video: "Câu chuyện minh hoạ · Voice by ITERA · hình và giọng tạo bằng AI".
+- Thẻ bài học + ô A/B ở cuối, màn kết có logo nhà mái đỏ (`Signature.tsx`).
+- Khung 9:16, chừa 220 px trên cho tiêu đề và 420 px dưới cho phụ đề khi tạo ảnh AI.
+
+### 6.5 Giọng Mùa 1 (đã chốt)
+Lan/người kể: Thảo Võ · Hùng: Minh Sơn · bà Hạnh: An (pitch 0,93) · ông Phúc: Trung Caha (pitch 0,97) · bé Na: An Nhiên (pitch 1,18) · cô Út: Nhuan Nguyen · Giang: Vinh. Tốc độ chung 1,1.
+
+### 6.6 Quy trình một tập có AI
+1. Viết kịch bản → tạo giọng (`make_explainer.py --skip-render`) → xem thời lượng từng câu.
+2. Chọn 6–8 câu then chốt, viết prompt ảnh theo mẫu §3 với STYLE LOCK đã chọn + ảnh casting làm tham chiếu.
+3. Báo giá (AVIS `avis_estimate` / vidIQ) → chờ đồng ý → tạo.
+4. Chọn 1–2 ảnh làm khung đầu cho Muse (báo giá, gửi `expectedCredits`).
+5. Đặt file vào `remotion/public/ai/<tap>/`, thêm shot `ai:<file>` vào `SEQ`; các câu còn lại dùng chibi.
+6. Render → kiểm tra §5 → xuất bản.
