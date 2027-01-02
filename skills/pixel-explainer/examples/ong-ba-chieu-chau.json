@@ -1,0 +1,188 @@
+{
+ "voice": {
+  "name": "Thảo Võ",
+  "voice_id": "OsqRMPy9qCjnbNUxpLur",
+  "provider": "elevenlabs",
+  "model_id": "eleven_v3",
+  "language_code": "vi",
+  "voice_settings": {
+   "stability": 0.0,
+   "similarity_boost": 0.8,
+   "style": 0.5,
+   "speed": 1.0
+  }
+ },
+ "voices": {
+  "narr": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "lan": {
+   "name": "Thảo Võ",
+   "voice_id": "OsqRMPy9qCjnbNUxpLur",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "speed": 1.0
+   }
+  },
+  "hung": {
+   "name": "Minh Sơn",
+   "voice_id": "ObhtJZSfI8Ps4i8lwyVx",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v4",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.05,
+    "similarity_boost": 0.8,
+    "style": 0.85,
+    "speed": 1.0
+   }
+  },
+  "mc": {
+   "name": "An (mẹ chồng)",
+   "voice_id": "Q7XJO40lrbzqrkrnlA7V",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.93
+  },
+  "bo": {
+   "name": "Trung Caha (bố chồng)",
+   "voice_id": "ueSxRO0nLF1bj93J2hVt",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.85,
+    "speed": 0.95
+   },
+   "pitch": 0.97
+  },
+  "na": {
+   "name": "Bé gái (An Nhiên)",
+   "voice_id": "8PEPqUGgvwN1Fk9KR8jV",
+   "provider": "elevenlabs",
+   "model_id": "eleven_v3",
+   "language_code": "vi",
+   "voice_settings": {
+    "stability": 0.0,
+    "similarity_boost": 0.8,
+    "speed": 1.05
+   },
+   "pitch": 1.18
+  }
+ },
+ "sting": "remotion/public/fx/signature_sting.wav",
+ "tempo": 1.1,
+ "id": "ong-ba-chieu-chau",
+ "template": "SpoilEp",
+ "work": "/tmp/claude-0/s/671570575431/scratchpad/day4/ong-ba-chieu-chau",
+ "series": {
+  "name": "CHUYỆN NHÀ LAN & HÙNG",
+  "a": "ÔNG BÀ ĐƯỢC CHIỀU",
+  "b": "MẸ QUYẾT"
+ },
+ "lines": [
+  {
+   "who": "na",
+   "text": "[crying] Bà ơi, con muốn xem điện thoại cơ! [sobbing] Mẹ không cho con!"
+  },
+  {
+   "who": "narr",
+   "text": "[sighs] Đó là tiếng Na, con gái tôi, năm tuổi. Lần thứ ba trong buổi chiều."
+  },
+  {
+   "who": "narr",
+   "text": "Ở nhà ông bà nội có một luật rất đơn giản: cháu khóc là có kẹo, cháu mè nheo là có điện thoại."
+  },
+  {
+   "who": "mc",
+   "text": "[soothing] Thôi nín đi cháu bà. Đây, bà cho cái kẹo, xem hoạt hình với bà nhé."
+  },
+  {
+   "who": "narr",
+   "text": "Tôi đã dặn rồi: Na sâu hai cái răng, bác sĩ bảo bỏ kẹo. Mắt con bé cũng bắt đầu dụi nhiều vì xem điện thoại."
+  },
+  {
+   "who": "lan",
+   "text": "[gentle] Mẹ ơi, con xin mẹ. Bác sĩ dặn cháu không ăn kẹo nữa, điện thoại mỗi ngày chỉ nửa tiếng thôi ạ."
+  },
+  {
+   "who": "mc",
+   "text": "[annoyed] Ngày xưa tôi nuôi ba đứa, đứa nào cũng ăn kẹo, có sao đâu."
+  },
+  {
+   "who": "narr",
+   "text": "Tối đó, tôi tắt điện thoại, bế Na đi đánh răng. Na gào lên. Và mẹ chồng chạy vào."
+  },
+  {
+   "who": "mc",
+   "text": "[angry] Cô hành cháu tôi vừa thôi! Con bé khóc khản cả cổ rồi kia kìa!"
+  },
+  {
+   "who": "narr",
+   "text": "[hurt] Hành. Tôi là mẹ nó. Tôi dạy con, mà thành hành con."
+  },
+  {
+   "who": "hung",
+   "text": "[hesitant] Thôi em, bà thương cháu mà. Một cái kẹo thì có sao đâu."
+  },
+  {
+   "who": "bo",
+   "text": "[slowly] Bà chiều thì bà sướng. Nhưng sâu răng thì cháu đau."
+  },
+  {
+   "who": "narr",
+   "text": "Câu của bố chồng làm cả nhà im lặng. Tôi biết, cãi nhau không giúp được Na."
+  },
+  {
+   "who": "narr",
+   "text": "Sáng hôm sau, tôi viết một tờ giấy, dán lên tủ lạnh. Chỉ ba điều thôi."
+  },
+  {
+   "who": "lan",
+   "text": "[calm] Một, không kẹo trước bữa cơm. Hai, điện thoại nửa tiếng mỗi ngày. Ba, mẹ đã nói không, thì ông bà đừng nói có."
+  },
+  {
+   "who": "lan",
+   "text": "[warm] Còn lại, ông bà cứ chiều. Đưa cháu đi công viên, kể chuyện, nấu món ngon. Con cảm ơn ông bà nhiều lắm."
+  },
+  {
+   "who": "narr",
+   "text": "Mẹ chồng đọc rất lâu. Rồi bà cầm bút, ký vào góc dưới. Bố chồng ký. Hùng ký. Na vẽ thêm một trái tim."
+  },
+  {
+   "who": "na",
+   "text": "[giggles] Bà ơi, mình đi công viên đi bà!"
+  },
+  {
+   "who": "narr",
+   "text": "Ông bà thương cháu là thật. Nhưng dạy con, cả nhà phải cùng một lời."
+  },
+  {
+   "who": "narr",
+   "text": "Nếu là bạn, ông bà có quyền chiều cháu, hay mẹ mới là người quyết? Bình luận A hoặc B nhé. Đây là Chuyện nhà Lan và Hùng. Hẹn bạn ở tập sau."
+  }
+ ],
+ "notes": "Chuyện nhà Lan & Hùng: Ông bà chiều cháu, mẹ dạy không được. Day 4 (19:00), Season-1 cast."
+}
