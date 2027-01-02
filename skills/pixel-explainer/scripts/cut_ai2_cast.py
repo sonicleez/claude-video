@@ -34,3 +34,16 @@ for nm,(x0,x1) in zip(['me','lan','hung','bo'],runs):
     rows=np.where(m[:,x0:x1+1].any(1))[0]
     out.crop((x0-6,rows[0]-6,x1+7,rows[-1]+7)).save(D+nm+'.png')
 p=Image.open(D+'lan.png'); c=Image.new('RGB',(p.width,300),(30,30,40)); q=p.crop((0,0,p.width,300)); c.paste(q,(0,0),q); c.resize((p.width*2,600)).save('lanz.jpg')
+
+# Final pass: remove light fringe pixels next to transparency (and the hung arm gaps)
+for nm in ['me','lan','hung','bo']:
+    a=np.asarray(Image.open(D+nm+'.png')).copy(); h=a.shape[0]; rgb=a[...,:3].astype(int); al=a[...,3]
+    dd=np.sqrt(((rgb-np.array([250,243,231]))**2).sum(-1)); tr=al<20
+    halo=ndi.binary_dilation(tr,iterations=4)&~tr&(dd<55)
+    if nm=='hung':
+        c=(dd<34)&~tr; c[:int(h*0.22)]=False; lab,k=ndi.label(c); sz=ndi.sum(c,lab,range(1,k+1))
+        halo|=ndi.binary_dilation(np.isin(lab,[i+1 for i,s in enumerate(sz) if s>8]),iterations=2)&(dd<60)
+    al[halo]=0; tr=al<20; near=ndi.binary_dilation(tr,iterations=2)&~tr
+    al[near&(rgb.min(-1)>185)&((rgb.max(-1)-rgb.min(-1))<45)]=0
+    if nm=='hung': al=ndi.grey_erosion(al,size=(2,2))
+    a[...,3]=al; Image.fromarray(a).save(D+nm+'.png')
