@@ -1,0 +1,138 @@
+{
+ "title": [
+  "NHÀ GỌN GÀNG RỒI",
+  "LÀ CON ĐÃ LỚN"
+ ],
+ "tail": 3,
+ "shots": [
+  {
+   "pic": "lich30/c25/c1.jpg",
+   "y": 0.43,
+   "say": [
+    [
+     "m1",
+     "Hôm nào nhà cửa ngăn nắp tinh tươm,|hôm ấy con đã lớn mất rồi."
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/c17/c4.jpg",
+   "y": 0.45,
+   "say": [
+    [
+     "m2",
+     "Hãy thương lấy cái dáng nhỏ|đang đi bên mình."
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/01b/c4.jpg",
+   "y": 0.45,
+   "say": [
+    [
+     "m3",
+     "Mới ngoảnh đi một chút,|con đã cao thêm một đoạn."
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/04b/c2.jpg",
+   "y": 0.53,
+   "say": [
+    [
+     "m4",
+     "Chục năm nữa thôi,|mâm cơm vắng người, căn nhà lặng im."
+    ]
+   ]
+  },
+  {
+   "pic": "boi_canh/phong_khach_ban_go.jpg",
+   "y": 0.5,
+   "say": [
+    [
+     "m5",
+     "Sàn nhà chẳng còn món đồ chơi nào."
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/05a/c1.jpg",
+   "y": 0.5,
+   "say": [
+    [
+     "m6",
+     "Cũng hết cảnh chí chóe giành nhau."
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/12b/c5.jpg",
+   "y": 0.47,
+   "say": [
+    [
+     "m7",
+     "Trong tủ, không còn|chiếc váy nào bé tí teo."
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/c23/c2.jpg",
+   "y": 0.5,
+   "say": [
+    [
+     "m8",
+     "Chiều chiều ngóng ra cổng,|chẳng nghe ai gọi: Con về rồi đây!"
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/c24/c1.jpg",
+   "y": 0.52,
+   "say": [
+    [
+     "m9",
+     "Cái đuôi nhỏ hôm nay|còn bám lấy bạn,"
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/c24/c4.jpg",
+   "y": 0.5,
+   "say": [
+    [
+     "m10",
+     "rồi sẽ buông tay,|đi con đường của riêng mình."
+    ],
+    [
+     "m11",
+     "Mỗi đứa trẻ|chỉ có một tuổi thơ,|qua rồi là thôi."
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/09a/c5.jpg",
+   "y": 0.52,
+   "say": [
+    [
+     "m12",
+     "Nên hôm nay,|hãy cứ ở bên con thật nhiều."
+    ]
+   ]
+  },
+  {
+   "pic": "lich30/c17/c5.jpg",
+   "y": 0.46,
+   "say": [
+    [
+     "m13",
+     "Khi cái dáng nhỏ|còn ở ngay bên cạnh,"
+    ],
+    [
+     "m14",
+     "khi bàn tay bé xíu|vẫn còn tìm tay bạn."
+    ]
+   ],
+   "y_end": 0.64
+  }
+ ]
+}
