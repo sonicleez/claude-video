@@ -4,10 +4,12 @@
  */
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
+import {AnimeChar} from './AnimeAssets';
+const Ctx = React.createContext<{o: string; sw: number}>({o: '#2e2228', sw: 1});
 
 const O = '#2e2228';
 export type CE = 'neutral' | 'smile' | 'angry' | 'sad' | 'shocked' | 'cry';
-type S = {skin: string; sh: string; hair: string; hhl: string; hsh: string; hs: 'long' | 'bun' | 'short' | 'silver' | 'pig';
+type S = {skin: string; sh: string; hair: string; hhl: string; hsh: string; hs: 'long' | 'bun' | 'short' | 'silver' | 'pig' | 'bob' | 'side' | 'perm';
   top: string; topSh: string; jk?: string; jkSh: string; jkKind?: 'blazer' | 'vest' | 'cardigan' | 'sweater' | 'dress';
   low: string; lowSh: string; skirt?: boolean; shoe: string; iris: string; lip?: string; glasses?: 'round' | 'rect'; pearls?: boolean; wr?: boolean; kid?: boolean};
 export const C2: Record<string, S> = {
@@ -18,9 +20,9 @@ export const C2: Record<string, S> = {
   na: {skin: '#fbdcc6', sh: '#ecbca0', hair: '#3e2418', hhl: '#6e4430', hsh: '#28160e', hs: 'pig', top: '#ffffff', topSh: '#e6e2ea', jkSh: '#e6e2ea', jkKind: 'dress', low: '#ffffff', lowSh: '#e6e2ea', skirt: true, shoe: '#d94a5a', iris: '#4a2e22', kid: true},
 };
 const mx = (d: string) => d.replace(/(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)/g, (_, x, y) => `${400 - +x} ${y}`);
-const P: React.FC<{d: string; f: string; w?: number; s?: string; o?: number}> = ({d, f, w = 3.4, s = O, o}) => <path d={d} fill={f} stroke={s} strokeWidth={w} strokeLinejoin="round" strokeLinecap="round" opacity={o} />;
+const P: React.FC<{d: string; f: string; w?: number; s?: string; o?: number}> = ({d, f, w = 3.4, s, o}) => { const c = React.useContext(Ctx); return <path d={d} fill={f} stroke={s ?? c.o} strokeWidth={w * c.sw} strokeLinejoin="round" strokeLinecap="round" opacity={o} />; };
 const F: React.FC<{d: string; f: string; o?: number}> = ({d, f, o}) => <path d={d} fill={f} opacity={o} />;
-const L: React.FC<{d: string; c?: string; w?: number; o?: number}> = ({d, c = O, w = 3, o}) => <path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={o} />;
+const L: React.FC<{d: string; c?: string; w?: number; o?: number}> = ({d, c, w = 3, o}) => { const x = React.useContext(Ctx); const col = c ?? x.o; return <path d={d} fill="none" stroke={col} strokeWidth={col === x.o && w >= 3.9 ? w * Math.max(x.sw, 0.9) : w * x.sw} strokeLinecap="round" strokeLinejoin="round" opacity={o} />; };
 
 const FACE = 'M 146 112 C 144 62 172 42 200 42 C 228 42 256 62 254 112 C 254 150 236 178 200 190 C 164 178 146 150 146 112 Z';
 
@@ -69,6 +71,8 @@ const Glasses: React.FC<{k: 'round' | 'rect'}> = ({k}) => k === 'round'
 
 const HairBack: React.FC<{s: S}> = ({s}) => {
   if (s.hs === 'long') return <g><P f={s.hair} d="M 138 110 C 128 40 172 24 204 26 C 244 28 276 54 266 118 C 276 180 288 250 282 318 C 272 340 250 344 238 330 L 162 330 C 150 344 128 340 118 318 C 112 250 126 180 138 110 Z" /><F f={s.hsh} d="M 134 200 C 130 250 128 290 132 316 C 140 330 152 332 160 326 L 158 230 Z" o={0.6} /></g>;
+  if (s.hs === 'bob') return <P f={s.hair} d="M 138 112 C 128 44 170 26 204 28 C 242 30 276 54 264 116 C 272 150 272 190 262 214 C 250 226 236 222 232 212 L 168 212 C 162 222 148 226 138 214 C 128 190 130 150 138 112 Z" />;
+  if (s.hs === 'perm') return <g>{[[150, 90], [172, 60], [204, 50], [236, 62], [256, 92], [262, 124], [140, 124]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={24} fill={s.hair} stroke={O} strokeWidth={3} />)}</g>;
   if (s.hs === 'bun') return <g><ellipse cx={200} cy={30} rx={40} ry={30} fill={s.hair} stroke={O} strokeWidth={3.4} /><L d="M 172 24 Q 200 10 228 24" c={s.hhl} w={2.6} /><L d="M 232 18 L 262 2" c="#c9a24c" w={4} /><circle cx={264} cy={0} r={6} fill="#ecd48e" stroke={O} strokeWidth={1.8} /></g>;
   if (s.hs === 'pig') return <g>{[-1, 1].map((k) => <g key={k}><P f={s.hair} d={k < 0 ? 'M 146 96 C 112 100 96 140 104 180 C 110 206 126 214 136 206 C 128 180 132 140 152 118 Z' : mx('M 146 96 C 112 100 96 140 104 180 C 110 206 126 214 136 206 C 128 180 132 140 152 118 Z')} />
     <P f="#d83a4a" d={k < 0 ? 'M 144 92 L 122 76 L 120 106 Z M 146 94 L 166 78 L 168 106 Z' : mx('M 144 92 L 122 76 L 120 106 Z M 146 94 L 166 78 L 168 106 Z')} w={2.4} /><circle cx={k < 0 ? 145 : 255} cy={93} r={6} fill="#b82a3a" stroke={O} strokeWidth={2} /></g>)}</g>;
@@ -76,6 +80,9 @@ const HairBack: React.FC<{s: S}> = ({s}) => {
 };
 const HairFront: React.FC<{s: S}> = ({s}) => {
   if (s.hs === 'long') return <g><P f={s.hair} d="M 140 120 C 136 56 172 34 204 34 C 240 34 268 60 262 122 C 258 100 250 84 238 72 C 230 92 206 100 168 98 C 156 104 146 112 140 120 Z" /><L d="M 176 50 Q 204 42 230 56" c={s.hhl} w={4} o={0.8} /><L d="M 238 72 C 244 90 250 104 254 120" c={s.hsh} w={2.4} /></g>;
+  if (s.hs === 'bob') return <g><P f={s.hair} d="M 140 124 C 134 56 170 36 202 36 C 236 36 268 58 262 124 C 254 110 248 98 244 86 Q 200 102 156 86 C 150 100 146 112 140 124 Z" /><L d="M 170 58 Q 204 46 236 60" c={s.hhl} w={4} o={0.8} /><L d="M 184 88 L 180 100 M 214 90 L 218 100" c={s.hsh} w={2.2} /></g>;
+  if (s.hs === 'side') return <g><P f={s.hair} d="M 142 116 C 132 52 166 28 206 30 C 246 32 272 60 258 112 C 250 88 232 70 206 66 C 186 78 162 92 142 116 Z" /><L d="M 168 50 Q 204 36 240 54" c={s.hhl} w={4} o={0.8} /><L d="M 206 66 C 196 50 182 42 166 44" c={s.hsh} w={2.4} /></g>;
+  if (s.hs === 'perm') return <g>{[[160, 70], [186, 56], [214, 56], [240, 70], [176, 84], [226, 84]].map(([x, y], i) => <circle key={i} cx={x} cy={y} r={18} fill={s.hair} stroke={O} strokeWidth={2.6} />)}<L d="M 180 50 Q 200 44 220 50" c={s.hhl} w={3} /></g>;
   if (s.hs === 'bun') return <g><P f={s.hair} d="M 144 118 C 140 62 170 44 200 44 C 232 44 262 62 256 118 C 250 92 236 76 222 70 Q 200 80 178 70 C 162 78 150 94 144 118 Z" /><L d="M 170 56 Q 200 46 230 56" c={s.hhl} w={3.4} o={0.9} /><L d="M 200 46 L 200 72" c={s.hsh} w={2.4} /></g>;
   if (s.hs === 'short') return <g><P f={s.hair} d="M 142 116 C 132 52 166 28 204 30 C 244 32 270 56 258 116 C 256 96 248 80 236 72 C 222 86 196 90 168 84 C 154 90 146 102 142 116 Z" /><P f={s.hair} d="M 196 34 L 212 14 L 218 38 Z" w={2.6} /><L d="M 174 44 Q 204 34 234 48" c={s.hhl} w={4} o={0.8} /></g>;
   if (s.hs === 'silver') return <g><P f={s.hair} d="M 144 112 C 138 60 168 40 200 40 C 232 40 262 60 256 112 C 252 92 244 80 232 74 C 220 82 190 84 166 76 C 154 84 148 98 144 112 Z" /><L d="M 172 54 Q 200 46 228 54" c={s.hhl} w={3.4} /><F f={s.sh} d="M 180 74 Q 200 80 220 74 L 216 80 Q 200 84 184 80 Z" o={0.5} /></g>;
@@ -136,10 +143,13 @@ const Body: React.FC<{s: S; id: string}> = ({s, id}) => {
   </g>);
 };
 
-export const Toon2D: React.FC<{who: string; e?: CE; x?: number; y?: number; k?: number}> = ({who, e = 'neutral', x = 0, y = 0, k = 1}) => {
-  const s = C2[who]; const id = `t2${who}${e}${x}${y}`.replace(/[^a-z0-9]/gi, '');
-  if (s.kid) return (<g transform={`translate(${x} ${y}) scale(${k})`}><g transform="translate(200 560) scale(1.18) translate(-200 -228)"><HairBack s={s} /></g><g transform="translate(200 560) scale(0.9 0.62) translate(-200 -230)"><Body s={s} id={id} /></g><g transform="translate(200 560) scale(1.18) translate(-200 -228)"><Head s={s} e={e} id={id} /></g></g>);
-  return (<g transform={`translate(${x} ${y}) scale(${k})`}><HairBack s={s} /><Body s={s} id={id} /><Head s={s} e={e} id={id} /></g>);
+type Opt = {soft?: boolean; chibi?: boolean; ov?: Partial<S>};
+export const Toon2D: React.FC<{who: string; e?: CE; x?: number; y?: number; k?: number} & Opt> = ({who, e = 'neutral', x = 0, y = 0, k = 1, soft, chibi, ov}) => {
+  const s: S = {...C2[who], ...(ov ?? {})}; const id = `t2${who}${e}${x}${y}${soft ? 's' : ''}${chibi ? 'c' : ''}${s.hs}`.replace(/[^a-z0-9]/gi, '');
+  const ctx = soft ? {o: s.hsh === '#0e0c10' ? '#3a3044' : s.hsh, sw: 0.7} : {o: O, sw: 1};
+  const kid = s.kid || chibi; const hs = chibi ? (s.kid ? 1.3 : 1.55) : 1.18, bx = chibi ? 0.92 : 0.9, by = chibi ? (s.kid ? 0.5 : 0.56) : 0.62;
+  const head = (n: React.ReactNode) => <g transform={`translate(200 560) scale(${hs}) translate(-200 -228)`}>{n}</g>;
+  return (<Ctx.Provider value={ctx}><g transform={`translate(${x} ${y}) scale(${k})`}>{kid ? (<>{head(<HairBack s={s} />)}<g transform={`translate(200 560) scale(${bx} ${by}) translate(-200 -230)`}><Body s={s} id={id} /></g>{head(<Head s={s} e={e} id={id} />)}</>) : (<><HairBack s={s} /><Body s={s} id={id} /><Head s={s} e={e} id={id} /></>)}</g></Ctx.Provider>);
 };
 
 const NAMES: [string, string, string][] = [['me', 'Bà Hạnh', 'mẹ chồng'], ['bo', 'Ông Phúc', 'bố chồng'], ['lan', 'Lan', 'người kể'], ['hung', 'Hùng', 'chồng'], ['na', 'Bé Na', '5 tuổi']];
@@ -152,5 +162,30 @@ export const Cartoon2DBoard: React.FC = () => (
       {NAMES.map(([, n, r], i) => <g key={n}><text x={188 + i * 370} y={860} textAnchor="middle" fontSize={38} fontWeight={900} fill="#2e2228">{n}</text><text x={188 + i * 370} y={896} textAnchor="middle" fontSize={26} fontWeight={700} fill="#7a6068">{r}</text></g>)}
       {['lan', 'hung'].map((w, r) => EX.map((e, i) => <g key={w + e} transform={`translate(${60 + i * 150 + r * 930} 930)`}><rect x={0} y={0} width={140} height={190} rx={18} fill="#fffaf3" stroke="#e2cdb8" strokeWidth={3} /><svg x={0} y={6} width={140} height={170} viewBox="120 20 160 200"><Toon2D who={w} e={e} /></svg><text x={70} y={210} textAnchor="middle" fontSize={20} fontWeight={800} fill="#7a6068">{({neutral: 'bình thường', smile: 'vui', angry: 'giận', sad: 'buồn', shocked: 'sốc', cry: 'khóc'} as Record<string, string>)[e]}</text></g>))}
     </svg>
+  </AbsoluteFill>
+);
+
+// ---------- casting: soft 2D vs chibi options
+const OPTS: {t: string; sub: string; r: (w: string, e: CE) => React.ReactNode}[] = [
+  {t: '1 · 2D mềm', sub: 'nét màu mảnh, tỉ lệ người lớn', r: (w, e) => <Toon2D who={w} e={e} soft />},
+  {t: '2 · 2D mềm, tóc khác', sub: 'nét màu mảnh, kiểu tóc 2', r: (w, e) => <Toon2D who={w} e={e} soft ov={{hs: ({lan: 'bob', hung: 'side', me: 'perm'} as Record<string, S['hs']>)[w]}} />},
+  {t: '3 · 2D nét đậm', sub: 'viền đen rõ (bản vừa gửi)', r: (w, e) => <Toon2D who={w} e={e} />},
+  {t: '4 · Chibi mềm mới', sub: 'đầu to, nét màu mảnh', r: (w, e) => <Toon2D who={w} e={e} soft chibi />},
+  {t: '5 · Chibi hiện tại', sub: 'bộ đang dùng Ngày 3–4', r: () => null},
+];
+const CHIBI: Record<string, string> = {lan: 'lanp', hung: 'hung', me: 'mc'};
+const ROWS: [string, string][] = [['lan', 'LAN'], ['hung', 'HÙNG'], ['me', 'BÀ HẠNH']];
+export const CastingSoftBoard: React.FC = () => (
+  <AbsoluteFill style={{background: 'linear-gradient(180deg,#fbf3e8,#f1dfcb)', fontFamily: 'Be Vietnam Pro, sans-serif'}}>
+    <div style={{position: 'absolute', left: 50, top: 24, fontWeight: 900, fontSize: 50, color: '#5e1827'}}>Casting · 2D mềm hay chibi?</div>
+    {OPTS.map((o, i) => <div key={o.t} style={{position: 'absolute', left: 190 + i * 346, top: 96, width: 330, textAlign: 'center'}}><div style={{fontWeight: 900, fontSize: 32, color: '#2e2228'}}>{o.t}</div><div style={{fontWeight: 700, fontSize: 21, color: '#8a6e74'}}>{o.sub}</div></div>)}
+    {ROWS.map(([w, n], r) => <React.Fragment key={w}>
+      <div style={{position: 'absolute', left: 30, top: 300 + r * 560, width: 150, fontWeight: 900, fontSize: 40, color: '#5e1827'}}>{n}</div>
+      {OPTS.map((o, i) => <div key={i} style={{position: 'absolute', left: 190 + i * 346, top: 180 + r * 560, width: 330, height: 540, background: '#fffaf3', borderRadius: 26, border: '3px solid #e5d0bb', overflow: 'hidden'}}>
+        {i === 4 ? <svg width={210} height={520} viewBox="40 60 560 1580" style={{position: 'absolute', left: 0, top: 10}}><AnimeChar who={CHIBI[w] as any} e="neutral" open={false} s1 /></svg>
+          : <svg width={210} height={520} viewBox={i === 3 ? '40 220 320 760' : '70 20 260 960'} style={{position: 'absolute', left: 0, top: 10}}>{o.r(w, 'neutral')}</svg>}
+        {(['smile', 'angry', 'cry'] as CE[]).map((e, j) => <svg key={e} width={112} height={112} viewBox={i === 4 ? '150 250 340 380' : i === 3 ? '60 230 280 290' : '120 20 160 200'} style={{position: 'absolute', left: 210, top: 40 + j * 160, background: '#f3e6d6', borderRadius: 18}}>{i === 4 ? <AnimeChar who={CHIBI[w] as any} e={(e === 'smile' ? 'smug' : e) as any} open={e === 'angry'} s1 /> : o.r(w, e)}</svg>)}
+      </div>)}
+    </React.Fragment>)}
   </AbsoluteFill>
 );
