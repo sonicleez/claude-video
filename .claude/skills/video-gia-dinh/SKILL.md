@@ -55,4 +55,5 @@ Pattern: `casting_vi/gia_dinh/ke_chuyen/k01` (scripts in `ke_chuyen/kich_ban.txt
    Clip b starts a little closer than clip a ends (same view): `noi_may.py KEY END SCALE X Y` pushes in and blends, no visible join (see k04).
    User feedback 2/1/2027: the meaning must be clear from what people do and say (cause, turn, result); no imagined scenes where a person vanishes; the last narrator line states the message plainly. Vehicles must visibly drive forward from the first frame (opening picture with motion blur, camera driving ahead).
    Travelling shots (motorbike): `noi_xe.py KEY [MUTE_FROM MUTE_TO]` aligns the people, hides the join, lowers engine noise and can mute babble (see k02v2).
+   Title covers a face: set `"title_until": 5` in phim.json so that it only shows at the start (see k11).
 4. `ghep.py KEY/phim.json VOICE_DIR` joins, lowers the clip sound under the narrator, adds subtitles, title and AI note.

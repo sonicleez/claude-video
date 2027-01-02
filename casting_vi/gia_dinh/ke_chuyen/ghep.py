@@ -31,6 +31,6 @@ duck = "+".join(f"between(t,{a-.15:.2f},{b+.1:.2f})" for a, b in quiet) or "0"  
 g.append(f"[c]aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-19:TP=-2:LRA=11,aresample=48000,volume='if({duck},0.3,1)':eval=frame[q]")
 g.append("[q]" + "".join(f"[n{i}]" for i in range(len(quiet))) + f"amix=inputs={len(quiet)+1}:duration=first:normalize=0[a]")
 sp.run(args + ["-filter_complex", ";".join(g), "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "14", "-preset", "veryfast", "-c:a", "pcm_s16le", str(D / "clip_noi.mov")], check=True)
-(D / "clip_phim.json").write_text(json.dumps({"title": spec["title"], "note": "Nhân vật và giọng nói tạo bằng AI", "fade": 1.6,
+(D / "clip_phim.json").write_text(json.dumps({"title": spec["title"], "note": "Nhân vật và giọng nói tạo bằng AI", "fade": 1.6, "title_until": spec.get("title_until"),
     "scenes": [{"clip": "clip_noi.mov", "start": 0, "end": total, "subs": sorted(subs)}]}, ensure_ascii=False, indent=1))
 sp.run([sys.executable, str(D.parents[1] / "dung_phim.py"), str(D / "clip_phim.json"), str(D / "film.mp4")], check=True)

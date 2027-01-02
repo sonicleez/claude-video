@@ -39,9 +39,10 @@ def main():
                      "fps=30", "setsar=1"]
             chain += [text(t, 54, sc.get("subs_y", 1400), when=(max(0, a - start), b - start)) for a, b, t in sc.get("subs", [])]
             if not sc.get("hide_title"):
-                chain.append(text(spec["title"][0], 58, 190))
+                tw = (0, spec["title_until"]) if spec.get("title_until") else None   # title only at the start when it would cover faces
+                chain.append(text(spec["title"][0], 58, 190, when=tw))
                 if len(spec["title"]) > 1:
-                    chain.append(text(spec["title"][1], 58, 285, "0x1c1c1c", "0xF2B33D"))
+                    chain.append(text(spec["title"][1], 58, 285, "0x1c1c1c", "0xF2B33D", when=tw))
             graph.append(f"[{i}:v]{','.join(chain)}[v{i}]")
             graph.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}]")
         n = len(spec["scenes"])
